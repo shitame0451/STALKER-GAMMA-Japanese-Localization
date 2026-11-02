@@ -8,6 +8,24 @@ then
 end
 
 -- ===================================================================
+--  タスク設定から本来のタスク名を取得する （title_functor を含む）
+-- ===================================================================
+local function get_real_task_title(task_id)
+	if not task_id then return "" end
+	local title_id = task_manager.task_ini:r_string_ex(task_id, "title")
+	if not title_id then return "" end
+	local functor_name = task_manager.task_ini:r_string_ex(task_id, "title_functor")
+	if functor_name and task_functor and task_functor[functor_name] then
+		local dummy_tsk = { stage = 0 }
+		local ok, res = pcall(task_functor[functor_name], task_id, "title", title_id, dummy_tsk)
+		if ok and res and res ~= "" and not string.find(res, "%%s") then
+			return res
+		end
+	end
+	return game.translate_string(title_id) or ""
+end
+
+-- ===================================================================
 --  task_list_element:__init （タスクボードの整形・文字色変更）
 -- ===================================================================
 local original___init = ui_pda_taskboard_tab.task_list_element.__init
@@ -21,22 +39,36 @@ ui_pda_taskboard_tab.task_list_element.__init = function(self, task_id, task_inf
 
 	if task_details and self.text_details then
 		local title = task_details.task_title or ""
-		-- 詳細情報を捕捉できないタスクは、タイトルを補完する
-		if title == "" and task_id then
-			local title_id = task_manager.task_ini:r_string_ex(task_id, "title")
-			title = title_id and (game.translate_string(title_id) or "") or ""
-		end
 		local details_body = task_details.task_details or ""
 
 		details_body = string.gsub(details_body, "\\n ", "\\n")
 
-		local sep = " "
-		-- ":" で終わらない場合（タスク名）のみ改行を入れる
-		if title ~= "" and not string.find(title, "[:：]$") then
-			sep = "\\n"
+		local new_details
+		if title ~= "" and string.find(title, ":%s*$") then
+			-- 物資調達タスク等: title が「対象アイテム:」などのラベルになっているケース
+			-- → 本来のタスク名を取得して1行目に置き、ラベル行を下に配置する
+			local real_title = get_real_task_title(task_id)
+			-- title 末尾の余分な空白を除去
+			local label = string.gsub(title, "%s+$", "")
+			-- details_body 先頭の余分な空白を除去
+			local body = string.gsub(details_body, "^%s+", "")
+			local item_info = label .. " " .. body
+			if real_title ~= "" then
+				new_details = real_title .. "\\n" .. item_info
+			else
+				new_details = item_info
+			end
+		else
+			-- 通常タスク（「特定対象の排除」など）
+			-- 詳細情報を捕捉できないタスクは、タイトルを補完する
+			if title == "" then
+				title = get_real_task_title(task_id)
+			end
+			-- details_body 先頭の余分な空白を除去（"  名前:" など）
+			details_body = string.gsub(details_body, "^%s+", "")
+			local sep = (title ~= "" and details_body ~= "") and "\\n" or ""
+			new_details = (title ~= "") and (title .. sep .. details_body) or details_body
 		end
-
-		local new_details = (title ~= "") and (title .. sep .. details_body) or details_body
 
 		self.text_details:SetText(new_details)
 		self.text_details:SetTextColor(color)
