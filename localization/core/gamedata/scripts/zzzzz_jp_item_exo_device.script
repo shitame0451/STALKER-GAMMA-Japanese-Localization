@@ -21,6 +21,15 @@ ui_item.build_desc_header = function(obj, sec, str, ...)
 	and obj
 	and item_exo_device.is_exo(obj)
 	then
+		-- 補助電源「リアクター」の説明文に付加される外骨格用の残り電力・補助電源の2行だけを削除
+		if sec == "exo_power_supply_proto" then
+			local prefix = "  " .. utils_xml.get_color("yellow") .. game.translate_string("st_dot")
+				.. " " .. utils_xml.get_color("ui_gray_1")
+			local power_prefix = (prefix .. game.translate_string("st_power") .. " "):gsub("(%p)", "%%%1")
+			local supply_prefix = (prefix .. game.translate_string("st_equipped_supply") .. " "):gsub("(%p)", "%%%1")
+			text = text:gsub(power_prefix .. "[^\\]*\\n" .. supply_prefix .. "[^\\]*\\n \\n", "", 1)
+		end
+
 		-- スラッシュの置換
 		text = text:gsub("([%d%.]+)/(%d+)", "%1 / %2")
 
