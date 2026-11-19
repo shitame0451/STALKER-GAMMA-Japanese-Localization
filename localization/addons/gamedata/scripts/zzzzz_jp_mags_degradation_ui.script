@@ -31,8 +31,8 @@ mags_degradation_ui.on_game_start = function(...)
 			then
 				-- 改行と半角スペースの調整
 				text = text:gsub(
-					"\\n\\n %%c%[[^%]]-%]• %%c%[[^%]]-%](%%c%[pda_white%]耐久値:.*%%)",
-					"\\n%%c[d_cyan] %%c[d_cyan] • %1\\n"
+					" %%c%[[^%]]-%]• %%c%[[^%]]-%](%%c%[pda_white%]耐久値:.*%%)",
+					"%%c[d_cyan] %%c[d_cyan] • %1"
 				)
 
 				--printf("[JP Patch]\n%s", text)
