@@ -27,6 +27,6 @@
 		<text>$clr_cyan• $clr_whiteダメージ耐性が上昇\n$clr_purple• $clr_white追加のミュータント部位を入手する確率が上昇</text>
 	</string>
 	<string id="st_new_level_header">
-		<text>「$name」スキルのレベルが$levelになった</text>
+		<text>「$name」Lv.$level</text>
 	</string>
 </string_table>
