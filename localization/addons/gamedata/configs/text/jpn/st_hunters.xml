@@ -5,36 +5,12 @@
     <text>ソーボーンズ</text>
 </string>
 
-<string id="hunters_medic_greet_0">
-    <text>ケガしたのか？座れ、診てやる。</text>
-</string>
-
-<string id="hunters_medic_greet_1">
-    <text>今のところ無事だ。気遣いどうも。</text>
-</string>
-
 <string id="hunters_trader_name">
     <text>クランチ</text>
 </string>
 
-<string id="hunters_trader_greet_0">
-    <text>毛皮、尻尾、爪。何を持ってきた？</text>
-</string>
-
-<string id="hunters_trader_greet_1">
-    <text>今は見てるだけだ。</text>
-</string>
-
 <string id="hunters_story_name">
     <text>レシー</text>
-</string>
-
-<string id="hunters_story_greet_0">
-    <text>この辺りの人間じゃないな。何の用だ？</text>
-</string>
-
-<string id="hunters_story_greet_1">
-    <text>ちょっと見て回ってるだけだ。</text>
 </string>
 
 <string id="hunters_intro_0">
@@ -97,14 +73,6 @@
 
 <string id="hunters_guide_name">
     <text>ヴァショク・ピルグリム</text>
-</string>
-
-<string id="hunters_guide_greet_0">
-    <text>この辺の道なら詳しいぞ。遠くに行きたいのか？</text>
-</string>
-
-<string id="hunters_guide_greet_1">
-    <text>今はどこにも行く予定はない。</text>
 </string>
 
 <string id="hunters_sim_guard_north_name">
@@ -782,8 +750,6 @@
 </string>
 
 
-
-
 <string id="hunters_rf_trader_name">
     <text>ケトル</text>
 </string>
@@ -807,7 +773,6 @@
 <string id="hunters_sim_rf_guard_4_name">
     <text>ヴァディク・クロスボウ</text>
 </string>
-
 
 <string id="hunters_rf_trader_task_1_name">
     <text>ストーカーのシチュー</text>
@@ -927,11 +892,9 @@
     <text>これでようやく一息つけるな。ほら、あんたの取り分だ。</text>
 </string>
 
-
 <string id="hunters_travel_dialog_bunker">
     <text>ジュピターにある科学者の地下施設。</text>
 </string>
-
 
 <string id="hunters_trader_task_3_name">
     <text>新鮮な肉</text>
@@ -999,7 +962,6 @@
 <string id="hunters_guide_task_2_finish">
     <text>いい毛皮だ。ほら、あんたの取り分だ。</text>
 </string>
-
 
 
 <string id="hunters_q9_pda">
@@ -1188,7 +1150,6 @@
 </string>
 
 
-
 <string id="hunters_q11_valenok_name">
     <text>ヴァレノク</text>
 </string>
@@ -1240,7 +1201,6 @@
 <string id="hunters_q12_pda_descr">
     <text>アクセスが拒否されている。</text>
 </string>
-
 
 
 <string id="hunters_q13_pda">
@@ -1428,7 +1388,6 @@
 <string id="hunters_q15_end_4">
     <text>ああ、ありがとう。二度と会わずに済むことを願うよ。</text>
 </string>
-
 
 
 <string id="hunters_travel_dialog_bar">
