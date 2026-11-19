@@ -12,9 +12,9 @@ then
 		local result = original_st_paid_companion_dialog_text_1(actor, npc, ...)
 		if not result then return result end
 	
-		return string.gsub(result, "(%d+)", function(num)
+		return (string.gsub(result, "(%d+)", function(num)
 			return japanese_patch.commas_to_number(num)
-		end)
+		end))
 	end
 end
 
@@ -30,9 +30,9 @@ then
 		local result = original_st_paid_companion_dialog_text_3(actor, npc, ...)
 		if not result then return result end
 	
-		return string.gsub(result, "(%d+)", function(num)
+		return (string.gsub(result, "(%d+)", function(num)
 			return japanese_patch.commas_to_number(num)
-		end)
+		end))
 	end
 end
 
@@ -49,8 +49,8 @@ then
 		local result = original_st_paid_companion_dialog_text_4(actor, npc, ...)
 		if not result then return result end
 	
-		return string.gsub(result, "(%d+)", function(num)
+		return (string.gsub(result, "(%d+)", function(num)
 			return japanese_patch.commas_to_number(num)
-		end)
+		end))
 	end
 end

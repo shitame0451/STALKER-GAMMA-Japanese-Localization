@@ -25,13 +25,13 @@ ui_pda_encyclopedia_tab.UpdateDescr = function(section, str, ...)
 	if section == "encyclopedia__notes__state" then	--装備の状態
 		local result_str = original_UpdateDescr(section, str, ...)
 		if type(result_str) ~= "string" then return result_str end
-		return string.gsub(result_str, "%%c%[0,170,170,170%]. ", "%%c%[pda_white%] • ")
+		return (string.gsub(result_str, "%%c%[0,170,170,170%]. ", "%%c%[pda_white%] • "))
 	end
 
 	if section == "encyclopedia__notes__ironman" then	--アイアンマンの状態
 		local result_str = original_UpdateDescr(section, str, ...)
 		if type(result_str) ~= "string" then return result_str end
-		return string.gsub(result_str, "\\n. ", "\\n%%c%[pda_white%] • ")
+		return (string.gsub(result_str, "\\n. ", "\\n%%c%[pda_white%] • "))
 	end
 
 	if type(section) == "string" and string.find(section, "encyclopedia_artefacts") then	--アーティファクト
@@ -45,7 +45,7 @@ ui_pda_encyclopedia_tab.UpdateDescr = function(section, str, ...)
 				local desc = original_get_sec_desc(sec, ...)
 				-- アイテム説明文の " %c[pda_white]特性:" 以降を除去
 				if type(desc) ~= "string" then return desc end
-				return string.gsub(desc, " %%c%[pda_white%]特性:.*", "")
+				return (string.gsub(desc, " %%c%[pda_white%]特性:.*", ""))
 			end
 		end
 

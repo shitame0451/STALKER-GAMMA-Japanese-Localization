@@ -13,9 +13,9 @@ local original_create_disassemble_list = ammo_maker.create_disassemble_list
 
 local function format_disassemble_list(text)
 	-- 各リスト項目を次の「\\n」区切りまで個別に変換
-	return text:gsub("\\n%- (%d+) ([^\\]+)", function(count, name)
+	return (text:gsub("\\n%- (%d+) ([^\\]+)", function(count, name)
 		return "\\n- " .. name .. "（x" .. count .. "）"
-	end)
+	end))
 end
 
 ammo_maker.create_disassemble_list = function(t, ...)
