@@ -1,0 +1,29 @@
+-- ui_haru_skills.script
+
+if not ui_haru_skills
+or not ui_haru_skills.UIHarukaSkills
+or not ui_haru_skills.UIHarukaSkills.Reset
+then
+	return
+end
+
+-- ===================================================================
+--  UIHarukaSkills.Reset （スキル一覧の「lvl. x」を「Lv.x」に整形）
+-- ===================================================================
+local UIHarukaSkills = ui_haru_skills.UIHarukaSkills
+local original_Reset = UIHarukaSkills.Reset
+
+local function format_level_labels(self, ...)
+	for _, skill in pairs(self.skills) do
+		local control = skill.name:TextControl()
+		local text, count = control:GetText():gsub(" %- lvl%. (%d+)$", " - Lv.%1")
+		if count > 0 then
+			control:SetText(text)
+		end
+	end
+	return ...
+end
+
+UIHarukaSkills.Reset = function(self, ...)
+	return format_level_labels(self, original_Reset(self, ...))
+end
