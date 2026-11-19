@@ -152,7 +152,8 @@ if original_isg_emergency_stash_timer then
 				end
 				if name then
 					local jp_name = japanese_patch.character_name_jp(name)
-					header = jp_name .. "（" .. faction .. "）"
+					-- 実在NPCの死亡照合に使う全角括弧の見出しと区別する（zzzzz_jp_dynamic_news_manager_patch_dmg）
+					header = jp_name .. " (" .. faction .. ")"
 				end
 			end
 			return backup_send_tip(msg, header, timeout, showtime, sender, sound, icon_by, ...)

@@ -1,0 +1,25 @@
+-- dynamic_news_manager_patch_dmg.script
+
+if not dynamic_news_manager_patch_dmg
+or not dynamic_news_manager_patch_dmg.npc_on_death_callback
+or not dynamic_news_manager_patch_dmg.strformat
+then
+	return
+end
+
+-- ===================================================================
+--  strformat （送信者の登録・死亡記録をニュースの見出しと同じ表記にそろえる）
+-- ===================================================================
+local original_strformat = dynamic_news_manager_patch_dmg.strformat
+
+dynamic_news_manager_patch_dmg.strformat = function(format, ...)
+	if format == "%s, %s" then
+		local header = original_strformat(format, ...)
+		local ok, localized_header = pcall(japanese_patch.character_name_jp, header)
+		if ok and localized_header and localized_header ~= "" then
+			return localized_header
+		end
+		return header
+	end
+	return original_strformat(format, ...)
+end
