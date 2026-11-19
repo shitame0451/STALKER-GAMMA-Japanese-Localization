@@ -83,10 +83,17 @@ then
 			return backup_format(fmt, ...)
 		end
 
-		-- マップマーカーのラベル短縮（Tasks Guide Spotの日本語表示崩れ防止）
+		-- マップマーカーのラベル短縮 & 無関係な通知の誤マーカー化防止（Tasks Guide Spotの不具合対策）
 		if backup_map_add then
 			level.map_add_object_spot = function(id, spot, hint, ...)
 				if spot == "secondary_task_location" and type(hint) == "string" then
+					-- 先導依頼（st_jg_14）以外の無関係な通知やタスク未生成時の誤マーカー追加をブロック
+					local is_valid_guide_msg = hint:find("先導してくれる")
+					local is_valid_guid_data = tasks_guide.guid and tasks_guide.guid.id_smart
+					if not (is_valid_guide_msg and is_valid_guid_data) then
+						return
+					end
+
 					local dest = hint:match("^(.-)まで")
 					local short_hint = (dest and dest ~= "" and #dest <= 30) and (dest .. "への先導依頼") or "先導依頼"
 					hint = short_hint .. "\\n" .. hint
@@ -119,8 +126,9 @@ then
 
 		level.map_add_object_spot_ser = function(id, spot, hint, ...)
 			if spot == "secondary_task_location" and type(hint) == "string" then
-				local detail = hint .. "までの案内を頼まれた"
 				local dest = hint:match("^ストーカーから%s*(.+)")
+				local detail = dest and ("ストーカーから「" .. dest .. "」までの案内を頼まれた")
+					or (hint .. "までの案内を頼まれた")
 				local map_name = dest and (dest:match("^(.-)にある") or dest:match("^(.-)の") or dest:match("^(%S+)"))
 				local short_hint = (map_name and map_name ~= "" and #map_name <= 27) and (map_name .. "への先導依頼") or "先導依頼"
 				hint = short_hint .. "\\n" .. detail
