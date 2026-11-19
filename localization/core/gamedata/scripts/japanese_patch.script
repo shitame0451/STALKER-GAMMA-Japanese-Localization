@@ -73,11 +73,11 @@ local function flush_name_errors(scope)
 	local stats = name_error_stats[scope]
 	if not stats or stats.count == 0 then return end
 
-	printf("[JP_PATCH] %s name errors: %d", scope, stats.count)
+	printf("[JP_PATCH] %s name errors: %s", scope, stats.count)
 	local shown = 0
 	for message, count in pairs(stats.messages) do
 		if shown >= 3 then break end
-		printf("[JP_PATCH] %s name error: %s (count=%d)", scope, message, count)
+		printf("[JP_PATCH] %s name error: %s (count=%s)", scope, message, count)
 		shown = shown + 1
 	end
 
@@ -203,6 +203,51 @@ function character_name_jp(input)
 		return milrank_name_patch(input)
 	end
 	return ""
+end
+
+-- ===================================================================
+--  指定バイト数に収まる完全なUTF-8文字だけを先頭から残す
+-- ===================================================================
+local function is_utf8_continuation(byte)
+	return byte >= 0x80 and byte <= 0xBF
+end
+
+function utf8_prefix(text, max_bytes)
+	local limit = math.min(#text, max_bytes)
+	local position = 1
+	while position <= limit do
+		local first = string.byte(text, position)
+		local length
+		if first <= 0x7F then
+			length = 1
+		elseif first >= 0xC2 and first <= 0xDF then
+			length = 2
+		elseif first >= 0xE0 and first <= 0xEF then
+			length = 3
+		elseif first >= 0xF0 and first <= 0xF4 then
+			length = 4
+		else
+			break
+		end
+
+		if position + length - 1 > limit then break end
+		if length > 1 then
+			local second, third, fourth = string.byte(text, position + 1, position + length - 1)
+			if not is_utf8_continuation(second)
+			or (first == 0xE0 and second < 0xA0)
+			or (first == 0xED and second > 0x9F)
+			or (first == 0xF0 and second < 0x90)
+			or (first == 0xF4 and second > 0x8F)
+			or (length >= 3 and not is_utf8_continuation(third))
+			or (length == 4 and not is_utf8_continuation(fourth))
+			then
+				break
+			end
+		end
+
+		position = position + length
+	end
+	return string.sub(text, 1, position - 1)
 end
 
 -- ===================================================================

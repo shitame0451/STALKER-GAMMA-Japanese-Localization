@@ -100,11 +100,11 @@ then
 
 			if string_length >= short_name_length then
 				if position_a == nil then
-					name = string.sub(name, 0, short_name_sub_length) .. "..."
+					name = japanese_patch.utf8_prefix(name, short_name_sub_length) .. "..."
 				elseif position_c == nil then
-					name = string.sub(name, 0, short_name_sub_length + 1) .. "..."
+					name = japanese_patch.utf8_prefix(name, short_name_sub_length + 1) .. "..."
 				else
-					name = string.sub(name, 0, short_name_sub_length) .. "..."
+					name = japanese_patch.utf8_prefix(name, short_name_sub_length) .. "..."
 				end
 			end
 
