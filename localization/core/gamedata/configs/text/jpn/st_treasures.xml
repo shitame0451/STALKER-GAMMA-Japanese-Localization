@@ -240,7 +240,7 @@
 \n丘のふもとにある丸太の中に隠したぜ。</text>
 	</string>
 	<string id="st_yantar_treasure_14_name">
-		<text>塔の近くにある切り株</text>
+		<text>鉄塔の近くにある切り株</text>
 	</string>
 	<string id="st_yantar_treasure_14_descr">
 		<text>高圧線の鉄塔がある丘の、切り株の穴の中に戦利品を隠した。
@@ -1165,7 +1165,7 @@
 		<text>岩場の端に丸太があるんだ。その中に、誰にも見つけられない俺の戦利品が詰まってる。</text>
 	</string>
 	<string id="st_mil_treasure_9_descr">
-		<text>俺は倒れた塔の隣、松の木の下にある丸太に荷物を隠した。</text>
+		<text>俺は倒れた鉄塔の隣、松の木の下にある丸太に荷物を隠した。</text>
 	</string>
 	<string id="st_mil_treasure_10_name">
 		<text>コンクリート板の裏の切り株</text>
@@ -1681,10 +1681,10 @@
 		<text>Freedom本部の3階建ての建物に、物資漁りが欲しがる貴重品をしまった金庫がある。</text>
 	</string>
 	<string id="st_val_q6_n_name">
-		<text>塔の頂上の木箱</text>
+		<text>鉄塔の頂上の木箱</text>
 	</string>
 	<string id="st_val_q6_n_descr">
-		<text>感心だな。礼として、Freedomの基地を抜けた先にある塔の上･･････
+		<text>感心だな。礼として、Freedomの基地を抜けた先にある鉄塔の上･･････
 \nそこに置いてある青い箱の中身をくれてやるよ。</text>
 	</string>
 	<string id="st_val_q7_n_name">

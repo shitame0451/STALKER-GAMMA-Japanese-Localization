@@ -3499,7 +3499,7 @@
 
 	<!-- Response fake - death by surge -->
 	<string id="st_dyn_news_res_fake_death_surge_1">
-		<text>奴らは本当に死んだのか？それとも･･････ ゾンビになっただけか？</text>
+		<text>こいつらは本当に死んだのか？それとも･･････ ゾンビになっただけか？</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_surge_2">
 		<text>遅かれ早かれ、誰もが同じ結末を迎えるんだ。</text>
@@ -3514,7 +3514,7 @@
 		<text>ゾーンに消えていった･･････</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_surge_6">
-		<text>奴らを偲んで一杯やろう。</text>
+		<text>あいつらを偲んで一杯やろう。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_surge_7">
 		<text>気の毒な奴らだ･･････</text>
@@ -3529,7 +3529,7 @@
 		<text>みんなこの嵐に巻き込まれてしまうんだ。その多くは無事に帰ってこない。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_surge_11">
-		<text>奴らは間に合わなかった、気の毒に･･････</text>
+		<text>こいつらは間に合わなかった。気の毒に･･････</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_surge_12">
 		<text>常に警戒し、素早く行動することが大事なんだ。</text>
@@ -3551,16 +3551,16 @@
 		<text>おい、知ってる奴の名前があるぞ･･････</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_surge_18">
-		<text>奴らに何が起きたのか、考えたくもないな。</text>
+		<text>あいつらに何が起きたのか、考えたくもないな。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_surge_19">
-		<text>これが奴らの終わりだったのか？それとも、ただ“変わった”だけなのか？</text>
+		<text>これがあいつらの終わりなのか？それとも、ただ“変わった”だけなのか？</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_surge_20">
 		<text>なんて死に様だ。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_surge_21">
-		<text>奴らがどんな苦痛を味わったのか、想像もつかない。</text>
+		<text>あいつらがどんな苦痛を味わったのか、想像もつかない。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_surge_22">
 		<text>こんなの不公平だ！ゾーンめ、ふざけるな！</text>
@@ -3592,66 +3592,68 @@
 
 	<!-- Found artefacts -->
 	<string id="st_dyn_news_gossip_arte_1">
-		<text>今日はツイてるぜ！$whatを見つけたぞ。</text>
+		<text>今日はツイてるぜ！「$what」を見つけたぞ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_arte_2">
-		<text>誰か$whatの相場を知らないか？</text>
+		<text>誰か「$what」の相場を知らないか？</text>
 	</string>
 	<string id="st_dyn_news_gossip_arte_3">
-		<text>$whatだ！これでついに引退できるぜ！</text>
+		<text>「$what」だ！これでついに引退できる！</text>
 	</string>
 	<string id="st_dyn_news_gossip_arte_4">
-		<text>この$whatはサハロフが欲しがるだろうな！</text>
+		<text>「$what」を見つけた！こいつはサハロフが欲しがりそうだな。</text>
 	</string>
 	<string id="st_dyn_news_gossip_arte_5">
-		<text>よし！$whatを手に入れたぞ！</text>
+		<text>よし！「$what」を手に入れたぞ！</text>
 	</string>
 	<string id="st_dyn_news_gossip_arte_6">
-		<text>やっとだ！簡単じゃなかったが、$whatを手に入れた。</text>
+		<text>やっとだ！手こずったが、ついに「$what」を手に入れたぞ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_arte_7">
-		<text>ああ、$whatだ！久しぶりに見たぞ！</text>
+		<text>ああ、「$what」だ！久しぶりに見たぞ！</text>
 	</string>
 	<string id="st_dyn_news_gossip_arte_8">
-		<text>肩を脱臼しちまったかもしれないが、$whatを手に入れたぞ！</text>
+		<text>肩をやっちまったかもしれないが、「$what」を手に入れたぜ！</text>
 	</string>
 	<string id="st_dyn_news_gossip_arte_9">
-		<text>危機一髪だったが、$whatを手に入れたぞ！これを持って帰るつもりだ。</text>
+		<text>危ないところだったが、「$what」を見つけた！こいつは持って帰るぜ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_arte_10">
-		<text>誰か$whatを探してる奴はいないか？ちょうど手に入れたばかりで、買い手を探してるんだ。</text>
+		<text>誰か「$what」を探してる奴はいないか？
+\nちょうど手に入れたばかりで、買い手を探してるんだ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_arte_11">
-		<text>見つけたのは$whatだ。特に不満はないよ。</text>
+		<text>見つけたのは「$what」だ。まあ、悪くないな。</text>
 	</string>
 	<string id="st_dyn_news_gossip_arte_12">
-		<text>命拾いした。危うく足を踏み外すところだったぜ！
-\nでも、そのおかげで$whatを手に入れた。</text>
+		<text>命拾いしたぜ。もう少しで足を踏み外すところだった！
+\nまあ、「$what」が見つかっただけマシか。</text>
 	</string>
 	<string id="st_dyn_news_gossip_arte_13">
-		<text>よし、もう行くか。$whatを手に入れたぞ。</text>
+		<text>よし、もう行くか。「$what」を手に入れたぞ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_arte_14">
-		<text>うわ、何かが鼓動してるぞ･･････ 見たところ$whatのようだ。</text>
+		<text>うわ、何かが脈打ってるぞ･･････ 見たところ「$what」のようだ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_arte_15">
-		<text>$whatを回収した。最近じゃ滅多に見かけない代物だ。</text>
+		<text>「$what」を回収した。最近じゃ滅多に見かけない代物だ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_arte_16">
-		<text>よし、$whatを手に入れた。そろそろここを出る時かもな。</text>
+		<text>よし、「$what」を手に入れた。そろそろここを出る時かもな。</text>
 	</string>
 	<string id="st_dyn_news_gossip_arte_17">
-		<text>これは$whatだと思う。こいつを欲しがってる研究者がいるんだ･･････</text>
+		<text>これは「$what」だと思う。こいつを欲しがってる研究者がいるんだ･･････</text>
 	</string>
 	<string id="st_dyn_news_gossip_arte_18">
-		<text>$whatを手に入れた！思ってたより重いな。</text>
+		<text>「$what」を手に入れた！思ってたより重いな。</text>
 	</string>
 	<string id="st_dyn_news_gossip_arte_19">
-		<text>よし、アノマリー領域で$whatを見つけた。目当ての物じゃないが、十分だ。</text>
+		<text>よし、アノマリー領域で「$what」を見つけた。
+\n目当ての物じゃないが、十分だ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_arte_20">
 		<text>まずい、放射線を浴びたみたいだ･･････
-\nこの$whatを売れば薬が手に入るだろうか。</text>
+\nこの「$what」を売れば薬が手に入るだろうか。</text>
 	</string>
 	<!-- Response - found artefact-->
 	<string id="st_dyn_news_res_artefact_1">
@@ -3788,7 +3790,8 @@
 
 	<!-- buy gossip -->
 	<string id="st_dyn_news_gossip_buy_1">
-		<text>$whoはクソみたいな取引をしやがる。$whatにとんでもない値段を付けやがった。</text>
+		<text>$whoはクソみたいな取引をしやがる。
+\n$whatにとんでもない値段を付けやがった。</text>
 	</string>
 	<string id="st_dyn_news_gossip_buy_2">
 		<text>$whoが$whatを再入荷するのはいつなのか、誰か知らないか？</text>
@@ -3917,59 +3920,69 @@
 	
 	<!-- upgrade gossip -->
 	<string id="st_dyn_news_gossip_upgrade_1">
-		<text>$whoに愛用の$whatへ$upgradeの改造をしてもらった。
-\n出来には満足だが、毎回この値段で改造してたら財布が空になるな。</text>
+		<text>$whoに$upgradeの改造をしてもらった。
+\n$whatの出来には満足だが、これ以上は財布が空になっちまう。</text>
 	</string>
 	<string id="st_dyn_news_gossip_upgrade_2">
-		<text>ちょっと困ってる。$whatに$upgradeの改造はできるのか、誰か知らないか？</text>
+		<text>$whatのことでちょっと困ってる。
+\n$upgradeの改造はできるのか、誰か知らないか？</text>
 	</string>
 	<string id="st_dyn_news_gossip_upgrade_3">
-		<text>$upgradeの改造は費用が高すぎる･･････
+		<text>$upgradeの改造は高くついたな･･････
 \nまあ、おかげで$whatの調子は良くなったけどな。</text>
 	</string>
 	<string id="st_dyn_news_gossip_upgrade_4">
-		<text>$whoは$upgradeの改造に投資する価値はあると言ってたが･･････
-\n騙されたような気がする。</text>
+		<text>$upgradeの改造は金をかけるだけの価値があると言われたが･･････
+\n俺は$whoに騙されたみたいだ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_upgrade_5">
-		<text>俺は騙されてないよな？$whoが銃に$upgradeの改造をしてくれたんだけどさ。</text>
+		<text>俺は$whoに騙されたのか？
+\n$upgradeの改造を頼んできたところなんだけどさ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_upgrade_6">
-		<text>金をかける価値はあった！$whatに$upgradeの改造をしたが、見事な仕上がりだ！</text>
+		<text>$whatに金をかけた甲斐があったぜ！
+\n$upgradeの改造をしたが、見事な仕上がりだ！</text>
 	</string>
 	<string id="st_dyn_news_gossip_upgrade_7">
-		<text>$whoはある種の魔術師だな！$whatを改造してもらったが、驚いたよ。</text>
+		<text>$whoはある種の魔術師だな！
+\n$whatを改造してもらったが、驚いたよ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_upgrade_8">
 		<text>$upgradeの改造をして正解だったな。
 \n今ちょうど$whoから$whatを受け取ったところだ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_upgrade_9">
-		<text>酒代は消えちまったが、$whatに$upgradeの改造をしてもらったぜ。</text>
+		<text>酒代を$whatにつぎ込んじまった。
+\n$upgradeの改造をしてもらったぜ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_upgrade_10">
-		<text>よし、準備完了だ！$whatに$upgradeの改造をしてもらったばかりだからな。</text>
+		<text>よし、俺の$whatは準備完了だ！
+\n$upgradeの改造をしてもらったばかりだからな。</text>
 	</string>
 	<string id="st_dyn_news_gossip_upgrade_11">
-		<text>さて、俺の$whatは$upgradeの改造で使いやすくなってるはずだ。
-\n$whoの話が出まかせじゃなければな。</text>
+		<text>俺の$whatは前よりずっと頼りになるはずだ。
+\n$upgradeの改造をしてもらったからな。
+\nまあ、$whoの話が出まかせじゃなければの話だが。</text>
 	</string>
 	<string id="st_dyn_news_gossip_upgrade_12">
 		<text>銃に$upgradeの改造をしてもらった。
 \nゾーンの化け物どもに勝つためなら、何だってするさ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_upgrade_13">
-		<text>クソ、$whoは酔ってるに違いない─
+		<text>まったく、$whoは酔っ払ってたんじゃねえか？
 \n$upgradeの改造作業中、俺の$whatに傷を付けやがった。</text>
 	</string>
 	<string id="st_dyn_news_gossip_upgrade_14">
-		<text>さて、$whoがどんな魔法を使ったのか知らないが、俺の$whatはかなり強力になった。</text>
+		<text>よし、俺の$whatは見違えるほど強そうになったぜ。
+\n$whoがどんな魔法を使ったのか知らないがな。</text>
 	</string>
 	<string id="st_dyn_news_gossip_upgrade_15">
-		<text>$whoに勧められて$upgradeの改造をしてみた･･････ どうなるか試してみるか。</text>
+		<text>$whoに乗せられて$upgradeの改造をしてみたが･･････
+\nまあ、しばらく様子見だな。</text>
 	</string>
 	<string id="st_dyn_news_gossip_upgrade_16">
-		<text>$whatに$upgradeの改造をしてもらった。これ、かなりオススメだぞ。</text>
+		<text>$whatに$upgradeの改造をしてもらった。
+\nこいつは自信を持っておすすめできるぜ。</text>
 	</string>
 
 	<!-- kill wounded -->
@@ -4417,19 +4430,20 @@
 		<text>あの野郎、$whatを持ってたのか。こいつは俺がいただく。</text>
 	</string>
 	<string id="st_dyn_news_loot_item_2">
-		<text>あいつのバックパックから$whatを見つけたぜ。役に立ちそうだな。</text>
+		<text>奴のバックパックから$whatを見つけたぜ。役に立ちそうだな。</text>
 	</string>
 	<string id="st_dyn_news_loot_item_3">
-		<text>見ろよ！あいつ、$whatを持ってたぞ。これは俺のもんだ。</text>
+		<text>見ろよ！この野郎、$whatを持ってたぞ。これは俺のもんだ。</text>
 	</string>
 	<string id="st_dyn_news_loot_item_4">
 		<text>$whatを手に入れた！こいつが持ってた物で一番の収穫だ。文句なしだぜ。</text>
 	</string>
 	<string id="st_dyn_news_loot_item_5">
-		<text>ちょうど$whatが欲しかったんだよ。無駄金を使わずに済んだぜ。ありがとさん、死んだ友よ。</text>
+		<text>ちょうど$whatが欲しかったんだよ。
+\n無駄金を使わずに済んだぜ。ありがとさん、死んだ友よ。</text>
 	</string>
 	<string id="st_dyn_news_loot_item_6">
-		<text>こいつは$whatを持ってた。俺がうまく使ってやるよ。</text>
+		<text>こいつ、$whatを持ってた。俺がうまく使ってやるよ。</text>
 	</string>
 	<string id="st_dyn_news_loot_item_7">
 		<text>誰か$whatを探してる奴はいるか？まあ、一応俺がもらっておくか･･････</text>
@@ -4461,14 +4475,15 @@
 \nだが少なくとも、この野郎が$whatを残してくれて助かった。</text>
 	</string>
 	<string id="st_dyn_news_loot_item_16">
-		<text>こいつはまだ若いのに殺されちまったみたいだな！
+		<text>こいつはまだ若いのに、殺されちまったみたいだな！
 \n$whatやいろんな物を持ってたが･･････ もう必要ないだろう。</text>
 	</string>
 	<string id="st_dyn_news_loot_item_17">
 		<text>$whatを見つけた。高く売れるといいんだが。</text>
 	</string>
 	<string id="st_dyn_news_loot_item_18">
-		<text>$whatを買い取ってくれる奴を知らないか？元の持ち主はもう必要としてないからな･･････</text>
+		<text>$whatを買い取ってくれそうな奴を知らないか？
+\n元の持ち主にはもう必要ないみたいだからな･･････</text>
 	</string>
 	<string id="st_dyn_news_loot_item_19">
 		<text>バックパックの中身はほとんどゴミだったが、$whatを見つけたぞ。</text>
@@ -4491,19 +4506,21 @@
 \n彼に恥じないように使わせてもらうよ。</text>
 	</string>
 	<string id="st_dyn_news_loot_item_25">
-		<text>こいつはいくつか興味深い物を持ってたが、中でも一番は$whatだったな。</text>
+		<text>こいつの持ち物には面白い物もあったが、一番の収穫は$whatだったな。</text>
 	</string>
 	<string id="st_dyn_news_loot_item_26">
-		<text>こいつはボロボロになっちまってるが、$whatを持ってたぞ！状態もかなり良い。</text>
+		<text>こいつは無残な姿になっちまってるが、$whatを持ってたぞ！
+\nおまけに、状態もかなりいいぜ。</text>
 	</string>
 	<string id="st_dyn_news_loot_item_27">
-		<text>なあ、ボーリャが$whatを探してたよな。この死体から見つけたと伝えといてくれ。</text>
+		<text>なあ、ボーリャが$whatを探してたよな。
+\nこいつの死体から見つけたって伝えておいてくれ。</text>
 	</string>
 	<string id="st_dyn_news_loot_item_28">
 		<text>よし、悪くない。$whatなら文句はないさ。</text>
 	</string>
 	<string id="st_dyn_news_loot_item_29">
-		<text>バディムも$whatを持ってなかったか？これ、あいつの物と同じじゃないか？</text>
+		<text>$whatってバディムも持ってたよな？これ、あいつの物と同じじゃないか？</text>
 	</string>
 	<string id="st_dyn_news_loot_item_30">
 		<text>面白いな、$whatか。残りは全部やるよ、兄弟。</text>
@@ -4524,13 +4541,15 @@
 		<text>ゴミだらけ･･････ 大したものはなし･･････ ん？$whatを持ってるじゃないか。</text>
 	</string>
 	<string id="st_dyn_news_loot_item_36">
-		<text>持っていくのは気が引けるが、背に腹は代えられない。この$whatは有効活用させてもらう。</text>
+		<text>持っていくのは気が引けるが、背に腹は代えられない。
+\nこの$whatは有効活用させてもらう。</text>
 	</string>
 	<string id="st_dyn_news_loot_item_37">
-		<text>よし、$whatを手に入れた。まさか、ここまで来て収穫がこれだけじゃないよな･･････</text>
+		<text>よし、$whatを手に入れた。
+\nまさか、ここまで来て収穫がこれだけじゃないよな･･････</text>
 	</string>
 	<string id="st_dyn_news_loot_item_38">
-		<text>この仕事に良いことなんてないって言ったのは誰だ？$whatを見つけたぞ。</text>
+		<text>この仕事も悪いことばかりじゃないな。$whatを見つけたぞ。</text>
 	</string>
 	<string id="st_dyn_news_loot_item_39">
 		<text>安らかに眠れ、ストーカー。お前が心配することはもう何もない。
@@ -4644,7 +4663,7 @@
 		<text>仕事が欲しい奴はいるか？%sがストーカーを探してるらしいぜ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_task_4">
-		<text>%sが新しい依頼を出してるぞ。興味があるなら行ってみな･･････</text>
+		<text>%sが新しい依頼を出してる。興味があるなら行ってみな･･････</text>
 	</string>
 	<string id="st_dyn_news_gossip_task_LL_1">
 		<text>この間、アグロプロムの近くでヘルメットのないSEVAスーツを着たストーカーを見たんだ。
@@ -6954,8 +6973,8 @@
 		<text>$targetが$mapで待ち伏せを計画していると聞いた。近寄るなよ。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_group_enemy_8">
-		<text>俺たちは$targetに攻撃を仕掛けたんだが、そのバカどもが反撃してきやがった。
-\nそいつらは増援を呼んだらしく、大勢の敵がこっちに向かってきている･･････
+		<text>$targetに攻撃を仕掛けたが、そのバカどもが反撃してきやがった。
+\n連中は増援を呼んだらしい。大勢の敵がこっちに向かってきている･･････
 \nクソッ、ここは一度$locationまで退避する。
 \n$speaker、通信終了。</text>
 	</string>
@@ -8178,7 +8197,8 @@
 	</string>
 	<string id="st_dyn_news_spam_204">
 		<text>$clr_1匿名
-\n$clr_2この辺に隠し場所があるはずなんだが、何も見つからないし、ここはかなり居心地が悪い。くそ･･････</text>
+\n$clr_2この辺りに隠し場所があるはずなんだが、どこにも見当たらない。
+\nここに長居するのもまずそうだ。くそっ･･････</text>
 	</string>
 	<string id="st_dyn_news_spam_205">
 		<text>$clr_1グルム
@@ -9823,7 +9843,7 @@
 		<text>気を付けろ。この辺りに$whoが潜んでいる。</text>
 	</string>
 	<string id="st_dyn_news_enemy_activity_mutant_2_4">
-		<text>あれは･･････遠くにいるのは$whoか？そんな気がする･･････</text>
+		<text>あそこにいるのは$whoか？そんな気がする･･････</text>
 	</string>
 	<string id="st_dyn_news_enemy_activity_mutant_2_5">
 		<text>油断するなよ。この近くで$whoが目撃された。</text>
@@ -12684,7 +12704,8 @@
 \n$whatを手に入れたんだが、俺にはあまり必要なくてな。</text>
 	</string>
 	<string id="st_dyn_news_gossip_med_4">
-		<text>くそ･･････ $whatかよ！この前トレーダーから3倍の値段で買ったばかりだってのに。</text>
+		<text>くそ･･････ $whatかよ！
+\nこの前トレーダーから3倍の値段で買ったばかりだってのに。</text>
 	</string>
 	<string id="st_dyn_news_gossip_med_5">
 		<text>$whatだ！やっと見つけたぞ。これで傷を治せる。</text>
@@ -12693,7 +12714,8 @@
 		<text>$whatを見つけた。売るべきか･･････ それとも自分で使うか？</text>
 	</string>
 	<string id="st_dyn_news_gossip_med_7">
-		<text>おい、さっき死にかけてた奴がいたよな？この$whatで何とかなるんじゃないか？</text>
+		<text>おい、さっき死にかけてた奴がいたよな？
+\nこの$whatで何とかなるんじゃないか？</text>
 	</string>
 	<string id="st_dyn_news_gossip_med_8">
 		<text>さて、何が入ってるかな･･････ $whatだ！よし、これは使えるぞ。</text>
@@ -12704,7 +12726,8 @@
 		<text>$whatか、悪くない。こんな食料が転がっているのは珍しいからな。</text>
 	</string>
 	<string id="st_dyn_news_gossip_food_2">
-		<text>食料を高く買ってくれる奴はいないか？$whatを手に入れたんだが、いらないんだ。</text>
+		<text>食料を高く買ってくれる奴はいないか？
+\n$whatを手に入れたんだが、いらないんだ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_food_3">
 		<text>くそ･･････ $whatかよ！この前トレーダーから3倍の値段で買っちまったよ。</text>
@@ -12797,10 +12820,10 @@
 \n• 新規ユーザー登録が完了しました！$clr_1$name$clr_2、チェルノブイリ立入禁止区域へようこそ。</text>
 	</string>
 	<string id="st_dyn_news_death_by_surge_start">
-		<text>速報 - 現在確認されている死傷者:</text>
+		<text>現時点で身元が判明している死傷者:</text>
 	</string>
 	<string id="st_dyn_news_death_by_surge_end">
-		<text>被害確認待ち人数: $num</text>
+		<text>身元不明の死傷者: $num名</text>
 	</string>
 
 	<!-- Senders -->

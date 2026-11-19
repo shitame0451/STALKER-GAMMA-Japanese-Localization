@@ -1361,10 +1361,11 @@
 	</string>
 
 	<string id="st_dotmarks_welcome_message">
-		<text>$clr_gldInteraction Dot Marks v%s$clr_defにより、状況に応じたHUDマーカーと補助操作が追加されました。
-\n%s設定を変更するには $clr_lblMod設定メニュー $clr_def&gt; $clr_lblDotMarks$clr_def にアクセスしてください。
+		<text>[$clr_gldInteraction Dot Marks v%s$clr_def]HUDマーカーと補助操作が追加されました。
+\n%s
+\n設定を変更するには $clr_lblMod設定メニュー $clr_def&gt; $clr_lblDotMarks$clr_def にアクセスしてください。
 
-\n\nこのメッセージはDot Marksをアップグレードするか、MCM設定をリセットしない限り再表示されません。
+\n\nこのメッセージはDot Marksをアップデートするか、MCM設定をリセットしない限り再表示されません。
 \nグッドハンティング、ストーカー。</text>
 	</string>
 

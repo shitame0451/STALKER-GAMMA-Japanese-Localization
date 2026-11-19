@@ -482,14 +482,14 @@
 
 	<!-- ESCORT SCIENTISTS DIALOGS -->
 	<string id="ecolog_companion_task_1_start_dialog_1">
-		<text>君が護衛を担当してくれるのか？目的地はPDAに記録してあるから、案内を頼むよ。
-\n調査が終わり次第、帰り道の護衛も頼みたい。無事に戻れたら、改めて声をかけてくれ。</text>
+		<text>君が護衛を引き受けてくれるのか？目的地はPDAに記録してあるから、案内を頼むよ。
+\n調査が終わったら、帰り道の護衛も頼みたい。無事に戻れたら、改めて声をかけてくれ。</text>
 	</string>
 	<string id="ecolog_companion_task_1_start_dialog_2">
 		<text>どうしたんだ？早く移動したほうがいい、長く留まると危険が増すだけだ。</text>
 	</string>
 	<string id="ecolog_companion_task_1_complete">
-		<text>ありがとう、ストーカー。よくやってくれたな。これが君への支払いだ。</text>
+		<text>ありがとう、ストーカー。よくやってくれたよ。報酬を受け取ってくれ。</text>
 	</string>
 	<string id="ecolog_companion_task_1_actor_reply">
 		<text>わかった。</text>

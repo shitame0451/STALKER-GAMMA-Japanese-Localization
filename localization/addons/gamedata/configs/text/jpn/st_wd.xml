@@ -248,7 +248,7 @@
 		<text>デバイスが登録されていない</text>
 	</string>
 	<string id="st_wd_customize_module_locked">
-		<text>このタブレットはそのモジュールに対応していない</text>
+		<text>このデバイスには対応していない</text>
 	</string>
 	<string id="st_wd_customize_module_installed">
 		<text>モジュールはすでに取り付けられている</text>

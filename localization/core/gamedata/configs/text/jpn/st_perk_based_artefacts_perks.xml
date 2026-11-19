@@ -8,7 +8,7 @@
     %c[pda_white] 特殊能力: %c[d_orange]ストーンスキン\n
     %c[d_orange] • %c[pda_white]近接ダメージを15%軽減する\n
     %c[d_orange] • %c[pda_white]近接ダメージを受けると「ストーンスキン」がスタックする\n
-    %c[d_orange] • %c[pda_white]1スタックにつき近接ダメージ軽減 +15%／移動速度 -10%\n
+    %c[d_orange] • %c[pda_white]1スタックにつき、近接ダメージ軽減 +15% &amp; 移動速度 -10%\n
     %c[d_orange] • %c[pda_white]最大10スタック\n
     %c[d_orange] • %c[pda_white]10スタック時、近接ダメージ軽減が+75%になるが、完全に移動不能になる\n
     %c[d_orange] • %c[pda_white]効果は10秒間持続し、終了時に全スタックが消失する\n

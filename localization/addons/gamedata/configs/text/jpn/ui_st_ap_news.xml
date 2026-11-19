@@ -965,7 +965,7 @@
   </string>
   <string id="st_ap_news_tpl_barter_003">
     <text>#ago#、#location#で#subject_faction#の連中とすれ違ったんだ。
-\n余った銃や医薬品を、必要としてる仲間に順番に回してたよ。</text>
+\nあいつら、物資が不足してる連中に予備の銃や医薬品を配ってたよ。</text>
   </string>
   <string id="st_ap_news_tpl_barter_004">
     <text>#subject_name#が#subject_faction#の装備を一か所に集めさせたらしい。

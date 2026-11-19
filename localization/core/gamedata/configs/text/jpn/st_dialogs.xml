@@ -1915,15 +1915,15 @@
 		<text>死体は無視してくれ。</text>
 	</string>
 	<string id="axr_phrase_friend_companion_ask_join">
-		<text>よう、一緒に行動しないか？協力すればゾーンを生き残れるかもしれない。</text>
+		<text>なあ、協力してゾーンを探索しないか？互いに助け合えるはずだ。</text>
 	</string>
 	<string id="axr_phrase_friend_companion_answer_join">
-		<text>もちろん、いい考えだな！先導してくれ。</text>
+		<text>もちろんだ！いい考えだな。先導してくれ。</text>
 	</string>
 	<string id="axr_phrase_friend_companion_ask_join_hostage">
-		<text>仲間を助けるために手を貸してくれないか？</text>
+		<text>仲間を助けに行くんだ。手を貸してくれないか？</text>
 	</string>
 	<string id="axr_phrase_friend_companion_answer_join_hostage">
-		<text>ああ、彼には俺たちの助けがいる！先導してくれ。</text>
+		<text>ああ、助けに行こう！先導してくれ。</text>
 	</string>
 </string_table>

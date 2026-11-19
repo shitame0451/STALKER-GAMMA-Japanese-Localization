@@ -6,7 +6,7 @@
 -->
 
 	<string id="st_addon_scope_kit_aus_tri">
-		<text>「Scout」アップグレードキット（SA-58 AUS用）</text>
+		<text>"Scout" アップグレードキット（SA-58 AUS用）</text>
 	</string>
 	<string id="st_addon_scope_kit_aus_tri_descr">
 		<text>SA-58 AUSを「Scout」仕様にするアップグレードキット。\n \n
@@ -21,7 +21,7 @@
 	</string>
 	
 	<string id="st_addon_scope_kit_fal_leup">
-		<text>「Marauder」アップグレードキット（SA-58 AUS用）</text>
+		<text>"Marauder" アップグレードキット（SA-58 AUS用）</text>
 	</string>
 	<string id="st_addon_scope_kit_fal_leup_descr">
 		<text>SA-58 AUSを「Marauder」仕様にするアップグレードキット。\n \n
@@ -36,7 +36,7 @@
 	</string>	
 
 	<string id="st_addon_scope_kit_sa5x_spec">
-		<text>「Defender」アップグレードキット（SA-58 AUS用）</text>
+		<text>"Defender" アップグレードキット（SA-58 AUS用）</text>
 	</string>
 	<string id="st_addon_scope_kit_sa5x_spec_descr">
 		<text>SA-58 AUSを「Defender」仕様にするアップグレードキット。\n \n
@@ -93,7 +93,7 @@
 	</string>
 
 	<string id="st_addon_scope_kab_up">
-		<text>「Boar」アップグレードキット（KS-23M Drozd用）</text>
+		<text>"Boar" アップグレードキット（KS-23M Drozd用）</text>
 	</string>
 	<string id="st_addon_scope_kab_up_descr">
 		<text>KS-23M Drozdを「Boar」仕様にするアップグレードキット。\n \n
@@ -151,7 +151,7 @@
 	</string>
 
 	<string id="st_addon_scope_swamp">
-		<text>「Swamp Thing」アップグレードキット（AK-105用）</text>
+		<text>"Swamp Thing" アップグレードキット（AK-105用）</text>
 	</string>
 	<string id="st_addon_scope_swamp_descr">
 		<text>AK-105を「Swamp Thing」仕様にする総合アップグレードキット。青い都市迷彩塗装を施している。\n \n
@@ -198,7 +198,7 @@
 	</string>
 
 	<string id="st_addon_scope_shakal">
-		<text>「Shakal」アップグレードキット（AK-105用）</text>
+		<text>"Shakal" アップグレードキット（AK-105用）</text>
 	</string>
 	<string id="st_addon_scope_shakal_descr">
 		<text>AK-105を「Shakal」仕様にする総合アップグレードキット。赤い都市迷彩塗装を施している。\n \n
@@ -228,7 +228,7 @@
 	</string>	
 
 	<string id="st_addon_scope_5c_tik">
-		<text>「ISG Special」アップグレードキット（AK 5C用）</text>
+		<text>"ISG Special" アップグレードキット（AK 5C用）</text>
 	</string>
 	<string id="st_addon_scope_5c_tik_descr">
 		<text>AK 5C用タクティカルアップグレードキット。スウェーデン製、最高の銃だ。\n \n

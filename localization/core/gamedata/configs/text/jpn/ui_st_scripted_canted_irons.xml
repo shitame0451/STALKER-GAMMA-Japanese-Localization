@@ -44,21 +44,21 @@
 	</string>
 
 	<string id="st_addon_canted_dp">
-		<text>オフセット Deltapointサイト</text>
+		<text>Deltapoint オフセットサイト</text>
 	</string>	
 	<string id="st_addon_canted_dp_descr">
 		<text>オフセットベースに取り付けられたDeltapointサイト。近距離の標的に素早く照準を合わせられる、信頼性の高いバックアップサイト。</text>
 	</string>	
 
 	<string id="st_addon_canted_docter">
-		<text>オフセット Docterサイト</text>
+		<text>Docter オフセットサイト</text>
 	</string>	
 	<string id="st_addon_canted_docter_descr">
 		<text>オフセットベースに取り付けられたDocter Sight III。近距離の標的に素早く照準を合わせられる、信頼性の高いバックアップサイト。</text>
 	</string>
 	
 	<string id="st_addon_canted_t12">
-		<text>オフセット T12サイト</text>
+		<text>T12 オフセットサイト</text>
 	</string>	
 	<string id="st_addon_canted_t12_descr">
 		<text>オフセットベースに取り付けられたT12サーマルサイト。近距離の標的に素早く照準を合わせられる、信頼性の高いバックアップサイト。</text>
