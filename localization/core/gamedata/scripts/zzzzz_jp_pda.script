@@ -14,9 +14,9 @@ pda.coc_rankings_set_hint = function(index, ...)
 
 	--printf("[PDA Patch] BEFORE: %s", tostring(result))
 
-	-- (10. 26, 2018) → (10月26日, 2018年)
+	-- (10. 26, 2018) → (2018.10.26)
 	result = string.gsub(result, "%((%d+)%. *(%d+), *(%d+)%)", function(month, day, year)
-		return "(" .. month .. "月" .. day .. "日" .. ", " .. year .. "年" .. ")"
+		return string.format("(%04d.%02d.%02d)", tonumber(year), tonumber(month), tonumber(day))
 	end)
 
 	--printf("[PDA Patch] AFTER: %s", tostring(result))
@@ -32,7 +32,7 @@ pda.get_stat = function(index, ...)
 	if index == 18 and db.actor then
 		local money = db.actor:money() or 0
 		local rubles = game.translate_string("st_rubles")
-		return japanese_patch.commas_to_number(money) .. " " .. rubles
+		return jpn_number_format.commas_to_number(money) .. " " .. rubles
 	end
 
 	return original_get_stat(index, ...)

@@ -1,0 +1,402 @@
+-- PDA履歴を「時刻 - 名前」、日付欄を「YYYY.MM.DD」で表示する
+local BACKGROUND_ITEMS = 64
+-- 可視行の処理時間も含め、約1msに達したら画面外処理の次の1件を見送る
+-- FindChildなど、開始済みのエンジン呼び出しは途中で中断できない
+local BACKGROUND_US = 1000
+
+local UPDATER_NAME = "jp_pda_date_updater"
+local LIST_UPDATER_NAME = "jp_pda_date_list_updater"
+local ROW_NAME = "jp_pda_date_row"
+local KNOWN_NAME = "jp_pda_date_known_"
+local LIST_NAME = "jp_pda_date_list"
+local DATE_NAME = "jp_pda_date_text"
+local CAPTION_NAME = "jp_pda_date_caption"
+local BODY_NAME = "jp_pda_date_body"
+local PERIOD_NAME = "jp_pda_date_period"
+
+local MONTH_IDS = {
+	"month_january", "month_february", "month_march", "month_april",
+	"month_may", "month_june", "month_july", "month_august",
+	"month_september", "month_october", "month_november", "month_december",
+}
+local XML_TARGETS = {
+	{selector = "logs_list", name = LIST_NAME},
+	{selector = "logs_item", name = ROW_NAME},
+	{selector = "logs_item > date_static", name = DATE_NAME},
+	{selector = "logs_item > caption_static", name = CAPTION_NAME},
+	{selector = "logs_item > text_static", name = BODY_NAME},
+	{selector = "period", name = PERIOD_NAME},
+}
+local layouts, layouts_by_settings = {}, {}
+local month_numbers
+
+local function supported_ui()
+	return CUIWindow and CUIWindow.FindChild and CUIWindow.cast_ScrollView
+		and CUIWindow.cast_TextWnd and CUIWindow.SetWindowName
+end
+
+local function numeric_date(text)
+	local month, day, year = text:match("^(.+) (%d+), (%d%d%d%d)$")
+	if not month then return nil end
+	if not month_numbers then
+		month_numbers = {}
+		for number, id in ipairs(MONTH_IDS) do
+			month_numbers[game.translate_string(id)] = number
+		end
+	end
+	local number = month_numbers[month]
+	if not number then return nil end
+	return string.format("%s.%02d.%02d", year, number, tonumber(day))
+end
+
+-- ===================================================================
+--  DXML（一覧と各欄に検索用の名前を設定）
+-- ===================================================================
+
+function on_xml_read()
+	if not supported_ui() then return end
+	RegisterScriptCallback("on_xml_read", function(path, xml_document)
+		local normalized = path:lower():gsub("/", "\\")
+		if normalized ~= [[ui\pda_logs.xml]]
+		and normalized ~= [[ui\pda_logs_16.xml]]
+		and normalized ~= [[ui\pda_logs_21.xml]] then
+			return
+		end
+
+		-- 必要な要素が揃ってからXMLを変更し、幅は一覧ごとの名前に紐づける
+		local nodes = {}
+		for _, target in ipairs(XML_TARGETS) do
+			local node = xml_document:query(target.selector)[1]
+			if not node then return end
+			nodes[target.name] = node
+		end
+		local caption_width = tonumber((xml_document:getElementAttr(nodes[CAPTION_NAME]) or {}).width)
+		if not (caption_width and caption_width > 0 and caption_width < math.huge) then return end
+		local attrs = xml_document:getElementAttr(nodes[LIST_NAME]) or {}
+		local contiguous = (tonumber(attrs.vert_interval) or 0) == 0
+			and (tonumber(attrs.top_indent) or 0) == 0 and (tonumber(attrs.bottom_indent) or 0) == 0
+		local flipped = tonumber(attrs.flip_vert) == 1
+		local key = string.format("%.17g/%s/%s", caption_width, tostring(contiguous), tostring(flipped))
+		local layout = layouts_by_settings[key]
+		if not layout then
+			local name = #layouts == 0 and LIST_NAME or LIST_NAME .. "_" .. (#layouts + 1)
+			layout = {name = name, caption_width = caption_width, contiguous = contiguous, flipped = flipped}
+			layouts[#layouts + 1], layouts_by_settings[key] = layout, layout
+		end
+
+		for _, target in ipairs(XML_TARGETS) do
+			local node = nodes[target.name]
+			local value = target.name == LIST_NAME and layout.name or target.name
+			local name = xml_document:query(target.selector .. " > window_name")[1]
+			if name then
+				xml_document:setText(name, value)
+			else
+				xml_document:insertFromXMLString("<window_name>" .. value .. "</window_name>", node)
+			end
+		end
+	end)
+end
+
+-- ===================================================================
+--  PDA補助UI（履歴の再生成と一覧の配置計算を検出）
+-- ===================================================================
+
+-- ネイティブの消息行は子UIを更新しないため、一覧の配置計算後に補正する
+class "JP_PdaDateListUpdater" (CUIScriptWnd)
+
+function JP_PdaDateListUpdater:__init(owner) super()
+	self:SetWindowName(LIST_UPDATER_NAME)
+	self:SetWndSize(vector2():set(0, 0))
+	self:SetAutoDelete(true)
+	self:Show(true)
+	self:Enable(false)
+	self.owner = owner
+end
+
+function JP_PdaDateListUpdater:__finalize()
+	self.owner = nil
+end
+
+function JP_PdaDateListUpdater:Update()
+	self.owner:UpdateRows()
+end
+
+class "JP_PdaDateUpdater" (CUIScriptWnd)
+
+function JP_PdaDateUpdater:__init() super()
+	self:SetWindowName(UPDATER_NAME)
+	self:SetWndSize(vector2():set(0, 0))
+	self:SetAutoDelete(true)
+	self:Show(true)
+	self:Enable(false)
+	-- generationは履歴の再生成、cycleはPDAの更新、frameは画面外処理の予算を数える
+	self.generation, self.cycle = 0, 0
+	self.rect, self.viewport = Frect(), Frect()
+	self.records = {}
+end
+
+function JP_PdaDateUpdater:__finalize()
+	self.list, self.period, self.records = nil, nil, nil
+	self.ordered, self.indexed, self.detached = nil, nil, nil
+end
+
+-- ===================================================================
+--  履歴行の登録と時刻表示
+-- ===================================================================
+
+function JP_PdaDateUpdater:RegisterRow(row)
+	local name = KNOWN_NAME .. (#self.records + 1)
+	local date, caption, body = row:FindChild(DATE_NAME), row:FindChild(CAPTION_NAME), row:FindChild(BODY_NAME)
+	local record = {row = row, name = name}
+	if date and caption and body then
+		record.date, record.caption, record.body = date:cast_TextWnd(), caption:cast_TextWnd(), body:cast_TextWnd()
+	end
+	self.records[#self.records + 1] = record
+	row:SetWindowName(name)
+	return record
+end
+
+function JP_PdaDateUpdater:Convert(record)
+	if record.generation == self.generation then return end
+	record.generation = self.generation
+	if not (record.date and record.caption and record.body) then return end
+	local text = record.date:GetText() or ""
+	local time = text:match("^(%d%d:%d%d), .+ %-$")
+	if not time then return end
+	record.date:SetText(time .. " -")
+	record.date:AdjustWidthToText()
+	local caption_x = record.date:GetWndPos().x + record.date:GetWidth() + 5
+	record.caption:SetWndPos(vector2():set(caption_x, record.caption:GetWndPos().y))
+	-- 上流は長い日時に合わせて幅を縮めるため、短縮後は元の上限から再計算する
+	local available = math.max(0, record.body:GetWndPos().x + record.body:GetWidth() - caption_x)
+	record.caption:SetWndSize(vector2():set(math.min(self.layout.caption_width, available), record.caption:GetHeight()))
+end
+
+function JP_PdaDateUpdater:AttachedPos(record)
+	local row = record.row
+	row:GetAbsoluteRect(self.rect)
+	local pos = row:GetWndPos()
+	-- パッドのX座標は一覧と同じ。切り離された行はローカル座標をそのまま返す
+	if math.abs(self.rect.x1 - pos.x - self.viewport.x1) >= 0.01 then return nil end
+	if math.abs(self.viewport.x1) < 0.01 then
+		-- 原点では座標で区別できないため、行固有の名前で所属を照合する
+		if not self.list:FindChild(record.name) then return nil end
+	end
+	return pos
+end
+
+function JP_PdaDateUpdater:ResetIndex()
+	self.ordered, self.indexed, self.detached = {}, {}, {}
+	self.low, self.high, self.from_high = 1, #self.records, true
+	self.indexed_height, self.convert_cursor = 0, 1
+	self.order_dirty = false
+	self.prefer_new = self.index_done == false
+end
+
+function JP_PdaDateUpdater:IndexRow(record, pos)
+	local height = record.row:GetHeight()
+	record.top, record.bottom = pos.y, pos.y + height
+	local count = #self.ordered
+	if count > 0 and self.ordered[count].top > record.top then self.order_dirty = true end
+	self.ordered[count + 1] = record
+	self.indexed[#self.indexed + 1] = record
+	self.indexed_height = self.indexed_height + height
+	if self.layout.contiguous and self.indexed_height >= self.range then self.index_done = true end
+	return record
+end
+
+function JP_PdaDateUpdater:DiscoverRow()
+	if self.no_new_rows then return end
+	local row = self.list:FindChild(ROW_NAME)
+	if not row then
+		self.no_new_rows = true
+		return
+	end
+	return self:IndexRow(self:RegisterRow(row), row:GetWndPos())
+end
+
+function JP_PdaDateUpdater:IndexStep()
+	-- 読み込み途中で履歴を切り替えると未登録の行も再利用される
+	if self.prefer_new then
+		self.prefer_new = false
+		local new = self:DiscoverRow()
+		if new then return new end
+	end
+	local record, pos
+	if self.retry_cursor <= #self.detached then
+		record = self.detached[self.retry_cursor]
+		pos = self:AttachedPos(record)
+		if pos then
+			self.detached[self.retry_cursor] = self.detached[#self.detached]
+			self.detached[#self.detached] = nil
+		else
+			self.retry_cursor = self.retry_cursor + 1
+			self.prefer_new = not self.no_new_rows
+		end
+	elseif self.low <= self.high then
+		-- 上流の再利用順が反転するため、既知行の両端を優先する
+		if self.from_high then
+			record = self.records[self.high]
+			self.high = self.high - 1
+		else
+			record = self.records[self.low]
+			self.low = self.low + 1
+		end
+		self.from_high = not self.from_high
+		pos = self:AttachedPos(record)
+		if not pos then
+			self.detached[#self.detached + 1] = record
+			self.retry_cursor = #self.detached + 1
+			self.prefer_new = not self.no_new_rows
+		end
+	else
+		local new = self:DiscoverRow()
+		if not new then self.index_done = true end
+		return new
+	end
+	if pos then return self:IndexRow(record, pos) end
+end
+
+local function row_above(a, b)
+	return a.top < b.top
+end
+
+function JP_PdaDateUpdater:PaintVisible()
+	if not self.layout.contiguous then
+		-- 余白のある一覧では行高の合計で探索完了を判定できない
+		while not self.index_done do self:IndexStep() end
+	else
+		while #self.ordered == 0 and not self.index_done do self:IndexStep() end
+	end
+
+	local ordered = self.ordered
+	if #ordered == 0 then return end
+	if self.order_dirty then
+		table.sort(ordered, row_above)
+		self.order_dirty = false
+	end
+	-- スクロールバーは整数値を返すため、パッドの実座標を既知行から求める
+	local anchor = ordered[1]
+	anchor.row:GetAbsoluteRect(self.rect)
+	local pad_y = self.rect.y1 - anchor.top
+	local top, bottom = self.viewport.y1 - pad_y, self.viewport.y2 - pad_y
+	local covered = 0
+	local function paint(record)
+		local overlap = math.min(record.bottom, bottom) - math.max(record.top, top)
+		if overlap <= 0 then return end
+		covered = covered + overlap
+		self:Convert(record)
+	end
+
+	local lo, hi = 1, #ordered + 1
+	while lo < hi do
+		local mid = math.floor((lo + hi) / 2)
+		if ordered[mid].bottom <= top then lo = mid + 1 else hi = mid end
+	end
+	for i = lo, #ordered do
+		local record = ordered[i]
+		if record.top >= bottom then break end
+		paint(record)
+	end
+	local target = math.max(0, math.min(bottom, self.range) - math.max(top, 0))
+	while not self.index_done and covered + 0.01 < target do
+		local record = self:IndexStep()
+		if record then paint(record) end
+	end
+end
+
+function JP_PdaDateUpdater:UpdateRows()
+	if not self.active or self.frame ~= device().frame or self.checked_cycle == self.cycle then return end
+	self.checked_cycle = self.cycle
+	local range, scroll, height = self.list:GetMaxScrollPos(), self.list:GetCurrentScrollPos(), self.list:GetHeight()
+	local refresh = self.rows_generation ~= self.generation
+	local range_changed = range ~= self.range
+	local changed = refresh or range_changed or scroll ~= self.scroll or height ~= self.height
+	if not changed and not self.pending then return end
+
+	-- 上流は行を末尾へ追加する。再生成・縮小・反転配置では既知の位置も作り直す
+	if refresh or range < self.range or (range_changed and self.layout.flipped) then self:ResetIndex() end
+	if refresh or range_changed then
+		self.index_done, self.no_new_rows = range == 0, false
+		-- 再接続の可能性がある退避行だけを調べ直す
+		self.retry_cursor = 1
+	end
+	self.range, self.scroll, self.height, self.rows_generation = range, scroll, height, self.generation
+	self.list:GetAbsoluteRect(self.viewport)
+
+	if not self.index_done or self.pending or refresh then
+		if not self.timer then self.timer = profile_timer() end
+	end
+	local timer = self.timer
+	if timer then timer:start() end
+	if changed then self:PaintVisible() end
+	if timer then timer:stop() end
+
+	self.pending = not self.index_done or self.convert_cursor <= #self.indexed
+	if self.pending and self.background_frame ~= self.frame then
+		self.background_frame = self.frame
+		for _ = 1, BACKGROUND_ITEMS do
+			if not self.pending or timer:time() >= BACKGROUND_US then break end
+			timer:start()
+			local record = self.indexed[self.convert_cursor]
+			if record then
+				self.convert_cursor = self.convert_cursor + 1
+				self:Convert(record)
+			else
+				self:IndexStep()
+			end
+			timer:stop()
+			self.pending = not self.index_done or self.convert_cursor <= #self.indexed
+		end
+	end
+end
+
+function JP_PdaDateUpdater:Update()
+	CUIScriptWnd.Update(self)
+	local menu = db and db.actor and ActorMenu.get_pda_menu()
+	self.active = menu and menu:IsShown() and menu:GetActiveSection() == "eptLogs"
+	if not self.active then return end
+	if not self.list then
+		local dialog = menu:GetActiveDialog()
+		local period = dialog and dialog:FindChild(PERIOD_NAME)
+		for _, layout in ipairs(layouts) do
+			local list = period and dialog:FindChild(layout.name)
+			if list then
+				self.list, self.period = list:cast_ScrollView(), period:cast_TextWnd()
+				self.layout = layout
+				break
+			end
+		end
+		if not (self.list and self.period) then
+			self.list, self.period, self.active = nil, nil, false
+			return
+		end
+		self.list:AttachChild(JP_PdaDateListUpdater(self))
+	end
+
+	local text = self.period:GetText() or ""
+	if text ~= self.period_text then
+		-- エンジンは履歴を作り直すたびに日付欄を元の形式へ戻す
+		self.generation = self.generation + 1
+		local formatted = numeric_date(text)
+		if formatted then self.period:SetText(formatted) end
+		self.period_text = formatted or text
+	end
+	self.cycle = self.cycle + 1
+	local frame = device().frame
+	if frame ~= self.frame then self.frame, self.timer = frame, nil end
+end
+
+local function install_updater()
+	local menu = ActorMenu.get_pda_menu()
+	if not menu or menu:FindChild(UPDATER_NAME) then return end
+	menu:AttachChild(JP_PdaDateUpdater())
+end
+
+function on_game_start()
+	if not supported_ui() then
+		printf("%s", "[JP PDA time] event=disabled reason=missing_ui_api required=FindChild,cast_ScrollView,cast_TextWnd,SetWindowName")
+		return
+	end
+	RegisterScriptCallback("actor_on_first_update", install_updater)
+end
