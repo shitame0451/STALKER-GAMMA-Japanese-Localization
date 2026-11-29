@@ -1,0 +1,1260 @@
+-- ===================================================================
+--  Windowsの入力API
+-- ===================================================================
+local ffi, user32, kernel32, comctl32
+local appearance_ok, gdi32, dwmapi, set_dialog_result
+local windows_ready
+
+local function initialize_windows()
+	if windows_ready ~= nil then return windows_ready end
+
+	local ffi_ok
+	ffi_ok, ffi = pcall(require, "ffi")
+	if not ffi_ok or ffi.os ~= "Windows" then
+		windows_ready = false
+		return false
+	end
+
+	windows_ready, user32, kernel32, comctl32 = pcall(function()
+		ffi.cdef[[
+			typedef intptr_t (__stdcall *jpn_player_name_dialog_proc)(void *, unsigned int, uintptr_t, intptr_t);
+			typedef intptr_t (__stdcall *jpn_player_name_edit_proc)(void *, unsigned int, uintptr_t, intptr_t, uintptr_t, uintptr_t);
+			typedef intptr_t (__stdcall *jpn_player_name_hook_proc)(int, uintptr_t, intptr_t);
+			typedef struct {
+				void *window;
+				unsigned int message;
+				uintptr_t wparam;
+				intptr_t lparam;
+				unsigned long time;
+				long x, y;
+				unsigned long private_data;
+			} jpn_player_name_message;
+			void * __stdcall GetActiveWindow(void);
+			void * __stdcall SetActiveWindow(void *);
+			int __stdcall IsWindow(void *);
+			int __stdcall IsWindowEnabled(void *);
+			int __stdcall EnableWindow(void *, int);
+			int __stdcall IsChild(void *, void *);
+			int __stdcall ShowWindow(void *, int);
+			int __stdcall DestroyWindow(void *);
+			void * __stdcall CreateDialogIndirectParamW(void *, const void *, void *, jpn_player_name_dialog_proc, intptr_t);
+			int __stdcall IsDialogMessageW(void *, jpn_player_name_message *);
+			void * __stdcall SetWindowsHookExW(int, jpn_player_name_hook_proc, void *, unsigned long);
+			int __stdcall UnhookWindowsHookEx(void *);
+			intptr_t __stdcall CallNextHookEx(void *, int, uintptr_t, intptr_t);
+			unsigned long __stdcall GetCurrentThreadId(void);
+			int __stdcall ShowCursor(int);
+			void * __stdcall LoadCursorW(void *, const wchar_t *);
+			void * __stdcall SetCursor(void *);
+			intptr_t __stdcall DialogBoxIndirectParamW(void *, const void *, void *, jpn_player_name_dialog_proc, intptr_t);
+			int __stdcall EndDialog(void *, intptr_t);
+			int __stdcall SetDlgItemTextW(void *, int, const wchar_t *);
+			unsigned int __stdcall GetDlgItemTextW(void *, int, wchar_t *, int);
+			void * __stdcall GetDlgItem(void *, int);
+			intptr_t __stdcall SendMessageW(void *, unsigned int, uintptr_t, intptr_t);
+			intptr_t __stdcall SendDlgItemMessageW(void *, int, unsigned int, uintptr_t, intptr_t);
+			int __stdcall SetWindowSubclass(void *, jpn_player_name_edit_proc, uintptr_t, uintptr_t);
+			int __stdcall RemoveWindowSubclass(void *, jpn_player_name_edit_proc, uintptr_t);
+			intptr_t __stdcall DefSubclassProc(void *, unsigned int, uintptr_t, intptr_t);
+			int __stdcall MultiByteToWideChar(unsigned int, unsigned long, const char *, int, wchar_t *, int);
+			int __stdcall WideCharToMultiByte(unsigned int, unsigned long, const wchar_t *, int, char *, int, const char *, int *);
+		]]
+		return ffi.load("user32"), ffi.load("kernel32"), ffi.load("comctl32")
+	end)
+	if not windows_ready then return false end
+
+	appearance_ok, gdi32, dwmapi, set_dialog_result = pcall(function()
+		ffi.cdef[[
+			typedef struct {
+				unsigned int size;
+				unsigned long flags;
+				wchar_t *scheme;
+			} jpn_player_name_high_contrast;
+			typedef struct { long left, top, right, bottom; } jpn_player_name_rect;
+			typedef struct {
+				unsigned int control_type, control_id, item_id, action, state;
+				void *window;
+				void *dc;
+				jpn_player_name_rect rect;
+				uintptr_t item_data;
+			} jpn_player_name_draw_item;
+			int __stdcall SystemParametersInfoW(unsigned int, unsigned int, void *, unsigned int);
+			int __stdcall GetDlgCtrlID(void *);
+			void * __stdcall GetFocus(void);
+			void * __stdcall GetParent(void *);
+			intptr_t __stdcall SetWindowLongPtrW(void *, int, intptr_t);
+			int __stdcall FillRect(void *, const jpn_player_name_rect *, void *);
+			int __stdcall FrameRect(void *, const jpn_player_name_rect *, void *);
+			int __stdcall DrawTextW(void *, const wchar_t *, int, jpn_player_name_rect *, unsigned int);
+			void * __stdcall CreateSolidBrush(unsigned long);
+			int __stdcall DeleteObject(void *);
+			void * __stdcall GetStockObject(int);
+			int __stdcall SaveDC(void *);
+			int __stdcall RestoreDC(void *, int);
+			void * __stdcall SelectObject(void *, void *);
+			unsigned long __stdcall SetDCBrushColor(void *, unsigned long);
+			int __stdcall SetBkMode(void *, int);
+			unsigned long __stdcall SetTextColor(void *, unsigned long);
+			unsigned long __stdcall SetBkColor(void *, unsigned long);
+			long __stdcall DwmSetWindowAttribute(void *, unsigned long, const void *, unsigned long);
+		]]
+		return ffi.load("gdi32"), ffi.load("dwmapi"), user32.SetWindowLongPtrW
+	end)
+
+	return true
+end
+
+-- ===================================================================
+--  日本語名とセーブ名の入力窓
+-- ===================================================================
+local PLAYER_NAME, SAVE_NAME, ERROR_TEXT, SAVE_NAME_STATUS = 101, 102, 103, 105
+local IDOK, IDCANCEL, IDRESTORE = 1, 2, 104
+local WM_ACTIVATE, WM_CLOSE, WM_INITDIALOG, WM_COMMAND = 0x0006, 0x0010, 0x0110, 0x0111
+local WM_NCDESTROY, WM_CHAR, CTRL_A = 0x0082, 0x0102, 0x01
+local WM_NULL, WM_KEYFIRST, WM_KEYLAST, WM_IME_CHAR = 0, 0x0100, 0x0109, 0x0286
+local WH_GETMESSAGE, PM_REMOVE, SW_SHOW = 3, 1, 5
+local WM_DRAWITEM, WM_GETFONT = 0x002B, 0x0031
+local WM_CTLCOLOREDIT, WM_CTLCOLORDLG, WM_CTLCOLORSTATIC = 0x0133, 0x0136, 0x0138
+local DM_GETDEFID, DWLP_MSGRESULT, DC_HASDEFID = 0x0400, 0, 0x534B
+local BS_DEFPUSHBUTTON, BS_OWNERDRAW, WS_TABSTOP = 0x0001, 0x000B, 0x00010000
+local WS_DISABLED = 0x08000000
+local ODT_BUTTON, ODS_SELECTED, ODS_DISABLED, ODS_FOCUS = 4, 0x0001, 0x0004, 0x0010
+local DC_BRUSH, TRANSPARENT = 18, 1
+local BUTTON_TEXT_FORMAT = 0x0825 -- DT_CENTER | DT_VCENTER | DT_SINGLELINE | DT_NOPREFIX
+local SPI_GETHIGHCONTRAST, HCF_HIGHCONTRASTON = 0x0042, 0x0001
+local DWMWA_CAPTION_COLOR, DWMWA_TEXT_COLOR = 35, 36
+local IDC_ARROW = 32512
+local EM_SETSEL = 0x00B1
+local EN_CHANGE = 0x0300
+local CP_UTF8, MB_ERR_INVALID_CHARS, WC_ERR_INVALID_CHARS = 65001, 0x08, 0x80
+local player_name_limit, save_name_limit = 255, 64
+local quicksave_example = "クイックセーブの例: stalker - quicksave_x"
+
+local panel_background = 0x242424
+local field_background = 0x181818
+local caption_background = 0x191919
+local dialog_text_color = 0xEEEEEE
+local example_text_color = 0xB8B8B8
+local error_text_color = 0x8A8AF5 -- COLORREF: #F58A8A
+local button_background = 0x363636
+local pressed_button_background = 0x292929
+local disabled_button_text_color = 0x808080
+local button_border = 0x707070
+local focused_button_border = 0xD0D0D0
+
+local function use_dialog_colors()
+	if not appearance_ok then return false end
+
+	local contrast = ffi.new("jpn_player_name_high_contrast[1]")
+	contrast[0].size = ffi.sizeof(contrast)
+	return user32.SystemParametersInfoW(SPI_GETHIGHCONTRAST, contrast[0].size, contrast, 0) ~= 0
+		and bit.band(contrast[0].flags, HCF_HIGHCONTRASTON) == 0
+end
+
+local function color_title_bar(dialog)
+	local color = ffi.new("unsigned long[1]", caption_background)
+	if dwmapi.DwmSetWindowAttribute(dialog, DWMWA_CAPTION_COLOR, color, ffi.sizeof(color)) == 0 then
+		color[0] = dialog_text_color
+		dwmapi.DwmSetWindowAttribute(dialog, DWMWA_TEXT_COLOR, color, ffi.sizeof(color))
+	end
+end
+
+local function to_wide(value)
+	local length = kernel32.MultiByteToWideChar(CP_UTF8, MB_ERR_INVALID_CHARS, value, -1, nil, 0)
+	if length == 0 then return end
+
+	local buffer = ffi.new("wchar_t[?]", length)
+	if kernel32.MultiByteToWideChar(CP_UTF8, MB_ERR_INVALID_CHARS, value, -1, buffer, length) ~= 0 then
+		return buffer, length
+	end
+end
+
+local function set_dialog_text(dialog, id, value)
+	local buffer = to_wide(value)
+	if buffer then
+		user32.SetDlgItemTextW(dialog, id, buffer)
+	end
+end
+
+local function trim_name(value)
+	return value:match("^%s*(.-)%s*$")
+end
+
+local function read_dialog_text(dialog, id, limit)
+	-- 終端のヌル文字に加えて、上限超過を検出する1文字分を確保する
+	local wide = ffi.new("wchar_t[?]", limit + 2)
+	local count = user32.GetDlgItemTextW(dialog, id, wide, limit + 2)
+	if count == 0 then return "" end
+	if count > limit then return nil, true end
+
+	local length = kernel32.WideCharToMultiByte(CP_UTF8, WC_ERR_INVALID_CHARS, wide, count, nil, 0, nil, nil)
+	if length == 0 then return end
+
+	local buffer = ffi.new("char[?]", length)
+	if kernel32.WideCharToMultiByte(CP_UTF8, WC_ERR_INVALID_CHARS, wide, count, buffer, length, nil, nil) == length then
+		return trim_name(ffi.string(buffer, length))
+	end
+end
+
+local reserved_save_stems = { AUX = true, CON = true, NUL = true, PRN = true }
+
+local function is_save_name(value)
+	if type(value) ~= "string" or #value > save_name_limit or not value:match("^[A-Za-z0-9 ._'-]+$") then
+		return false
+	end
+
+	-- セーブ種別が後ろに付いても、最初のピリオドより前が予約名なら使えない
+	local stem = value:upper():match("^([A-Z0-9]+)%.")
+	if stem and (reserved_save_stems[stem] or stem:match("^COM[1-9]$") or stem:match("^LPT[1-9]$")) then
+		return false, "先頭がWindowsの予約名のため、セーブに使えません。"
+	end
+	return true
+end
+
+local function player_name_error(name, too_long)
+	if too_long or (name and #name > player_name_limit) then
+		return "プレイヤー名が長すぎます。短くしてください。"
+	end
+	if name == "" then return "プレイヤー名を入力してください。" end
+	if not name or name:find("[%z\1-\31\127\240-\244]") or name:find(":lname_", 1, true) then
+		return "プレイヤー名にゲームで扱えない文字が含まれています。"
+	end
+end
+
+local function make_dialog_template(restore_only, custom_colors, can_restore)
+	local buffer = ffi.new("uint32_t[256]")
+	local fields = ffi.cast("uint16_t *", buffer)
+	local offset = 0
+
+	local function words(...)
+		for i = 1, select("#", ...) do
+			fields[offset] = select(i, ...)
+			offset = offset + 1
+		end
+	end
+	local function dword(value)
+		words(value % 65536, math.floor(value / 65536))
+	end
+	local function title(value)
+		local wide, length = to_wide(value)
+		ffi.copy(fields + offset, wide, length * 2)
+		offset = offset + length
+	end
+	local function control(id, class, style, extended_style, x, y, width, height, text)
+		-- Win32では各コントロールの定義をDWORD境界に置く
+		if offset % 2 ~= 0 then words(0) end
+		dword(0x50000000 + style) -- WS_CHILD | WS_VISIBLE
+		dword(extended_style)
+		words(x, y, width, height, id, 0xFFFF, class)
+		title(text)
+		words(0)
+	end
+
+	dword(0x80C808C0) -- WS_POPUP | WS_CAPTION | WS_SYSMENU | DS_CENTER | DS_MODALFRAME | DS_SETFONT
+	dword(0)
+	local button_y = restore_only and 70 or 122
+	local button_style = WS_TABSTOP + (custom_colors and BS_OWNERDRAW or 0)
+	local accept_style = custom_colors and button_style or WS_TABSTOP + BS_DEFPUSHBUTTON
+	local number_of_controls = restore_only and 5 or 9
+	words(number_of_controls, 0, 0, 272, button_y + 29, 0, 0)
+	title(restore_only and "英字名に戻す" or "プレイヤー名（日本語）")
+	words(10)
+	title("MS Shell Dlg")
+
+	control(0xFFFF, 0x82, 0x80, 0, 12, 11, 248, 11, restore_only and "戻す英字名" or "ゲーム内の表示名")
+	control(PLAYER_NAME, 0x81, 0x10080, 0x200, 12, 24, 248, 17, "")
+	if not restore_only then
+		control(0xFFFF, 0x82, 0x80, 0, 12, 49, 248, 11, "セーブ用の名前（半角英数字、空白、. _ - '）")
+		control(SAVE_NAME, 0x81, 0x10080, 0x200, 12, 62, 248, 17, "")
+		control(SAVE_NAME_STATUS, 0x82, 0x80, 0, 12, 82, 248, 12, quicksave_example) -- SS_NOPREFIX
+	end
+	control(ERROR_TEXT, 0x82, 0x80, 0, 12, button_y - 24, 248, 22, "")
+	control(IDOK, 0x80, accept_style, 0, 130, button_y, 60, 18, "決定")
+	control(IDCANCEL, 0x80, button_style, 0, 198, button_y, 62, 18, "キャンセル")
+	if not restore_only then
+		local restore_style = button_style + (can_restore and 0 or WS_DISABLED)
+		control(IDRESTORE, 0x80, restore_style, 0, 12, button_y, 78, 18, "英字名に戻す")
+	end
+	return buffer
+end
+
+local active_dialog
+
+local function show_modeless_name_dialog(owner, host, template, callback, release, result, on_result)
+	local window
+	-- 入力窓宛てのキーと確定文字はWindowsのUnicode処理に渡す
+	local hook_callback = ffi.cast("jpn_player_name_hook_proc", function(code, wparam, lparam)
+		if code >= 0 and wparam == PM_REMOVE and window ~= nil and not result.action then
+			local msg = ffi.cast("jpn_player_name_message *", lparam)
+			if ((msg.message >= WM_KEYFIRST and msg.message <= WM_KEYLAST) or msg.message == WM_IME_CHAR)
+				and (msg.window == window or user32.IsChild(window, msg.window) ~= 0)
+				and user32.IsDialogMessageW(window, msg) ~= 0 then
+				msg.message = WM_NULL
+			end
+		end
+		return user32.CallNextHookEx(nil, code, wparam, lparam)
+	end)
+	local hook = user32.SetWindowsHookExW(WH_GETMESSAGE, hook_callback, nil, kernel32.GetCurrentThreadId())
+	if hook == nil then
+		hook_callback:free()
+		return false
+	end
+	local function release_hook()
+		if user32.UnhookWindowsHookEx(hook) ~= 0 then hook_callback:free() end
+	end
+
+	result.modeless = true
+	local ok, created = pcall(user32.CreateDialogIndirectParamW, nil, template, owner, callback, 0)
+	if not ok or created == nil then
+		release_hook()
+		release()
+		return
+	end
+	window = created
+	local owner_enabled = user32.IsWindowEnabled(owner) ~= 0
+	if owner_enabled then user32.EnableWindow(owner, 0) end
+	active_dialog = {
+		host = host,
+		close = function(cancel)
+			if not cancel and not result.action then return end
+			local restore_focus = not result.destroyed and user32.GetActiveWindow() == window
+			local enable_owner = owner_enabled and user32.IsWindow(owner) ~= 0
+			if enable_owner then user32.EnableWindow(owner, 1) end
+			if not result.destroyed then user32.DestroyWindow(window) end
+			if not result.destroyed and user32.IsWindow(window) ~= 0 then
+				if enable_owner then user32.EnableWindow(owner, 0) end
+				return
+			end
+			if restore_focus and enable_owner then user32.SetActiveWindow(owner) end
+			release_hook()
+			release()
+			active_dialog = nil
+			if not cancel then
+				on_result(result.action > 0 and result.action or nil, result.player_name, result.save_name)
+			end
+		end,
+	}
+	user32.ShowWindow(window, SW_SHOW)
+	return true
+end
+
+local function show_name_dialog(current_name, current_save_name, can_restore, host, on_result)
+	if active_dialog then return true end
+	local owner = user32.GetActiveWindow()
+	if owner == nil then return end
+
+	local restore_only = current_save_name == nil
+	local name_limit = restore_only and save_name_limit or player_name_limit
+	local result = {}
+	local player_name_warning, save_name_warning
+	local panel_brush, field_brush
+	if use_dialog_colors() then
+		panel_brush = gdi32.CreateSolidBrush(panel_background)
+		field_brush = gdi32.CreateSolidBrush(field_background)
+	end
+	local custom_colors = panel_brush ~= nil and field_brush ~= nil
+	local template = make_dialog_template(restore_only, custom_colors, can_restore)
+	local cursor_show_calls = 0
+	local button_text = custom_colors and ffi.new("wchar_t[32]")
+
+	local function update_player_name_warning(dialog)
+		local name, too_long = read_dialog_text(dialog, PLAYER_NAME, name_limit)
+		local warning
+		if restore_only then
+			if too_long then
+				warning = "戻す英字名は" .. save_name_limit .. "文字以内で入力してください。"
+			elseif not is_save_name(name) or not is_save_name(game.translate_string(name)) then
+				warning = "戻す名前はセーブに使える半角英数字で入力してください。"
+			end
+		else
+			warning = player_name_error(name, too_long)
+		end
+		if warning ~= player_name_warning then
+			player_name_warning = warning
+			set_dialog_text(dialog, ERROR_TEXT, warning or "")
+		end
+		return not warning and name or nil
+	end
+
+	local function update_save_name_warning(dialog, required)
+		local prefix, too_long = read_dialog_text(dialog, SAVE_NAME, save_name_limit)
+		local valid, reason = is_save_name(prefix)
+		local warning
+		if too_long then
+			warning = "セーブ用の名前は" .. save_name_limit .. "文字以内で入力してください。"
+		elseif prefix == "" then
+			warning = required and "セーブ用の名前を入力してください。" or nil
+		elseif not valid then
+			warning = reason or "セーブ用の名前に使えない文字が含まれています。"
+		end
+		if warning ~= save_name_warning then
+			save_name_warning = warning
+			set_dialog_text(dialog, SAVE_NAME_STATUS, warning or quicksave_example)
+		end
+		return valid and prefix or nil
+	end
+
+	local function restore_cursor_visibility()
+		for i = 1, cursor_show_calls do
+			user32.ShowCursor(0)
+		end
+		cursor_show_calls = 0
+	end
+
+	local function draw_button(dialog, item)
+		if item.control_type ~= ODT_BUTTON then return 0 end
+		local id, dc, rect = item.control_id, item.dc, item.rect
+		local disabled = bit.band(item.state, ODS_DISABLED) ~= 0
+		local background = bit.band(item.state, ODS_SELECTED) ~= 0 and pressed_button_background or button_background
+		local border = bit.band(item.state, ODS_FOCUS) ~= 0 and focused_button_border or button_border
+
+		local saved_dc = gdi32.SaveDC(dc)
+		if saved_dc == 0 then return 0 end
+		local brush = gdi32.GetStockObject(DC_BRUSH)
+		gdi32.SelectObject(dc, brush)
+		gdi32.SetDCBrushColor(dc, background)
+		user32.FillRect(dc, rect, brush)
+		gdi32.SetDCBrushColor(dc, border)
+		user32.FrameRect(dc, rect, brush)
+
+		local font = ffi.cast("void *", user32.SendDlgItemMessageW(dialog, id, WM_GETFONT, 0, 0))
+		if font ~= nil then gdi32.SelectObject(dc, font) end
+		gdi32.SetBkMode(dc, TRANSPARENT)
+		gdi32.SetTextColor(dc, disabled and disabled_button_text_color or dialog_text_color)
+		local length = user32.GetDlgItemTextW(dialog, id, button_text, 32)
+		user32.DrawTextW(dc, button_text, length, rect, BUTTON_TEXT_FORMAT)
+		gdi32.RestoreDC(dc, saved_dc)
+		return 1
+	end
+
+	local edit_callback
+	edit_callback = ffi.cast("jpn_player_name_edit_proc", function(window, message, wparam, lparam, subclass_id)
+		if message == WM_CHAR and wparam == CTRL_A then
+			user32.SendMessageW(window, EM_SETSEL, 0, -1)
+			return 0
+		end
+		if message == WM_NCDESTROY then
+			comctl32.RemoveWindowSubclass(window, edit_callback, subclass_id)
+		end
+		return comctl32.DefSubclassProc(window, message, wparam, lparam)
+	end)
+
+	local function finish(dialog, action)
+		if result.modeless then
+			result.action = result.action or action
+		else
+			user32.EndDialog(dialog, action)
+		end
+	end
+
+	local function handle_message(dialog, message, wparam, lparam)
+		if result.modeless and message == WM_NCDESTROY then
+			result.destroyed = true
+			result.action = result.action or IDCANCEL
+			return 0
+		end
+		if custom_colors then
+			if message == WM_DRAWITEM then
+				return draw_button(dialog, ffi.cast("jpn_player_name_draw_item *", lparam)[0])
+			elseif message == DM_GETDEFID then
+				-- Enterはフォーカス中のボタンで実行し、入力欄では「決定」にする
+				local focused = user32.GetFocus()
+				local id = focused ~= nil and user32.GetParent(focused) == dialog and user32.GetDlgCtrlID(focused)
+			if id ~= IDCANCEL and not (id == IDRESTORE and can_restore) then id = IDOK end
+				set_dialog_result(dialog, DWLP_MSGRESULT, DC_HASDEFID * 65536 + id)
+				return 1
+			elseif message == WM_CTLCOLORDLG then
+				return ffi.cast("intptr_t", panel_brush)
+			elseif message == WM_CTLCOLOREDIT or message == WM_CTLCOLORSTATIC then
+				local brush, background, foreground = panel_brush, panel_background, dialog_text_color
+				if message == WM_CTLCOLOREDIT then
+					brush, background = field_brush, field_background
+				else
+					local id = user32.GetDlgCtrlID(ffi.cast("void *", lparam))
+					if id == SAVE_NAME_STATUS then
+						foreground = save_name_warning and error_text_color or example_text_color
+					elseif id == ERROR_TEXT then
+						foreground = error_text_color
+					end
+				end
+				local dc = ffi.cast("void *", wparam)
+				gdi32.SetTextColor(dc, foreground)
+				gdi32.SetBkColor(dc, background)
+				return ffi.cast("intptr_t", brush)
+			end
+		end
+
+		if message == WM_ACTIVATE then
+			if tonumber(wparam) % 65536 == 0 then
+				restore_cursor_visibility()
+			elseif cursor_show_calls == 0 then
+				-- ゲームが非表示にしたWin32カーソルを、窓がアクティブな間だけ表示する
+				local count
+				repeat
+					count = user32.ShowCursor(1)
+					cursor_show_calls = cursor_show_calls + 1
+				until count >= 0
+
+				local arrow = user32.LoadCursorW(nil, ffi.cast("const wchar_t *", IDC_ARROW))
+				if arrow ~= nil then user32.SetCursor(arrow) end
+			end
+			return 0
+		end
+
+		if message == WM_INITDIALOG then
+			if custom_colors then color_title_bar(dialog) end
+			set_dialog_text(dialog, PLAYER_NAME, current_name)
+			comctl32.SetWindowSubclass(user32.GetDlgItem(dialog, PLAYER_NAME), edit_callback, 1, 0)
+			if not restore_only then
+				set_dialog_text(dialog, SAVE_NAME, current_save_name)
+				comctl32.SetWindowSubclass(user32.GetDlgItem(dialog, SAVE_NAME), edit_callback, 1, 0)
+			end
+			return 1
+		end
+
+		local command = message == WM_COMMAND and tonumber(wparam) % 65536
+		if command and result.action then return 1 end
+		if command and math.floor(tonumber(wparam) / 65536) % 65536 == EN_CHANGE then
+			if command == SAVE_NAME then
+				update_save_name_warning(dialog, false)
+				return 1
+			elseif command == PLAYER_NAME and player_name_warning then
+				update_player_name_warning(dialog)
+				return 1
+			end
+		end
+		if message == WM_CLOSE or command == IDCANCEL then
+			finish(dialog, IDCANCEL)
+			return 1
+		end
+		if can_restore and message == WM_COMMAND and tonumber(wparam) == IDRESTORE then
+			finish(dialog, IDRESTORE)
+			return 1
+		end
+		if command ~= IDOK then return 0 end
+
+		local name = update_player_name_warning(dialog)
+		local prefix
+		if not restore_only then prefix = update_save_name_warning(dialog, true) end
+		if name and (restore_only or prefix) then
+			result.player_name, result.save_name = name, prefix
+			finish(dialog, IDOK)
+		end
+		return 1
+	end
+
+	local callback = ffi.cast("jpn_player_name_dialog_proc", function(dialog, message, wparam, lparam)
+		local ok, result = pcall(handle_message, dialog, message, wparam, lparam)
+		if ok then return result end
+		finish(dialog, -1)
+		return 1
+	end)
+
+	local function release()
+		restore_cursor_visibility()
+		callback:free()
+		edit_callback:free()
+		if field_brush ~= nil then gdi32.DeleteObject(field_brush) end
+		if panel_brush ~= nil then gdi32.DeleteObject(panel_brush) end
+	end
+
+	local console = get_console()
+	local screenmode = console and console:get_token("rs_screenmode")
+	if console and console:get_bool("g_always_active") and (screenmode == "borderless" or screenmode == "windowed") then
+		local opened = show_modeless_name_dialog(owner, host, template, callback, release, result, on_result)
+		if opened ~= false then return opened end
+	end
+
+	local ok, action = pcall(user32.DialogBoxIndirectParamW, nil, template, owner, callback, 0)
+	release()
+	local result_id = tonumber(action)
+	if ok and (result_id == IDOK or result_id == IDCANCEL or result_id == IDRESTORE) then
+		return result_id, result.player_name, result.save_name
+	end
+end
+
+local function update_name_dialog(host)
+	if active_dialog and active_dialog.host == host then active_dialog.close() end
+	return active_dialog ~= nil
+end
+
+local function cancel_name_dialog(host)
+	if active_dialog and (not host or active_dialog.host == host) then active_dialog.close(true) end
+end
+
+-- ダイアログ表示中にWindowsからLuaのコールバックが呼ばれる
+jit.off(show_modeless_name_dialog, true)
+jit.off(show_name_dialog, true)
+jit.off(set_dialog_text)
+jit.off(read_dialog_text)
+
+-- ===================================================================
+--  プレイヤー名とセーブ名の保存
+-- ===================================================================
+local function current_actor()
+	local sim = alife()
+	return sim and sim:actor()
+end
+
+local function active_name_setting(actor)
+	local setting = alife_storage_manager.get_state().jpn_player_name
+	if not setting then return end
+
+	actor = actor or current_actor()
+	if actor and setting.player_name == actor:character_name_str() then
+		return setting
+	end
+end
+
+local options_path = "gameplay/general"
+local english_id, japanese_id = "player_name", "jpn_player_name"
+local english_path = options_path .. "/" .. english_id
+local japanese_path = options_path .. "/" .. japanese_id
+local japanese_caption = japanese_path:gsub("/", "_")
+local japanese_option = { curr = { function() return "" end }, val = 0 }
+
+-- 設定画面の保留値に、表示名とセーブ用の名前をまとめて置く
+local function pending_name(ui)
+	local value = ui:GetCurrentValue(options_path, japanese_id, japanese_option)
+	if value == "" then return end
+
+	local name, save_name = value:match("^([^\n]+)\n([^\n]+)$")
+	return name or value, save_name
+end
+
+local function prompt_player_name(host, current_name, current_save_name, can_restore, on_result)
+	local function complete(action, name, save_name)
+		if action then
+			on_result(action, name, save_name)
+		else
+			ui_dyn_msg_box.msg_box_ui("message_box_ok", true, "プレイヤー名の入力窓を開けませんでした。")
+		end
+	end
+	local action, name, save_name = show_name_dialog(current_name, current_save_name, can_restore, host, complete)
+	if action ~= true then complete(action, name, save_name) end
+end
+
+local function edit_new_game_name(host, english_name, draft, on_change)
+	local initial_name = draft and draft.player_name or trim_name(english_name)
+	local initial_prefix = draft and draft.save_name or (is_save_name(initial_name) and initial_name) or ""
+	prompt_player_name(host, initial_name, initial_prefix, draft ~= nil, function(action, name, prefix)
+		if action == IDRESTORE then
+			on_change(nil)
+		elseif name and (name ~= initial_name or prefix ~= initial_prefix) then
+			on_change({ player_name = name, save_name = prefix })
+		end
+	end)
+end
+
+local function restore_player_name(ui, on_change)
+	local setting = active_name_setting()
+	local function restore(name)
+		ui:CacheValue(options_path, japanese_id, name, japanese_option)
+		on_change()
+	end
+	if not setting or setting.original_name then
+		return restore(setting and setting.original_name)
+	end
+
+	prompt_player_name(ui, setting.save_name, nil, false, function(_, name)
+		if name then restore(name) end
+	end)
+end
+
+local function edit_player_name(ui, on_change)
+	local actor = current_actor()
+	if not actor then return end
+
+	local setting = active_name_setting(actor)
+	local old_name = actor:character_name()
+	local pending_display, pending_prefix = pending_name(ui)
+	local first_edit = not setting and not pending_display
+	local initial_name = pending_prefix and pending_display or old_name
+	if first_edit then
+		local english_option = ui:GetOption(english_path)
+		initial_name = ui:GetCurrentValue(options_path, english_id, english_option) or old_name
+	end
+	local initial_prefix = pending_prefix or (setting and setting.save_name)
+		or (is_save_name(initial_name) and initial_name) or ""
+	local can_restore = pending_prefix ~= nil or (pending_display == nil and setting ~= nil)
+	prompt_player_name(ui, initial_name, initial_prefix, can_restore, function(action, name, prefix)
+		if action == IDRESTORE then
+			return restore_player_name(ui, on_change)
+		end
+		if not name then return end
+		if first_edit and name == trim_name(initial_name) and prefix == trim_name(initial_prefix) then return end
+
+		local value = name .. "\n" .. prefix
+		if setting and name == old_name and prefix == setting.save_name then
+			if not pending_display then return end
+			value = nil
+		elseif name == pending_display and prefix == pending_prefix then
+			return
+		end
+		ui:CacheValue(options_path, japanese_id, value, japanese_option)
+		on_change()
+	end)
+end
+
+local function restorable_name(name)
+	if name:match("^[ -~]+$") and not name:find(":lname_", 1, true) then
+		return name
+	end
+end
+
+local function set_player_name(actor, name, prefix, original_name)
+	local state = alife_storage_manager.get_state()
+	if name ~= actor:character_name() then
+		actor:set_character_name(name)
+	end
+	state.jpn_player_name = prefix and {
+		player_name = actor:character_name_str(),
+		save_name = prefix,
+		original_name = original_name,
+	} or nil
+end
+
+local function apply_new_game_name(name, prefix)
+	if player_name_error(name) or not is_save_name(prefix) or not to_wide(name) then return end
+
+	local actor = current_actor()
+	if actor then
+		set_player_name(actor, name, prefix, restorable_name(actor:character_name()))
+	end
+end
+
+local function apply_player_name(ui)
+	local name, prefix = pending_name(ui)
+	if not name then return end
+
+	local actor = current_actor()
+	if not actor then return end
+
+	local setting = active_name_setting(actor)
+	local original_name = setting and setting.original_name
+	local english_option = ui:GetOption(english_path)
+	if prefix and not setting then
+		local english_name = ui:GetCurrentValue(options_path, english_id, english_option)
+		original_name = restorable_name(game.translate_string(english_name))
+	end
+
+	-- 英字欄にも保留値があれば、復帰先に使い、今回の表示は日本語名を優先する
+	ui:CacheValue(options_path, english_id, nil, english_option)
+	set_player_name(actor, name, prefix, original_name)
+end
+
+local function set_text_and_measure(text, value)
+	text:SetText(value)
+	text:AdjustWidthToText()
+	return text:GetWidth()
+end
+
+local function set_fitted_name(text, name, width, ellipsis)
+	name = name or ""
+	if set_text_and_measure(text, name) <= width or name == "" then return end
+
+	ellipsis = ellipsis or "…"
+	local end_offsets = {}
+	for offset in name:gmatch("[^\128-\191][\128-\191]*()") do
+		end_offsets[#end_offsets + 1] = offset - 1
+	end
+
+	-- UTF-8の文字境界から、幅に収まる最長の部分を探す
+	local first, last = 0, #end_offsets - 1
+	while first < last do
+		local middle = math.floor((first + last + 1) / 2)
+		local candidate = name:sub(1, end_offsets[middle]) .. ellipsis
+		if set_text_and_measure(text, candidate) <= width then
+			first = middle
+		else
+			last = middle - 1
+		end
+	end
+	set_text_and_measure(text, name:sub(1, end_offsets[first] or 0) .. ellipsis)
+end
+
+-- ===================================================================
+--  設定画面のプレイヤー名
+-- ===================================================================
+local function create_name_frame(xml, parent, width, height)
+	local frame = xml:InitStatic("elements:cap", parent)
+	frame:SetWndSize(vector2():set(width, height))
+
+	local function add_rect(texture, x1, y1, x2, y2, color)
+		local rect = xml:InitStatic("elements:cap", frame)
+		rect:InitTexture(texture)
+		rect:SetStretchTexture(true)
+		rect:SetWndRect(Frect():set(x1, y1, x2, y2))
+		if color then rect:SetTextureColor(color) end
+		rect:Enable(false)
+	end
+
+	local screen = device()
+	local border_x, border_y = 1024 / screen.width, 768 / screen.height
+	local edge_texture = "ui_inGame2_white_rect"
+	local edge_color = GetARGB(160, 90, 92, 96)
+	-- 以前の半透明の背景と四辺の線を別々に描く
+	add_rect("ui_stroketextbox_back", border_x, border_y, width - border_x, height - border_y)
+	add_rect(edge_texture, 0, 0, width, border_y, edge_color)
+	add_rect(edge_texture, 0, height - border_y, width, height, edge_color)
+	add_rect(edge_texture, 0, border_y, border_x, height - border_y, edge_color)
+	add_rect(edge_texture, width - border_x, border_y, width, height - border_y, edge_color)
+	return frame
+end
+
+local function register_japanese_row(ui, xml, handler, input, english_height)
+	local row_gap = 10
+	local row_y = english_height + row_gap
+	local input_pos = input:GetWndPos()
+	local caption_height = ui:Register_Cap(xml, handler, japanese_path)
+	local caption = ui._Cap[japanese_caption]
+	local caption_pos = caption:GetWndPos()
+	caption:SetWndPos(vector2():set(caption_pos.x, caption_pos.y + row_y))
+
+	local row_height = math.max(caption_height, input:GetHeight())
+	local frame_height = row_height + row_gap
+	local frame_y = input_pos.y + row_y - row_gap / 2
+	local edit_button = xml:Init3tButton("elements:btn_all", handler)
+	local frame_width = input:GetWidth() - edit_button:GetWidth() - 6
+	local status_frame = create_name_frame(xml, handler, frame_width, frame_height)
+	status_frame:SetWndPos(vector2():set(input_pos.x, frame_y))
+
+	local text_padding = 5
+	local name_x = input_pos.x + text_padding
+	local line_height = frame_height / 2 - 2
+	local name_y = frame_y + 2
+	local name_status = xml:InitTextWnd("elements:cap", handler)
+	name_status:SetWndPos(vector2():set(name_x, name_y))
+	name_status:SetWndSize(vector2():set(name_status:GetWidth(), line_height))
+	name_status:Enable(false)
+	local save_status = xml:InitTextWnd("elements:cap", handler)
+	save_status:SetWndPos(vector2():set(name_x, name_y + line_height))
+	save_status:SetWndSize(vector2():set(save_status:GetWidth(), line_height))
+	save_status:SetTextColor(GetARGB(255, 150, 150, 150))
+	save_status:Enable(false)
+
+	-- 無効化した入力欄には、改名前の名前を重ねて表示する
+	local original_name = xml:InitTextWnd("elements:cap", handler)
+	original_name:SetWndPos(vector2():set(name_x, input_pos.y))
+	original_name:SetFont(GetFontMedium())
+	original_name:SetTextColor(GetARGB(255, 132, 132, 132))
+
+	local text_width = frame_width - text_padding * 2
+	local button_pos = vector2():set(
+		input_pos.x + frame_width + 6,
+		input_pos.y + row_y + (input:GetHeight() - edit_button:GetHeight()) / 2
+	)
+	edit_button:SetWndPos(button_pos)
+	local edit_label = xml:InitStatic("elements:cap_all", handler)
+	edit_label:SetWndPos(button_pos)
+	edit_label:Enable(false)
+
+	local edit_id = ui:Stacker(options_path, japanese_id, japanese_option)
+	ui:Register(edit_button, edit_id)
+	local previous_input
+	local function update_row()
+		local actor = current_actor()
+		local setting = active_name_setting(actor)
+		local name, prefix = pending_name(ui)
+		local restore_name = not prefix and name
+		if not name and setting then
+			name, prefix = actor:character_name(), setting.save_name
+		end
+
+		local show_japanese = prefix ~= nil
+		if show_japanese and previous_input == nil then
+			input:Enable(false)
+			previous_input = input:GetText()
+			input:SetText("")
+		elseif not show_japanese and (restore_name or previous_input ~= nil) then
+			input:SetText(restore_name or previous_input)
+			input:Enable(true)
+			previous_input = nil
+		end
+		original_name:Show(show_japanese)
+		original_name:Enable(false)
+		if show_japanese then
+			local english_name = setting and (setting.original_name or "") or previous_input
+			set_fitted_name(original_name, english_name, input:GetWidth() - 10)
+		end
+
+		edit_label:TextControl():SetText(show_japanese and "変更..." or "設定...")
+		status_frame:Show(show_japanese)
+		status_frame:Enable(false)
+		if show_japanese then
+			set_fitted_name(name_status, name, text_width)
+			set_fitted_name(save_status, "セーブ名: " .. prefix, text_width)
+		else
+			name_status:SetText("")
+			save_status:SetText("")
+		end
+	end
+
+	ui:AddCallback(edit_id, ui_events.BUTTON_CLICKED, function()
+		edit_player_name(ui, update_row)
+	end, ui)
+	update_row()
+	return row_y + row_height
+end
+
+local options_hooks_installed = false
+
+local function update_options_name_dialog(self, ...)
+	update_name_dialog(self)
+	return ...
+end
+
+local function install_options_hooks()
+	local options = ui_options and ui_options.UIOptions
+	if options_hooks_installed or not options or type(options.Register_Input) ~= "function"
+		or type(options.Callback_Input) ~= "function" or type(options.GetOption) ~= "function"
+		or type(options.On_Accept) ~= "function" or type(options.On_Cancel) ~= "function"
+		or type(options.Update) ~= "function" or type(_G.user_name) ~= "function"
+		or not initialize_windows() then
+		return
+	end
+
+	local register_input = options.Register_Input
+	options.Register_Input = function(self, xml, handler, path, opt, entry, flags, ...)
+		if path ~= options_path or opt ~= english_id or ini_sys:r_string_ex("string_table", "language") ~= "jpn" then
+			return register_input(self, xml, handler, path, opt, entry, flags, ...)
+		end
+		local height = register_input(self, xml, handler, path, opt, entry, flags, ...)
+		local input = handler:FindChild(english_path .. "/" .. entry.stack):cast_EditBox()
+		return register_japanese_row(self, xml, handler, input, height)
+	end
+
+	local callback_input = options.Callback_Input
+	options.Callback_Input = function(self, ctrl, path, opt, entry, ...)
+		if path == options_path and opt == english_id and ini_sys:r_string_ex("string_table", "language") == "jpn" then
+			local name, prefix = pending_name(self)
+			if name and not prefix then
+				-- 復帰先の英字名も、適用までは日本語名設定の保留値に置く
+				return callback_input(self, ctrl, path, japanese_id, japanese_option, ...)
+			end
+		end
+		return callback_input(self, ctrl, path, opt, entry, ...)
+	end
+
+	-- 数値インデックスを持つ上流の設定表は並べ替えない
+	local get_option = options.GetOption
+	options.GetOption = function(self, id, ...)
+		if id == japanese_path then return japanese_option end
+		return get_option(self, id, ...)
+	end
+
+	local on_accept = options.On_Accept
+	options.On_Accept = function(self, ...)
+		apply_player_name(self)
+		return on_accept(self, ...)
+	end
+
+	local update = options.Update
+	options.Update = function(self, ...)
+		return update_options_name_dialog(self, update(self, ...))
+	end
+
+	local on_cancel = options.On_Cancel
+	options.On_Cancel = function(self, ...)
+		cancel_name_dialog(self)
+		return on_cancel(self, ...)
+	end
+
+	local user_name = _G.user_name
+	_G.user_name = function(...)
+		local setting = active_name_setting()
+		local prefix = setting and setting.save_name
+		if prefix then return prefix end
+		return user_name(...)
+	end
+	options_hooks_installed = true
+end
+
+-- ===================================================================
+--  ニューゲーム開始時の名前の引き継ぎ
+-- ===================================================================
+local creation_section, name_key = "character_creation", "jpn_new_game_name"
+local startup_hooked
+local startup_name
+
+local function write_pending_name(config, payload)
+	config:w_value(creation_section, name_key, payload)
+	config:save()
+end
+
+local function prepare_startup_name()
+	startup_name = nil
+	local config = axr_main and axr_main.config
+	local payload = config and config:r_value(creation_section, name_key)
+	if not payload or payload == "" then return end
+
+	write_pending_name(config)
+	if #payload % 2 ~= 0 or not payload:match("^%x+$") then return end
+	local decoded = payload:gsub("(%x%x)", function(byte)
+		return string.char(tonumber(byte, 16))
+	end)
+	local name, prefix = decoded:match("^([^\n]+)\n([^\n]+)$")
+	if not name then return end
+
+	local binder, storage = bind_stalker_ext, alife_storage_manager
+	if not binder or type(binder.actor_on_net_spawn) ~= "function"
+		or not storage or type(storage.CALifeStorageManager_load) ~= "function"
+		or not initialize_windows() then
+		return
+	end
+	startup_name = { player_name = name, save_name = prefix }
+	if startup_hooked then return end
+
+	-- 既存セーブを読む場合は、前回の開始時に残った値を破棄する
+	local load_save = storage.CALifeStorageManager_load
+	storage.CALifeStorageManager_load = function(...)
+		startup_name = nil
+		return load_save(...)
+	end
+
+	local function apply_name(draft, ...)
+		if draft then apply_new_game_name(draft.player_name, draft.save_name) end
+		return ...
+	end
+
+	-- 標準の命名とプロファイル設定が済んでから、表示名とセーブ名を適用する
+	local spawn_actor = binder.actor_on_net_spawn
+	binder.actor_on_net_spawn = function(...)
+		local draft = startup_name
+		startup_name = nil
+		return apply_name(draft, spawn_actor(...))
+	end
+	startup_hooked = true
+end
+
+-- ===================================================================
+--  ニューゲーム画面の名前欄
+-- ===================================================================
+local function create_name_hint(owner)
+	local xml = CScriptXmlInit()
+	xml:ParseFile("utils.xml")
+	local frame = xml:InitFrame("hint_wnd:background", owner)
+	local first_row = xml:InitTextWnd("hint_wnd:text", frame)
+	local pos = first_row:GetWndPos()
+	local left, top = pos.x, pos.y
+	local width = frame:GetWidth() - left * 2
+	local min_height = frame:GetHeight()
+	first_row:SetTextComplexMode(false)
+	first_row:AdjustHeightToText()
+	local line_height = first_row:GetHeight()
+	local line_size = vector2():set(width, line_height)
+	local rows = { first_row }
+	local layouts = setmetatable({}, { __mode = "k" })
+	frame:Show(false)
+
+	local function set_lines(lines)
+		local layout = layouts[lines]
+		if not layout then
+			-- 文字をそのまま扱い、文面ごとに折り返しを記憶する
+			layout = {}
+			for _, value in ipairs(lines) do
+				local line = ""
+				for char in value:gmatch("[^\128-\191][\128-\191]*") do
+					local candidate = line .. char
+					first_row:SetText(candidate)
+					first_row:AdjustWidthToText()
+					if first_row:GetWidth() > width and line ~= "" then
+						layout[#layout + 1] = line
+						line = char
+					else
+						line = candidate
+					end
+				end
+				layout[#layout + 1] = line
+			end
+			first_row:SetWndSize(line_size)
+			layouts[lines] = layout
+		end
+
+		for i, line in ipairs(layout) do
+			local row = rows[i]
+			if not row then
+				row = xml:InitTextWnd("hint_wnd:text", frame)
+				row:SetTextComplexMode(false)
+				row:SetWndPos(vector2():set(left, top + (i - 1) * line_height))
+				row:SetWndSize(line_size)
+				rows[i] = row
+			end
+			row:SetText(line)
+			row:Show(true)
+		end
+		for i = #layout + 1, #rows do rows[i]:Show(false) end
+		frame:SetHeight(math.max(min_height, top * 2 + #layout * line_height))
+	end
+
+	return frame, set_lines
+end
+
+local function add_name_controls(self, ...)
+	if ini_sys:r_string_ex("string_table", "language") ~= "jpn" then return ... end
+
+	local xml, parent, input = self.xml, self.dialog, self.character_name
+	local default_name = input:GetText()
+	local pos = input:GetWndPos()
+	local width, height = input:GetWidth(), input:GetHeight()
+	local button = xml:Init3tButton("main_dialog:btn_icon", parent)
+	local preview = xml:InitTextWnd("main_dialog:input_name", parent)
+	preview:SetTextComplexMode(false)
+
+	local name_help = {}
+	local description = game.translate_string("ui_mm_gameplay_general_jpn_player_name_desc")
+	for line in (description .. [[\n]]):gmatch([[(.-)\n]]) do
+		name_help[#name_help + 1] = line
+	end
+
+	local hint, set_hint_lines, hint_lines
+	local name_lines, hover_lines, hover_since
+	local function hide_hint()
+		hover_lines = nil
+		hover_since = nil
+		if hint and hint:IsShown() then hint:Show(false) end
+	end
+
+	self.update_jpn_name_hint = function()
+		local lines
+		if self.access and GetCursorVisible() then
+			if button:IsCursorOverWindow() then
+				lines = name_help
+			elseif name_lines and preview:IsCursorOverWindow() then
+				lines = name_lines
+			end
+		end
+		if lines ~= hover_lines then
+			hide_hint()
+			hover_lines = lines
+		end
+		if not lines or (hint and hint:IsShown()) then return end
+		local now = time_continual()
+		hover_since = hover_since or now
+		if now - hover_since < 500 then return end
+
+		if not hint then hint, set_hint_lines = create_name_hint(self) end
+		if hint_lines ~= lines then
+			set_hint_lines(lines)
+			hint_lines = lines
+		end
+		utils_xml.sync_cursor(hint)
+		hint:Show(true)
+		hint:Enable(false)
+	end
+
+	local function update_controls()
+		local draft = self.jpn_name_draft
+		local caption = draft and "変更" or "日本語名"
+		local button_text = button:TextControl()
+		button_text:SetText(" " .. caption .. " ")
+		button:AdjustWidthToText()
+		button_text:SetText(caption)
+		local name_width = width - button:GetWidth() - 6
+		button:SetWndPos(vector2():set(pos.x + name_width + 6, pos.y + (height - button:GetHeight()) / 2))
+		input:SetWndSize(vector2():set(name_width, height))
+		input:Show(draft == nil)
+		preview:Show(draft ~= nil)
+		preview:Enable(false)
+		if draft then
+			set_fitted_name(preview, draft.player_name, name_width, "...")
+			preview:SetWndSize(vector2():set(name_width, height))
+			name_lines = { "表示名: " .. draft.player_name, "セーブ名: " .. draft.save_name }
+		else
+			name_lines = nil
+		end
+	end
+
+	self:Register(button, name_key)
+	self:AddCallback(name_key, ui_events.BUTTON_CLICKED, function()
+		if not self.access then return end
+		hide_hint()
+		local entered_name = input:GetText()
+		local english_name = entered_name:match("%S") and entered_name or default_name
+		edit_new_game_name(self, english_name, self.jpn_name_draft, function(draft)
+			if draft and entered_name ~= english_name then input:SetText(english_name) end
+			self.jpn_name_draft = draft
+			update_controls()
+		end)
+	end, self)
+	update_controls()
+	return ...
+end
+
+local function update_name_hint(self, ...)
+	if self.update_jpn_name_hint and not update_name_dialog(self) then
+		self.update_jpn_name_hint()
+	end
+	return ...
+end
+
+local new_game_hooks_installed = false
+
+local function install_new_game_hooks()
+	if new_game_hooks_installed then return end
+
+	local menu = ui_main_menu and ui_main_menu.main_menu
+	local faction_select = ui_mm_faction_select and ui_mm_faction_select.UINewGame
+	if not menu or type(menu.StartGame) ~= "function"
+		or not faction_select or type(faction_select.Main_Controls) ~= "function"
+		or type(faction_select.Update) ~= "function" or type(faction_select.OnQuit) ~= "function"
+		or not initialize_windows() then
+		return
+	end
+
+	-- 標準の開始条件を通過したときだけ、Luaの再初期化を越えて名前を引き継ぐ
+	local start_game = menu.StartGame
+	menu.StartGame = function(self, ...)
+		cancel_name_dialog()
+		local config = axr_main and axr_main.config
+		if config then
+			local dialog = self.new_game_dlg
+			local draft = dialog and dialog.jpn_name_draft
+			if draft and dialog:IsShown() then
+				-- LTXで空白や記号が解釈されないよう、UTF-8のバイトを16進で保存する
+				local payload = (draft.player_name .. "\n" .. draft.save_name):gsub(".", function(byte)
+					return ("%02x"):format(byte:byte())
+				end)
+				write_pending_name(config, payload)
+			elseif (config:r_value(creation_section, name_key) or "") ~= "" then
+				write_pending_name(config)
+			end
+		end
+		return start_game(self, ...)
+	end
+
+	local original_main_controls = faction_select.Main_Controls
+	faction_select.Main_Controls = function(self, ...)
+		return add_name_controls(self, original_main_controls(self, ...))
+	end
+
+	local original_update = faction_select.Update
+	faction_select.Update = function(self, ...)
+		return update_name_hint(self, original_update(self, ...))
+	end
+
+	local original_on_quit = faction_select.OnQuit
+	faction_select.OnQuit = function(self, ...)
+		if self.access and self.update_jpn_name_hint then cancel_name_dialog(self) end
+		return original_on_quit(self, ...)
+	end
+
+	new_game_hooks_installed = true
+end
+
+-- ===================================================================
+--  Modded Exesの初期化とゲーム開始
+-- ===================================================================
+local function on_main_menu_init()
+	cancel_name_dialog()
+	install_new_game_hooks()
+end
+
+function on_xml_read()
+	RegisterScriptCallback("main_menu_on_init", on_main_menu_init)
+end
+
+function on_game_start()
+	prepare_startup_name()
+	install_options_hooks()
+end

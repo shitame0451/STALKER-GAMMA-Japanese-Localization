@@ -1,0 +1,129 @@
+-- gamemode_azazel.script
+
+if not gamemode_azazel or type(gamemode_azazel.actor_on_before_death) ~= "function"
+	or not safe_release_manager or type(safe_release_manager.release) ~= "function" then
+	return
+end
+
+-- ===================================================================
+--  get_save_name （乗り移り先の名前IDからセーブ名を生成）
+-- ===================================================================
+local english_directory = [[text\eng]]
+local save_name_limit = 64
+local reserved_save_stems = { AUX = true, CON = true, NUL = true, PRN = true }
+
+-- 英語の名前表から元の表記を取得
+local function read_english_name(file_name, id)
+	if not getFS():exist("$game_config$", english_directory .. "\\" .. file_name) then return end
+
+	local xml = CScriptXmlInit()
+	xml:ParseDirFile(english_directory, file_name)
+	if not xml:NavigateToNode_ByPath("string", 0, "string", "id", id) then return end
+
+	local name = xml:ReadValue("text", 0)
+	if name and name ~= "" then return name end
+end
+
+local function is_save_name(name)
+	if #name > save_name_limit or not name:match("^[A-Za-z0-9 ._'-]+$") then return false end
+
+	local stem = name:upper():match("^([A-Z0-9]+)%.")
+	return not (stem and (reserved_save_stems[stem] or stem:match("^COM[1-9]$") or stem:match("^LPT[1-9]$")))
+end
+
+local function get_save_name(target)
+	local name_id = target.name_id
+	if type(name_id) ~= "string" then return end
+
+	local first_id, first_group, last_id, last_group = name_id:match("^(name_(.-)_%d+):(lname_(.-)_%d+)$")
+	if not first_id or first_group ~= last_group then return end
+
+	local suffix = ""
+	if first_group == "woman" or first_group:match("_woman$") then
+		suffix = "_women"
+	elseif first_group:match("^d_isg_") then
+		suffix = "_isg"
+	end
+
+	local first = read_english_name("st_generate_fnames" .. suffix .. ".xml", first_id)
+	local last = read_english_name("st_generate_snames" .. suffix .. ".xml", last_id)
+	local name = first and last and (first .. " " .. last)
+	if name and is_save_name(name) then return name end
+
+	return "azazel-" .. target.id
+end
+
+-- ===================================================================
+--  gamemode_azazel.actor_on_before_death （乗り移り先のセーブ名を記録）
+-- ===================================================================
+local original_actor_on_before_death = gamemode_azazel.actor_on_before_death
+gamemode_azazel.actor_on_before_death = function(who_id, flags, ...)
+	local state = alife_storage_manager.get_state()
+	if not state.enable_azazel_mode or ini_sys:r_string_ex("string_table", "language") ~= "jpn" then
+		return original_actor_on_before_death(who_id, flags, ...)
+	end
+
+	local actor = alife():actor()
+	local original_release = safe_release_manager.release
+	local target
+
+	-- 表示名を引き継いだ直後、乗り移り先のNPCが破棄される前に元のIDを控える
+	safe_release_manager.release = function(npc, ...)
+		if npc and npc.id ~= actor.id and IsStalker(nil, npc:clsid()) then
+			local player_name = actor:character_name_str()
+			if player_name == npc:character_name() then
+				target = { id = npc.id, name_id = npc:character_name_str(), player_name = player_name }
+			end
+		end
+		return original_release(npc, ...)
+	end
+
+	local function finish(ok, ...)
+		safe_release_manager.release = original_release
+		if not ok then error((...), 0) end
+
+		if target and flags.ret_value == false then
+			local save_name = get_save_name(target)
+			local setting = state.jpn_player_name
+			-- 同名のNPCに乗り移った場合は前の手動設定を解除
+			if save_name and setting and setting.player_name == target.player_name then
+				state.jpn_player_name = nil
+			end
+			state.jpn_azazel_save_name = save_name and { player_name = target.player_name, save_name = save_name } or nil
+		end
+		return ...
+	end
+
+	return finish(pcall(original_actor_on_before_death, who_id, flags, ...))
+end
+
+-- ===================================================================
+--  _G.user_name （アザゼルのセーブ名に英字名を適用）
+-- ===================================================================
+local function use_azazel_save_name(...)
+	local state = alife_storage_manager.get_state()
+	local saved_name = state.enable_azazel_mode and state.jpn_azazel_save_name
+	if not saved_name then return ... end
+
+	local sim = alife()
+	local actor = sim and sim:actor()
+	if not actor or actor:character_name_str() ~= saved_name.player_name then return ... end
+
+	-- プレイヤー名のウィンドウで指定したセーブ名を優先
+	local setting = state.jpn_player_name
+	local current_save_name = ...
+	if setting and setting.player_name == saved_name.player_name and setting.save_name == current_save_name then
+		return ...
+	end
+
+	return saved_name.save_name, select(2, ...)
+end
+
+function on_game_start()
+	local original_user_name = _G.user_name
+	if type(original_user_name) ~= "function" then return end
+
+	_G.user_name = function(...)
+		return use_azazel_save_name(original_user_name(...))
+	end
+end
