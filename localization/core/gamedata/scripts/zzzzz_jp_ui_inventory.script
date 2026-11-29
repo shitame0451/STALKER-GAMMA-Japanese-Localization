@@ -18,7 +18,7 @@ if ui_inventory.UIInventory.UpdateCharacter then
 		if self.player_money and db.actor then
 			local money = db.actor:money()
 			if type(money) == "number" then
-				self.player_money:SetText(japanese_patch.commas_to_number(money))
+				self.player_money:SetText(jpn_number_format.commas_to_number(money))
 			end
 		end
 
@@ -28,9 +28,9 @@ if ui_inventory.UIInventory.UpdateCharacter then
 			local money = npc:money()
 			if type(money) == "number" and money <= 999999 then
 				if (self.mode == "repair") and self.npc_up_money then
-					self.npc_up_money:SetText(japanese_patch.commas_to_number(money))
+					self.npc_up_money:SetText(jpn_number_format.commas_to_number(money))
 				elseif self.npc_money then
-					self.npc_money:SetText(japanese_patch.commas_to_number(money))
+					self.npc_money:SetText(jpn_number_format.commas_to_number(money))
 				end
 			end
 		end
@@ -82,7 +82,7 @@ if ui_inventory.UIInventory.TMode_UpdatePrice then
 		if type(text) == "string" then
 			local num = text:match("^(%d+)")
 			if num then
-				ele_txt:SetText(japanese_patch.commas_to_number(num) .. " ルーブル")
+				ele_txt:SetText(jpn_number_format.commas_to_number(num) .. " ルーブル")
 			end
 		end
 

@@ -12,7 +12,7 @@ then
 		local result = original_Check_TradeMode(self, obj, sec, ...)
 
 		if self.flags and self.flags.value_str and self.flags.value then
-			local formatted_cost = japanese_patch.commas_to_number(self.flags.value)
+			local formatted_cost = jpn_number_format.commas_to_number(self.flags.value)
 			self.flags.value_str = game.translate_string("st_base_cost") .. ": " .. formatted_cost .. " ルーブル"
 		end
 
@@ -713,7 +713,7 @@ then
 			then
 				cost_text = cost_text:gsub("%s*RU%s*$", "")
 				if cost_text:find("%d") then
-					self.cost:SetText(japanese_patch.commas_to_number(cost_text) .. " ルーブル")
+					self.cost:SetText(jpn_number_format.commas_to_number(cost_text) .. " ルーブル")
 				end
 			end
 		end

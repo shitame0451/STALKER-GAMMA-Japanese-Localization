@@ -43,7 +43,7 @@ dialogs_mlr.debt_register_7 = function(...)
 	local str = original_debt_register_7(...)
 	if str and type(str) == "string" then
 		str = string.gsub(str, "(%d+)", function(num)
-			return japanese_patch.commas_to_number(tonumber(num))
+			return jpn_number_format.commas_to_number(tonumber(num))
 		end)
 	end
 	return str
@@ -58,7 +58,7 @@ dialogs_mlr.debt_pay_off_2 = function(...)
 	local str = original_debt_pay_off_2(...)
 	if str and type(str) == "string" then
 		str = string.gsub(str, "(%d+)", function(num)
-			return japanese_patch.commas_to_number(tonumber(num))
+			return jpn_number_format.commas_to_number(tonumber(num))
 		end)
 	end
 	return str

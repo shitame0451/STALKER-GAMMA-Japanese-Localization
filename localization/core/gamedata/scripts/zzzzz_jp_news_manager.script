@@ -73,7 +73,7 @@ news_manager.relocate_money = function(actor, type, amount, ...)
 	local backup_talk_message2 = db.actor.give_talk_message2
 
 	local function fix_number_text(text)
-		return japanese_patch.commas_to_number(text or "")
+		return jpn_number_format.commas_to_number(text or "")
 	end
 
 	db.actor.give_game_news = function(self, caption, text, icon, unk, showtime, ...)

@@ -1,0 +1,9 @@
+-- ===================================================================
+--  commas_to_number （ルーブルの金額をカンマ区切り）
+-- ===================================================================
+function commas_to_number(n)
+	local s = tostring(n)
+	local left, num, right = string.match(s, '^([^%d]*%d)(%d*)(.-)$')
+	if not left then return s end
+	return left .. (num:reverse():gsub("(%d%d%d)", "%1,"):reverse()) .. right
+end

@@ -62,7 +62,7 @@ if ui_item.build_desc_footer then
 		-- アイテム基本価格のカンマ区切り&日本語化
 		text = text:gsub(
 			"基本価格: *" .. "(%d+)" .. " *RU", function(num)
-			return "基本価格: " .. japanese_patch.commas_to_number(num) .. " ルーブル"
+			return "基本価格: " .. jpn_number_format.commas_to_number(num) .. " ルーブル"
 		end
 		)
 

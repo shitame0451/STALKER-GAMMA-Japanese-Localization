@@ -159,7 +159,7 @@ then
 			if fmt == target_fmt then
 				local args = {...}
 				if #args >= 4 then
-					args[3] = japanese_patch.commas_to_number(args[3]) -- 報酬額
+					args[3] = jpn_number_format.commas_to_number(args[3]) -- 報酬額
 					return backup_format(fmt, args[2], args[3], args[1])
 				end
 			end

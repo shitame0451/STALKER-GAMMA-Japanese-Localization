@@ -1,7 +1,9 @@
 -- ui_mm_faction_select.script
 
--- ゲーム開始前の派閥選択画面へパッチする
-function on_mcm_load()
+local faction_select = ui_mm_faction_select and ui_mm_faction_select.UINewGame
+if not faction_select or type(faction_select.UpdateMoney) ~= "function"
+	or type(faction_select.OnRandomize) ~= "function" then
+	return
 end
 
 -- ===================================================================
@@ -12,7 +14,7 @@ local original_update_money = ui_mm_faction_select.UINewGame.UpdateMoney
 ui_mm_faction_select.UINewGame.UpdateMoney = function(self, ...)
 	local results = { original_update_money(self, ...) }
 
-	self.text_money:SetText(japanese_patch.commas_to_number(self.selected_money) .. " ルーブル")
+	self.text_money:SetText(jpn_number_format.commas_to_number(self.selected_money) .. " ルーブル")
 
 	return unpack(results)
 end

@@ -13,7 +13,7 @@ then
 		if not result then return result end
 	
 		return (string.gsub(result, "(%d+)", function(num)
-			return japanese_patch.commas_to_number(num)
+			return jpn_number_format.commas_to_number(num)
 		end))
 	end
 end
@@ -31,7 +31,7 @@ then
 		if not result then return result end
 	
 		return (string.gsub(result, "(%d+)", function(num)
-			return japanese_patch.commas_to_number(num)
+			return jpn_number_format.commas_to_number(num)
 		end))
 	end
 end
@@ -50,7 +50,7 @@ then
 		if not result then return result end
 	
 		return (string.gsub(result, "(%d+)", function(num)
-			return japanese_patch.commas_to_number(num)
+			return jpn_number_format.commas_to_number(num)
 		end))
 	end
 end

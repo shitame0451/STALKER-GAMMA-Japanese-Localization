@@ -33,7 +33,7 @@ end
 local function format_rubles(text)
 	local rubles = get_rubles()
 	text = text:gsub("([%d,]+) *" .. rubles, function(num)
-		return japanese_patch.commas_to_number(num) .. rubles
+		return jpn_number_format.commas_to_number(num) .. rubles
 	end)
 	return text
 end
@@ -94,14 +94,14 @@ if game_fast_travel.charge_for_travel then
 
 				-- ルーブル直前の料金だけをカンマ区切りに
 				tiptext = tiptext:gsub("([%d,]+) *" .. rubles, function(num)
-					return japanese_patch.commas_to_number(num) .. rubles
+					return jpn_number_format.commas_to_number(num) .. rubles
 				end)
 
 				-- 「数字 + カラーコード + ルーブル」を検出して整形（スペース削除 & $clr_def追加）
 				tiptext = tiptext:gsub(
 					"([%d,]+) *(%%c%[[^%]]-%]) *" .. rubles,
 					function(num, color)
-						return japanese_patch.commas_to_number(num) .. color .. rubles .. "$clr_def"
+						return jpn_number_format.commas_to_number(num) .. color .. rubles .. "$clr_def"
 					end
 				)
 
