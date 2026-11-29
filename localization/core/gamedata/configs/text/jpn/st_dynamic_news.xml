@@ -3401,7 +3401,7 @@
 		<text>たとえ奴が敵であったとしても、ストーカーがミュータントにやられるのは気分が悪いな。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_21">
-		<text>あそこは危険だから立ち入り禁止だと言ったのに！誰もネットで広めなかったのか？</text>
+		<text>危険だから立ち入り禁止だって言っただろ！誰もネットワークで知らせなかったのか？</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_22">
 		<text>あそこはミュータントだらけだって警告したんだ！あいつは聞かなかった。そしてこの有様だ･･････</text>
@@ -3779,13 +3779,16 @@
 		<text>こちら地上部隊、エアホッグへ。至急応援を頼む！</text>
 	</string>
 	<string id="st_dyn_news_gossip_heli_5">
-		<text>ヘリの支援を要請する。座標は$whereだ。我々は$whatから攻撃を受けている。</text>
+		<text>ヘリの支援を要請。位置は$where。
+\n$whatから攻撃を受けている。</text>
 	</string>
 	<string id="st_dyn_news_gossip_heli_6">
-		<text>敵を捕捉。座標は$whereだ。分隊は$whatから攻撃を受けている。</text>
+		<text>$whereで敵を確認。
+\n我が分隊は$whatの攻撃を受けている。</text>
 	</string>
 	<string id="st_dyn_news_gossip_heli_7">
-		<text>地上部隊から航空部隊へ。$whereへ支援を要請する。現在$whatに襲撃されている！</text>
+		<text>地上部隊から航空部隊へ。$whereに支援を要請する。
+\n$whatから攻撃を受けている！</text>
 	</string>
 
 	<!-- buy gossip -->
@@ -3797,7 +3800,7 @@
 		<text>$whoが$whatを再入荷するのはいつなのか、誰か知らないか？</text>
 	</string>
 	<string id="st_dyn_news_gossip_buy_3">
-		<text>$whoが今日に限って$whatを安く売ってるぞ。</text>
+		<text>今日は$whoが$whatを安く売ってるぞ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_buy_4">
 		<text>$whoがこのまま価格を上げ続けるなら、すぐに破産しちまうよ。</text>
@@ -3816,20 +3819,23 @@
 		<text>$whatをいくつか買ったんだ。かなり手頃な価格だったよ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_buy_9">
-		<text>$whoが$whatを仕入れてくれた。あいつは信用できるな。</text>
+		<text>$whoが$whatを仕入れてくれた。あいつは頼りになるな。</text>
 	</string>
 	<string id="st_dyn_news_gossip_buy_10">
 		<text>今、ちょうど$whatを買ったところだ。良い品だったらまた知らせるよ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_buy_11">
-		<text>$whatを探してるなら急げよ。$whoの在庫はもう尽きかけてる。</text>
+		<text>$whatを探してるなら急げよ。
+\n$whoのところじゃ、もう売り切れそうだ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_buy_12">
-		<text>$whoはいつも頼りになる！$whatを格安で売ってくれたんだ。</text>
+		<text>やっぱり$whoは頼りになるな！
+\n$whatを安く譲ってくれたんだ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_buy_13">
-		<text>$whoは本物のストーカーだ。$whatを安く譲ってくれたぜ。
-\nだが、お前らまで同じ扱いを期待するなよ。こっちは昔からの付き合いなんでね。</text>
+		<text>$whoは本物のストーカーだ。
+\n$whatを安く譲ってくれたぜ。
+\nお前らも同じ値段で買えると思うなよ。こっちは昔からの付き合いなんでね。</text>
 	</string>
 	<string id="st_dyn_news_gossip_buy_14">
 		<text>$whoは俺たちから金を搾り取る気なんだろう。
@@ -3845,13 +3851,15 @@
 		<text>$who、この欲張り野郎が･･････ わかったよ！ほら、代金だ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_buy_18">
-		<text>セムヨンへ: まだ$whatを探してるなら、$whoのところにあるぞ。</text>
+		<text>セミョン、まだ$whatを探してるか？
+\n$whoのところにあるぞ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_buy_19">
 		<text>なかなか順調だ。今なら借金せずに$whatを買える。</text>
 	</string>
 	<string id="st_dyn_news_gossip_buy_20">
-		<text>ああ、もう$whatのことを心配しなくて済む。$whoが手配してくれた。</text>
+		<text>これで$whatの心配はなくなった。
+\n$whoが手配してくれたよ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_buy_8">
 		<text>おお！今日は$whatが投げ売りでもされてるのか？格安で手に入ったぞ。</text>
@@ -3970,7 +3978,7 @@
 	</string>
 	<string id="st_dyn_news_gossip_upgrade_13">
 		<text>まったく、$whoは酔っ払ってたんじゃねえか？
-\n$upgradeの改造作業中、俺の$whatに傷を付けやがった。</text>
+\n$upgradeの改造作業で、俺の$whatに傷を付けやがった。</text>
 	</string>
 	<string id="st_dyn_news_gossip_upgrade_14">
 		<text>よし、俺の$whatは見違えるほど強そうになったぜ。
@@ -4901,8 +4909,8 @@
 \n警告されてなかったとは言わせないぞ！</text>
 	</string>
 	<string id="st_dyn_news_surge_template_24">
-		<text>外に出るには最悪なタイミングだ。Ecologistが$when$whatが発生すると言ってた。
-\nバカな真似はするなよ、屋内にいろ！</text>
+		<text>しばらく外に出るな。Ecologistによれば、$when$whatが来る。
+\nバカな真似はするなよ。屋内にいろ！</text>
 	</string>
 	<string id="st_dyn_news_surge_template_25">
 		<text>$when$whatが来る。
@@ -4914,8 +4922,8 @@
 \nまあ運が良ければ、その頃にはすっかり酔っ払ってるだろうさ。</text>
 	</string>
 	<string id="st_dyn_news_surge_template_27">
-		<text>いいか、情報を手に入れたが見返りはいらないぞ、ただ聞いてくれ。$whatが来るらしい。
-\nさらに教えてやる、それは$when起きる見込みだ。タダで教えるのはこれが最後だぞ。</text>
+		<text>情報を仕入れた。いいか、見返りはいらないからよく聞けよ。
+\n$whatが来るらしい。$when起きるそうだ。タダで教えるのはこれが最後だぞ。</text>
 	</string>
 	<string id="st_dyn_news_surge_template_28">
 		<text>みんなこれだけは覚えてくれ。自分の名前すら思い出せないバカどものために言うぞ。
@@ -5284,8 +5292,8 @@
 		<text>お前ら、北からストーカーどもがゾロゾロやって来るぞ。アーティファクトも一緒にな。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_bandit_4">
-		<text>よう、ジュピターの兄弟たち。オメエらの所にウクライナ保安庁のスパイが潜り込んでるって聞いたぜ。
-\n間違いなくあいつだな。いい武器を持ってるだろうよ。</text>
+		<text>よう、ジュピターの兄弟。そっちにウクライナ保安庁の犬が潜り込んでるって聞いたぜ。
+\nいい銃を持ってる奴がいるだろ。どうせそいつだ。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_bandit_5">
 		<text>焚き火にキセリゼリー、そしてお菓子もあるぜ！へへっ。</text>
@@ -5725,8 +5733,9 @@
 \nただ時間を無駄にするだけだ。もう我慢できない！</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_ecolog_10">
-		<text>親愛なる兵士と非正規滞在者たちへ。軍事研究部門およびチェルノブイリ科学研究所からお知らせします！
-\nウォッカに放射性物質を除去する効果はありません。認可された抗放射線薬を使用してください。</text>
+		<text>兵士ならびに無許可で滞在中の皆さんへ。
+\n軍事研究部門とチェルノブイリ科学研究所からお知らせです。
+\nウォッカを飲んでも体内の放射性物質は除去できません。抗放射線薬を使用してください。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_ecolog_11">
 		<text>こちらヘルマン教授。この2日間、我々はサハロフ教授から精神波の放射の研究結果を待っている。
@@ -5774,8 +5783,8 @@
 \n古い施設内で未知の生物学的病原体と接触した。これから基地の北へ向かう、受け入れ準備を頼む。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_ecolog_22">
-		<text>改めて周知しておこう。各自、銃の操作方法を理解しておくこと。
-\n全員が戦闘訓練を受けているわけではないことは承知しているが、最低限の扱いを覚えておく必要がある。</text>
+		<text>各自、自分の銃の操作は覚えておくように。
+\n全員が射撃訓練を受けたわけではない。だが、最低限の扱いは身につけてくれ。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_ecolog_23">
 		<text>ヘルマン教授だ。南の研究所からの物資が2日遅れで到着した上、雨でずぶ濡れになっている。
@@ -5842,10 +5851,10 @@
 \n誰が戦っていたのかは不明だが、非常に激しい銃撃が確認されたため、位置を離れたところだ。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_ecolog_38">
-		<text>ゾーンにいるすべての人員に重要な注意喚起だ。
-\n我々はアノマリーの位置がエミッションによって変動する事象を確認している。
-\nその詳細な仕組みはまだ完全には解明されていないため、エミッション直後の移動は特に注意するように。
-\nまた、位置は変化しないものの、範囲が増減するアノマリー領域の存在も報告されている。</text>
+		<text>ゾーン内にいる全員に告ぐ。
+\nエミッションの後、アノマリーの位置が変動する事象が確認されている。
+\n仕組みはまだ解明されていない。エミッション直後の移動には十分注意してくれ。
+\nまた、強さだけが増減するアノマリー領域の存在も報告されている。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_ecolog_39">
 		<text>匿名性を保つためにオープンチャンネルで発言するが、もう黙っているわけにはいかない。
@@ -5920,7 +5929,7 @@
 	</string>
 	<string id="st_dyn_news_spam_faction_freedom_18">
 		<text>フリーのストーカーたちよ、Freedomからの発信だ！
-\nDutyのような軍隊の規則に縛られず、まともな暮らしをしたいなら俺たちのところへ来い！ 
+\nDutyのような軍隊の規則に縛られず、まともな暮らしをしたいなら俺たちのところへ来い！
 \n新入りはいつでも歓迎だ。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_freedom_19">
@@ -5929,14 +5938,14 @@
 \n俺たちの一員になれ。共にゾーンの秘境を探検し、本物の自由な生き方を満喫しようじゃないか！</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_freedom_20">
-		<text>よう、ストーカー！俺だ、君たちのFreedomだ！
-\nいつでも俺たちのところに遊びに来てくれ。陸軍倉庫だ、道をまっすぐ行って右に曲がったところにある。</text>
+		<text>よう、ストーカー！みんなのFreedomだ。
+\nいつでも遊びに来いよ。陸軍倉庫まで道なりに進んで、分かれ道を右だ。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_freedom_21">
 		<text>今日はロストク、明日は最高議会、その次は世界制覇だ！</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_freedom_22">
-		<text>今日、ヤンターの工場区画で大量のゾンビが始末されたらしい。まだ何体か残ってるかもしれないけどな。</text>
+		<text>ヤンターの工場で今日、大量のゾンビが始末されたらしい。まだ何体か残ってるかもな。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_freedom_23">
 		<text>おいスキンフリント、あの高そうな銃をどこへやった？武器庫に見当たらないんだが。</text>
@@ -6096,8 +6105,8 @@
 \n我々の記章を偽って着用しているところを捕らえ、処刑した。同じ過ちを犯さないように。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_killer_23">
-		<text>ウクライナ軍へ注意喚起:
-\nボイコ軍曹が指揮していた分隊は、我々の警備部隊によって排除された。この実演が教訓になれば幸いだ。</text>
+		<text>ウクライナ軍に告ぐ。
+\nボイコ軍曹率いる潜入分隊は、我々の警備部隊が排除した。いい教訓になったことだろう。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_killer_24">
 		<text>くそっ！アスラン、応答してくれ！通信が繋がらない！
@@ -6222,7 +6231,7 @@
 	</string>
 	<string id="st_dyn_news_spam_faction_army_16">
 		<text>ウクライナ保安庁は、良識ある忠実な市民諸君に当局への協力を呼びかける。
-\n不法侵入者の情報はすべて通報せよ！ 諸君の協力によってのみ、この忌まわしい現象を根絶できるのだ！</text>
+\n不法侵入者の情報はすべて通報せよ！諸君の協力によってのみ、この忌まわしい現象を根絶できるのだ！</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_army_17">
 		<text>命令第231号に従い、北の検問所の防衛を強化する必要がある。装甲車両はいつ到着するんだ？</text>
@@ -6370,11 +6379,11 @@
 \nこのままでは、我々は人間の肉にまで手を出しかねない。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_monolith_16">
-		<text>ストーカーよ。科学の暴走がこの世界に何をもたらしたかを見るがいい。それは世界の秩序を乱した。
-\nそして今、我々はより良い世界を築くために、あなたの力を必要としている。
-\n現実を見据えるならば、兄弟たちの助けがあればあらゆる奇跡を起こせることに気づくだろう。
-\n地上の楽園を望むなら、指を鳴らすだけで現実になる。この奇跡の存在を支えるべく、手を貸してほしい。
-\n賛同する者は武器と防具を携え、我々の拠点へ来るがよい。</text>
+		<text>ストーカーよ。科学が何をもたらしたか見よ。この世界の根幹は揺らいだ。
+\n今こそ世界を立て直すために、そなたの力が必要なのだ。
+\n兄弟たちの力を借りれば、不可能などないと分かるだろう。
+\n指を鳴らすだけで地上に楽園を築ける。この奇跡を支えるために手を貸してほしい。
+\n我らに加わる者は、武器と防具を携え、いずれかの拠点へ来るがよい。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_monolith_17">
 		<text>審問官の班はどこへ行った？これではP5区域の防衛ができない。</text>
@@ -6464,7 +6473,7 @@
 		<text>エミッションが発生するたび、この惑星の浄化への歩みがまた一歩進むのだ。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_greh_2">
-		<text>清めよ、粛清せよ、浄化せよ！ 清めよ、粛清せよ、浄化せよ！</text>
+		<text>清めよ、粛清せよ、浄化せよ！清めよ、粛清せよ、浄化せよ！</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_greh_3">
 		<text>私たちは、すべての戦争を終わらせるための最後の聖戦を開始する。</text>
@@ -6549,11 +6558,11 @@
 \nそれに、予備の部品も全然足りないってことくらいわかるだろ。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_troop_none_4">
-		<text>チャンネルを無駄な雑談で埋めるな。お前の自慢話など誰も興味はない。</text>
+		<text>無駄話でチャンネルを埋めるな。たまたま敵を仕留めたくらいで、いちいち自慢するなよ。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_troop_none_5">
-		<text>$traderだ。新しい弾薬と医薬品を仕入れた。
-\n改めて言うまでもないが、在庫には限りがある。節約して使えよ。</text>
+		<text>$traderだ。弾薬と医薬品を仕入れたぞ。
+\n言うまでもないが、数に限りがある。大事に使えよ。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_troop_none_6">
 		<text>$traderだ。次のスーツとガスマスクの入荷は少なくとも一週間はかかりそうだ。
@@ -6574,7 +6583,8 @@
 \nとはいえ、この区域を安全だとは言えない。少なくとも火力班未満での行動は勧められないな。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_troop_none_10">
-		<text>よし、投入地点への到着を確認。エンジニアと共に$speakerをこちらに送ってくれ。</text>
+		<text>投入地点に到着した。
+\n$speakerを工兵と一緒にこちらへ送ってくれ。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_troop_none_11">
 		<text>こちら$speakerの分隊。
@@ -6596,8 +6606,8 @@
 \n今、その件でトラブルが多発しているんだ。立ち寄ってくれれば、古いほうに戻しておいてやるよ。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_troop_none_15">
-		<text>$speakerの分隊と交代するはずだったんだが、6時間も遅れてるぞ。一体どうなってる？
-\nここでただ指をくわえて待っているほど、俺たちも暇じゃないんだがな。</text>
+		<text>$speakerの分隊が交代に来るはずだった。
+\nもう6時間も遅れてるぞ。何があった？手をこまねいて待ってるほど暇じゃないんだ。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_troop_mutant_1">
 		<text>こちら$speaker･･････
@@ -6635,8 +6645,9 @@
 \n1名が死亡、至急指示を仰ぐ。緊急だ！</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_troop_mutant_8">
-		<text>$leaderへ、こちら$speaker。先ほど$targetを撃退した。
-\n弾薬が不足しており、さらに多くのミュータントが接近している模様。支援を要請する！</text>
+		<text>$leaderへ、こちら$speaker。
+\n先ほど$targetを撃退した。弾薬が足りない。
+\nさらにミュータントが接近中と思われる。指示と支援を求む！</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_troop_mutant_9">
 		<text>$speakerだ。$leaderに伝えてくれ。
@@ -6759,18 +6770,20 @@
 \n場所は$locationだ。どうやら狩りの準備中らしい。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_troop_friend_4">
-		<text>$locationを歩き回っている$targetと遭遇した。
-\nアーティファクトの捜索中で、「$speaker」という男はすでに2つ見つけたと言っている。
-\n$leader、どう思う？良い取引のように思えるが。</text>
+		<text>$locationを歩き回っていた$targetを見かけた。
+\nアーティファクトを探しているようだ。
+\n$speakerと名乗る男は、少なくとも2つ見つけたと言っていた。
+\n$leader、どう思う？いい取引になりそうだが。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_troop_friend_5">
-		<text>$locationで遭遇した$targetと話していたところだ。
-\n$speakerという指揮官が、異常な数のミュータントがこちらに向かっていると言っていた。
-\n我々の分隊は戦闘配置につき、彼らも協力を申し出てくれた。指示を待つ。</text>
+		<text>$locationで遭遇した$targetと話した。
+\n指揮官は$speakerという。
+\n異常な数のミュータントがこちらに向かっているそうだ。
+\n我が分隊は配置についた。先方も協力するとのことだ。指示を待つ。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_troop_friend_6">
-		<text>$mapで$targetの死体─いや、その残骸を発見した･･････ ミュータントにやられたようだ。
-\nまもなく目的地の$locationに到着する。
+		<text>$mapで$targetの遺体を発見。ほとんど原形がない。
+\nミュータントにやられたらしい。まもなく目的地の$locationに着く。
 \n$speaker、通信終了。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_troop_friend_7">
@@ -6899,9 +6912,9 @@
 \nこれから現場へ調査に向かうが、同行してくれる志願者はいるか？</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_group_mutant_5">
-		<text>$speakerだ。数分前、$targetがこちらに向かってくるのを見た。
-\nかなりの数だ、嫌な予感がする･･････
-\n我々は$locationにいる。幸運を祈ってくれ。</text>
+		<text>$speakerだ。数分前に$targetがこちらへ向かってくるのを見た。
+\nかなりの数だ。嫌な予感がする･･････
+\n俺たちは$locationにいる。幸運を祈ってくれ。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_group_mutant_6">
 		<text>$locationにいた分隊との連絡が途絶えたぞ。
@@ -6919,9 +6932,9 @@
 \n持ちこたえてはいるが、あと数時間はここから出られそうにない。できるだけ早く援護を送ってくれ。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_group_mutant_9">
-		<text>誰か応答してくれ！
-\n$speakerは死んだが、待ち伏せしていた$targetをなんとか仕留めた。
-\n今は$locationにいて、他の負傷者はいない。
+		<text>誰か応答してくれ！$speakerがやられた。
+\n待ち伏せしてた$targetはなんとか仕留めた。
+\n今は$locationにいる。他にやられた奴はいない。
 \nできるだけ早く基地に戻るつもりだ。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_group_mutant_10">
@@ -6941,9 +6954,9 @@
 \n現地付近にいる者は警戒を怠るな。突入はせず、しばらく様子を監視しろ。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_group_enemy_1">
-		<text>こちら$speaker。援護が必要だ！俺たちは数分前に$targetから攻撃を受けた。
-\n今は$locationまで一時撤退したところだ。
-\n増援をよこしてくれ！</text>
+		<text>こちら$speaker。応援を頼む！
+\n数分前に$targetに襲われた。
+\n今は$locationまで下がって身を隠してる。急いでくれ！</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_group_enemy_2">
 		<text>くそ･･････ 助けてくれ！$mapで$targetに襲われた。
@@ -6988,8 +7001,9 @@
 \n現在、捕虜が2名いる。指示を求む。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_group_enemy_11">
-		<text>こちら$speaker。$targetから散発的な銃撃を受けている。もう30分は経った。
-\n連中が何を企んでいるのかは不明─こちらから銃撃戦を仕掛けるつもりはない。</text>
+		<text>こちら$speaker。
+\n$targetに散発的に撃たれ始めて、もう30分だ。
+\n向こうの狙いは分からない。こっちから撃ち合いを始める気はない。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_group_enemy_12">
 		<text>こちら、$locationの駐屯部隊。
@@ -7032,15 +7046,15 @@
 \n弾薬を欲しがってたな。どうやら狩りの準備をしているらしい。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_group_friend_4">
-		<text>みんな、聞いてくれ。
-\n$targetが$locationをうろついてたんだ。
-\nアーティファクトを探しに来ていて、「$speaker」って奴は2つも見つけたらしいぜ。
-\nちくしょう･･････ どうして俺はこんな時に限ってベアー探知機を忘れちまったんだ。</text>
+		<text>おい、聞いてくれ。$targetが$locationをうろついてた。
+\nアーティファクトを探してるらしい。
+\n$speakerって奴は、少なくとも2つ見つけたそうだ。
+\nちくしょう･･････ なんで俺はこんな時にベアー探知機を忘れたんだ。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_group_friend_5">
-		<text>$locationにいた$targetと話をした。
-\n指揮官の$speakerによると、こちらに大量のミュータントが向かっているらしい。
-\nどうやら彼らも我々の戦闘に協力してくれるようだ。身を潜めて、迎撃の準備を始めることにする。</text>
+		<text>$locationで会った$targetと話した。
+\n指揮官の$speakerが言うには、こちらに大量のミュータントが向かっているらしい。
+\n向こうも手を貸してくれるそうだ。俺たちは身を伏せて迎え撃つ。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_group_friend_6">
 		<text>くそ･･････ $mapで$targetの死体を見つけたが･･････
@@ -7125,8 +7139,9 @@
 \nリスクは冒さず、引き続き慎重に行動してくれ。サンプルより研究チームの安全が最優先だ。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_scientist_none_12">
-		<text>こちら$speaker、技術チームから通知する。新しいセンサーが$mapで稼働中だ。
-\n何か不具合があれば、まず$mechanicに相談してくれ。おそらく彼の調整不足だろう。</text>
+		<text>技術班の$speakerだ。
+\n新しいセンサーが$mapで稼働を始めた。
+\n不具合があれば、まず$mechanicに相談してくれ。おそらく調整が必要だ。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_scientist_mutant_1">
 		<text>こちら$speaker。
@@ -7163,8 +7178,9 @@
 \n状況から見て、$targetの大群に襲われたらしい。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_scientist_mutant_8">
-		<text>こちら$speaker、応答してくれ！私の研究チームが$targetを撃退した。
-\n我々は無事だが、弾薬がかなり不足している。指示を求む！</text>
+		<text>こちら$speaker、応答してくれ！
+\n私の研究班が$targetの襲撃を退けた。
+\n全員無事だが、弾薬が底をつきそうだ。指示を頼む！</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_scientist_mutant_9">
 		<text>$speakerだ、誰か聞こえるか？チームとはぐれてしまった。
@@ -7177,8 +7193,9 @@
 \nやはり$targetと遭遇したのかもしれない。応援に向かう。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_scientist_enemy_1">
-		<text>こちら$speaker、すぐに応援が必要だ！我々のチームが$targetから攻撃を受けた。
-\n現在$locationにいる。急いでくれ！</text>
+		<text>こちら$speaker、至急応援を頼む！
+\n数分前に研究班が$targetに襲われた。
+\n$locationで身を守っている。急いでくれ！</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_scientist_enemy_2">
 		<text>助けてくれ！我々は$mapで$targetに攻撃されている。
@@ -7207,9 +7224,8 @@
 \n現地に展開中の全チームは、細心の注意を払ってくれ。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_scientist_enemy_8">
-		<text>こちら$speaker。$targetが我々の警告を無視したため、先ほど発砲した。
-\n現在、敵の増援がこちらに向かっている模様。
-\nこれより$locationまで後退し、待機する。</text>
+		<text>こちら$speaker。警告を無視した$targetに発砲した。
+\n敵の増援が来るようだ。$locationまで後退し、そこで待機する。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_scientist_enemy_9">
 		<text>$mapで襲撃計画の可能性があるとの情報を受けた。
@@ -7230,8 +7246,9 @@
 \n近くで援護に行ける者がいたら、特別な報酬を保証する。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_scientist_friend_1">
-		<text>こちら$speaker、$locationで$targetと遭遇した。
-\n彼らのうち1名が重傷を負っている。基地の場所を伝えておいたから、必ず医療支援を受けさせてくれ。</text>
+		<text>こちら$speaker。
+\n$locationで$targetと遭遇した。
+\nうち1名が重傷だ。基地の場所を教えておいた。着いたら必ず手当てを頼む。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_scientist_friend_2">
 		<text>我々は$mapで$targetから物資を受け取った。
@@ -7242,13 +7259,14 @@
 \n弾薬が不足していると言っていたな。どうやら狩りの準備をしているらしい。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_scientist_friend_4">
-		<text>$location周辺で$targetを目撃した。アーティファクトを探しているようだ。
-\n$speakerと名乗る者がベアー探知機を欲しがっている。$leader、どう思う？</text>
+		<text>$locationをうろつく$targetを見かけた。
+\nアーティファクトを探しているようだ。
+\n$speakerが予備のベアー探知機を求めてる。$leader、どう思う？</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_scientist_friend_5">
-		<text>$locationで遭遇した$targetと話をした。
-\n彼らの指揮官、$speakerはこちらに向かっているミュータントの存在を懸念していた。
-\n必要な支援を提供することに合意してくれたため、我々のチームは彼らと共に防衛体制を取ることにする。</text>
+		<text>$locationで遭遇した$targetと話した。
+\n指揮官の$speakerは、こちらに向かっているミュータントを警戒している。
+\n我々は配置についた。先方も必要な支援を申し出てくれた。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_scientist_friend_6">
 		<text>$mapで$targetの死体を見つけた。
@@ -7262,9 +7280,9 @@
 \nひとまず彼らに協力することにする。調査は一時中断し、この件の後で再開する予定だ。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_scientist_friend_8">
-		<text>こちら$mapの研究チーム。
-\nアーティファクト捜索中の$targetに出会い、最新のアノマリーマップの情報を共有することにした。
-\n$leaderがこのような対応を許容してくれると良いのだが。</text>
+		<text>こちら$mapの研究班。
+\nアーティファクトを探していた$targetに、最新のアノマリーマップの情報を渡すことにした。
+\n$leaderの許しが得られればいいのだが。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_scientist_friend_9">
 		<text>敵の攻撃から逃れて$locationに避難した。
@@ -7288,7 +7306,7 @@
 	<!-- Random news-->
 	<string id="st_dyn_news_spam_1">
 		<text>$clr_1アルカシュ・プログラマー
-\n$clr_2インターネットにアクセスする必要がある。どこかのバーかシドロヴィッチの店ならできるだろうか？</text>
+\n$clr_2インターネットを使いたいんだ。バーかシドロヴィッチの店なら繋がるか？</text>
 	</string>
 	<string id="st_dyn_news_spam_2">
 		<text>$clr_1匿名
@@ -7297,12 +7315,12 @@
 	</string>
 	<string id="st_dyn_news_spam_3">
 		<text>$clr_1匿名
-\n$clr_2最近、ソーセージとパンの値段が本当にひどいな。</text>
+\n$clr_2最近、ソーセージもパンも値段がひどいな。</text>
 	</string>
 	<string id="st_dyn_news_spam_4">
 		<text>$clr_1匿名
-\n$clr_2ゾーンにまだ動く車があるって知ってるか？トラック墓地にあるって噂だ。
-\nガソリンも必要ねえらしい。まるで魔法だな。</text>
+\n$clr_2ゾーンにまだ動く車があるって知ってたか？トラック墓地にあるらしい。
+\nしかもガソリンはいらねえときた。魔法みてえだな。</text>
 	</string>
 	<string id="st_dyn_news_spam_5">
 		<text>$clr_1匿名
@@ -7872,8 +7890,8 @@
 	</string>
 	<string id="st_dyn_news_spam_132">
 		<text>$clr_1ゲートキーパー
-\n$clr_2何度言ってもわからないバカに向けてもう一度警告する。リマンスクの橋には絶対に近づくな。
-\n我々のスナイパーがすぐにお前を黙らせるぞ。リマンスクはシンジケートの支配下にあることを忘れるな。</text>
+\n$clr_2話の通じない奴らにもう一度言う。リマンスクの橋には近づくな。
+\n狙撃手がすぐ黙らせるぞ。リマンスクはシンジケートの縄張りだ。忘れるな。</text>
 	</string>
 	<string id="st_dyn_news_spam_133">
 		<text>$clr_1リンピド
@@ -7915,7 +7933,7 @@
 	</string>
 	<string id="st_dyn_news_spam_142">
 		<text>$clr_1セルゲイ
-\n$clr_2ベーシックツール、アドバンスツール、エキスパートツールを持っていたら俺のところへ持ってきてくれ。</text>
+\n$clr_2ベーシックツール、アドバンスドツール、エキスパートツールがあったら持ってきてくれ。</text>
 	</string>
 	<string id="st_dyn_news_spam_143">
 		<text>$clr_1シドロヴィッチ
@@ -8110,9 +8128,9 @@
 	</string>
 	<string id="st_dyn_news_spam_185">
 		<text>$clr_1匿名
-\n$clr_2アーティファクトなんて一つもねえじゃねえか･･････
-\nこの不快な蒸し風呂みたいな場所で、危険を冒して何キロも瓦礫と化け物の中を必死に歩き回ったんだぞ。
-\n手順だって全部完璧に守ったのに、苦労した見返りがゼロかよ。ふざけんな！</text>
+\n$clr_2アーティファクトが一つもねえじゃねえか･･････
+\n蒸し風呂みてえな場所で、瓦礫と化け物の間を何キロも歩いたんだぞ。
+\n言われたとおりに全部やって、見返りはゼロかよ。ふざけんな！</text>
 	</string>
 	<string id="st_dyn_news_spam_186">
 		<text>$clr_1匿名
@@ -8347,7 +8365,7 @@
 	</string>
 	<string id="st_dyn_news_spam_235">
 		<text>$clr_1匿名
-\n$clr_2なんでバーにはビールが1種類しかないんだ？あの小便みたいなのは飲み飽きた、頼むから濃いのをくれ！</text>
+\n$clr_2なんでこのバーにはいつも1種類のビールしか置いてないんだ？小便みたいで飽きた。黒ビールをくれ！</text>
 	</string>
 	<string id="st_dyn_news_spam_236">
 		<text>$clr_1匿名
@@ -8365,7 +8383,7 @@
 	<string id="st_dyn_news_spam_238">
 		<text>$clr_1バーキープ
 \n$clr_2100ラッズ・バーでビール無料！
-\nさて、注目してもらえたところで本題だ。中古のスーツや銃、その他いろいろ売ってるぞ。値段も手頃だ。</text>
+\nさて、目を引いたところで本題だ。中古のスーツや銃、その他いろいろ売ってるぞ。値段も手頃だ。</text>
 	</string>
 	<string id="st_dyn_news_spam_239">
 		<text>$clr_1ジョーカー
@@ -8576,9 +8594,9 @@
 	</string>
 	<string id="st_dyn_news_spam_266">
 		<text>$clr_1匿名
-\n$clr_2プリピャチで遺体を2体発見した。観覧車の近くだ。
-\n二人ともギリースーツ姿で、スナイパーライフルを持っていた。誰かを始末するつもりだったんだろうな。
-\nそれと妙なドッグタグも持っていた。「SAS」とはいったい何なのか、知ってる奴いるか？</text>
+\n$clr_2プリピャチの観覧車のそばで遺体を2体見つけた。
+\n二人ともギリースーツに狙撃銃。誰かを始末する気だったんだろうな。
+\n妙なドッグタグも持ってた。「SAS」って何だか知ってる奴はいるか？</text>
 	</string>
 	<string id="st_dyn_news_spam_267">
 		<text>$clr_1匿名
@@ -10030,7 +10048,7 @@
 		<text>少し疲れてきた。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_all_3">
-		<text>次はどうする？</text>
+		<text>ボス、次はどうする？</text>
 	</string>
 	<string id="st_dyn_news_companion_life_all_4">
 		<text>$name、何か計画はあるのか？</text>
@@ -11105,13 +11123,13 @@
 		<text>油断するなよ、いつBanditが現れてもおかしくないぞ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_stalker_5">
-		<text>あのクソBanditども、好き勝手ストーカーを襲って奪えると思ってやがる。いつか痛い目を見るさ。</text>
+		<text>Banditども、好き勝手にストーカーから奪えると思ってやがる。いつかツケを払わせるさ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_stalker_6">
 		<text>ちょっと待ってくれ、Militaryの検問所は避けよう。今日は死にたい気分じゃないんだ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_stalker_7">
-		<text>まだ何をやるのがいいのか決めてないんだ。アーティファクト探しは儲かるし、運び屋の仕事も悪くない。</text>
+		<text>何で食っていくか、まだ決めてないんだ。アーティファクト探しは儲かるし、運び屋も悪くない。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_stalker_8">
 		<text>DutyとFreedomには長いこと悩まされたよ。どちらにも一理あるし、掲げる理想も悪くない。</text>
@@ -12099,7 +12117,7 @@
 		<text>バーには酔っ払いが大勢いるが、頼れる奴もいる。本当にいろんな連中が集まる場所さ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l05_bar_19">
-		<text>昔はDutyがストーカーの入場に身分証を求めてたらしい。また始めるかもしれないって聞いたぞ。</text>
+		<text>昔はここに入るのに、Dutyに身分証を見せていたらしい。またやるかもしれないって聞いたぞ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l05_bar_20">
 		<text>ここで誰と出会うかなんて予測不可能だ。
@@ -12372,7 +12390,7 @@
 \nそこに落ちたら、ほんの数秒で白骨死体になっちまうぞ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_jupiter_14">
-		<text>数年前、ウクライナ軍がこの辺で墜落したヘリを調査してたらしい。確か工場の中にも一機あったはずだ。</text>
+		<text>何年か前にウクライナ軍がこの辺りの墜落現場を調べていたらしい。工場にもヘリが一機あったはずだ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_jupiter_15">
 		<text>放棄された地下トンネルを通ればプリピャチ郊外まで行ける。
