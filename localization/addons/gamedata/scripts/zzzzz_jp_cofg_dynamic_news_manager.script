@@ -13,7 +13,7 @@ if utils_data and utils_data.parse_string_keys then
 	utils_data.parse_string_keys = function(text, tokens, ...)
 		if text == "$death_report - $fname, $map, $death_reason, $y1$y2-$z1$z2$z3" then
 			return original_parse_string_keys(
-				"$death_report: $fname\\n場所: $map\\n死因: $death_reason\\n座標: $y1$y2-$z1$z2$z3",
+				"$death_report: [$y1$y2-$z1$z2$z3] $fname（$map）\\n死因: $death_reason",
 				tokens,
 				...
 			)
@@ -24,23 +24,22 @@ if utils_data and utils_data.parse_string_keys then
 end
 
 -- ===================================================================
---  PushToChannel （送信者名を日本語形式へ整形）
+--  string.format （怪異通信の名前を生成する時点で整形）
 -- ===================================================================
-if dynamic_news_manager
-and dynamic_news_manager.DynamicNewsManager
-and dynamic_news_manager.DynamicNewsManager.PushToChannel
+local original_string = cofg_dynamic_news_manager.string
+if not original_string or not original_string.format
+or (not cofg_dynamic_news_manager.SpamFakeGhost and not cofg_dynamic_news_manager.SpamGhostSound)
 then
-	local manager = dynamic_news_manager.DynamicNewsManager
-	local original_PushToChannel = manager.PushToChannel
-
-	manager.PushToChannel = function(instance, name, data, fifo, ...)
-		if data and type(data.Se) == "string" then
-			local ok, patched_se = pcall(japanese_patch.character_name_jp, data.Se)
-			if ok and patched_se and patched_se ~= "" then
-				data.Se = patched_se
-			end
-		end
-
-		return original_PushToChannel(instance, name, data, fifo, ...)
-	end
+	return
 end
+
+local original_format = original_string.format
+local cofg_string = setmetatable({}, {__index = original_string})
+cofg_string.format = function(format, ...)
+	if format == "%s %s" then
+		local first, last = ...
+		return jpn_name_format.format_full_name(first, last)
+	end
+	return original_format(format, ...)
+end
+cofg_dynamic_news_manager.string = cofg_string

@@ -1,0 +1,258 @@
+-- ===================================================================
+--  名前のグループ（true は階級名、false は通常名）
+-- ===================================================================
+local name_groups = {
+	army = false,
+	private = true,
+	stalker = false,
+	bandit = false,
+	senior_sergeant = true,
+	sergeant = true,
+	lieutenant = true,
+	captain = true,
+	science = false,
+	woman = false,
+	private_woman = true,
+	sergeant_woman = true,
+	senior_sergeant_woman = true,
+	lieutenant_woman = true,
+	captain_woman = true,
+	d_isg_private = true,
+	d_isg_sergeant = true,
+	d_isg_lieutenant = true,
+	d_isg_captain = true
+}
+
+local name_error_stats = {
+	spawn = { count = 0, message_count = 0, messages = {} },
+	scan = { count = 0, message_count = 0, messages = {} }
+}
+local spawn_error_log_scheduled = false
+
+local function is_japanese_language()
+	return ini_sys and ini_sys:r_string_ex("string_table", "language") == "jpn" or false
+end
+
+local function record_name_error(scope, err)
+	local stats = name_error_stats[scope]
+	if not stats then return end
+
+	local message = tostring(err)
+	stats.count = stats.count + 1
+	if stats.messages[message] then
+		stats.messages[message] = stats.messages[message] + 1
+	elseif stats.message_count < 3 then
+		stats.messages[message] = 1
+		stats.message_count = stats.message_count + 1
+	end
+end
+
+local function flush_name_errors(scope)
+	local stats = name_error_stats[scope]
+	if not stats or stats.count == 0 then return end
+
+	printf("[JP_PATCH] %s name errors: %s", scope, stats.count)
+	local shown = 0
+	for message, count in pairs(stats.messages) do
+		if shown >= 3 then break end
+		printf("[JP_PATCH] %s name error: %s (count=%s)", scope, message, count)
+		shown = shown + 1
+	end
+
+	stats.count = 0
+	stats.message_count = 0
+	stats.messages = {}
+end
+
+local function schedule_spawn_error_log()
+	if spawn_error_log_scheduled then return end
+
+	spawn_error_log_scheduled = true
+	CreateTimeEvent("jp_name_patch_errors", "flush_spawn_errors", 1, function()
+		flush_name_errors("spawn")
+		spawn_error_log_scheduled = false
+		return true
+	end)
+end
+
+-- ===================================================================
+--  姓名と階級の整形
+-- ===================================================================
+local function format_japanese_name(first, second, is_rank)
+	if is_rank then
+		return second .. first	-- 姓と階級をこの順でつなぐ
+	end
+	return first .. "・" .. second	-- 名と姓を中黒でつなぐ
+end
+
+local non_ascii = "[\128-\255]"
+
+-- 生成元から渡された名前の部品を表示用につなぐ
+function format_full_name(first, second, is_rank)
+	if is_japanese_language()
+	and type(first) == "string" and type(second) == "string"
+	and first:match("^%S+$") and second:match("^%S+$")
+	and (first:find(non_ascii) or second:find(non_ascii))
+	then
+		return format_japanese_name(first, second, is_rank)
+	end
+	return strformat("%s %s", first, second)
+end
+
+-- ===================================================================
+--  通知の送信者名と派閥名を組み立てる
+-- ===================================================================
+function format_news_sender(name, faction)
+	if is_japanese_language()
+	and type(name) == "string" and type(faction) == "string"
+	and faction ~= ""
+	and (name:find(non_ascii) or faction:find(non_ascii))
+	then
+		return name .. "（" .. faction .. "）"
+	end
+	return strformat("%s, %s", name, faction)
+end
+
+-- ===================================================================
+--  指定バイト数に収まるUTF-8文字だけを先頭から残す
+-- ===================================================================
+local function is_utf8_continuation(byte)
+	return byte >= 0x80 and byte <= 0xBF
+end
+
+function utf8_prefix(text, max_bytes)
+	local limit = math.min(#text, max_bytes)
+	local position = 1
+	while position <= limit do
+		local first = string.byte(text, position)
+		local length
+		if first <= 0x7F then
+			length = 1
+		elseif first >= 0xC2 and first <= 0xDF then
+			length = 2
+		elseif first >= 0xE0 and first <= 0xEF then
+			length = 3
+		elseif first >= 0xF0 and first <= 0xF4 then
+			length = 4
+		else
+			break
+		end
+
+		if position + length - 1 > limit then break end
+		if length > 1 then
+			local second, third, fourth = string.byte(text, position + 1, position + length - 1)
+			if not is_utf8_continuation(second)
+			or (first == 0xE0 and second < 0xA0)
+			or (first == 0xED and second > 0x9F)
+			or (first == 0xF0 and second < 0x90)
+			or (first == 0xF4 and second > 0x8F)
+			or (length >= 3 and not is_utf8_continuation(third))
+			or (length == 4 and not is_utf8_continuation(fourth))
+			then
+				break
+			end
+		end
+
+		position = position + length
+	end
+	return string.sub(text, 1, position - 1)
+end
+
+-- ===================================================================
+--  NPCの生成・オンライン化・言語切り替え時に名前の整形を適用
+-- ===================================================================
+local function is_target_npc(se_obj)
+	return se_obj and se_obj.id ~= AC_ID and IsStalker(nil, se_obj:clsid())
+end
+
+local function generated_name_jp(se_obj)
+	local raw_name = se_obj:character_name_str()
+	if type(raw_name) ~= "string" then return nil end
+
+	local first_id, first_group, second_id, second_group =
+		string.match(raw_name, "^(name_(.-)_%d+):(lname_(.-)_%d+)$")
+	if not first_id or first_group ~= second_group or name_groups[first_group] == nil then
+		return nil
+	end
+
+	local first = game.translate_string(first_id)
+	local second = game.translate_string(second_id)
+	if not first or first == "" or first == first_id
+		or not second or second == "" or second == second_id then
+		return nil
+	end
+
+	return format_japanese_name(first, second, name_groups[first_group])
+end
+
+local function localize_npc_name(se_obj, npc)
+	if not is_target_npc(se_obj) then return end
+
+	local jp_name = generated_name_jp(se_obj)
+	if jp_name and (jp_name ~= se_obj:character_name() or (npc and jp_name ~= npc:character_name())) then
+		se_obj:set_character_display_name(jp_name)
+	end
+end
+
+local function process_npc_name(se_obj, npc)
+	local ok, err = pcall(localize_npc_name, se_obj, npc)
+	if not ok then
+		record_name_error("spawn", err)
+		schedule_spawn_error_log()
+	end
+end
+
+local function process_registered_npc(se_obj, object_type)
+	if object_type == "se_stalker" then
+		process_npc_name(se_obj)
+	end
+end
+
+-- オンライン化で元のIDから再計算された表示名にも整形を適用する
+local function process_online_npc(npc, se_obj)
+	process_npc_name(se_obj, npc)
+end
+
+local function scan_npc_name(se_obj)
+	local ok, err = pcall(localize_npc_name, se_obj)
+	if not ok then
+		record_name_error("scan", err)
+	end
+	return false
+end
+
+local has_display_name_api = false
+local npc_callbacks_registered = false
+
+local function update_name_callbacks()
+	local enabled = is_japanese_language() and has_display_name_api
+	if enabled == npc_callbacks_registered then return end
+
+	local update = enabled and RegisterScriptCallback or UnregisterScriptCallback
+	update("server_entity_on_register", process_registered_npc)
+	update("se_stalker_on_spawn", process_npc_name)
+	update("npc_on_net_spawn", process_online_npc)
+	npc_callbacks_registered = enabled
+end
+
+local function localization_changed()
+	update_name_callbacks()
+	if not npc_callbacks_registered then return end
+
+	-- 言語再読込み後のNPCに表示名を適用する
+	local sim = alife()
+	if sim then
+		sim:iterate_objects(scan_npc_name)
+		flush_name_errors("scan")
+	end
+end
+
+function on_game_start()
+	local ok, setter = pcall(function()
+		return cse_alife_trader_abstract.set_character_display_name
+	end)
+	has_display_name_api = ok and type(setter) == "function"
+
+	update_name_callbacks()
+	RegisterScriptCallback("on_localization_change", localization_changed)
+end

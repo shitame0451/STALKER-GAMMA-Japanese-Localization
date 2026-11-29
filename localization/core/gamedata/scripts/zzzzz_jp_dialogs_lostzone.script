@@ -1,5 +1,9 @@
 -- dialogs_lostzone.script
 
+if not dialogs_lostzone then
+	return
+end
+
 -- ===================================================================
 --  名前, 派閥名 → 名前（派閥名）の変換
 --  通知処理はオリジナル関数を呼び、見出しだけ日本語表記へ整形
@@ -101,69 +105,91 @@ xr_effects.pripyat_degtyarev_message_isg = function(actor, npc, p, ...)
 end
 
 -- ===================================================================
---  isg_emergency_stash_timer （名前の変換）
+--  isg_emergency_stash_timer （階級と姓を本文・見出しで同じ表記にする）
 --  定期的に送られるUNISGのスタッシュ配置メッセージ
 -- ===================================================================
 local original_isg_emergency_stash_timer = dialogs_lostzone.isg_emergency_stash_timer
+if not original_isg_emergency_stash_timer
+or not utils_data or not utils_data.collect_translations or not utils_data.parse_string_keys
+or not dynamic_news_helper or not dynamic_news_helper.send_tip
+then
+	return
+end
 
-if original_isg_emergency_stash_timer then
-	dialogs_lostzone.isg_emergency_stash_timer = function(...)
-		local backup_collect_translations = utils_data.collect_translations
-		local backup_parse_string_keys = utils_data.parse_string_keys
-		local backup_send_tip = dynamic_news_helper.send_tip
-
-		utils_data.collect_translations = function(prefix, translated, ...)
-			local result = backup_collect_translations(prefix, translated, ...)
-			if type(prefix) == "string"
-			and prefix:match("^lname_")
-			and type(result) == "table"
-			then
-				local spaced_names = {}
-				for i, name in ipairs(result) do
-					spaced_names[i] = " " .. name
-				end
-				return spaced_names
-			end
-			return result
+local function format_isg_name(name, rank_names)
+	local rank
+	for _, candidate in ipairs(rank_names) do
+		if #name > #candidate and name:sub(1, #candidate) == candidate then
+			if rank and rank ~= candidate then return name end
+			rank = candidate
 		end
+	end
+	if rank then
+		return jpn_name_format.format_full_name(rank, name:sub(#rank + 1), true)
+	end
+	return name
+end
 
-		utils_data.parse_string_keys = function(text, keys, key, ...)
-			if type(keys) == "table" and type(keys.name) == "string" then
+dialogs_lostzone.isg_emergency_stash_timer = function(...)
+	local backup_collect_translations = utils_data.collect_translations
+	local backup_parse_string_keys = utils_data.parse_string_keys
+	local backup_send_tip = dynamic_news_helper.send_tip
+	local rank_names
+	local original_name, formatted_name
+
+	utils_data.collect_translations = function(prefix, translated, ...)
+		local result = backup_collect_translations(prefix, translated, ...)
+		if translated and type(prefix) == "string" and prefix:match("^name_") and type(result) == "table" then
+			rank_names = result
+		end
+		return result
+	end
+
+	utils_data.parse_string_keys = function(text, keys, key, ...)
+		if rank_names and type(keys) == "table" and type(keys.name) == "string" then
+			original_name = keys.name
+			formatted_name = format_isg_name(original_name, rank_names)
+			if formatted_name ~= original_name then
 				local replacement_keys = {}
 				for name, value in pairs(keys) do
 					replacement_keys[name] = value
 				end
-				replacement_keys.name = japanese_patch.character_name_jp(keys.name)
+				replacement_keys.name = formatted_name
 				keys = replacement_keys
 			end
-			return backup_parse_string_keys(text, keys, key, ...)
 		end
+		return backup_parse_string_keys(text, keys, key, ...)
+	end
 
-		dynamic_news_helper.send_tip = function(msg, header, timeout, showtime, sender, sound, icon_by, ...)
-			if type(header) == "string" then
-				local faction = game.translate_string("isg")
-				if type(faction) ~= "string" or faction == "" then
-					faction = "isg"
+	dynamic_news_helper.send_tip = function(msg, header, timeout, showtime, sender, sound, icon_by, ...)
+		if sender == "isg" and icon_by == "gr" and type(header) == "string" then
+			local faction = game.translate_string("isg")
+			if type(faction) ~= "string" or faction == "" then
+				faction = "isg"
+			end
+			local prefix = faction .. ","
+			if header:sub(1, #prefix) == prefix then
+				local name = header:sub(#prefix + 1):gsub("^%s+", "")
+				if name == original_name then
+					name = formatted_name
 				end
-				local prefix = faction .. ","
-				local name
-				if header:sub(1, #prefix) == prefix then
-					name = header:sub(#prefix + 1):gsub("^%s+", "")
-				end
-				if name then
-					local jp_name = japanese_patch.character_name_jp(name)
-					-- 実在NPCの死亡照合に使う全角括弧の見出しと区別する（zzzzz_jp_dynamic_news_manager_patch_dmg）
-					header = jp_name .. " (" .. faction .. ")"
+				header = name .. "（" .. faction .. "）"
+				local dmg_patch = zzzzz_jp_dynamic_news_manager_patch_dmg
+				if dmg_patch and dmg_patch.send_emergency_stash_tip then
+					return dmg_patch.send_emergency_stash_tip(backup_send_tip, msg, header, timeout, showtime, sender, sound, icon_by, ...)
 				end
 			end
-			return backup_send_tip(msg, header, timeout, showtime, sender, sound, icon_by, ...)
 		end
+		return backup_send_tip(msg, header, timeout, showtime, sender, sound, icon_by, ...)
+	end
 
-		local ok, result = pcall(original_isg_emergency_stash_timer, ...)
+	local function restore(ok, ...)
 		utils_data.collect_translations = backup_collect_translations
 		utils_data.parse_string_keys = backup_parse_string_keys
 		dynamic_news_helper.send_tip = backup_send_tip
-		if not ok then error(result, 0) end
-		return result
+		if not ok then error((...), 0) end
+		return ...
 	end
+
+	return restore(pcall(original_isg_emergency_stash_timer, ...))
 end

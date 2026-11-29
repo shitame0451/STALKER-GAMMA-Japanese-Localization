@@ -14,12 +14,40 @@ local original_strformat = dynamic_news_manager_patch_dmg.strformat
 
 dynamic_news_manager_patch_dmg.strformat = function(format, ...)
 	if format == "%s, %s" then
-		local header = original_strformat(format, ...)
-		local ok, localized_header = pcall(japanese_patch.character_name_jp, header)
-		if ok and localized_header and localized_header ~= "" then
-			return localized_header
-		end
-		return header
+		return jpn_name_format.format_news_sender(...)
 	end
 	return original_strformat(format, ...)
+end
+
+-- ===================================================================
+--  send_emergency_stash_tip （UNISG補給通知を死亡照合から外す）
+-- ===================================================================
+function send_emergency_stash_tip(send_tip, msg, header, ...)
+	local cache = dynamic_news_manager_patch_dmg.online_npc_cache
+	local senders = cache and cache.senders
+	if not senders or type(senders[header]) ~= "number" then
+		return send_tip(msg, header, ...)
+	end
+
+	-- 補給通知の見出しを照合した時点で通常の送信者一覧に戻す
+	local stash_senders = setmetatable({}, {
+		__index = function(_, caption)
+			if caption == header then
+				cache.senders = senders
+				return nil
+			end
+			return senders[caption]
+		end,
+		__newindex = senders,
+	})
+	cache.senders = stash_senders
+
+	local function restore(ok, ...)
+		if cache.senders == stash_senders then
+			cache.senders = senders
+		end
+		if not ok then error((...), 0) end
+		return ...
+	end
+	return restore(pcall(send_tip, msg, header, ...))
 end

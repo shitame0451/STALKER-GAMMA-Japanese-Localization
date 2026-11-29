@@ -1,0 +1,18 @@
+-- xr_eat_medkit.script
+
+if not xr_eat_medkit
+or not xr_eat_medkit.broadcast
+or not xr_eat_medkit.strformat
+then
+	return
+end
+
+-- NPCの治療通知で名前と派閥を組み立てる
+local original_strformat = xr_eat_medkit.strformat
+
+xr_eat_medkit.strformat = function(format, ...)
+	if format == "%s, %s" then
+		return jpn_name_format.format_news_sender(...)
+	end
+	return original_strformat(format, ...)
+end

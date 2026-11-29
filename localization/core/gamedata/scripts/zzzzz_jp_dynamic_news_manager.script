@@ -26,14 +26,10 @@ if original_strformat then
 			)
 		elseif format == "\\n%s-%s %s%s-%s%s%s, %s %s, %s." then
 			local color_1, color_2, y1, y2, z1, z2, z3, first_name, last_name, location = ...
-			local original_name = original_strformat("%s %s", first_name, last_name)
-			local ok, patched_name = pcall(japanese_patch.character_name_jp, original_name)
-			if not ok or not patched_name or patched_name == "" then
-				patched_name = original_name
-			end
+			local full_name = jpn_name_format.format_full_name(first_name, last_name)
 			return original_strformat(
-				"\\n%s-%s 名前: %s, 場所: %s (%s%s-%s%s%s)",
-				color_1, color_2, patched_name, location, y1, y2, z1, z2, z3
+				"\\n%s-%s [%s%s-%s%s%s] %s（%s）",
+				color_1, color_2, y1, y2, z1, z2, z3, full_name, location
 			)
 		elseif format == "%c[255,160,160,160]%s, %s.\\n%c[default]st_dyn_news_ch_found %s. %s." then
 			local name, community, location, cause = ...
@@ -68,21 +64,14 @@ if original_strformat then
 			if offline_enemy_format then
 				return original_strformat("%s%s", second, first)
 			end
-			local original_name = original_strformat("%s %s", first, second)
-			local ok, patched_name = pcall(japanese_patch.character_name_jp, original_name)
-			if ok and patched_name and patched_name ~= "" then
-				return patched_name
-			end
+			-- 架空の送信者を名と姓から組み立てる
+			return jpn_name_format.format_full_name(first, second)
 		elseif format == "%s, %s" then
 			local first, second = ...
 			if second == game.translate_string("st_dyn_news_sender_private_ch") then
 				return original_strformat("%sの%s", first, second)
 			end
-			local original_text = original_strformat("%s, %s", first, second)
-			local ok, patched_text = pcall(japanese_patch.character_name_jp, original_text)
-			if ok and patched_text and patched_text ~= "" then
-				return patched_text
-			end
+			return jpn_name_format.format_news_sender(first, second)
 		end
 
 		return original_strformat(format, ...)
@@ -106,12 +95,10 @@ if original_utils_data and original_utils_data.parse_string_keys then
 				patched_tokens[key] = value
 			end
 
-			local original_name = original_strformat("%s %s", tokens.fname, tokens.sname)
-			local ok, patched_name = pcall(japanese_patch.character_name_jp, original_name)
-			patched_tokens.name = ok and patched_name and patched_name ~= "" and patched_name or original_name
+			patched_tokens.name = jpn_name_format.format_full_name(tokens.fname, tokens.sname)
 
 			return original_parse_string_keys(
-				"$clr_1$death_report: $clr_2$name\\n$clr_1場所: $clr_2$map\\n$clr_1死因: $clr_2$death_reason\\n$clr_1座標: $clr_2$y1$y2-$z1$z2$z3",
+				"$clr_1$death_report: $clr_2[$y1$y2-$z1$z2$z3] $name（$map）\\n$clr_1死因: $clr_2$death_reason",
 				patched_tokens,
 				...
 			)

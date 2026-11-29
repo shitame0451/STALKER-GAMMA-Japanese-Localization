@@ -81,7 +81,7 @@ ui_pda_taskboard_tab.task_list_element.__init = function(self, task_id, task_inf
 	if self.npc_info then
 		local npc = level.object_by_id(task_info.npc_id)
 		if npc then
-			local npc_name = japanese_patch.character_name_jp(npc)
+			local npc_name = npc:character_name() or ""
 			local npc_community = npc:character_community()
 			-- 名前と派閥の間の " - " を改行に置き換え
 			local npc_info_text = npc_name .. "\\n" .. game.translate_string("ui_st_community") .. ": " .. game.translate_string(npc_community)

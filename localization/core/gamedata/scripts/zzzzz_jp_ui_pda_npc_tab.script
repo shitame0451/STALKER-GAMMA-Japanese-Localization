@@ -37,60 +37,57 @@ if not ui_pda_npc_tab.pda_npc_tab then
 end
 
 -- ===================================================================
---  pda_npc_tab:Reset （PDA の NPC タブに日本語名変換を適用）
+--  pda_npc_tab:Reset （メッセージ一覧の生成時に名前と日付を整形）
 -- ===================================================================
-if ui_pda_npc_tab.pda_npc_tab.Reset then
+if ui_pda_npc_tab.pda_npc_tab.Reset and ui_pda_npc_tab.pda_message_entry then
 	local original_Reset = ui_pda_npc_tab.pda_npc_tab.Reset
 
 	ui_pda_npc_tab.pda_npc_tab.Reset = function(self, info, ...)
-		local result = original_Reset(self, info, ...)
-
-		-- 暗号化・特殊状態では表示を変更しない
-		if not info or self.state ~= "default" then
-			return result
+		if not info or info.state ~= "default" then
+			return original_Reset(self, info, ...)
 		end
 
-		-- contact.name の切り捨て（文字数が多いと"..."で省略される処理）無効化
-		if self.contact and self.contact_info and self.contact_info.name then
-			local name = self.contact.name
-			if type(name) == "string" then
-				self.contact_info.name:SetText(name)
+		local original_message_entry = ui_pda_npc_tab.pda_message_entry
+		ui_pda_npc_tab.pda_message_entry = function(title, sender, msg_date, index, ...)
+			local msg = self.msg[index]
+			if msg.stash then
+				sender = self.contact.name
+			else
+				sender = jpn_name_format.format_full_name(msg.c1_fname, msg.c1_lname)
 			end
-		end
 
-		-- sender の名前変換
-		local message_entry = ui_pda_npc_tab.pda_message_entry or pda_message_entry
-		if type(self.msg) == "table"
-		and self.message_list
-		and message_entry
-		then
-			self.message_list:RemoveAll()
-
-			local st_date = game.translate_string("date")
-			local name = self.contact and self.contact.name or ""
-
-			for i=1,#self.msg do
-				local msg = self.msg[i]
-				local title = msg.topic_title
-				local msg_date = strformat(st_date .. ": %s", msg.msg_date)
-
-				local sender = (not msg.stash)
-					and strformat("%s %s", msg.c1_fname, msg.c1_lname)
-					or name
-
-					sender = japanese_patch.character_name_jp(sender)
-
-				local item = message_entry(game.translate_string(title), sender, msg_date, i)
-				self.message_list:AddExistingItem(item)
+			-- 日付ラベルを残し、末尾の日付だけ表示用に整える
+			local date = msg.msg_date
+			if type(date) == "string" then
+				local year, month, day = date:match("^(%d%d%d%d)/(%d+)/(%d+)$")
+				if year then
+					msg_date = msg_date:sub(1, #msg_date - #date)
+						.. string.format("%04d.%02d.%02d", tonumber(year), tonumber(month), tonumber(day))
+				end
 			end
+			return original_message_entry(title, sender, msg_date, index, ...)
 		end
 
-		return result
+		local function restore(ok, ...)
+			ui_pda_npc_tab.pda_message_entry = original_message_entry
+			if not ok then error((...), 0) end
+
+			-- 所有者名には保存されたフルネームを表示する
+			if self.contact and self.contact_info and self.contact_info.name then
+				local name = self.contact.name
+				if type(name) == "string" then
+					self.contact_info.name:SetText(name)
+				end
+			end
+			return ...
+		end
+
+		return restore(pcall(original_Reset, self, info, ...))
 	end
 end
 
 -- ===================================================================
---  pda_npc_tab:OnSelectMessage （fname + lname と c2_fname + c2_lname を変換して表示するキーを追加）
+--  pda_npc_tab:OnSelectMessage （所有者名と登場人物のフルネームを補う）
 --  オリジナルを実行し、文字列キー処理の直前だけ日本語用キーを追加
 -- ===================================================================
 if ui_pda_npc_tab.pda_npc_tab.OnSelectMessage then
@@ -106,21 +103,13 @@ if ui_pda_npc_tab.pda_npc_tab.OnSelectMessage then
 		local original_parse_string_keys = utils_data.parse_string_keys
 		utils_data.parse_string_keys = function(content, keys, ...)
 			if type(keys) == "table" then
-				local fname = keys.fname
-				local lname = keys.lname
-				if type(fname) == "string" then
-					if type(lname) == "string" and #lname > 0 then
-						keys.fullname = japanese_patch.character_name_jp(fname .. " " .. lname)
-					else
-						keys.fullname = fname
-					end
+				local owner_name = self.contact and self.contact.name
+				if type(owner_name) == "string" then
+					keys.fullname = owner_name
 				end
 
-				local c2_fname = keys.c2_fname
-				local c2_lname = keys.c2_lname or ""
-				if type(c2_fname) == "string" then
-					local c2_name = c2_fname .. " " .. c2_lname
-						keys.c2_fullname = japanese_patch.character_name_jp(c2_name)
+				if type(keys.c2_fname) == "string" then
+					keys.c2_fullname = jpn_name_format.format_full_name(keys.c2_fname, keys.c2_lname or "")
 				end
 			end
 

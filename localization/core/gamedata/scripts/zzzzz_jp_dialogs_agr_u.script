@@ -1,0 +1,18 @@
+-- dialogs_agr_u.script
+
+if not dialogs_agr_u
+or not dialogs_agr_u.send_news_agr_u_bandit_boss_on_going
+or not dialogs_agr_u.strformat
+then
+	return
+end
+
+-- 進行中のタスク通知で名前と派閥を組み立てる
+local original_strformat = dialogs_agr_u.strformat
+
+dialogs_agr_u.strformat = function(format, ...)
+	if format == "%s, %s" then
+		return jpn_name_format.format_news_sender(...)
+	end
+	return original_strformat(format, ...)
+end

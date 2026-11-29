@@ -1,0 +1,22 @@
+-- gameplay_disguise.script
+
+if not gameplay_disguise
+or not gameplay_disguise.expose_actor
+or not gameplay_disguise.strformat
+then
+	return
+end
+
+-- 元の処理が派閥を付ける場合だけ括弧に収める
+local original_strformat = gameplay_disguise.strformat
+
+gameplay_disguise.strformat = function(format, ...)
+	if format == "%s%s" then
+		local name, suffix = ...
+		local faction = type(suffix) == "string" and suffix:match("^, (.+)$")
+		if faction then
+			return jpn_name_format.format_news_sender(name, faction)
+		end
+	end
+	return original_strformat(format, ...)
+end
