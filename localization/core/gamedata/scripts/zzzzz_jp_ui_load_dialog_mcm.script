@@ -1,0 +1,139 @@
+-- ui_load_dialog.script
+
+local patch_installed = false
+
+local function format_file_data(text, ...)
+	if type(text) ~= "string" then return text, ... end
+
+	-- 詳細欄は文字列の \n で各行が区切られる
+	local map_line, time_line, health_line = text:match("^(.-)\\n([^\\\r\n]+)\\n([^\\\r\n]+)$")
+	if not map_line then return text, ... end
+
+	time_line = time_line:gsub("^(.-: %d%d:%d%d) (%d%d)/(%d%d)/(%d+)$", function(label_and_time, month, day, year)
+		return string.format("%s, %04d.%s.%s", label_and_time, tonumber(year), month, day)
+	end)
+	health_line = health_line:gsub("^([^:]+) (%-?%d+%%)$", "%1: %2")
+	return map_line .. "\\n" .. time_line .. "\\n" .. health_line, ...
+end
+
+local function init_character_name(dialog, ...)
+	local pos = dialog.file_data:GetWndPos()
+	local right = dialog.file_caption:GetWndPos().x + dialog.file_caption:GetWidth()
+	local name_text = CUITextWnd()
+	name_text:SetWndPos(pos)
+	name_text:SetWndSize(vector2():set(right - pos.x, 0))
+	name_text:SetFont(dialog.file_data:GetFont())
+	name_text:SetTextComplexMode(false)
+	name_text:SetTextColor(GetARGB(255, 235, 203, 145))
+	name_text:AdjustHeightToText()
+	name_text:Enable(false)
+	name_text:SetAutoDelete(true)
+	dialog.form:AttachChild(name_text)
+	dialog.jpn_character_name = name_text
+	dialog.file_data:SetWndPos(vector2():set(pos.x, pos.y + name_text:GetHeight() + 2))
+	return ...
+end
+
+local function set_character_name(text, name)
+	text:SetText(name or "")
+	if not name or name == "" then return end
+
+	local width, height = text:GetWidth(), text:GetHeight()
+	text:AdjustWidthToText()
+	if text:GetWidth() > width then
+		local end_offsets = {0}
+		for offset in name:gmatch("[^\128-\191][\128-\191]*()") do
+			end_offsets[#end_offsets + 1] = offset - 1
+		end
+
+		-- UTF-8の文字境界から、幅に収まる最長の部分を探す
+		local first, last = 1, #end_offsets - 1
+		while first < last do
+			local middle = math.floor((first + last + 1) / 2)
+			text:SetText(name:sub(1, end_offsets[middle]) .. "...")
+			text:AdjustWidthToText()
+			if text:GetWidth() <= width then
+				first = middle
+			else
+				last = middle - 1
+			end
+		end
+		text:SetText(name:sub(1, end_offsets[first]) .. "...")
+	end
+	text:SetWndSize(vector2():set(width, height))
+end
+
+function on_mcm_load()
+	if patch_installed or not ui_load_dialog or not ui_load_dialog.UILoadDialog then return end
+
+	local original_add_item_to_list = ui_load_dialog.UILoadDialog.AddItemToList
+	local original_file_data = ui_load_dialog.file_data
+	if type(original_add_item_to_list) ~= "function" or type(original_file_data) ~= "function" then return end
+
+	-- ===================================================================
+	--  AddItemToList / file_data （ロード一覧と詳細の日時・体力を整形）
+	-- ===================================================================
+	ui_load_dialog.UILoadDialog.AddItemToList = function(self, file_name, date_time, ...)
+		if type(date_time) == "string" then
+			date_time = date_time:gsub("^%[(%d%d)/(%d%d)/(%d%d%d%d) (%d%d:%d%d)%]$", "[%3/%2/%1 %4]")
+		end
+		return original_add_item_to_list(self, file_name, date_time, ...)
+	end
+
+	ui_load_dialog.file_data = function(...)
+		return format_file_data(original_file_data(...))
+	end
+
+	patch_installed = true
+
+	local original_init_controls = ui_load_dialog.UILoadDialog.InitControls
+	local original_fill_list = ui_load_dialog.UILoadDialog.FillList
+	local original_on_list_item_clicked = ui_load_dialog.UILoadDialog.OnListItemClicked
+	if not se_actor or not se_actor.se_actor or type(se_actor.se_actor.STATE_Read) ~= "function"
+		or type(original_init_controls) ~= "function" or type(original_fill_list) ~= "function"
+		or type(original_on_list_item_clicked) ~= "function" then return end
+
+	-- ===================================================================
+	--  InitControls / FillList / OnListItemClicked （セーブ時のキャラクター名を表示）
+	-- ===================================================================
+	ui_load_dialog.UILoadDialog.InitControls = function(self, ...)
+		return init_character_name(self, original_init_controls(self, ...))
+	end
+
+	ui_load_dialog.UILoadDialog.FillList = function(self, ...)
+		if self.jpn_character_name then self.jpn_character_name:SetText("") end
+		return original_fill_list(self, ...)
+	end
+
+	ui_load_dialog.UILoadDialog.OnListItemClicked = function(self, ...)
+		local name_text = self.jpn_character_name
+		if not name_text then return original_on_list_item_clicked(self, ...) end
+
+		-- プレビューが一時的に復元するプレイヤーから名前を取得
+		local character_name
+		local actor_class = se_actor.se_actor
+		local original_state_read = actor_class.STATE_Read
+		local function read_with_name(actor, ...)
+			if actor.id ~= 0 then return original_state_read(actor, ...) end
+			actor_class.STATE_Read = original_state_read
+
+			local function capture_name(...)
+				character_name = actor:character_name()
+				return ...
+			end
+			return capture_name(original_state_read(actor, ...))
+		end
+
+		local function finish(ok, ...)
+			if actor_class.STATE_Read == read_with_name then
+				actor_class.STATE_Read = original_state_read
+			end
+			if not ok then error((...), 0) end
+			set_character_name(name_text, character_name)
+			return ...
+		end
+
+		actor_class.STATE_Read = read_with_name
+		return finish(pcall(original_on_list_item_clicked, self, ...))
+	end
+end
