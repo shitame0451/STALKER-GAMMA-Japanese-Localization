@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jpn_term_rules>
+    <!--
+        用語の表記を個別に変える場合は source で変更したい用語を探し、
+        使用中のモードに対応する欄の中身を書き換えてください。
+        <official>は公式準拠、<community>は有志準拠です。
+        変更を保存した後、ゲームを再起動すると反映されます。
+    -->
+
+    <!-- 派閥・組織の名前 -->
+    <faction>
+        <!-- Loner -->
+        <entry source="Loner">
+            <official>ローナー</official>
+            <community>Loner</community>
+        </entry>
+        <!-- Bandit -->
+        <entry source="Bandit">
+            <official>バンディット</official>
+            <community>Bandit</community>
+        </entry>
+        <!-- Clear Sky -->
+        <entry source="Clear Sky">
+            <official>クリアスカイ</official>
+            <community>Clear Sky</community>
+        </entry>
+        <!-- Clear Sky (ロード画面用) -->
+        <entry source="Clear　Sky">
+            <official>クリアスカイ</official>
+            <community>Clear　Sky</community>
+        </entry>
+        <!-- Duty -->
+        <entry source="Duty">
+            <official>デューティー</official>
+            <community>Duty</community>
+        </entry>
+        <!-- Freedom -->
+        <entry source="Freedom">
+            <official>フリーダム</official>
+            <community>Freedom</community>
+        </entry>
+        <!-- Mercenary -->
+        <entry source="Mercenary">
+            <official>傭兵</official>
+            <community>Mercenary</community>
+        </entry>
+        <!-- Military -->
+        <entry source="Military">
+            <official>軍</official>
+            <community>Military</community>
+        </entry>
+        <!-- Military (派閥名) -->
+        <entry source="ミリタリー">
+            <official>ミリタリー</official>
+            <community>Military</community>
+        </entry>
+        <!-- Ecologist -->
+        <entry source="Ecologist">
+            <official>エコロジスト</official>
+            <community>Ecologist</community>
+        </entry>
+        <!-- Monolith -->
+        <entry source="Monolith">
+            <official>モノリス</official>
+            <community>Monolith</community>
+        </entry>
+        <!-- Renegade -->
+        <entry source="Renegade">
+            <official>レネゲード</official>
+            <community>Renegade</community>
+        </entry>
+        <!-- Sin -->
+        <entry source="Sin">
+            <official>シン</official>
+            <community>Sin</community>
+        </entry>
+        <!-- Zombified -->
+        <entry source="Zombified">
+            <official>ゾンビ</official>
+            <community>Zombified</community>
+        </entry>
+        <!-- Final Day -->
+        <entry source="Final Day">
+            <official>ファイナル・デイ</official>
+            <community>Final Day</community>
+        </entry>
+    </faction>
+
+    <!-- ミュータントの名前 -->
+    <mutant>
+        <!-- Cat/Bayun (S2) -->
+        <entry source="キャット">
+            <official>バユン</official>
+            <community>キャット</community>
+        </entry>
+        <!-- Pseudodog -->
+        <entry source="スードウドッグ">
+            <official>シュードドッグ</official>
+            <community>スードウドッグ</community>
+        </entry>
+        <!-- Pseudogiant -->
+        <entry source="スードウジャイアント">
+            <official>シュードジャイアント</official>
+            <community>スードウジャイアント</community>
+        </entry>
+        <!-- Pseudogeist -->
+        <entry source="スードウガイスト">
+            <official>シュードガイスト</official>
+            <community>スードウガイスト</community>
+        </entry>
+        <!-- Lurker -->
+        <entry source="ルーカー">
+            <official>ラーカー</official>
+            <community>ルーカー</community>
+        </entry>
+        <!-- Burer -->
+        <entry source="バーラー">
+            <official>ブーラー</official>
+            <community>バーラー</community>
+        </entry>
+        <!-- Psy-dog/Psi-dog -->
+        <entry source="サイドッグ">
+            <official>プサイドッグ</official>
+            <community>サイドッグ</community>
+        </entry>
+        <!-- Psy-sucker/Psi-sucker -->
+        <entry source="サイサッカー">
+            <official>プサイサッカー</official>
+            <community>サイサッカー</community>
+        </entry>
+    </mutant>
+
+    <!-- 登場人物の名前 -->
+    <person>
+        <!-- Strelok -->
+        <entry source="ストレロック">
+            <official>ストレロク</official>
+            <community>ストレロック</community>
+        </entry>
+        <!-- Dushman -->
+        <entry source="ダッシュマン">
+            <official>ドゥシュマン</official>
+            <community>ダッシュマン</community>
+        </entry>
+        <!-- Lukash -->
+        <entry source="ルーカッシュ">
+            <official>ルカシュ</official>
+            <community>ルーカッシュ</community>
+        </entry>
+        <!-- Novikov -->
+        <entry source="ノヴィコフ">
+            <official>ノビコフ</official>
+            <community>ノヴィコフ</community>
+        </entry>
+        <!-- Hermann -->
+        <entry source="ヘルマン">
+            <official>ハーマン</official>
+            <community>ヘルマン</community>
+        </entry>
+        <!-- Beard -->
+        <entry source="ベアード">
+            <official>ビアード</official>
+            <community>ベアード</community>
+        </entry>
+        <!-- Owl -->
+        <entry source="オウェル">
+            <official>アウル</official>
+            <community>オウェル</community>
+        </entry>
+        <!-- Sultan -->
+        <entry source="スルタン">
+            <official>サルタン</official>
+            <community>スルタン</community>
+        </entry>
+        <!-- Tolyan -->
+        <entry source="トリヤン">
+            <official>トルヤン</official>
+            <community>トリヤン</community>
+        </entry>
+        <!-- Cardan -->
+        <entry source="カーダン">
+            <official>カルダン</official>
+            <community>カーダン</community>
+        </entry>
+        <!-- Leopard -->
+        <entry source="レオパード">
+            <official>レパード</official>
+            <community>レオパード</community>
+        </entry>
+        <!-- Kruglov -->
+        <entry source="クルーグロフ">
+            <official>クルグロフ</official>
+            <community>クルーグロフ</community>
+        </entry>
+        <!-- Rogovets -->
+        <entry source="ロゴヴェッツ">
+            <official>ロホベツ</official>
+            <community>ロゴヴェッツ</community>
+        </entry>
+        <!-- Leshiy -->
+        <entry source="レーシイ">
+            <official>レーシイ</official>
+            <community>レシー</community>
+        </entry>
+    </person>
+
+    <!-- 地域や施設などの地名 -->
+    <place>
+        <!-- Cordon -->
+        <entry source="コードン">
+            <official>コルドン</official>
+            <community>コードン</community>
+        </entry>
+        <!-- Great Swamp -->
+        <entry source="グレートスワンプ">
+            <official>沼地</official>
+            <community>グレートスワンプ</community>
+        </entry>
+        <!-- Garbage -->
+        <entry source="ガベージ">
+            <official>ガーベジ</official>
+            <community>ガベージ</community>
+        </entry>
+        <!-- Wild Territory -->
+        <entry source="ワイルドテリトリー">
+            <official>荒廃領域</official>
+            <community>ワイルドテリトリー</community>
+        </entry>
+        <!-- Army Warehouses -->
+        <entry source="陸軍倉庫">
+            <official>軍事倉庫</official>
+            <community>陸軍倉庫</community>
+        </entry>
+        <!-- Red Forest -->
+        <entry source="レッドフォレスト">
+            <official>赤い森</official>
+            <community>レッドフォレスト</community>
+        </entry>
+        <!-- Radar -->
+        <entry source="レーダー施設">
+            <official>レーダー</official>
+            <community>レーダー施設</community>
+        </entry>
+        <!-- Abandoned Hospital -->
+        <entry source="放棄された病院">
+            <official>荒廃した病院</official>
+            <community>放棄された病院</community>
+        </entry>
+        <!-- Barrier -->
+        <entry source="バリア">
+            <official>バリア</official>
+            <community>防衛線</community>
+        </entry>
+        <!-- Volkhov -->
+        <entry source="ヴォルホフ">
+            <official>ボルホフ</official>
+            <community>ヴォルホフ</community>
+        </entry>
+        <!-- Krug antenna complex -->
+        <entry source="クルーグ複合アンテナ施設">
+            <official>クリュグアンテナ複合施設</official>
+            <community>クルーグ複合アンテナ施設</community>
+        </entry>
+        <!-- Chernobyl/Chornobyl -->
+        <entry source="チェルノブイリ">
+            <official>チョルノービリ</official>
+            <community>チェルノブイリ</community>
+        </entry>
+        <!-- Kiev/Kyiv -->
+        <entry source="キエフ">
+            <official>キーウ</official>
+            <community>キエフ</community>
+        </entry>
+        <!-- Yanov/Yaniv -->
+        <entry source="ヤノフ">
+            <official>ヤニフ</official>
+            <community>ヤノフ</community>
+        </entry>
+        <!-- Agroprom/Ahroprom -->
+        <entry source="アグロプロム">
+            <official>アフロプロム</official>
+            <community>アグロプロム</community>
+        </entry>
+        <!-- Izumrudnoye/Izumrudne -->
+        <entry source="イズムルドノエ">
+            <official>イズムルドネ</official>
+            <community>イズムルドノエ</community>
+        </entry>
+        <!-- Kopachy/Kopachi -->
+        <entry source="コパシー">
+            <official>コパチ</official>
+            <community>コパシー</community>
+        </entry>
+    </place>
+
+    <!-- 装備・研究所・ゾーンの現象など、その他の用語 -->
+    <term>
+        <!-- Detector -->
+        <entry source="探知機">
+            <official>検出器</official>
+            <community>探知機</community>
+        </entry>
+        <!-- Exosuit -->
+        <entry source="エグゾスーツ">
+            <official>エクソスーツ</official>
+            <community>エグゾスーツ</community>
+        </entry>
+        <!-- Exohelmet -->
+        <entry source="エグゾヘルメット">
+            <official>エクソヘルメット</official>
+            <community>エグゾヘルメット</community>
+        </entry>
+        <!-- Exoskeleton -->
+        <entry source="強化外骨格">
+            <official>エクソスケルトン</official>
+            <community>強化外骨格</community>
+        </entry>
+        <!-- Mobile lab/Bunker -->
+        <entry source="移動研究所">
+            <official>移動ラボ</official>
+            <community>移動研究所</community>
+        </entry>
+        <!-- X-lab -->
+        <entry source="X-{number}研究所">
+            <official>ラボX{number}</official>
+            <community>X-{number}研究所</community>
+        </entry>
+        <!-- C-Consciousness -->
+        <entry source="共同意識体">
+            <official>C-コンシャスネス</official>
+            <community>共同意識体</community>
+        </entry>
+        <!-- Noosphere -->
+        <entry source="ノウアスフィア">
+            <official>ヌースフィア</official>
+            <community>ノウアスフィア</community>
+        </entry>
+        <!-- Emission -->
+        <entry source="エミッション">
+            <official>光熱放射</official>
+            <community>エミッション</community>
+        </entry>
+        <!-- Anomaly field -->
+        <entry source="アノマリー領域">
+            <official>アノマリーフィールド</official>
+            <community>アノマリー領域</community>
+        </entry>
+        <!-- Psy-field/Psi-field -->
+        <entry source="精神波の及ぶ領域">
+            <official>プサイフィールド</official>
+            <community>精神波の及ぶ領域</community>
+        </entry>
+        <!-- Psy-installation/Psi-installation -->
+        <entry source="精神波の放射設備">
+            <official>プサイ装置</official>
+            <community>精神波の放射設備</community>
+        </entry>
+        <!-- Psy-emitter/Psi-emitter/Psi-device (S2) -->
+        <entry source="精神波の放射装置">
+            <official>プサイ装置</official>
+            <community>精神波の放射装置</community>
+        </entry>
+        <!-- Psy-emission/Psi-emission -->
+        <entry source="精神波の放射">
+            <official>プサイ放射</official>
+            <community>精神波の放射</community>
+        </entry>
+        <!-- Psy/Psi -->
+        <entry source="精神波">
+            <official>プサイ</official>
+            <community>精神波</community>
+        </entry>
+        <!-- 「プサイ」と「精神」で使い分ける用語（Psy-wave/Psi-waveなど） -->
+        <entry source="PSI" boundary="ascii_word">
+            <official>プサイ</official>
+            <community>精神</community>
+        </entry>
+    </term>
+</jpn_term_rules>

@@ -1,0 +1,315 @@
+local PROTECTED_PHRASES = {
+	-- 置換しない用語
+	"Israel Military Industries",
+	"\"Freedom\"",
+	"\"Monolith\"",
+	"\"Monolith's Light\"",
+	"S.T.A.L.K.E.R.: Clear Sky",
+	"ミリタリーナイフ",
+	"ガベージコレクション",
+	"ウリヤノフ",
+	"精神波の嵐",
+	"Monolith-OS",
+}
+
+local REPLACEMENT_CATEGORY_ORDER = {
+	"faction",
+	"mutant",
+	"person",
+	"place",
+	"term",
+}
+
+local TRANSLATION_MODE_SECTION = "mcm"
+local TRANSLATION_MODE_KEY = "stalker_jpn/translation_mode"
+local TRANSLATION_MODE = axr_main.config:r_value(TRANSLATION_MODE_SECTION, TRANSLATION_MODE_KEY, 0, "official")
+
+if TRANSLATION_MODE ~= "official" and TRANSLATION_MODE ~= "community" then
+	error("Invalid " .. TRANSLATION_MODE_SECTION .. "/" .. TRANSLATION_MODE_KEY
+		.. " value '" .. tostring(TRANSLATION_MODE) .. "' (expected 'official' or 'community')", 0)
+end
+
+-- ===================================================================
+--  置換表の読み込み
+-- ===================================================================
+local DICTIONARY_FILE = [[text\jpn\jpn_term_rules.xml]]
+local LAB_NAME_SOURCE = "X-{number}研究所"
+local LAB_NAME_PATTERN = "X%-(%d+)研究所"
+local LAB_NUMBER_PLACEHOLDER = "{number}"
+
+local function parse_dictionary_entry(node, location)
+	if node.name ~= "entry" then
+		error(location .. ": expected <entry>", 0)
+	end
+
+	local attributes = node.attr
+	local entry = {
+		source = attributes.source,
+		boundary = attributes.boundary,
+	}
+
+	for _, translation in ipairs(node.el) do
+		local mode = translation.name
+		if mode ~= "official" and mode ~= "community" then
+			error(location .. ": unexpected <" .. mode .. ">", 0)
+		end
+		if entry[mode] ~= nil then
+			error(location .. ": duplicate <" .. mode .. ">", 0)
+		end
+		if #translation.el > 0 then
+			error(location .. ": <" .. mode .. "> must contain text only", 0)
+		end
+
+		local parts = {}
+		for _, child in ipairs(translation.kids) do
+			if child.type == "text" then
+				parts[#parts + 1] = child.value
+			end
+		end
+		entry[mode] = table.concat(parts)
+	end
+
+	return entry
+end
+
+local function load_dictionary()
+	local path = getFS():update_path("$game_config$", "") .. DICTIONARY_FILE
+	local file, open_error = io.open(path, "rb")
+	if not file then error(DICTIONARY_FILE .. ": " .. tostring(open_error), 0) end
+
+	local contents, read_error = file:read("*a")
+	file:close()
+	if not contents then error(DICTIONARY_FILE .. ": " .. tostring(read_error), 0) end
+
+	local parser = slaxml.SLAXML()
+	contents = contents:gsub("^\239\187\191", "")
+	local parsed, document = pcall(parser.dom, parser, contents, { stripWhitespace = false })
+	if not parsed then error(DICTIONARY_FILE .. ": " .. tostring(document), 0) end
+
+	local root = document.root
+	if not root or root.name ~= "jpn_term_rules" then
+		error(DICTIONARY_FILE .. ": expected <jpn_term_rules> as the root element", 0)
+	end
+
+	local categories = {}
+	for _, category in ipairs(REPLACEMENT_CATEGORY_ORDER) do
+		categories[category] = {}
+	end
+
+	for _, category_node in ipairs(root.el) do
+		local category = category_node.name
+		local entries = categories[category]
+		if not entries then
+			error(DICTIONARY_FILE .. ": unknown category <" .. category .. ">", 0)
+		end
+
+		for _, node in ipairs(category_node.el) do
+			local index = #entries + 1
+			local location = DICTIONARY_FILE .. ":" .. category .. "[" .. index .. "]"
+			entries[index] = parse_dictionary_entry(node, location)
+		end
+	end
+
+	return categories
+end
+
+local JAPANESE_TEXT_PATH_PREFIX = [[text\jpn\]]
+local DXML_TEXT_PATH_PREFIX = [[text\eng\jpn_]]
+local GENERATED_NAME_PATH_PREFIX = DXML_TEXT_PATH_PREFIX .. "st_generate_"
+
+local function path_starts_with(path, prefix)
+	return type(path) == "string" and path:sub(1, #prefix) == prefix
+end
+
+local function is_ascii_identifier_byte(byte)
+	return byte and ((byte >= string.byte("A") and byte <= string.byte("Z"))
+		or (byte >= string.byte("a") and byte <= string.byte("z"))
+		or (byte >= string.byte("0") and byte <= string.byte("9"))
+		or byte == string.byte("_"))
+end
+
+local function follows_known_control_token(text, match_start)
+	local before_match = text:sub(1, match_start - 1)
+	return before_match:sub(-2) == "\\n" or before_match:match("%$clr_%d+$") ~= nil
+end
+
+local function is_match_inside_protected_phrase(text, match_start, match_end)
+	for _, phrase in ipairs(PROTECTED_PHRASES) do
+		local search_start = 1
+		while true do
+			local phrase_start, phrase_end = text:find(phrase, search_start, true)
+			if not phrase_start then
+				break
+			end
+			if match_start >= phrase_start and match_end <= phrase_end then
+				return true
+			end
+			search_start = phrase_end + 1
+		end
+	end
+	return false
+end
+
+local function is_ascii_word_match_blocked(text, match_start, match_end)
+	local preceding_byte = text:byte(match_start - 1)
+	return is_ascii_identifier_byte(text:byte(match_end + 1))
+		or preceding_byte == string.byte("$")
+		or (is_ascii_identifier_byte(preceding_byte) and not follows_known_control_token(text, match_start))
+end
+
+local function build_replacement_rules(categories)
+	local rules = {}
+	local source_locations = {}
+
+	for _, category in ipairs(REPLACEMENT_CATEGORY_ORDER) do
+		for index, entry in ipairs(categories[category]) do
+			local location = DICTIONARY_FILE .. ":" .. category .. "[" .. index .. "]"
+			local source = entry.source
+
+			if type(source) ~= "string" or source == "" then
+				error(location .. ": source must be a non-empty string", 0)
+			end
+			if type(entry.official) ~= "string" then
+				error(location .. ": official must be a string", 0)
+			end
+			if type(entry.community) ~= "string" then
+				error(location .. ": community must be a string", 0)
+			end
+			if source_locations[source] then
+				error(location .. ": duplicate source (first defined at " .. source_locations[source] .. ")", 0)
+			end
+			source_locations[source] = location
+
+			if entry.boundary ~= nil and entry.boundary ~= "ascii_word" then
+				error(location .. ": unknown boundary '" .. tostring(entry.boundary) .. "'", 0)
+			end
+
+			local target = entry[TRANSLATION_MODE]
+			if target ~= source then
+				local is_lab_name = source == LAB_NAME_SOURCE
+				local use_ascii_boundary = category == "faction" or entry.boundary == "ascii_word"
+
+				rules[#rules + 1] = {
+					search = is_lab_name and LAB_NAME_PATTERN or source,
+					target = target,
+					plain = not is_lab_name,
+					is_match_blocked = use_ascii_boundary and is_ascii_word_match_blocked or nil,
+				}
+			end
+		end
+	end
+
+	return rules
+end
+
+local function apply_replacement_rule(text, rule)
+	local search_start = 1
+
+	while true do
+		local match_start, match_end, lab_number = text:find(rule.search, search_start, rule.plain)
+		if not match_start then
+			break
+		end
+
+		if is_match_inside_protected_phrase(text, match_start, match_end)
+			or (rule.is_match_blocked and rule.is_match_blocked(text, match_start, match_end)) then
+			search_start = match_end + 1
+		else
+			local replacement = rule.target
+			if lab_number then
+				replacement = replacement:gsub(LAB_NUMBER_PLACEHOLDER, lab_number)
+			end
+			text = text:sub(1, match_start - 1) .. replacement .. text:sub(match_end + 1)
+			search_start = match_start + #replacement
+		end
+	end
+
+	return text
+end
+
+local ACTIVE_REPLACEMENT_RULES = build_replacement_rules(load_dictionary())
+
+local function apply_dictionary_replacements(text)
+	if type(text) ~= "string" or text == "" then
+		return text
+	end
+
+	for _, rule in ipairs(ACTIVE_REPLACEMENT_RULES) do
+		text = apply_replacement_rule(text, rule)
+	end
+
+	return text
+end
+
+local function wrap_dxml_path_redirect(original_COnXmlRead)
+	return function(path, xml_string)
+		if path ~= DICTIONARY_FILE and path_starts_with(path, JAPANESE_TEXT_PATH_PREFIX) then
+			path = DXML_TEXT_PATH_PREFIX .. path:sub(#JAPANESE_TEXT_PATH_PREFIX + 1)
+		end
+		return original_COnXmlRead(path, xml_string)
+	end
+end
+
+local function forward_newindex_assignment(previous_newindex, target_table, key, value)
+	if type(previous_newindex) == "function" then
+		return previous_newindex(target_table, key, value)
+	elseif type(previous_newindex) == "table" then
+		previous_newindex[key] = value
+	else
+		rawset(target_table, key, value)
+	end
+end
+
+if not _G.jpn_term_rules_path_redirect_installed then
+	local original_COnXmlRead = rawget(_G, "COnXmlRead")
+	if type(original_COnXmlRead) == "function" then
+		rawset(_G, "COnXmlRead", wrap_dxml_path_redirect(original_COnXmlRead))
+		rawset(_G, "jpn_term_rules_path_redirect_installed", true)
+	elseif original_COnXmlRead == nil then
+		local global_metatable = getmetatable(_G) or {}
+		local previous_newindex = global_metatable.__newindex
+		local intercept_COnXmlRead_assignment
+		local waiting_for_COnXmlRead = true
+
+		intercept_COnXmlRead_assignment = function(target_table, key, value)
+			if waiting_for_COnXmlRead and key == "COnXmlRead" and type(value) == "function" then
+				value = wrap_dxml_path_redirect(value)
+				waiting_for_COnXmlRead = false
+				rawset(_G, "jpn_term_rules_path_redirect_installed", true)
+				if getmetatable(_G) == global_metatable
+					and global_metatable.__newindex == intercept_COnXmlRead_assignment then
+					global_metatable.__newindex = previous_newindex
+				end
+			end
+
+			return forward_newindex_assignment(previous_newindex, target_table, key, value)
+		end
+
+		global_metatable.__newindex = intercept_COnXmlRead_assignment
+		setmetatable(_G, global_metatable)
+	end
+end
+
+function on_xml_read()
+	RegisterScriptCallback("on_xml_read", function(path, xml_document, dxml_flags)
+		if not path_starts_with(path, DXML_TEXT_PATH_PREFIX) then
+			return
+		end
+
+		-- 生成NPCの名前表では用語置換を省略
+		if not path_starts_with(path, GENERATED_NAME_PATH_PREFIX) then
+			local text_elements = xml_document:query("string > text")
+			for _, text_element in ipairs(text_elements or {}) do
+				local source_text = xml_document:getText(text_element)
+				local replaced_text = apply_dictionary_replacements(source_text)
+				if replaced_text ~= source_text then
+					xml_document:setText(text_element, replaced_text)
+				end
+			end
+		end
+
+		if dxml_flags then
+			dxml_flags.cache = true
+		end
+	end)
+end
