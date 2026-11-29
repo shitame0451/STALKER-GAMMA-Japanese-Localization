@@ -101,7 +101,7 @@
     <string id="ui_fft_tut_ftunlocked_02_ft_howto">
         <text>$ui_gray_1ファストトラベルを使うには、マップ上の$clr_gld移動地点を右クリック$ui_gray_1し、
 \nメニューに表示される$clr_gld利用可能な移動オプション$ui_gray_1の中から選択する。
-\n各オプションには料金、距離と所要時間、そして条件が表示される。</text>
+\n各オプションには%s%s条件が表示される。</text>
     </string>
 
     <string id="ui_fft_tut_ftunlocked_mapicon">
@@ -114,7 +114,7 @@
     </string>
 
     <string id="ui_fft_tut_ftunlocked_ft_distdur">
-        <text>距離と所要時間、そして</text>
+        <text>距離と所要時間、</text>
     </string>
 
     <string id="ui_fft_tut_ftunlocked_ft_payfare">
