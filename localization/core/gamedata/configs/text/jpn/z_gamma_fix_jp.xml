@@ -220,18 +220,4 @@
 \nそれと、RGD-5 手榴弾10個なら、RPG弾頭3発と交換だな。</text>
 	</string>
 
-<!--
-	言語設定
--->
-
-	<string id="eng">
-		<text>英語</text>
-	</string>
-	<string id="rus">
-		<text>ロシア語</text>
-	</string>
-	<string id="jpn">
-		<text>日本語</text>
-	</string>
-
 </string_table>

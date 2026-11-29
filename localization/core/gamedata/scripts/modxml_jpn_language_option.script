@@ -1,30 +1,32 @@
 -- ui_options.script
 
 -- ===================================================================
---  言語設定に "jpn" を追加
+--  init_opt_base （言語設定に "jpn" を追加）
 -- ===================================================================
-local function add_japanese()
+local function add_japanese(...)
 	for _, group in ipairs(ui_options.options or {}) do
 		for _, entry in ipairs(group.gr or {}) do
 			if entry.id == "localization" then
 				for _, lang in ipairs(entry.content or {}) do
-					if lang[1] == "jpn" then return end
+					if lang[1] == "jpn" then return ... end
 				end
 				entry.content[#entry.content+1] = {"jpn"}
-				return
+				return ...
 			end
 		end
 	end
+	return ...
 end
 
 local init_opt_base_wrapped = false
 
-function on_mcm_load()
+function on_xml_read()
+	if not ui_options or type(ui_options.init_opt_base) ~= "function" then return end
+
 	if not init_opt_base_wrapped then
-		local base = ui_options.init_opt_base
-		ui_options.init_opt_base = function()
-			base()
-			add_japanese()
+		local original_init_opt_base = ui_options.init_opt_base
+		ui_options.init_opt_base = function(...)
+			return add_japanese(original_init_opt_base(...))
 		end
 		init_opt_base_wrapped = true
 	end

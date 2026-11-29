@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<string_table>
+
+<!--
+	言語設定
+-->
+
+	<string id="eng">
+		<text>英語</text>
+	</string>
+	<string id="rus">
+		<text>ロシア語</text>
+	</string>
+	<string id="jpn">
+		<text>日本語</text>
+	</string>
+
+<!--
+	プレイヤーの名前設定
+-->
+
+	<string id="ui_mm_gameplay_general_jpn_player_name">
+		<text>プレイヤー名（日本語）</text>
+	</string>
+	<string id="ui_mm_gameplay_general_jpn_player_name_desc">
+		<text>プレイヤー名に日本語を使う場合はここから名前を入力してください。\n\nGAMMAに含まれる「Save Name Change」により、クイックセーブのファイル名にプレイ中のキャラクターの名前が付けられます。エンジンの仕様上、日本語を含むファイル名ではセーブファイルを正常に作成できないことがあるため、日本語名を使用する間は半角英数字の「セーブ用の名前」が使われます。\n\n名前は「ゲーム設定→ゲームプレイ→全般」からいつでも変更できます。\n\n元の英字名に戻すには、編集ウィンドウで「英字名に戻す」を選んでください。</text>
+	</string>
+
+</string_table>
