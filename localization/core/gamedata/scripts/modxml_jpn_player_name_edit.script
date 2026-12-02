@@ -897,7 +897,27 @@ local function register_japanese_row(ui, xml, handler, input, english_height)
 	return row_y + row_height
 end
 
+local save_name_hook_installed = false
+
+local function install_save_name_hook()
+	if save_name_hook_installed or type(_G.user_name) ~= "function" then return end
+
+	local user_name = _G.user_name
+	_G.user_name = function(...)
+		local setting = active_name_setting()
+		local prefix = setting and setting.save_name
+		if prefix then return prefix end
+		return user_name(...)
+	end
+	save_name_hook_installed = true
+end
+
 local options_hooks_installed = false
+local options_api_warning_logged = false
+
+local function supported_options_ui()
+	return CUIWindow and CUIWindow.FindChild and CUIWindow.cast_EditBox
+end
 
 local function update_options_name_dialog(self, ...)
 	update_name_dialog(self)
@@ -905,11 +925,20 @@ local function update_options_name_dialog(self, ...)
 end
 
 local function install_options_hooks()
+	if options_hooks_installed then return end
+	if not supported_options_ui() then
+		if not options_api_warning_logged then
+			options_api_warning_logged = true
+			printf("%s", "[JP player name] event=options_disabled reason=missing_ui_api required=FindChild,cast_EditBox")
+		end
+		return
+	end
+
 	local options = ui_options and ui_options.UIOptions
-	if options_hooks_installed or not options or type(options.Register_Input) ~= "function"
+	if not options or type(options.Register_Input) ~= "function"
 		or type(options.Callback_Input) ~= "function" or type(options.GetOption) ~= "function"
 		or type(options.On_Accept) ~= "function" or type(options.On_Cancel) ~= "function"
-		or type(options.Update) ~= "function" or type(_G.user_name) ~= "function"
+		or type(options.Update) ~= "function"
 		or not initialize_windows() then
 		return
 	end
@@ -920,7 +949,9 @@ local function install_options_hooks()
 			return register_input(self, xml, handler, path, opt, entry, flags, ...)
 		end
 		local height = register_input(self, xml, handler, path, opt, entry, flags, ...)
-		local input = handler:FindChild(english_path .. "/" .. entry.stack):cast_EditBox()
+		local child = handler:FindChild(english_path .. "/" .. entry.stack)
+		local input = child and child:cast_EditBox()
+		if not input then return height end
 		return register_japanese_row(self, xml, handler, input, height)
 	end
 
@@ -960,13 +991,6 @@ local function install_options_hooks()
 		return on_cancel(self, ...)
 	end
 
-	local user_name = _G.user_name
-	_G.user_name = function(...)
-		local setting = active_name_setting()
-		local prefix = setting and setting.save_name
-		if prefix then return prefix end
-		return user_name(...)
-	end
 	options_hooks_installed = true
 end
 
@@ -1090,6 +1114,10 @@ local function create_name_hint(owner)
 	return frame, set_lines
 end
 
+local function cursor_visible()
+	return not GetCursorVisible or GetCursorVisible()
+end
+
 local function add_name_controls(self, ...)
 	if ini_sys:r_string_ex("string_table", "language") ~= "jpn" then return ... end
 
@@ -1117,7 +1145,7 @@ local function add_name_controls(self, ...)
 
 	self.update_jpn_name_hint = function()
 		local lines
-		if self.access and GetCursorVisible() then
+		if self.access and cursor_visible() then
 			if button:IsCursorOverWindow() then
 				lines = name_help
 			elseif name_lines and preview:IsCursorOverWindow() then
@@ -1256,5 +1284,6 @@ end
 
 function on_game_start()
 	prepare_startup_name()
+	install_save_name_hook()
 	install_options_hooks()
 end
