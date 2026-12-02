@@ -10,9 +10,9 @@
 		<text>OTs-02 Kiparis アップグレードキット</text>
 	</string>
 	<string id="st_addon_ots2_upgr_kit_descr">
-		<text>OTs-02 Kiparisサブマシンガン用アップグレードキット。発射速度を向上させる軽量ボルトグループとトリガー機構を同梱している。グリーンのトリチウムサイト、タクティカルマウント、レーザーサイトを備えている。\n \n
+		<text>OTs-02 Kiparisサブマシンガン用アップグレードキット。連射速度を向上させる軽量ボルトグループとトリガー機構を同梱している。グリーンのトリチウムサイト、タクティカルマウント、レーザーサイトを備えている。\n \n
 		%c[ui_gray_1]特徴:\n
-		%c[d_green] • %c[ui_gray_1]発射速度の向上\n
+		%c[d_green] • %c[ui_gray_1]連射速度の向上\n
 		%c[d_green] • %c[ui_gray_1]命中精度の向上\n
 		%c[d_green] • %c[ui_gray_1]9mm 50連ドラムマガジン\n
 		%c[d_green] • %c[ui_gray_1]トリチウム付き新型リアサイト\n

@@ -56,7 +56,7 @@
             %c[yellow]銃のアップグレードに使用:\n
             %c[d_cyan] • %c[pda_white]信頼性\n
             %c[d_cyan] • %c[pda_white]反動軽減\n
-            %c[d_cyan] • %c[pda_white]発射速度\n
+            %c[d_cyan] • %c[pda_white]連射速度\n
             %c[d_cyan] • %c[pda_white]口径変更\n
             %c[d_cyan] • %c[pda_white]射撃モード\n \n</text>
     </string>

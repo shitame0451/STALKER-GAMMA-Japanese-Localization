@@ -73,7 +73,7 @@
 		%c[d_cyan] • %c[ui_gray_1]サプレッサー用スレッドバレル\n
 		%c[d_cyan] • %c[ui_gray_1]グリーンレーザー照準モジュール\n
 		%c[d_cyan] • %c[ui_gray_1]大容量マガジン（12発）\n
-		%c[d_green] • %c[ui_gray_1]発射速度向上\n
+		%c[d_green] • %c[ui_gray_1]連射速度向上\n
 		%c[d_green] • %c[ui_gray_1]反動制御がわずかに向上\n
 		%c[d_green] • %c[ui_gray_1]命中精度がわずかに向上\n \n
 		%c[pda_white]対応武器:\n
@@ -161,7 +161,7 @@
 		%c[d_cyan] • %c[ui_gray_1]ピカティニーレール\n
 		%c[d_cyan] • %c[ui_gray_1]レッドレーザー照準モジュール\n
 		%c[d_cyan] • %c[ui_gray_1]大容量マガジン（45発）\n
-		%c[d_green] • %c[ui_gray_1]発射速度向上\n
+		%c[d_green] • %c[ui_gray_1]連射速度向上\n
 		%c[d_green] • %c[ui_gray_1]命中精度がわずかに向上\n
 		%c[d_green] • %c[ui_gray_1]反動制御がわずかに向上\n \n
 		%c[pda_white]対応武器:\n
@@ -190,7 +190,7 @@
 		%c[d_cyan] • %c[ui_gray_1]サプレッサー用スレッドバレル\n
 		%c[d_cyan] • %c[ui_gray_1]トリチウムサイトとグリーンレーザー照準モジュール\n
 		%c[d_cyan] • %c[ui_gray_1]大容量マガジン（19発）\n
-		%c[d_green] • %c[ui_gray_1]発射速度が大幅に向上\n
+		%c[d_green] • %c[ui_gray_1]連射速度が大幅に向上\n
 		%c[d_green] • %c[ui_gray_1]反動制御がわずかに向上\n
 		%c[d_green] • %c[ui_gray_1]命中精度がわずかに向上\n \n
 		%c[pda_white]対応武器:\n
@@ -207,7 +207,7 @@
 		%c[d_cyan] • %c[ui_gray_1]レッドレーザー照準モジュール\n
 		%c[d_cyan] • %c[ui_gray_1]ピカティニーレール\n
 		%c[d_cyan] • %c[ui_gray_1]大容量マガジン（45発）\n
-		%c[d_green] • %c[ui_gray_1]発射速度向上\n
+		%c[d_green] • %c[ui_gray_1]連射速度向上\n
 		%c[d_green] • %c[ui_gray_1]命中精度がわずかに向上\n
 		%c[d_green] • %c[ui_gray_1]反動制御がわずかに向上\n \n
 		%c[pda_white]対応武器:\n
@@ -235,7 +235,7 @@
 		%c[pda_white]特徴:\n
 		%c[d_cyan] • %c[ui_gray_1]薄型フォアグリップ\n
 		%c[d_cyan] • %c[ui_gray_1]レッドレーザー照準モジュール\n
-		%c[d_green] • %c[ui_gray_1]発射速度向上\n
+		%c[d_green] • %c[ui_gray_1]連射速度向上\n
 		%c[d_green] • %c[ui_gray_1]反動制御がわずかに向上\n
 		%c[d_green] • %c[ui_gray_1]信頼性がわずかに向上\n \n
 		%c[pda_white]対応武器:\n
@@ -249,7 +249,7 @@
 		<text>PP-19-01 Vityazを現代化するタクティカルキット。ポリマー製外装、アングルドフォアグリップ、軽量ボルト、素早い照準を可能にするレーザー照準モジュールを備え、近接戦闘での取り回しを高める。\n \n
 		%c[pda_white]特徴:\n
 		%c[d_cyan] • %c[ui_gray_1]ブルーレーザー照準モジュール\n
-		%c[d_green] • %c[ui_gray_1]発射速度向上\n
+		%c[d_green] • %c[ui_gray_1]連射速度向上\n
 		%c[d_green] • %c[ui_gray_1]反動制御向上\n \n
 		%c[pda_white]対応武器:\n
 		%c[d_cyan] • %c[ui_gray_1]PP-19-01 Vityaz\n \n</text>
@@ -264,7 +264,7 @@
 		%c[d_cyan] • %c[ui_gray_1]シンプルな円形ドットサイト\n
 		%c[d_cyan] • %c[ui_gray_1]オリーブ色のピストルグリップ\n
 		%c[d_cyan] • %c[ui_gray_1]大容量マガジン（20発）\n
-		%c[d_green] • %c[ui_gray_1]発射速度向上\n
+		%c[d_green] • %c[ui_gray_1]連射速度向上\n
 		%c[d_green] • %c[ui_gray_1]反動制御向上\n \n
 		%c[pda_white]対応武器:\n
 		%c[d_cyan] • %c[ui_gray_1]Makarov PM 9x18\n \n</text>
@@ -279,7 +279,7 @@
 		%c[d_cyan] • %c[ui_gray_1]シンプルな円形ドットサイト\n
 		%c[d_cyan] • %c[ui_gray_1]サイドマウント式レッドタクティカルレーザー照準モジュール\n
 		%c[d_cyan] • %c[ui_gray_1]大容量マガジン（20発）\n
-		%c[d_green] • %c[ui_gray_1]発射速度向上\n
+		%c[d_green] • %c[ui_gray_1]連射速度向上\n
 		%c[d_green] • %c[ui_gray_1]反動制御向上\n \n
 		%c[pda_white]対応武器:\n
 		%c[d_cyan] • %c[ui_gray_1]PB 9x18 \n \n</text>
@@ -312,7 +312,7 @@
 		<text>スペシャルアップグレードパック</text>
 	</string>
 	<string id="st_addon_scope_sup_descr">
-		<text>発射速度、命中精度、マガジン容量の向上、レーザー照準モジュール、外装の変更など、さまざまな改良を施すキット。内容は対応武器ごとに異なる。\n \n
+		<text>連射速度、命中精度、マガジン容量の向上、レーザー照準モジュール、外装の変更など、さまざまな改良を施すキット。内容は対応武器ごとに異なる。\n \n
 		%c[pda_white]対応武器:\n
 		%c[d_cyan] • %c[ui_gray_1]ShAK-12\n
 		%c[d_cyan] • %c[ui_gray_1]Desert Tech MDR 7.62x51\n

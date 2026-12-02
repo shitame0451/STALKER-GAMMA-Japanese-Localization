@@ -147,7 +147,7 @@
 		<text>ローラーロッキングシステムとセミフリー遊底</text>
 	</string>
 	<string id="st_up_autd_b4_descr">
-		<text>銃にかかる負荷が軽減され、発射速度を大幅に向上させる。</text>
+		<text>銃にかかる負荷が軽減され、連射速度を大幅に向上させる。</text>
 	</string>
 	<string id="st_up_autd_b4_name">
 		<text>ガスシリンダーの変更</text>
@@ -201,7 +201,7 @@
 		<text>ブローバックシステムのローラー部品</text>
 	</string>
 	<string id="st_up_auth_c1_descr">
-		<text>遊底機構をより連射に適した設計のものに交換し、発射速度を向上させる。</text>
+		<text>遊底機構をより連射に適した設計のものに交換し、連射速度を向上させる。</text>
 	</string>
 	<string id="st_up_auth_c1_name">
 		<text>オープンボルトシステム</text>
@@ -345,7 +345,7 @@
 		<text>浮遊式バレル</text>
 	</string>
 	<string id="st_up_bar_a3_descr">
-		<text>発射速度の過剰な改造による事故を軽減させる。</text>
+		<text>連射速度の過剰な改造による事故を軽減させる。</text>
 	</string>
 	<string id="st_up_bar_a3_name">
 		<text>冷却フィン付きバレル</text>
@@ -363,7 +363,7 @@
 		<text>多溝ライフリングバレル</text>
 	</string>
 	<string id="st_up_bar_b3_descr">
-		<text>このバレルは接近戦での殺傷範囲を広げることを目的としている。正確さには欠けるが、ライフリング構造を簡略化することで弾丸の摩擦抵抗を減らし、発射速度が向上する。</text>
+		<text>このバレルは接近戦での殺傷範囲を広げることを目的としている。正確さには欠けるが、ライフリング構造を簡略化することで弾丸の摩擦抵抗を減らし、連射速度が向上する。</text>
 	</string>
 	<string id="st_up_bar_b3_name">
 		<text>簡略ライフリングバレル</text>
@@ -375,7 +375,7 @@
 		<text>ポリゴナルライフリングバレル</text>
 	</string>
 	<string id="st_up_bar_c2_descr">
-		<text>銃身の放熱性を高め、発射速度を向上させる。</text>
+		<text>銃身の放熱性を高め、連射速度を向上させる。</text>
 	</string>
 	<string id="st_up_bar_c2_name">
 		<text>類洞型ライフリングバレル</text>
@@ -447,7 +447,7 @@
 		<text>バレルの過密処理</text>
 	</string>
 	<string id="st_up_bard_c4_descr">
-		<text>銃身に円柱型の穴を開けることで、命中精度を下げることなく発射速度を向上させる。</text>
+		<text>銃身に円柱型の穴を開けることで、命中精度を下げることなく連射速度を向上させる。</text>
 	</string>
 	<string id="st_up_bard_c4_name">
 		<text>バレルの空洞処理</text>
@@ -465,7 +465,7 @@
 		<text>7.62x54mm弾用に改造</text>
 	</string>
 	<string id="st_up_barp_a1_descr">
-		<text>より長い銃身に交換することで命中精度と低伸性が向上するが、発射速度は低下する。</text>
+		<text>より長い銃身に交換することで命中精度と低伸性が向上するが、連射速度は低下する。</text>
 	</string>
 	<string id="st_up_barp_a1_name">
 		<text>ロングバレル</text>
@@ -477,7 +477,7 @@
 		<text>マグナポート加工</text>
 	</string>
 	<string id="st_up_barp_a3_descr">
-		<text>高度な技術で短縮された銃身は、低伸性と命中精度を犠牲にすることなく、発射速度を向上させる。</text>
+		<text>高度な技術で短縮された銃身は、低伸性と命中精度を犠牲にすることなく、連射速度を向上させる。</text>
 	</string>
 	<string id="st_up_barp_a3_name">
 		<text>ショートバレル</text>
@@ -495,7 +495,7 @@
 		<text>ラバーセパレーター</text>
 	</string>
 	<string id="st_up_barp_b3_descr">
-		<text>精度よりも発射速度が重視される屋内戦で有用な、ライフリングを簡略化したバレルに交換する。</text>
+		<text>精度よりも連射速度が重視される屋内戦で有用な、ライフリングを簡略化したバレルに交換する。</text>
 	</string>
 	<string id="st_up_barp_b3_name">
 		<text>バレルのライフリング簡素化</text>
@@ -513,7 +513,7 @@
 		<text>コンペンセイター／消炎器をバレルからフレームに移す</text>
 	</string>
 	<string id="st_up_barp_c1_descr">
-		<text>銃身の発熱を抑え、低伸性を損なうことなく発射速度を上げる。</text>
+		<text>銃身の発熱を抑え、低伸性を損なうことなく連射速度を上げる。</text>
 	</string>
 	<string id="st_up_barp_c1_name">
 		<text>シヌソイダルライフリング（正弦曲線施条）</text>
@@ -726,7 +726,7 @@
 		<text>機関部の保護スパッタリング</text>
 	</string>
 	<string id="st_up_ret_b2_descr">
-		<text>通常のロッドよりもはるかに高い発射速度に耐えられる。</text>
+		<text>通常のロッドよりもはるかに高い連射速度に耐えられる。</text>
 	</string>
 	<string id="st_up_ret_b2_name">
 		<text>チタン製ロッド</text>
@@ -750,7 +750,7 @@
 		<text>ガスシリンダーの組み込み</text>
 	</string>
 	<string id="st_up_ret_c3_descr">
-		<text>2本の補助ロッドとスプリングを備えた、より強力な機構に変更することで、発射速度が向上する。</text>
+		<text>2本の補助ロッドとスプリングを備えた、より強力な機構に変更することで、連射速度が向上する。</text>
 	</string>
 	<string id="st_up_ret_c3_name">
 		<text>2ロッドシステムへの変更</text>
@@ -786,7 +786,7 @@
 		<text>カウンターウェイトの取り付け</text>
 	</string>
 	<string id="st_up_stk_b1_descr">
-		<text>放熱効果の向上により、発射速度が上がる。</text>
+		<text>放熱効果の向上により、連射速度が上がる。</text>
 	</string>
 	<string id="st_up_stk_b1_name">
 		<text>バレルジャケット</text>
@@ -876,7 +876,7 @@
 		<text>推進カウンターウェイト</text>
 	</string>
 	<string id="st_up_stvh_a1_descr">
-		<text>特殊な素材を使用した部品に交換し、射撃時の熱による銃身のダメージを抑えることで発射速度が上がる。</text>
+		<text>特殊な素材を使用した部品に交換し、射撃時の熱による銃身のダメージを抑えることで連射速度が上がる。</text>
 	</string>
 	<string id="st_up_stvh_a1_name">
 		<text>高耐久耐熱性合金</text>
@@ -990,7 +990,7 @@
 		<text>一体型サプレッサー</text>
 	</string>
 	<string id="st_up_stvs_c2_descr">
-		<text>バレルチャンバーにシヌソイダルライフリングを施す。この改造はアサルトライフルの発射速度を向上させるために行われることが多い。</text>
+		<text>バレルチャンバーにシヌソイダルライフリングを施す。この改造はアサルトライフルの連射速度を向上させるために行われることが多い。</text>
 	</string>
 	<string id="st_up_stvs_c2_name">
 		<text>チャンバー部のライフリング</text>
@@ -1014,7 +1014,7 @@
 		<text>機関部の材質変更</text>
 	</string>
 	<string id="st_up_usm_b2_descr">
-		<text>命中精度と信頼性を犠牲にして発射速度を向上させる。</text>
+		<text>命中精度と信頼性を犠牲にして連射速度を向上させる。</text>
 	</string>
 	<string id="st_up_usm_b2_name">
 		<text>レートリデューサー無効化</text>
@@ -1032,7 +1032,7 @@
 		<text>機関部の保護メッキ</text>
 	</string>
 	<string id="st_up_usm_c2_descr">
-		<text>ボルトを使用しないことで自動装填動作の効率が上がり、発射速度が大幅に向上する。</text>
+		<text>ボルトを使用しないことで自動装填動作の効率が上がり、連射速度が大幅に向上する。</text>
 	</string>
 	<string id="st_up_usm_c2_name">
 		<text>ボルトを使用しない機関部</text>
@@ -1110,7 +1110,7 @@
 		<text>合成物質内挿による遊底部の肉厚化</text>
 	</string>
 	<string id="st_up_zat_a3_descr">
-		<text>名称とは異なり、実際に交換されるのは遊底である。これは発射速度の向上に伴う悪影響に耐えるためだ。</text>
+		<text>名称とは異なり、実際に交換されるのは遊底である。これは連射速度の向上に伴う悪影響に耐えるためだ。</text>
 	</string>
 	<string id="st_up_zat_a3_name">
 		<text>高速オートマチックリリース</text>
@@ -1170,7 +1170,7 @@
 		<text>ガス圧作動方式</text>
 	</string>
 	<string id="st_up_zat_c4_descr">
-		<text>機関部を交換することはガスピストンを改良するよりも効果的であり、銃の発射速度を大幅に向上させられる。</text>
+		<text>機関部を交換することはガスピストンを改良するよりも効果的であり、銃の連射速度を大幅に向上させられる。</text>
 	</string>
 	<string id="st_up_zat_c4_name">
 		<text>ショートストロークガスピストン</text>
@@ -1206,7 +1206,7 @@
 		<text>等量強制冷却システム</text>
 	</string>
 	<string id="st_up_zatp_a1_descr">
-		<text>反動による部品への損傷を防ぎつつ、発射速度を向上させる。</text>
+		<text>反動による部品への損傷を防ぎつつ、連射速度を向上させる。</text>
 	</string>
 	<string id="st_up_zatp_a1_name">
 		<text>可動式遊底部</text>
@@ -1260,7 +1260,7 @@
 		<text>ボルトストローク拡大</text>
 	</string>
 	<string id="st_up_zatp_c1_descr">
-		<text>遊底の動作範囲を短くし、低伸性を損なうことなく発射速度を向上させる。</text>
+		<text>遊底の動作範囲を短くし、低伸性を損なうことなく連射速度を向上させる。</text>
 	</string>
 	<string id="st_up_zatp_c1_name">
 		<text>ボルトストローク短縮</text>
@@ -1272,13 +1272,13 @@
 		<text>バレルストローク拡大</text>
 	</string>
 	<string id="st_up_zatp_c3_descr">
-		<text>機関部を交換することはガスピストンを改良するよりも効果的であり、銃の発射速度を大幅に向上させられる。</text>
+		<text>機関部を交換することはガスピストンを改良するよりも効果的であり、銃の連射速度を大幅に向上させられる。</text>
 	</string>
 	<string id="st_up_zatp_c3_name">
 		<text>短動作リコイル流用装置</text>
 	</string>
 	<string id="st_up_zatp_c4_descr">
-		<text>発射速度を犠牲にすることなく、集弾性を大幅に向上させる。</text>
+		<text>連射速度を犠牲にすることなく、集弾性を大幅に向上させる。</text>
 	</string>
 	<string id="st_up_zatp_c4_name">
 		<text>二重リコイルスプリング</text>

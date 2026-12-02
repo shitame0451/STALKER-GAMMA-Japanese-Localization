@@ -902,7 +902,7 @@
 		<text>ランク制限</text>
 	</string>
 	<string id="ui_inv_rate_of_fire">
-		<text>%c[pda_white]発射速度:</text>
+		<text>%c[pda_white]連射速度:</text>
 	</string>
 	<string id="ui_inv_reset_items(C)">
 		<text>クリア（C）</text>

@@ -580,7 +580,7 @@
 		<text>M1911のダメージ改良型を頼む。%c[d_orange] [50,000ルーブル]</text>
 	</string>
 	<string id="option_pistol_2_2">
-		<text>M1911の発射速度改良型を頼む。%c[d_orange] [70,000ルーブル]</text>
+		<text>M1911の連射速度改良型を頼む。%c[d_orange] [70,000ルーブル]</text>
 	</string>
 	<string id="option_pistol_2_3">
 		<text>Desert Eagleを頼む。%c[d_orange] [50,000ルーブル]</text>
