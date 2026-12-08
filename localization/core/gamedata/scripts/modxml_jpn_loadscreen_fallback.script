@@ -1,0 +1,221 @@
+-- ===================================================================
+--  ロード画面マルチバイト折返し未対応エンジン向けのフォールバック
+-- ===================================================================
+local FALLBACK_FILE = [[text\fallback\ui_st_loadscreen_OLD.xml]]
+local TARGET_LOADSCREEN_PATH = [[text\jpn\ui_st_loadscreen.xml]]
+local REDIRECTED_LOADSCREEN_PATH = [[text\eng\jpn_ui_st_loadscreen.xml]]
+
+local function supports_multibyte_loadscreen()
+	local ok, method = pcall(function()
+		return alife_simulator and alife_simulator.objects_per_update
+	end)
+	return ok and type(method) == "function"
+end
+
+local MULTIBYTE_LOADSCREEN_SUPPORTED = supports_multibyte_loadscreen()
+
+local function is_japanese_language()
+	return ini_sys and ini_sys:r_string_ex("string_table", "language") == "jpn" or false
+end
+
+local function is_target_loadscreen_path(path)
+	if type(path) ~= "string" then
+		return false
+	end
+	local normalized = path:lower():gsub("/", "\\")
+	return normalized == TARGET_LOADSCREEN_PATH or normalized == REDIRECTED_LOADSCREEN_PATH
+end
+
+-- ===================================================================
+--  フォールバックXMLの読み込み
+-- ===================================================================
+local function read_from_disk(relative_path)
+	local fs = getFS and getFS()
+	if not fs or type(fs.update_path) ~= "function" then
+		return nil
+	end
+
+	local path = fs:update_path("$game_config$", "") .. relative_path
+	local file = io.open(path, "rb")
+	if not file then
+		return nil
+	end
+
+	local contents = file:read("*a")
+	file:close()
+	return contents
+end
+
+local function read_from_vfs(relative_path)
+	local fs = getFS and getFS()
+	if not fs or type(fs.r_open) ~= "function" then
+		return nil
+	end
+
+	local ok, contents = pcall(function()
+		local reader = fs:r_open("$game_config$", relative_path)
+		if not reader then
+			return nil
+		end
+
+		local bytes = {}
+		while not reader:r_eof() do
+			bytes[#bytes + 1] = string.char(reader:r_u8())
+		end
+		if type(fs.r_close) == "function" then
+			fs:r_close(reader)
+		end
+		return table.concat(bytes)
+	end)
+	if ok then
+		return contents
+	end
+	return nil
+end
+
+local function load_fallback_xml()
+	local contents = read_from_disk(FALLBACK_FILE) or read_from_vfs(FALLBACK_FILE)
+	if type(contents) ~= "string" then
+		return nil
+	end
+
+	contents = contents:gsub("^\239\187\191", "")
+	if contents == "" or not contents:find("<string_table", 1, true) then
+		return nil
+	end
+	return contents
+end
+
+-- ===================================================================
+--  DXML（未対応エンジン時は旧版XMLへ差し替え）
+-- ===================================================================
+local fallback_xml
+local status_logged = false
+
+local function wrap_loadscreen_fallback(original_COnXmlRead)
+	return function(path, xml_string)
+		if is_target_loadscreen_path(path) and fallback_xml then
+			xml_string = fallback_xml
+		end
+		return original_COnXmlRead(path, xml_string)
+	end
+end
+
+local function forward_newindex_assignment(previous_newindex, target_table, key, value)
+	if type(previous_newindex) == "function" then
+		return previous_newindex(target_table, key, value)
+	elseif type(previous_newindex) == "table" then
+		previous_newindex[key] = value
+	else
+		rawset(target_table, key, value)
+	end
+end
+
+local function install_xml_fallback_hook()
+	if _G.jpn_loadscreen_fallback_installed then
+		return
+	end
+
+	local original_COnXmlRead = rawget(_G, "COnXmlRead")
+	if type(original_COnXmlRead) == "function" then
+		rawset(_G, "COnXmlRead", wrap_loadscreen_fallback(original_COnXmlRead))
+		rawset(_G, "jpn_loadscreen_fallback_installed", true)
+	elseif original_COnXmlRead == nil then
+		local global_metatable = getmetatable(_G) or {}
+		local previous_newindex = global_metatable.__newindex
+		local intercept_COnXmlRead_assignment
+		local waiting_for_COnXmlRead = true
+
+		intercept_COnXmlRead_assignment = function(target_table, key, value)
+			if waiting_for_COnXmlRead and key == "COnXmlRead" and type(value) == "function" then
+				value = wrap_loadscreen_fallback(value)
+				waiting_for_COnXmlRead = false
+				rawset(_G, "jpn_loadscreen_fallback_installed", true)
+				if getmetatable(_G) == global_metatable
+					and global_metatable.__newindex == intercept_COnXmlRead_assignment then
+					global_metatable.__newindex = previous_newindex
+				end
+			end
+
+			return forward_newindex_assignment(previous_newindex, target_table, key, value)
+		end
+
+		global_metatable.__newindex = intercept_COnXmlRead_assignment
+		setmetatable(_G, global_metatable)
+	end
+end
+
+-- ===================================================================
+--  二重安全策（フォールバックXML欠損時はヒント表示のみ抑止）
+-- ===================================================================
+local tip_disable_hooks_installed = false
+
+local function install_tip_disable_hook()
+	if tip_disable_hooks_installed or not loadscreen then
+		return
+	end
+
+	local wrapped = false
+	if type(loadscreen.get_tip_number) == "function" then
+		local original_get_tip_number = loadscreen.get_tip_number
+		loadscreen.get_tip_number = function(...)
+			if is_japanese_language() then
+				return 0
+			end
+			return original_get_tip_number(...)
+		end
+		wrapped = true
+	end
+
+	if type(loadscreen.get_mp_tip_number) == "function" then
+		local original_get_mp_tip_number = loadscreen.get_mp_tip_number
+		loadscreen.get_mp_tip_number = function(...)
+			if is_japanese_language() then
+				return 0
+			end
+			return original_get_mp_tip_number(...)
+		end
+		wrapped = true
+	end
+
+	if wrapped then
+		tip_disable_hooks_installed = true
+	end
+end
+
+if not MULTIBYTE_LOADSCREEN_SUPPORTED then
+	fallback_xml = load_fallback_xml()
+	if fallback_xml then
+		install_xml_fallback_hook()
+	end
+end
+
+-- ===================================================================
+--  Modded Exesの初期化とゲーム開始
+-- ===================================================================
+function on_xml_read()
+	if MULTIBYTE_LOADSCREEN_SUPPORTED then
+		return
+	end
+
+	if fallback_xml then
+		if not status_logged then
+			status_logged = true
+			printf("%s", "[JP loadscreen] event=fallback_xml reason=missing_multibyte_wrap source=text\\fallback\\ui_st_loadscreen_OLD.xml")
+		end
+		return
+	end
+
+	if not status_logged then
+		status_logged = true
+		printf("%s", "[JP loadscreen] event=tips_disabled reason=missing_fallback_xml path=text\\fallback\\ui_st_loadscreen_OLD.xml")
+	end
+	install_tip_disable_hook()
+end
+
+function on_game_start()
+	if MULTIBYTE_LOADSCREEN_SUPPORTED or fallback_xml then
+		return
+	end
+	install_tip_disable_hook()
+end
