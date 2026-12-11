@@ -58,6 +58,12 @@ then
 	end
 end
 
+-- 右クリックメニューの見出しの幅調整は modxml_jpn_pda_map_menu_title.script で行う
+local function guide_map_hint(destination, detail)
+	local title = (destination and destination ~= "") and (destination .. "への先導依頼") or "先導依頼"
+	return title .. "\\n" .. detail
+end
+
 -- ===================================================================
 --  prepare_follower （先導タスクの開始メッセージ & マップマーカー整形）
 --  string.format および level.map_add_object_spot にフック
@@ -83,7 +89,7 @@ then
 			return backup_format(fmt, ...)
 		end
 
-		-- マップマーカーのラベル短縮 & 無関係な通知の誤マーカー化防止（Tasks Guide Spotの不具合対策）
+		-- マップマーカーの見出し整形 & 無関係な通知の誤マーカー化防止（Tasks Guide Spotの不具合対策）
 		if backup_map_add then
 			level.map_add_object_spot = function(id, spot, hint, ...)
 				if spot == "secondary_task_location" and type(hint) == "string" then
@@ -95,8 +101,7 @@ then
 					end
 
 					local dest = hint:match("^(.-)まで")
-					local short_hint = (dest and dest ~= "" and #dest <= 30) and (dest .. "への先導依頼") or "先導依頼"
-					hint = short_hint .. "\\n" .. hint
+					hint = guide_map_hint(dest, hint)
 				end
 				return backup_map_add(id, spot, hint, ...)
 			end
@@ -130,8 +135,7 @@ then
 				local detail = dest and ("ストーカーから「" .. dest .. "」までの案内を頼まれた")
 					or (hint .. "までの案内を頼まれた")
 				local map_name = dest and (dest:match("^(.-)にある") or dest:match("^(.-)の") or dest:match("^(%S+)"))
-				local short_hint = (map_name and map_name ~= "" and #map_name <= 27) and (map_name .. "への先導依頼") or "先導依頼"
-				hint = short_hint .. "\\n" .. detail
+				hint = guide_map_hint(map_name, detail)
 			end
 			return backup_map_add(id, spot, hint, ...)
 		end

@@ -1,0 +1,127 @@
+-- PDAマップの右クリック見出しを、表示幅に収まるUTF-8文字列に整形
+
+local LIST_SELECTOR = "properties_box > list"
+local LIST_NAME = "jp_pda_map_menu_list"
+local ELLIPSIS = "..."
+local NATIVE_TITLE_BYTES = 50
+local FONT_BUFFER_BYTES = 1024
+local MENU_EXTRA_WIDTH = 24 -- 枠の加算幅と、縦スクロールバーが出る場合の余白
+
+local list_indents = {}
+local map_width
+local installed = false
+
+local function supported_ui()
+	return CUIWindow and CUIWindow.FindChild and CUIWindow.cast_ListBox
+		and CUIPropertiesBox and CUIPropertiesBox.AddHeader
+		and CUITextWnd and CUITextWnd.AdjustWidthToText and CUITextWnd.GetFont
+end
+
+-- ===================================================================
+--  DXML（右クリックメニューのリストに検索用の名前を設定）
+-- ===================================================================
+function on_xml_read()
+	if not supported_ui() then return end
+
+	RegisterScriptCallback("on_xml_read", function(path, xml_document)
+		local normalized = path:lower():gsub("/", "\\")
+		if normalized == [[ui\actor_menu.xml]] or normalized:match([[^ui\actor_menu_%d+%.xml$]]) then
+			local list = xml_document:query(LIST_SELECTOR)[1]
+			if not list then return end
+
+			local name_node = xml_document:query(LIST_SELECTOR .. " > window_name")[1]
+			local name = LIST_NAME
+			if name_node then
+				name = xml_document:getText(name_node)
+				if not name or name == "" then return end
+			else
+				xml_document:insertFromXMLString("<window_name>" .. name .. "</window_name>", list)
+			end
+
+			local attrs = xml_document:getElementAttr(list) or {}
+			list_indents[name] = (tonumber(attrs.left_ident) or 0) + (tonumber(attrs.right_ident) or 0)
+		elseif normalized == [[ui\pda_tasks.xml]] or normalized:match([[^ui\pda_tasks_%d+%.xml$]]) then
+			local frame = xml_document:query("map_wnd > level_frame")[1]
+			local attrs = frame and xml_document:getElementAttr(frame)
+			map_width = attrs and tonumber(attrs.width)
+		end
+	end)
+end
+
+-- ===================================================================
+--  property_box_add_properties （見出しの文字列だけを調整）
+-- ===================================================================
+local function fit_title(title, font, width)
+	local measure = CUITextWnd()
+	measure:SetFont(font)
+
+	local function fits(value)
+		measure:SetText(value)
+		measure:AdjustWidthToText()
+		return measure:GetWidth() <= width
+	end
+
+	if #title < FONT_BUFFER_BYTES and fits(title) then return title end
+	if not fits(ELLIPSIS) then return end
+
+	local ends = {}
+	for offset in title:gmatch("[^\128-\191][\128-\191]*()") do
+		if offset + #ELLIPSIS > FONT_BUFFER_BYTES then break end
+		ends[#ends + 1] = offset - 1
+	end
+
+	local first, last = 0, #ends
+	while first < last do
+		local middle = math.floor((first + last + 1) / 2)
+		if fits(title:sub(1, ends[middle]) .. ELLIPSIS) then
+			first = middle
+		else
+			last = middle - 1
+		end
+	end
+
+	return title:sub(1, ends[first] or 0) .. ELLIPSIS
+end
+
+local function update_title(box, hint)
+	if not map_width or not box or box:WindowName() ~= "property_box" or type(hint) ~= "string" then return end
+
+	-- エンジンと同じく、色指定を除いた最初の行を使う
+	local title = hint:gsub("%%c%[[^%]]*%]", ""):gsub("\\n", "\n"):match("^[ \t\r\n]*([^\n]*)")
+	title = title:gsub("[ \t\r]+$", "")
+	if #title <= NATIVE_TITLE_BYTES then return end
+	local truncated = title:sub(1, NATIVE_TITLE_BYTES - #ELLIPSIS) .. ELLIPSIS
+
+	for name, indent in pairs(list_indents) do
+		local child = box:FindChild(name)
+		local list = child and child:cast_ListBox()
+		if list and list:GetSize() > 0 then
+			-- 操作項目が追加される前の末尾は、このスポットの見出し
+			local header = list:GetItemByIndex(list:GetSize() - 1)
+			if not header or header:IsEnabled() then return end
+
+			local text = header:GetTextItem()
+			if not text or text:GetText() ~= truncated then return end
+
+			-- カーソルが中央でも、メニューを左右どちらかに置ける幅を使う
+			local width = map_width / 2 - indent - MENU_EXTRA_WIDTH
+			local font = text:GetFont()
+			if not font or width <= 0 then return end
+
+			local fitted = fit_title(title, font, width)
+			if fitted then text:SetText(fitted) end
+			return
+		end
+	end
+end
+
+function on_game_start()
+	if installed or not supported_ui() or not pda or type(pda.property_box_add_properties) ~= "function" then return end
+
+	local original_property_box_add_properties = pda.property_box_add_properties
+	pda.property_box_add_properties = function(property_ui, id, level_name, hint, ...)
+		update_title(property_ui, hint)
+		return original_property_box_add_properties(property_ui, id, level_name, hint, ...)
+	end
+	installed = true
+end
