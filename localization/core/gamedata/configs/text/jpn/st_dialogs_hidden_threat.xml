@@ -69,20 +69,20 @@
 	    <text>兵士よ！もう一度失敗したら、もっと責任のある人物にこの任務を譲る。覚えておけ！製材所に行って、何か役に立つ情報がないか探してくるんだ。早くしろ！</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_kuznetsov_d2_2_1">
-	    <text>はい、大佐、はい･･･</text>
+	    <text>はい、大佐、はい⋯</text>
 	</string>
 	<!-- D3 -->
 	<string id="st_sl_hidden_threat_dialog_kuznetsov_d3_first_1">
 	    <text>大佐、ダークバレーの製材所を確認しましたが、何か奇妙です。</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_kuznetsov_d3_1_1">
-	    <text>続けろ･･････</text>
+	    <text>続けろ⋯</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_kuznetsov_d3_2_1">
 	    <text>特殊部隊はNATOの小火器を使用していた。どう考えてもMercenaryの武器です。ストーカーは製材所を追い出されたのでしょう。攻撃者は製材所に拠点を置きたかったようです。私が到着する少し前に、彼らはそこを去ったようです。なぜMercenaryがこんなところに？</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_kuznetsov_d3_3_1">
-	    <text>うーん･･････ どうだろうな･･････ Mercenaryじゃなかったら何も不思議はないのだがな。製材所の基地は隠れ家として最適だ。生き残りのストーカーがそれを邪魔したことを除けば。よし、この辺にしておこう。続報を待ちたいところだが、今は謎ばかりだ。必要な時は知らせよう。そうだ、ストーカー、ロジキン軍曹に会いに行け。新しい装備を手配するよう命じた。</text>
+	    <text>うーん⋯ どうだろうな⋯ Mercenaryじゃなかったら何も不思議はないのだがな。製材所の基地は隠れ家として最適だ。生き残りのストーカーがそれを邪魔したことを除けば。よし、この辺にしておこう。続報を待ちたいところだが、今は謎ばかりだ。必要な時は知らせよう。そうだ、ストーカー、ロジキン軍曹に会いに行け。新しい装備を手配するよう命じた。</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_kuznetsov_d3_4_1">
 	    <text>感謝します、同志大佐！</text>
@@ -120,7 +120,7 @@
 	    <text>奇妙なストーカーたちが現場に陣取り、入り口を塞ぎ、防御の準備をしていました。彼らはその中で何かを探していたようです。何者かはわかりません、装備は上等なものでした。行動はプロのそれでした。ここに、そのうちの一人のシェブロンがあります。見慣れない記章です。</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_kuznetsov_d5_3_1">
-	    <text>うーむ･･････ 見覚えがある。私の予感が的中したわけだ。よく聞いてくれ。ゾーンには国際研究グループがある。略称ISGだ。ISGは国連の援助で設立されたが、実質的には米国が支配している。ISGは公式にはゾーンで活動しているが、そのストーカーたちが科学者に見えたか？ISGの戦闘部隊だ。違法にゾーンを占領している。ウクライナは自国の領土に軍事組織を置くことを国際機関に認めていないから、違法だ。ISGの傭兵は、ジュピターの工場を嗅ぎ回っていて、偶然にも私の分隊とぶつかったのだろう。彼らは露見してしまったのだ。相手が誰かはわかったが、あとは「ゾーンに何を忘れてきたか」だ。君が無事なのはいいことだ。良い仕事だった。必要な時は連絡する。</text>
+	    <text>うーむ⋯ 見覚えがある。私の予感が的中したわけだ。よく聞いてくれ。ゾーンには国際研究グループがある。略称ISGだ。ISGは国連の援助で設立されたが、実質的には米国が支配している。ISGは公式にはゾーンで活動しているが、そのストーカーたちが科学者に見えたか？ISGの戦闘部隊だ。違法にゾーンを占領している。ウクライナは自国の領土に軍事組織を置くことを国際機関に認めていないから、違法だ。ISGの傭兵は、ジュピターの工場を嗅ぎ回っていて、偶然にも私の分隊とぶつかったのだろう。彼らは露見してしまったのだ。相手が誰かはわかったが、あとは「ゾーンに何を忘れてきたか」だ。君が無事なのはいいことだ。良い仕事だった。必要な時は連絡する。</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_kuznetsov_d5_4_1">
 	    <text>了解しました、大佐！</text>
@@ -145,10 +145,10 @@
 	    <text>なるほどな。ISGは地図と任務に必要な情報をダッシュマンから買ったんだろう。あの人物を覚えているか？機密保持のため、放送の傍受を恐れて、デッドシティの物理メディアでデータを取ったんだろう。</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_kuznetsov_d6_6_1">
-	    <text>次はどうしますか、大佐？ええと･･････ 彼らの活動拠点が見つかればいいんですが、どこに隠れているのか･･････</text>
+	    <text>次はどうしますか、大佐？ええと⋯ 彼らの活動拠点が見つかればいいんですが、どこに隠れているのか⋯</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_kuznetsov_d6_7_1">
-	    <text>施設の警備を強化し、常に耳を傾けておく必要があるな。ウクライナ保安庁には干渉しない方がいいというヒントを広い視野から得た、彼らはISGの活動を知っていたんだ。いいか、何か大きなパーティが起きているようだ。この命がけのパーティーで俺たちは歓迎されない。だからゆっくり休め。よくやった、君の情報をウクライナ保安庁に転送しておくよ。</text>
+	    <text>施設の警備を強化し、常に警戒を怠らないようにする必要があるな。ゾーンの外から、ウクライナ保安庁の邪魔をするなと釘を刺されたんだ。連中はISGの動きを把握している。いいか⋯裏で何か大きな駆け引きが動いていて、俺たちは招かれざる客ってわけだ。だから今はゆっくり休め。よくやってくれたな。君の情報はウクライナ保安庁に転送しておくよ。</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_kuznetsov_d6_8_1">
 	    <text>了解しました、大佐。</text>
@@ -165,7 +165,7 @@
 	</string>
 	
 	<string id="st_sl_hidden_threat_dialog_survived_first_1">
-	    <text>え･･････ どうやって･･････ どうしたらいいんだ･･････</text>
+	    <text>え⋯ どうやって⋯ どうしたらいいんだ⋯</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_survived_1_1">
 	    <text>よう、ストーカー、少し話し合おう。</text>
@@ -174,16 +174,16 @@
 	    <text>話し合うって、何を？</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_survived_2_2">
-	    <text>Militaryか！あ、そうだ･･････ シドロヴィッチに注意されてたな。Militaryと話すことは何もない！</text>
+	    <text>Militaryか！あ、そうだ⋯ シドロヴィッチに注意されてたな。Militaryと話すことは何もない！</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_survived_3_1">
 	    <text>誰が製材所を襲った？</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_survived_3_2">
-	    <text>弾丸か、口か。どっちだ？誰が製材所であんたの部隊を攻撃したのか知りたい。人を探しているんだ･･････ おそらく君を攻撃した人物で、仲間から遠くにいるはずだ。</text>
+	    <text>弾丸か、口か。どっちだ？誰が製材所であんたの部隊を攻撃したのか知りたい。人を探しているんだ⋯ おそらく君を攻撃した人物で、仲間から遠くにいるはずだ。</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_survived_4_1">
-	    <text>誰が攻撃してきたかわからない。リーダーが、食料を調達するために俺をコードンに送った。途中、トイレがしたくなったんだ。藪の中に座っていると製材所で銃声が聞こえた。すぐに落ち着いたから、自分のPDAで連絡を取ろうとしたが･･････ 怖くなったんだ･･････ その場から逃げ出した。茂みとコードンに。</text>
+	    <text>誰が攻撃してきたかわからない。リーダーが、食料を調達するために俺をコードンに送った。途中、トイレがしたくなったんだ。藪の中に座っていると製材所で銃声が聞こえた。すぐに落ち着いたから、自分のPDAで連絡を取ろうとしたが⋯ 怖くなったんだ⋯ その場から逃げ出した。茂みとコードンに。</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_survived_5_1">
 	    <text>それだけか？とりあえず、感謝する。じゃあな、ストーカー</text>
@@ -207,7 +207,7 @@
 	    <text>軍曹、他に何か御用は？</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_spooner_d2_1_1">
-	    <text>ちょっと待て、さて･･････ Militaryのストーカーの%s、リストに載っているな。大佐によって承認されている。ここにサインしろ･･････ よし、持って行け。</text>
+	    <text>ちょっと待て、さて⋯ Militaryのストーカーの%s、リストに載っているな。大佐によって承認されている。ここにサインしろ⋯ よし、持って行け。</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_spooner_d2_2_1">
 	    <text>ありがとうございます、軍曹。それでは。</text>
@@ -229,7 +229,7 @@
 	    <text>軍曹、他に何か必要なものは？</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_spooner_d3_1_1">
-	    <text>荷物ありがとう、報酬だ。ああ･･････ 残念だ、最後の供給源を失ってしまった。</text>
+	    <text>荷物ありがとう、報酬だ。ああ⋯ 残念だ、最後の供給源を失ってしまった。</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_spooner_d3_2_1">
 	    <text>供給元、ですか？私に何かできることはないでしょうか。</text>
@@ -293,10 +293,10 @@
 	    <text>少佐！アグロプロムから書類を持ってきました。</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_jurov_1_1">
-	    <text>タ～ア～ア～･･････ ロジキン軍曹の会計報告を読んでいたんだ･･････ ありがとう、兵士。何がほしい？</text>
+	    <text>タ～ア～ア～⋯ ロジキン軍曹の会計報告を読んでいたんだ⋯ ありがとう、兵士。何がほしい？</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_jurov_1_2">
-	    <text>タ～ラ～ラ～･･････ ロジキン軍曹の会計報告を読んでいたんだ･･････ ありがとう、ストーカー、報酬をもらって早くいけ。私の顔に泥を塗るなよ。</text>
+	    <text>タ～ラ～ラ～⋯ ロジキン軍曹の会計報告を読んでいたんだ⋯ ありがとう、ストーカー、報酬をもらって早くいけ。私の顔に泥を塗るなよ。</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_jurov_2_1">
 	    <text>農場にいるストーカーと話したいことがあるのですが、体に風穴を開けたくないんです。あのたかり屋と休戦協定を結べませんか？</text>
@@ -333,7 +333,7 @@
 	    <text>PDAはどうなった？</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_kirillov_d3_1_1">
-	    <text>あのPDAの解除は大変だった･･････ マジでな。特別な追加セキュリティモジュールがあってその中に少量の爆発物があった。それを解除しようとしたが、しくってな。それで消えたんだ。外付けドライブしか取り出せなかったが、情報が満載だった。カードはすべてマークアップされている。</text>
+	    <text>あのPDAの解除は大変だった⋯ マジでな。特別な追加セキュリティモジュールがあってその中に少量の爆発物があった。それを解除しようとしたが、しくってな。それで消えたんだ。外付けドライブしか取り出せなかったが、情報が満載だった。カードはすべてマークアップされている。</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_kirillov_d3_2_1">
 	    <text>マークされたカードか。PDAのことは気にするな。大佐に会いに行く。さようなら、ありがとう。</text>
@@ -353,7 +353,7 @@
 	</string>
 	
 	<string id="st_sl_hidden_threat_dialog_gorobez_first_1">
-	    <text>来てくれないと思っていた･･････ すまない･･････</text>
+	    <text>来てくれないと思っていた⋯ すまない⋯</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_gorobez_1_1">
 	    <text>何を言ってるんだ？</text>
@@ -377,13 +377,13 @@
 	    <text>あまり時間がないので、君のことを待っている暇はないんだ。</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_isg_leader_d2_3_1">
-	    <text>(沈黙･･････)</text>
+	    <text>(沈黙⋯)</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_isg_leader_d2_4_1">
 	    <text>わかった、腹を割って話す気はないか。30分考える時間をやる。後でまた話そう。もう少し詳しくな、君次第だが。</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_isg_leader_d2_5_1">
-	    <text>(沈黙･･････)</text>
+	    <text>(沈黙⋯)</text>
 	</string>
 	
 	<string id="st_sl_hidden_threat_dialog_isg_agent_d1_first_1">
@@ -391,7 +391,7 @@
 \n命を救ってやった恩があるよな？お前の任務は、大佐に罠を警告することだ。「死は待てず、生も待つべからず」 という言葉を忘れるな。合言葉がなければデグチャレフは君の額に弾丸を撃ち込むかもしれない、万一に備えてな。また、私は特に重要な情報を持っている、ISG pelenguetの通信を介しての裏切りは通用しない。私はデパートにケースを隠し、チャンスが来るのを待った。君はそのチャンスだ、デグチャレフにデパートの事件の情報を渡すんだ。わかったか？</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_isg_agent_d1_1_1">
-	    <text>はい、やります･･････ ありがとうございます。</text>
+	    <text>はい、やります⋯ ありがとうございます。</text>
 	</string>
 	
 	<!-- D1 -->
@@ -429,7 +429,7 @@
 	</string>
 	<!-- D3 -->
 	<string id="st_sl_hidden_threat_dialog_degtyarev_d3_first_1">
-	    <text>お聞きしたいのですが･･･</text>
+	    <text>お聞きしたいのですが⋯</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_degtyarev_d3_2_1">
 	    <text>諜報員を通してISGの作戦本部がどこにあるかわかるはずなのに、なぜ彼らを始末しないのですか？</text>
@@ -492,7 +492,7 @@
 	    <text>ISGは排除しました。</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_degtyarev_d6_1_1">
-	    <text>ご苦労だった。資料の分析が終わったぞ。ISGはMercenaryを使った闇ルートでの流通と供給を確立している。君がレコーダーを仕掛けた家では武器や弾薬、アーティファクトの取引をしていた。まあ･･････ 国連は自身の「手練手管」の組織が密輸組織であることを好まないだろうな。十分な情報が揃った、外交の時間だ。私はビッグアースへ行く。戻るまでクズネツォフの管轄に戻れ。</text>
+	    <text>ご苦労だった。資料の分析が終わったぞ。ISGはMercenaryを使った闇ルートでの流通と供給を確立している。君がレコーダーを仕掛けた家では武器や弾薬、アーティファクトの取引をしていた。まあ⋯ 国連は自身の「手練手管」の組織が密輸組織であることを好まないだろうな。十分な情報が揃った、外交の時間だ。私はビッグアースへ行く。戻るまでクズネツォフの管轄に戻れ。</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_degtyarev_d6_2_1">
 	    <text>地獄を見せてやりましょう、大佐。</text>
@@ -514,7 +514,7 @@
 	</string>
 	<!-- D2 -->
 	<string id="st_sl_hidden_threat_dialog_vereshagin_d2_first_1">
-	    <text>同志少佐･･････</text>
+	    <text>同志少佐⋯</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_vereshagin_d2_1_1">
 	    <text>ISGの本部が破壊されたと無線で連絡を受けている。部隊とウクライナ保安庁を派遣した。彼らはそこで価値のあるものをすべて持ち帰るだろう。ISGの残党はまだ残っているだろうが、供給がない今、脅威には値しない。よくやった。みんなよくやった。作戦は終了した。作戦の詳細は国家機密だ、死にたくなければ口外するな。喋るとウクライナ保安庁に目を付けられるぞ。これは俺からの個人的なプレゼントだ。</text>
@@ -533,7 +533,7 @@
 	    <text>言えません。偵察隊は彼らの居場所を突き止められませんでした。</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_aes_leader_squad_3_1">
-	    <text>まずいな･･････</text>
+	    <text>まずいな⋯</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_aes_leader_squad_4_1">
 	    <text>偵察者の一人から通信が途絶えました。彼の仕事は病院までの道のりを連絡することです。最後の連絡は1時間前で、応答がありません。</text>
@@ -553,13 +553,13 @@
 	</string>
 	
 	<string id="st_sl_hidden_threat_dialog_spirit_d1_first_1">
-	    <text>何かあったのか？建物の外に血痕があるのに薬莢がないのは不意を突かれたからだ。反撃はしていないようだ。次に何が起こるか･･････</text>
+	    <text>何かあったのか？建物の外に血痕があるのに薬莢がないのは不意を突かれたからだ。反撃はしていないようだ。次に何が起こるか⋯</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_spirit_d1_1_1">
-	    <text>[続ける･･････]</text>
+	    <text>[続ける⋯]</text>
 	</string>
 	<string id="st_sl_hidden_threat_dialog_spirit_d2_first_1">
-	    <text>建物内にいたストーカーたちは、すぐに事態に気づかず、2つの入り口から攻撃され、ほとんど抵抗できなかった。5.56x45 NATOの薬莢･･････ Mercenaryのようだ。ふむ･･････ 攻撃は2日前で、弾痕はまだ暖かい。襲撃者はここでキャンプしていたから、見逃していたのか。なんであれ、もうここにはだれもいない。大佐に報告しないと。</text>
+	    <text>建物内にいたストーカーたちは、すぐに事態に気づかず、2つの入り口から攻撃され、ほとんど抵抗できなかった。5.56x45 NATOの薬莢⋯ Mercenaryのようだ。ふむ⋯ 攻撃は2日前で、弾痕はまだ暖かい。襲撃者はここでキャンプしていたから、見逃していたのか。なんであれ、もうここにはだれもいない。大佐に報告しないと。</text>
 	</string>
 	
 	<string id="st_sl_hidden_threat_dialog_all_1_1">

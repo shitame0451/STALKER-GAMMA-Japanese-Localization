@@ -151,7 +151,7 @@
     <text>%s（%s）は、ターゲットを見つけて始末するよう命じた。</text>
   </string>
   <string id="sim_default_dolg_trader_task_3_about">
-    <text>対処が必要な･･････ 重要人物たちのリストがある。密告者、分隊長、参謀、Freedomの上層部、ただのクズもいる。できれば情報を引き出し、そうでなければその場で殺す。</text>
+    <text>対処が必要な⋯ 重要人物たちのリストがある。密告者、分隊長、参謀、Freedomの上層部、ただのクズもいる。できれば情報を引き出し、そうでなければその場で殺す。</text>
   </string>
   <string id="sim_default_dolg_trader_task_3_finish">
     <text>よくやった！おまえは俺たちの誇りだ。これが約束のものだ。</text>
@@ -165,7 +165,7 @@
     <text>%sは、Dutyの技術者たちが古いものを交換するために必要としている。見つけたらDutyの技術者に持ち帰る。</text>
   </string>
   <string id="sim_default_dolg_mechanic_task_1_about">
-    <text>俺はいいツールを使いたいんだ、ストーカー･･････ 多少なら現金もある。もしおまえが俺を助けることに興味があれば、俺が探しているものを教えよう。</text>
+    <text>俺はいいツールを使いたいんだ、ストーカー⋯ 多少なら現金もある。もしおまえが俺を助けることに興味があれば、俺が探しているものを教えよう。</text>
   </string>
   <string id="sim_default_dolg_mechanic_task_1_fetch_about">
     <text>今ある修理ツールのほとんどは、2回目の事件が起きた2006年のものだ。Dutyが存在するよりもずっと前のことだ。俺たちは、Militaryから残っている機材をかき集めなければならなかった。要するに、新しいベーシックツールが必要なのだ。それをDutyの技術者に持っていけば、今後は割引してやろう。やる気はあるか？</text>
@@ -467,7 +467,7 @@
     <text>ある男がいる。この辺の奴らと同じように普通のストーカーだった。ある日、Militaryの幹部たちがやってきて、彼に任務を与えた。気が付くと、かつての仲間たちを冷酷に殺害しているのが目撃された！そんなことが許されるはずがない！この裏切り者を見つけ出し、後ろから撃たれた仲間の仇を討ってくれ。</text>
   </string>
   <string id="sim_default_stalker_trader_task_3_finish">
-    <text>ああ、殺したのか？何か手酌で飲みたい気分だ。みんなと一杯やるよ･･････</text>
+    <text>ああ、殺したのか？何か手酌で飲みたい気分だ。みんなと一杯やるよ⋯</text>
   </string>
 	
 	<!-- ELIMINATE MUTANTS 2 FOR LONERS TASK -->

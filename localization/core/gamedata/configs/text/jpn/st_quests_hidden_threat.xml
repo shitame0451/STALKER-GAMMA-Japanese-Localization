@@ -68,7 +68,7 @@
 	    <text>内なる脅威: 襲撃者の遺体を調べる</text>
 	</string>
 	<string id="st_sl_hidden_threat_task_3_stage_2_descr">
-	    <text>兵士は死んでいた、間に合わなかった。彼らは工場で何かを探していたようだが、その任務の詳細はデグチャレフだけが知っている。未知のストーカーが着けていたパッチには、知らないシンボルが描かれている･･････ おそらく大佐なら何かわかるだろう。遺体を調べ、少なくとも1つは持って帰らなくては。</text>
+	    <text>兵士は死んでいた、間に合わなかった。彼らは工場で何かを探していたようだが、その任務の詳細はデグチャレフだけが知っている。未知のストーカーが着けていたパッチには、知らないシンボルが描かれている⋯ おそらく大佐なら何かわかるだろう。遺体を調べ、少なくとも1つは持って帰らなくては。</text>
 	</string>
 	<string id="st_sl_hidden_threat_task_3_stage_3_title">
 	    <text>内なる脅威: クズネツォフ大佐と話す</text>
@@ -228,7 +228,7 @@
 	    <text>内なる脅威: クズネツォフ大佐に報告する</text>
 	</string>
 	<string id="st_sl_hidden_threat_task_7_stage_0_descr">
-	    <text>デグチャレフがいない今、再びクズネツォフに従うことになった。一日たりとも安らぐことはない･･････</text>
+	    <text>デグチャレフがいない今、再びクズネツォフに従うことになった。一日たりとも安らぐことはない⋯</text>
 	</string>
 	<string id="st_sl_hidden_threat_task_7_stage_1_title">
 	    <text>内なる脅威: ヴェレシチャーギン少佐と話す</text>
@@ -246,13 +246,13 @@
 	    <text>内なる脅威: プリピャチ地下に入る</text>
 	</string>
 	<string id="st_sl_hidden_threat_task_7_stage_3_descr">
-	    <text>そろそろISGも終わりだな･･････</text>
+	    <text>そろそろISGも終わりだな⋯</text>
 	</string>
 	<string id="st_sl_hidden_threat_task_7_stage_4_title">
 	    <text>内なる脅威: プリピャチ地下の敵を一掃する</text>
 	</string>
 	<string id="st_sl_hidden_threat_task_7_stage_4_descr">
-	    <text>いい加減、ISGに終止符を打たないとな･･････</text>
+	    <text>いい加減、ISGに終止符を打たないとな⋯</text>
 	</string>
 	<string id="st_sl_hidden_threat_task_7_stage_5_title">
 	    <text>内なる脅威: ヴェレシチャーギン少佐に成功を報告する</text>
@@ -297,7 +297,7 @@
 	    <text>%s、PDAのことで話がある、来てくれ。</text>
 	</string>
 	<string id="st_sl_hidden_threat_msg_task_5_start">
-	    <text>%s、久しぶりだな。ISGのグループを発見した･･････ 一人では無理だ、助けが必要だ。プリピャチ郊外の病院に行く度胸があるなら、上司から勲章がもらえるかもしれないぞ。</text>
+	    <text>%s、久しぶりだな。ISGのグループを発見した⋯ 一人では無理だ、助けが必要だ。プリピャチ郊外の病院に行く度胸があるなら、上司から勲章がもらえるかもしれないぞ。</text>
 	</string>
 	<string id="st_sl_hidden_threat_msg_task_6_start">
 	    <text>ストーカー %s、命令は、基地に到着し、まっすぐ私のところに来ることだ。</text>

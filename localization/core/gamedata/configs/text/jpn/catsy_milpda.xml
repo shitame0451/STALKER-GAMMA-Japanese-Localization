@@ -292,11 +292,11 @@
 		<text>レジェンド</text>
 	</string>
 	<string id="st_mapspot_access_prog">
-		<text>ストーカー（%s）のPDAデータを解析中･･････
+		<text>ストーカー（%s）のPDAデータを解析中⋯
 \n%sのGPS情報へ接続しています - 進行度: %.2f%% (%s/%s)</text>
 	</string>
 	<string id="st_mapspot_access_unlock">
-		<text>ストーカー（%s）のPDAデータを解析中･･････
+		<text>ストーカー（%s）のPDAデータを解析中⋯
 \n%sのプライベートネットワークへの接続を確立しました - 分隊の位置情報を表示します</text>
 	</string>
 

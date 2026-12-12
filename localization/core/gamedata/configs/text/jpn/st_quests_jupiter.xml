@@ -68,7 +68,7 @@
 	</string>
 	<string id="drx_sl_jup_b6_scientist_tech_task_3_about">
 		<text>Banditが我々の移動研究所を襲撃し、物資を奪っていったんだ。
-\nその際、極めて重要な研究データが記録されたPDAまで奪われてしまってね･･････
+\nその際、極めて重要な研究データが記録されたPDAまで奪われてしまってね⋯
 \n幸い、隠し場所についての有力な情報を掴むことができた。
 \n現地を調査し、PDAを見つけたら回収してきてもらいたい。報酬は約束するよ。</text>
 	</string>
@@ -141,7 +141,7 @@
 	</string>
 	<string id="drx_sl_jup_a6_freedom_leader_task_2_finish">
 		<text>いいぞ！これでようやく侵攻を始められる！
-\nえーと、今はまだだ、だが今日中に･･････ たぶん明日だな。とにかく助かったぞ、兄弟。</text>
+\nえーと、今はまだだ、だが今日中に⋯ たぶん明日だな。とにかく助かったぞ、兄弟。</text>
 	</string>
 
 	<!-- Loki  (Freedom Honcho) Hunt Artefact Storyline Task -->
@@ -255,11 +255,11 @@
 		<text>お前ら、揃って無事に戻ってきたのかよ。へっ、冗談だよ。ほら、報酬を受け取りな。</text>
 	</string>
 	<string id="drx_sl_jup_cont_trader_bandit_task_3_msg_join">
-		<text>クソッ･･････ 撃つな！撃つなって！もう全員死んでるだろ！
+		<text>クソッ⋯ 撃つな！撃つなって！もう全員死んでるだろ！
 \nこんな場所さっさとおさらばして、クレノフの所に戻ろうぜ。頼む、早く行くぞ。</text>
 	</string>
 	<string id="drx_sl_jup_cont_trader_bandit_task_3_msg_leave">
-		<text>ああ助かった･･････ やってやったぜ！ありがとよ、相棒。じゃあな、俺はもう行くぜ。</text>
+		<text>ああ助かった⋯ やってやったぜ！ありがとよ、相棒。じゃあな、俺はもう行くぜ。</text>
 	</string>
 
 	<!-- DYNAMIC TASK TEXT  STRINGS -->
@@ -517,7 +517,7 @@
 \nそれは我々にとって計り知れない価値を持つだろう。</text>
 	</string>
 	<string id="mechanic_monolith_jup_depo_task_1_fetch_finish">
-		<text>素晴らしい。これで我々は足場を固め、さらなる力を得ることができる･･････
+		<text>素晴らしい。これで我々は足場を固め、さらなる力を得ることができる⋯
 \nお前には割引を与える価値があるだろう。</text>
 	</string>
 	<string id="mechanic_monolith_jup_depo_task_2_name">
@@ -570,11 +570,11 @@
 		<text>Banditの技術者に%sを持ってくるよう頼まれた。</text>
 	</string>
 	<string id="jup_cont_mech_bandit_task_1_about">
-		<text>ストーカーどもが物資を根こそぎ奪って、ヤノフに防衛線を張りやがった･･････ クソどもめ。
+		<text>ストーカーどもが物資を根こそぎ奪って、ヤノフに防衛線を張りやがった⋯ クソどもめ。
 \nオレたちにはもう何もねえ！ツールが必要だ。頼むよ、な？なんとか調達してきてくれ。</text>
 	</string>
 	<string id="jup_cont_mech_bandit_task_1_fetch_about">
-		<text>ストーカーどもが物資を根こそぎ奪って、ヤノフに防衛線を張りやがった･･････ クソどもめ。
+		<text>ストーカーどもが物資を根こそぎ奪って、ヤノフに防衛線を張りやがった⋯ クソどもめ。
 \nオレたちにはもう何もねえ！ツールが必要だ。頼むよ、な？なんとか調達してきてくれ。</text>
 	</string>
 	<string id="jup_cont_mech_bandit_task_1_fetch_finish">
@@ -608,15 +608,15 @@
 	<string id="jup_cont_mech_bandit_task_3_about">
 		<text>よう相棒、あんたが持ってきてくれた2つのツールにはマジで助かってるぜ。
 \nでもさ、もっと最高のヤツが欲しいんだよ。
-\n見た瞬間に誰もが「おお、コイツはヤベえ･･････」って思わず唸っちまうほどの逸品をな。</text>
+\n見た瞬間に誰もが「おお、コイツはヤベえ⋯」って思わず唸っちまうほどの逸品をな。</text>
 	</string>
 	<string id="jup_cont_mech_bandit_task_3_fetch_about">
 		<text>よう相棒、あんたが持ってきてくれた2つのツールにはマジで助かってるぜ。
 \nでもさ、もっと最高のヤツが欲しいんだよ。
-\n見た瞬間に誰もが「おお、コイツはヤベえ･･････」って思わず唸っちまうほどの逸品をな。</text>
+\n見た瞬間に誰もが「おお、コイツはヤベえ⋯」って思わず唸っちまうほどの逸品をな。</text>
 	</string>
 	<string id="jup_cont_mech_bandit_task_3_fetch_finish">
-		<text>おいおい、こいつはぶったまげたぜ！こんなのめったにねえ･･････ マジの激レア品だ。
+		<text>おいおい、こいつはぶったまげたぜ！こんなのめったにねえ⋯ マジの激レア品だ。
 \nさらに割引をつけてやるよ。アンタはそれに値する働きをやってのけたぜ。
 \nありがとな、相棒。</text>
 	</string>
@@ -630,7 +630,7 @@
 		<text>ボーンセッターは医薬品を作成するために%sを必要としている。</text>
 	</string>
 	<string id="jup_a6_stalker_medik_task_1_about">
-		<text>連日、負傷者の治療に追われていてな･･････ 備蓄していた物資が底を尽きかけている。
+		<text>連日、負傷者の治療に追われていてな⋯ 備蓄していた物資が底を尽きかけている。
 \nこのままでは包帯一つ満足に巻けなくなる。薬品製造ツールを調達してきてくれ。
 \nそれさえあれば、多くの命を救えるはずだ。</text>
 	</string>

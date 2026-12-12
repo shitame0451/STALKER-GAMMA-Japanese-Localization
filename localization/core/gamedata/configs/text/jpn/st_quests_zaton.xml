@@ -85,7 +85,7 @@
 	<string id="drx_sl_zat_b18_noah_task_1_about">
 		<text>今までどこにいやがった？俺はドッグフードを切らしちまってな！
 \nこの小娘は俺を家ごと食い尽くす気だ。しかし見てくれよ、美人だろ？
-\n･･････主人に似たんだろうな。</text>
+\n⋯主人に似たんだろうな。</text>
 	</string>
 	<string id="drx_sl_zat_b18_noah_task_1_fetch_about">
 		<text>で、何ぼーっと立ってるんだ？
@@ -93,7 +93,7 @@
 	</string>
 	<string id="drx_sl_zat_b18_noah_task_1_fetch_finish">
 		<text>やっと来たか！ほらお食べ、お嬢ちゃん。こいつはほんとに綺麗な子だ。
-\n毛並みが見事だろ･･････ なんだ？まだいたのか？ほら、こいつを持ってさっさと行きな。</text>
+\n毛並みが見事だろ⋯ なんだ？まだいたのか？ほら、こいつを持ってさっさと行きな。</text>
 	</string>
 
 	<!-- Noah (Loner Honcho) Exterminate Mutant Infestation Storyline Task -->
@@ -164,7 +164,7 @@
 \nそれと、PDAは必ず持ち帰ってくれ。そこには機密情報が入っているからな。</text>
 	</string>
 	<string id="drx_sl_zat_stancia_trader_merc_task_1_finish">
-		<text>みんな死んだのか？残念だな･･････ 少なくともPDAは持ち帰ってくれたな。これが報酬だ。</text>
+		<text>みんな死んだのか？残念だな⋯ 少なくともPDAは持ち帰ってくれたな。これが報酬だ。</text>
 	</string>
 	
 
@@ -204,7 +204,7 @@
 		<text>ミュータントが出没している。奴らを狩り、この場所の安全を確保しよう。</text>
 	</string>
 	<string id="zat_a2_stalker_barmen_task_1_about">
-		<text>シーッ･･････ 聞こえたか？今、ミュータントが吠えたな。
+		<text>シーッ⋯ 聞こえたか？今、ミュータントが吠えたな。
 \nこいつには未だに慣れなくてな、聞いた途端に背筋が凍っちまうんだ。
 \nなあ、外に出てあいつらを始末してきてくれないか？報酬は弾むぞ。</text>
 	</string>
@@ -250,7 +250,7 @@
 	</string>
 	<string id="zat_a2_stalker_barmen_task_3_finish">
 		<text>ああ、奴を始末したのか？飲み物を自由に取っていってくれ。
-\nここのみんなも、一杯欲しいと思っているところだろう･･････</text>
+\nここのみんなも、一杯欲しいと思っているところだろう⋯</text>
 	</string>
 
 
@@ -279,7 +279,7 @@
 		<text>カーダンは高度な装備の改造に%sを必要としている。</text>
 	</string>
 	<string id="zat_a2_stalker_mechanic_task_2_about">
-		<text>もう少しまともなツールとウォッカがあれば助かるんだがな･･････
+		<text>もう少しまともなツールとウォッカがあれば助かるんだがな⋯
 \nウォッカならまだ簡単に手に入るが、道具の方はそうもいかねえ。
 \n俺が求めているのは、もっと質のいい道具だ。頼む、探して持ってきてくれないか？</text>
 	</string>
@@ -297,7 +297,7 @@
 		<text>カーダンは専門的な装備の改造に%sを必要としている。</text>
 	</string>
 	<string id="zat_a2_stalker_mechanic_task_3_about">
-		<text>もう少しまともなツールとウォッカがあれば助かるんだがな･･････
+		<text>もう少しまともなツールとウォッカがあれば助かるんだがな⋯
 \nウォッカならまだ簡単に手に入るが、道具の方はそうもいかねえ。
 \n俺が求めているのは、もっと質のいい道具だ。頼む、探して持ってきてくれないか？</text>
 	</string>
@@ -406,7 +406,7 @@
 	</string>
 	<string id="zat_stancia_mech_merc_task_3_fetch_finish">
 		<text>なんてこった、お前は技術者たちのヒーローになったな。
-\n本当によくやったもんだ･･････ 次の取引からはもっと割引してやるよ。</text>
+\n本当によくやったもんだ⋯ 次の取引からはもっと割引してやるよ。</text>
 	</string>
 
 <!-- Axel (Loner Medic) -->

@@ -83,7 +83,7 @@
 		<text>国連がもう来てるのか？彼らの偵察隊員が俺に情報を受け取りに来ることになってたが、
 \n結局来なかったな。なるほど、かなり早い段階で軍に見つかったというわけか。
 \nもし国連が協力を求めてくるなら、俺たちは手を貸すつもりだ。
-\nまあ、お前がどう動くかは自由だが･･････ 西側の企業と政府の間で渦巻く陰謀に感謝だな。
+\nまあ、お前がどう動くかは自由だが⋯ 西側の企業と政府の間で渦巻く陰謀に感謝だな。
 \nおかげで、どちらに転んでも俺たちは利益を得られるってわけだ。</text>
 	</string>
 	<string id="dushman_operation_afterglow_transmission_report_31">
@@ -145,7 +145,7 @@
 	<string id="cold_operation_afterglow_1">
 		<text>ああ、お前に調査してほしいことがある。Ecologistから聞いた情報によると、
 \nザトンの「アイアンフォレスト」で妙な無線通信が行われているそうだ。
-\n･･････わかっている。あそこはここと同じ沼地だ。しかし、ゾーンの反対側にあるんだ。
+\n⋯わかっている。あそこはここと同じ沼地だ。しかし、ゾーンの反対側にあるんだ。
 \nチェルノブイリ原子力発電所の近くにあることを考えると、調べてみる価値はあるぞ。</text>
 	</string>
 	<string id="cold_operation_afterglow_2">
@@ -230,7 +230,7 @@
 	<string id="lukash_operation_afterglow_transmission_report_31">
 		<text>まあ、ゾーンの歌声を聞くのもたまには良いんじゃないか？ダメか？
 \nいいさ、忘れるんだ。何か面白いことでもやっててくれ。退屈しすぎて死なれたら困る。
-\nそんな死に方はゾーンらしくないからな･･････</text>
+\nそんな死に方はゾーンらしくないからな⋯</text>
 	</string>
 	<string id="lukash_operation_afterglow_transmission_report_4">
 		<text>またな。</text>
@@ -281,7 +281,7 @@
 		<text>ではまた、教授。</text>
 	</string>
 	<string id="stalker_rogue_dialog_oa_psycho_0">
-		<text>俺の･･････ 頭が･･････ 私の･･････ 頭が･･････</text>
+		<text>俺の⋯ 頭が⋯ 私の⋯ 頭が⋯</text>
 	</string>
 	<string id="stalker_rogue_dialog_oa_0">
 		<text>おい、タフガイ。</text>
@@ -290,10 +290,10 @@
 		<text>やあローグ、まだツールキットは使えるか？</text>
 	</string>
 	<string id="stalker_rogue_dialog_oa_help_psycho_0">
-		<text>な･･････ 何をしているんだ？</text>
+		<text>な⋯ 何をしているんだ？</text>
 	</string>
 	<string id="stalker_rogue_dialog_oa_help_psycho_1">
-		<text>頭が･･････ クソッ･･････ PSIアノマリー･･････ 薬を･･････ 薬が･･････ いる･･････</text>
+		<text>頭が⋯ クソッ⋯ PSIアノマリー⋯ 薬を⋯ 薬が⋯ いる⋯</text>
 	</string>
 	<string id="stalker_rogue_dialog_oa_help_psycho_2">
 		<text>ああ、まずいぞ。もう少し耐えてくれ、何か探してくる！</text>
@@ -302,13 +302,13 @@
 		<text>気をしっかり持て！耐えるんだ！</text>
 	</string>
 	<string id="stalker_rogue_dialog_oa_help_psycho_21">
-		<text>ああ･･････ 助けて･･････ くれ･･････</text>
+		<text>ああ⋯ 助けて⋯ くれ⋯</text>
 	</string>
 	<string id="stalker_rogue_dialog_oa_help_psycho_22">
 		<text>頼むから、しっかりしろ！</text>
 	</string>
 	<string id="stalker_rogue_dialog_oa_help_psycho_23">
-		<text>うるさい･･････ 俺は･･････ うーん･･････ んん･･････ モノリス！</text>
+		<text>うるさい⋯ 俺は⋯ うーん⋯ んん⋯ モノリス！</text>
 	</string>
 	<string id="stalker_rogue_dialog_oa_help_psycho_24">
 		<text>ちくしょう！</text>
@@ -317,15 +317,15 @@
 		<text>薬があるぞ、ほら飲め！</text>
 	</string>
 	<string id="stalker_rogue_dialog_oa_heal_psycho_1">
-		<text>あ、ありがとう･･････ もう少しで危ないところだった。</text>
+		<text>あ、ありがとう⋯ もう少しで危ないところだった。</text>
 	</string>
 	<string id="stalker_rogue_dialog_oa_heal_psycho_2">
 		<text>何があったんだ？</text>
 	</string>
 	<string id="stalker_rogue_dialog_oa_heal_psycho_3">
-		<text>ああ･･････ Monolithの連中と戦ってる最中に、俺たちはバラバラになったんだ。
-\n俺は弾幕を張りながら後退し、あいつらを食い止めていたが･･････
-\n思わずPSIアノマリーに足を踏み入れちまった。その瞬間、頭に声が囁き始めた･･････
+		<text>ああ⋯ Monolithの連中と戦ってる最中に、俺たちはバラバラになったんだ。
+\n俺は弾幕を張りながら後退し、あいつらを食い止めていたが⋯
+\n思わずPSIアノマリーに足を踏み入れちまった。その瞬間、頭に声が囁き始めた⋯
 \nMonolithの野郎どもは俺をここまで引きずって、そのまま去っていった。
 \n俺を洗脳するつもりだったんだろう。
 \nこんなことになるなら、いっそ他のアノマリーに飛び込んだ方がマシだったな。クソッ。</text>
@@ -335,7 +335,7 @@
 	</string>
 	<string id="stalker_rogue_dialog_oa_heal_psycho_5">
 		<text>あのクソヘルメットのせいで、いつも歯がムズムズしてたんだ。
-\nブレイン・スコーチャーは止まったし、もう必要ないと思ったが･･････ 判断ミスだったな。
+\nブレイン・スコーチャーは止まったし、もう必要ないと思ったが⋯ 判断ミスだったな。
 \nとにかく、コインランドリーに行こう。チームと合流するぞ。</text>
 	</string>
 	<string id="stalker_rogue_dialog_oa_heal_psycho_6">
@@ -386,15 +386,15 @@
 	</string>
 	<string id="pri_a18_rogue_fallen_1">
 		<text>クソッ。「ゾーンの何が来ようが、俺は死なない」なんて言っていたのに。
-\nミュータントにも、Monolithにもやられずにきたのにな･･････
-\n結局、アノマリーに脳を焼かれるとは･･････ 安らかに眠ってくれ。</text>
+\nミュータントにも、Monolithにもやられずにきたのにな⋯
+\n結局、アノマリーに脳を焼かれるとは⋯ 安らかに眠ってくれ。</text>
 	</string>
 	<string id="pri_a18_rogue_fallen_2">
 		<text>同感だ。</text>
 	</string>
 	<string id="pri_a28_stitch_fallen_0">
 		<text>プロメテウス映画館の近くでスティッチを見つけた。
-\nゾンビの大群に囲まれていて･･････ 助けられなかった。</text>
+\nゾンビの大群に囲まれていて⋯ 助けられなかった。</text>
 	</string>
 	<string id="pri_a28_stitch_fallen_1">
 		<text>あいつがいなくなったら、ゾーンはもっとつまらない場所になるな。安らかに眠ってくれ。</text>
@@ -415,90 +415,90 @@
 		<text>スティッチは最高の仲間だった。あいつのユーモアがないと寂しくなるな。</text>
 	</string>
 	<string id="pri_a16_strelok_dialogue_team_120">
-		<text>またしても仲間がゾーンに消えた･･････ 次は何を奪うつもりだ？
-\nもう俺に残されたものなんて、ほとんどないはずだ･･････</text>
+		<text>またしても仲間がゾーンに消えた⋯ 次は何を奪うつもりだ？
+\nもう俺に残されたものなんて、ほとんどないはずだ⋯</text>
 	</string>
 	<string id="pri_a16_strelok_dialogue_team_2">
 		<text>ストレロック、大丈夫だ。
 \n俺もこのチームの一員になった気分だし、役に立てて何よりだ。</text>
 	</string>
 	<string id="pri_a16_strelok_dialogue_team_200">
-		<text>ローグが死ぬとは思わなかった、それも戦闘で･･････ クソッ。</text>
+		<text>ローグが死ぬとは思わなかった、それも戦闘で⋯ クソッ。</text>
 	</string>
 	<string id="pri_a16_strelok_dialogue_team_210">
-		<text>スティッチが･･････ あんなに陽気な奴が死ぬなんて間違ってる。クソッ。</text>
+		<text>スティッチが⋯ あんなに陽気な奴が死ぬなんて間違ってる。クソッ。</text>
 	</string>
 	<string id="pri_a16_strelok_dialogue_team_220">
 		<text>ゾーンは容赦ないな。あれほどの試練を乗り越えてきた二人が、
-\nこんなにもあっけなく死ぬとは･･････ これがゾーンの恐ろしさってわけか。</text>
+\nこんなにもあっけなく死ぬとは⋯ これがゾーンの恐ろしさってわけか。</text>
 	</string>
 	<string id="pri_a16_strelok_dialogue_team_3">
 		<text>前に進むしかない。共同意識体を滅ぼし、MonolithやSinに決定打を与え、
-\nすべての精神波の放射設備を停止させても･･････ ゾーンは存在し続ける。
+\nすべての精神波の放射設備を停止させても⋯ ゾーンは存在し続ける。
 \nこの恐怖を完全に消し去ることができるのか、いよいよわからなくなってきたな。</text>
 	</string>
 	<string id="pri_a16_strelok_dialogue_team_4">
 		<text>ゾーンはこのまま存在し続ける運命なのかもしれない。良くも悪くもな。</text>
 	</string>
 	<string id="pri_a16_strelok_dialogue_team_5">
-		<text>そうだろうな･･････ 少し休んでから次の行動を考えよう。
+		<text>そうだろうな⋯ 少し休んでから次の行動を考えよう。
 \nお前はDutyだから簡単には抜けられないだろうが、
 \n俺たちに加わることも考えてみてくれ。助けが必要なんだ。</text>
 	</string>
 	<string id="pri_a16_strelok_dialogue_team_51">
-		<text>そうだろうな･･････ 少し休んでから次の行動を考えよう。
+		<text>そうだろうな⋯ 少し休んでから次の行動を考えよう。
 \nお前はMercenaryだ。ダッシュマンとの契約を破るのは気が引けるだろうが、
 \n俺たちに加わることも考えてみてくれ。力を貸してほしい。</text>
 	</string>
 	<string id="pri_a16_strelok_dialogue_team_52">
-		<text>そうだろうな･･････ 少し休んでから次の行動を考えよう。
+		<text>そうだろうな⋯ 少し休んでから次の行動を考えよう。
 \nお前はフリーのストーカーだ。一人で行動する方がやりやすいのかもしれないが、
 \n俺たちに加わることも考えてみてくれ。力を貸してほしい。</text>
 	</string>
 	<string id="pri_a16_strelok_dialogue_team_53">
-		<text>そうだろうな･･････ 少し休んでから次の行動を考えよう。
+		<text>そうだろうな⋯ 少し休んでから次の行動を考えよう。
 \nお前はClear Skyのメンバーだから気が進まないだろうが、
 \n俺たちに加わることも考えてみてくれ。助けが必要なんだ。</text>
 	</string>
 	<string id="pri_a16_strelok_dialogue_team_54">
-		<text>そうだろうな･･････ 少し休んでから次の行動を考えよう。
+		<text>そうだろうな⋯ 少し休んでから次の行動を考えよう。
 \nお前はFreedomだから俺の考えには賛同できないかもしれないが、
 \n俺たちに加わることも考えてみてくれ。助けが必要なんだ。</text>
 	</string>
 	<string id="pri_a16_strelok_dialogue_team_55">
-		<text>そうだろうな･･････ 少し休んでから次の行動を考えよう。
+		<text>そうだろうな⋯ 少し休んでから次の行動を考えよう。
 \nお前はEcologistだから簡単には抜けられないだろうが、
 \n俺たちに加わることも考えてみてくれ。助けが必要なんだ。</text>
 	</string>
 	<string id="pri_a16_strelok_dialogue_team_500">
 		<text>そうかもな。俺も今後どうするか考えよう。
 \nお前はDutyだから簡単には抜けられないだろうが、
-\n俺と一緒に行動することも考えてみてくれ。チームはもういない･･････ 助けが必要なんだ。</text>
+\n俺と一緒に行動することも考えてみてくれ。チームはもういない⋯ 助けが必要なんだ。</text>
 	</string>
 	<string id="pri_a16_strelok_dialogue_team_501">
 		<text>そうかもな。俺も今後どうするか考えよう。
 \nお前はMercenaryだ。ダッシュマンとの契約を破るのは気が引けるだろうが、
-\n俺と一緒に行動することも考えてみてくれ。チームはもういない･･････ 助けが必要なんだ。</text>
+\n俺と一緒に行動することも考えてみてくれ。チームはもういない⋯ 助けが必要なんだ。</text>
 	</string>
 	<string id="pri_a16_strelok_dialogue_team_502">
 		<text>そうかもな。俺も今後どうするか考えよう。
 \nお前はフリーのストーカーだ。一人で行動する方がやりやすいのかもしれないが、
-\n俺と一緒に行動することも考えてみてくれ。チームはもういない･･････ 助けが必要なんだ。</text>
+\n俺と一緒に行動することも考えてみてくれ。チームはもういない⋯ 助けが必要なんだ。</text>
 	</string>
 	<string id="pri_a16_strelok_dialogue_team_503">
 		<text>そうかもな。俺も今後どうするか考えよう。
 \nお前はClear Skyのメンバーだから気は進まないだろうが、
-\n俺と一緒に行動することも考えてみてくれ。チームはもういない･･････ 助けが必要なんだ。</text>
+\n俺と一緒に行動することも考えてみてくれ。チームはもういない⋯ 助けが必要なんだ。</text>
 	</string>
 	<string id="pri_a16_strelok_dialogue_team_504">
 		<text>そうかもな。俺も今後どうするか考えよう。
 \nお前はFreedomだから俺の考えには賛同できないかもしれないが、
-\n俺と一緒に行動することも考えてみてくれ。チームはもういない･･････ 助けが必要なんだ。</text>
+\n俺と一緒に行動することも考えてみてくれ。チームはもういない⋯ 助けが必要なんだ。</text>
 	</string>
 	<string id="pri_a16_strelok_dialogue_team_505">
 		<text>そうかもな。俺も今後どうするか考えよう。
 \nお前はEcologistだから簡単には抜けられないだろうが、
-\n俺と一緒に行動することも考えてみてくれ。チームはもういない･･････ 助けが必要なんだ。</text>
+\n俺と一緒に行動することも考えてみてくれ。チームはもういない⋯ 助けが必要なんだ。</text>
 	</string>
 	<string id="pri_a16_strelok_dialogue_team_6">
 		<text>わかったよ、ストレロック。考えてみる。</text>
@@ -511,7 +511,7 @@
 	</string>
 	<string id="strelok_finale_dialogue_0">
 		<text>外にいるウクライナ保安庁の調査官、デグチャレフ大佐は命令を受けてここに来た。
-\nあんたを政府の管理下に戻すか･･････ 抹殺するかだ。</text>
+\nあんたを政府の管理下に戻すか⋯ 抹殺するかだ。</text>
 	</string>
 	<string id="strelok_finale_dialogue_1">
 		<text>もうMilitaryと組む気はない。破壊しては、何事もなかったかのように振る舞う連中だ。
@@ -571,8 +571,8 @@
 \n俺はまた身を隠さないとな。次はゾーンであまり開拓されていない拠点を探すつもりだ。
 
 \n\n次に会うのはずっと先になるだろう。
-\nドクターに会いに行って、一緒に身を潜めるべきかもな･･････ どうなるかはわからないが。
-\nさて、お別れだ･･････ また会おう。</text>
+\nドクターに会いに行って、一緒に身を潜めるべきかもな⋯ どうなるかはわからないが。
+\nさて、お別れだ⋯ また会おう。</text>
 	</string>
 	<string id="strelok_finale_fight_dialogue_4">
 		<text>またな、ストレロック。</text>
@@ -585,11 +585,11 @@
 \nとはいえ、これでようやく一息つけるな。</text>
 	</string>
 	<string id="strelok_finale_negotiator_dialogue_100">
-		<text>ああ、よかった。できることなら、仲間全員でこの結果を見届けたかったが･･････
+		<text>ああ、よかった。できることなら、仲間全員でこの結果を見届けたかったが⋯
 \nしかし、これが一番マシな終わり方なのかもしれないな。</text>
 	</string>
 	<string id="strelok_finale_negotiator_dialogue_101">
-		<text>ああ、よかった。できることなら、仲間全員でこの結果を見届けたかったが･･････
+		<text>ああ、よかった。できることなら、仲間全員でこの結果を見届けたかったが⋯
 \nしかし、これが一番マシな終わり方なのかもしれないな。</text>
 	</string>
 	<string id="strelok_finale_negotiator_dialogue_102">
@@ -607,9 +607,9 @@
 \nゾーンの連中に知られていないような、新しい隠れ家を見つけないとな。
 \nお前とは本当に色々あったな。この旅が終わるのは寂しいが、ここまで来られてよかった。
 \n次はドクターに会いに行くのもいいかもしれないな。
-\n新しい仲間を紹介すればきっと喜ぶだろう。その後のことは･･････ ゾーンに委ねるとしよう。
+\n新しい仲間を紹介すればきっと喜ぶだろう。その後のことは⋯ ゾーンに委ねるとしよう。
 
-\n\n俺の選択が正しかったのかはわからないが、それでも俺たちはやり遂げた･･････
+\n\n俺の選択が正しかったのかはわからないが、それでも俺たちはやり遂げた⋯
 \nそれで十分だ。じゃあな。</text>
 	</string>
 	<string id="strelok_finale_negotiator_dialogue_300">
@@ -617,9 +617,9 @@
 \nゾーンの連中に知られていないような、新しい隠れ家を見つけないとな。
 \nお前とは本当に色々あったな。この旅が終わるのは寂しいが、ここまで来られてよかった。
 \n次はドクターに会いに行くのもいいかもしれないな。スティッチとは共通点が多いし、
-\n気も合うだろう。その後のことは･･････ ゾーンに委ねるとしよう。
+\n気も合うだろう。その後のことは⋯ ゾーンに委ねるとしよう。
 
-\n\n俺の選択が正しかったのかはわからないが、それでも俺たちはやり遂げた･･････
+\n\n俺の選択が正しかったのかはわからないが、それでも俺たちはやり遂げた⋯
 \nそれで十分だ。じゃあな。</text>
 	</string>
 	<string id="strelok_finale_negotiator_dialogue_301">
@@ -628,9 +628,9 @@
 \nお前とは本当に色々あったが、一緒に旅ができてよかった。
 \nこの旅が終わるのは寂しいし、全員で生き延びることができなかったのは残念だけどな。
 \n次はドクターに会いに行くのもいいかもしれない。
-\n彼もきっとローグのことを気に入るだろう。その後のことは･･････ ゾーンに委ねるとしよう。
+\n彼もきっとローグのことを気に入るだろう。その後のことは⋯ ゾーンに委ねるとしよう。
 
-\n\n俺の選択が正しかったのかはわからないが、それでも俺たちはやり遂げた･･････
+\n\n俺の選択が正しかったのかはわからないが、それでも俺たちはやり遂げた⋯
 \nそれで十分だ。じゃあな。</text>
 	</string>
 	<string id="strelok_finale_negotiator_dialogue_302">
@@ -640,9 +640,9 @@
 \nこの旅が終わるのは寂しいし、新しい仲間が最後まで生き残れなかったのは残念だけどな。
 \n次はドクターに会いに行くのもいいかもしれない。
 \n数は少なくなったが、生き残った友人の顔を見るのも悪くないだろう。
-\nその後のことは･･････ ゾーンに委ねるとしよう。
+\nその後のことは⋯ ゾーンに委ねるとしよう。
 
-\n\n俺の選択が正しかったのかはわからないが、それでも俺たちはやり遂げた･･････
+\n\n俺の選択が正しかったのかはわからないが、それでも俺たちはやり遂げた⋯
 \nそれで十分だ。じゃあな。</text>
 	</string>
 	<string id="strelok_finale_negotiator_dialogue_4">
@@ -653,10 +653,10 @@
 	</string>
 	<string id="stalker_stitch_dialog_oa_1">
 		<text>ああ、俺たちはMonolithの大群と戦ってたんだが、すぐにめちゃくちゃな状況になってな。
-\n銃弾が飛び交い、手榴弾が爆発し、Monolithの奴らは意味不明なことばかり叫んでる･･････
-\nそれで、一息つこうと思って劇場に逃げ込んだが･･････ そこがゾンビだらけだったんだよ。
+\n銃弾が飛び交い、手榴弾が爆発し、Monolithの奴らは意味不明なことばかり叫んでる⋯
+\nそれで、一息つこうと思って劇場に逃げ込んだが⋯ そこがゾンビだらけだったんだよ。
 \n慌てて逃げ出したら、今度は別のゾンビの群れに遭遇しちまってな。
-\nお前が来てくれて助かったよ、マジでもう逃げ場がなかった･･････
+\nお前が来てくれて助かったよ、マジでもう逃げ場がなかった⋯
 \nなあ、もうコインランドリーに行かないか？頼むよ。</text>
 	</string>
 	<string id="stalker_stitch_dialog_oa_2">
@@ -667,7 +667,7 @@
 \n衛生兵が感染したら、治療できるやつがいなくなるぞ。</text>
 	</string>
 	<string id="stalker_stitch_dialog_oa_saved_1">
-		<text>ハハ！大笑いしたいところだが、まだ体が震えててな･･････ ふぅ。
+		<text>ハハ！大笑いしたいところだが、まだ体が震えててな⋯ ふぅ。
 \n助けてくれてありがとよ、借りができたな。</text>
 	</string>
 	<string id="stalker_stitch_dialog_oa_saved_2">
@@ -792,7 +792,7 @@
 	<string id="degtyarev_rally_point_pda_5">
 		<text>2011年の設立当初は科学者だったのかもしれん。最近の混乱、Sinとの戦争、
 \nそして巨大なエミッションを経て、国連はUNISGを特殊偵察部隊として再編したようだ。
-\n俺が捕えた偵察員は、Ecologistと同じゾーンの研究をしていると主張していたが･･････
+\n俺が捕えた偵察員は、Ecologistと同じゾーンの研究をしていると主張していたが⋯
 \n奴らが何よりも関心を持っているのは、ゾーンの起源だ。
 \nそれは我々にとって、謎のままにしておくべきものだ。今のところはな。</text>
 	</string>
@@ -849,7 +849,7 @@
 		<text>終わったら戻ってこい。</text>
 	</string>
 	<string id="degtyarev_further_cooperation_undercover_agent_0">
-		<text>配達について･･････</text>
+		<text>配達について⋯</text>
 	</string>
 	<string id="degtyarev_further_cooperation_undercover_agent_1">
 		<text>どうした、ストーカー？</text>
@@ -894,7 +894,7 @@
 \n彼と接触し、情報が入ったフラッシュドライブを受け取ってくれ。</text>
 	</string>
 	<string id="degtyarev_further_cooperation_search_unit_0">
-		<text>友人について･･････</text>
+		<text>友人について⋯</text>
 	</string>
 	<string id="degtyarev_further_cooperation_search_unit_1">
 		<text>どうした？</text>
@@ -918,7 +918,7 @@
 		<text>いいだろう、行こう。</text>
 	</string>
 	<string id="degtyarev_further_cooperation_search_unit_300">
-		<text>おい･･････ クソッ、簡単な合言葉だろう！
+		<text>おい⋯ クソッ、簡単な合言葉だろう！
 \nお前の実力を考えれば、難なくこなせると思っていたんだがな。
 \nまあいい、持ち帰った情報にはまだ使い道があるかもしれん。
 \nこのエリアでの仕事も終わりが近いが、最後に片付けておきたいことがある。
@@ -968,7 +968,7 @@
 \nこのゾーンには秘匿すべき機密が数多く存在するが、すでに知りすぎてしまった者がいる。
 \nストレロックはその一人であり、UNISGもそのことを知っている。
 \n俺の任務は、機密情報が不適切な者の手に渡るのを防ぐことだ。そして現在の命令は、
-\nストレロックを政府の管理下に戻し、正式な研究顧問として活動を再開させること･･････
+\nストレロックを政府の管理下に戻し、正式な研究顧問として活動を再開させること⋯
 \nもしくは、抹殺することだ。</text>
 	</string>
 	<string id="degtyarev_finale_dialogue_2">
@@ -1024,7 +1024,7 @@
 \nお前まで“口封じ”の対象になるのは避けたいからな。</text>
 	</string>
 	<string id="degtyarev_finale_dialogue_520">
-		<text>これは軍の作戦だぞ。個人的な“頼み”を聞く余裕はないと思うが･･････ 試しに言ってみろ。</text>
+		<text>これは軍の作戦だぞ。個人的な“頼み”を聞く余裕はないと思うが⋯ 試しに言ってみろ。</text>
 	</string>
 	<string id="degtyarev_finale_dialogue_6">
 		<text>ああ、クソッ。他に選択肢はなさそうだな。</text>
@@ -1039,7 +1039,7 @@
 \n彼には秘密とともに身を隠してもらう。その代わり、あんたは手を引く。これでどうだ？</text>
 	</string>
 	<string id="degtyarev_finale_dialogue_7">
-		<text>それは合理的な取引だな。上層部は気に入らないだろうが･･････
+		<text>それは合理的な取引だな。上層部は気に入らないだろうが⋯
 \n作戦全体の成功を考えれば、ストレロックを“取り逃がす”程度の融通は利くだろう。
 \nよし、お前に10分だけ時間をやる。しっかり話をつけてこい。</text>
 	</string>
@@ -1051,12 +1051,12 @@
 	</string>
 	<string id="degtyarev_finale_military_dialogue_1">
 		<text>最善の解決策とは言えんが、我々に選択の余地はなかった。
-\n少なくとも、アフターグロー作戦が完全な失敗に終わることは避けられた･･････
+\n少なくとも、アフターグロー作戦が完全な失敗に終わることは避けられた⋯
 \nお前も無事にここを出られる。ただし、余計なことは一切口外しないと誓え。
 \n我々はお前を見張っている、それを忘れるなよ。</text>
 	</string>
 	<string id="degtyarev_finale_military_dialogue_100">
-		<text>最善の解決策ではないが、この結果がすべてだ･･････
+		<text>最善の解決策ではないが、この結果がすべてだ⋯
 \n少なくとも、アフターグロー作戦はある程度の成功を収めたと言えるだろう。
 \nお前の貢献を考慮し、今回は見逃してやる。ただし、余計なことは一切口外しないと誓え。
 \n我々はお前を見張っている、それを忘れるなよ。</text>
@@ -1141,7 +1141,7 @@
 		<text>ここに来る途中、スードウジャイアントに襲われたんだ。</text>
 	</string>
 	<string id="army_isg_spy_undercover_agent_40">
-		<text>おい･･････ 本気で言ってるのか？</text>
+		<text>おい⋯ 本気で言ってるのか？</text>
 	</string>
 	<string id="army_isg_spy_undercover_agent_50">
 		<text>くそっ、この馬鹿野郎！これを持ってすぐに逃げろ！</text>
@@ -1156,12 +1156,12 @@
 		<text>ああ、クソッ。</text>
 	</string>
 	<string id="military_tarasov_dialog_start_0">
-		<text>また1つ、ゾーンでの任務が終わったか･･････</text>
+		<text>また1つ、ゾーンでの任務が終わったか⋯</text>
 	</string>
 	<string id="military_tarasov_dialog_oa_join_0">
 		<text>移動しよう。</text>
 	</string>
 	<string id="military_tarasov_dialog_oa_join_1">
-		<text>あのストーカー、数年前は俺たちを助けてくれたんだよな･･････ まあ、命令は命令だ。</text>
+		<text>あのストーカー、数年前は俺たちを助けてくれたんだよな⋯ まあ、命令は命令だ。</text>
 	</string>
 </string_table>

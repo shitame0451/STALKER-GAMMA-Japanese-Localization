@@ -407,7 +407,7 @@
 		<text>分捕り品の交換といかねえか？</text>
 	</string>
 	<string id="simulation_task_3_fetch_about">
-		<text>俺はいいブツを持ってるんだがよ･･････
+		<text>俺はいいブツを持ってるんだがよ⋯
 \n%sを持ってくれば、交換してやってもいいぜ！</text>
 	</string>
 	<string id="simulation_task_3_fetch_finish">
@@ -426,7 +426,7 @@
 		<text>交換したい物資はあるか？</text>
 	</string>
 	<string id="simulation_task_4_fetch_about">
-		<text>こんな話はどうだ･･････
+		<text>こんな話はどうだ⋯
 \n%sを持ってきたら、余っている弾薬と交換しよう。</text>
 	</string>
 	<string id="simulation_task_4_fetch_finish">
@@ -489,7 +489,7 @@
 	</string>
 	<string id="simulation_task_7_fetch_finish">
 		<text>ありがとな、ストーカー！これが報酬だ。
-\nさて、あの忌々しいフラクチャーを狩りに行くか･･････</text>
+\nさて、あの忌々しいフラクチャーを狩りに行くか⋯</text>
 	</string>
 
 
@@ -582,7 +582,7 @@
 \nあんたが喜びそうな、かなりいい報酬を用意してある。</text>
 	</string>
 	<string id="simulation_task_12_fetch_finish">
-		<text>やっとか！俺がこいつをどれだけ探していたか、あんたにはわからないだろうな･･････
+		<text>やっとか！俺がこいつをどれだけ探していたか、あんたにはわからないだろうな⋯
 \nこれを受け取ってくれ。報酬だ。</text>
 	</string>
 	
@@ -596,7 +596,7 @@
 	</string>
 	<string id="simulation_task_13_about">
 		<text>なあ、ちょっと聞いてくれ。
-\nこれが軍規違反に当たることはわかっているが･･････ 俺の任期はもうすぐ終わりだ。
+\nこれが軍規違反に当たることはわかっているが⋯ 俺の任期はもうすぐ終わりだ。
 \nだから、土産を持ち帰りたいと思ってる。アーティファクトを持ってきてくれないか？</text>
 	</string>
 	<string id="simulation_task_13_fetch_about">
@@ -622,7 +622,7 @@
 	</string>
 	<string id="simulation_task_14_fetch_about">
 		<text>%sを手に入れてくれたら、相応の報酬を出そう。
-\nふむ･･････ どう調理してやるか、考えるだけで腹が減ってきた。</text>
+\nふむ⋯ どう調理してやるか、考えるだけで腹が減ってきた。</text>
 	</string>
 	<string id="simulation_task_14_fetch_finish">
 		<text>よし、助かるよ。今夜の夕食が楽しみだ！ありがとう。これが報酬だ。
@@ -644,7 +644,7 @@
 	</string>
 	<string id="simulation_task_15_fetch_about">
 		<text>%sをいくつか持ってきてくれたら、きっちり払ってやるぜ。
-\n･･････クソ、想像しただけでよだれが出てきやがった。</text>
+\n⋯クソ、想像しただけでよだれが出てきやがった。</text>
 	</string>
 	<string id="simulation_task_15_fetch_finish">
 		<text>よっしゃ！今夜はご馳走だな！ありがとよ、これが約束の報酬だ。
@@ -818,12 +818,12 @@
 	<string id="simulation_task_24_about">
 		<text>技術者は俺の装備を改造するために特別な品が必要だと言っていた。
 \nどうやら近頃の技術者は、金と道具を一緒に要求するらしいな。
-\nさらに運の悪いことに、俺はまだそいつを見つけられていない･･････</text>
+\nさらに運の悪いことに、俺はまだそいつを見つけられていない⋯</text>
 	</string>
 	<string id="simulation_task_24_fetch_about">
 		<text>技術者は俺の装備を改造するために特別な品が必要だと言っていた。
 \nどうやら近頃の技術者は、金と道具を一緒に要求するらしいな。
-\nさらに運の悪いことに、俺はまだそいつを見つけられていない･･････
+\nさらに運の悪いことに、俺はまだそいつを見つけられていない⋯
 \n「%s」を見つけてきてくれないか？礼はする。</text>
 	</string>
 	<string id="simulation_task_24_fetch_finish">
@@ -959,7 +959,7 @@
 		<text>重要なターゲットを暗殺する。</text>
 	</string>
 	<string id="simulation_task_32_about">
-		<text>何だ？お前、昇進でも狙ってるのか？ならいい話がある･･････
+		<text>何だ？お前、昇進でも狙ってるのか？ならいい話がある⋯
 \n俺は上の連中が消したがってる重要なターゲットの居場所を知っている。
 \nまあ、お前はそいつに近づくことすらできないだろうがな。</text>
 	</string>
@@ -1081,9 +1081,9 @@
 	<string id="simulation_task_39_finish">
 		<text>俺は「見張ってくれ」と言っただけなのに、殺しちまったのか？
 \nルーカッシュが増援を送ると言ってたが、どうやらもう必要なさそうだな。
-\nあ、そうだ･･････ これを渡せって言われてた。ほら、さっさと行け！
+\nあ、そうだ⋯ これを渡せって言われてた。ほら、さっさと行け！
 \n「見張れ」と言っただけでそんなことをするヤツは、近くにいてほしくないんだよ！
-\n俺はこれからウォッカを飲む─あ、いや･･････ 巡回を続けるんだ。じゃあな、ストーカー。</text>
+\n俺はこれからウォッカを飲む─あ、いや⋯ 巡回を続けるんだ。じゃあな、ストーカー。</text>
 	</string>
 	
 	<!-- Interdict Enemy Forces for Duty Simulation Task -->
@@ -1184,7 +1184,7 @@
 		<text>指定の場所にいる危険なミュータントを排除する。</text>
 	</string>
 	<string id="simulation_task_145_about">
-		<text>ついさっき、化け物の野郎どもに突っつかれてな･･････
+		<text>ついさっき、化け物の野郎どもに突っつかれてな⋯
 \n場所を教えてやるから、さっさと行ってブチ殺してこい。誰か死ぬ前に片付けろよ！</text>
 	</string>
 	<string id="simulation_task_145_finish">
@@ -1246,7 +1246,7 @@
 		<text>指定の場所にいるミュータントのボスを排除する。</text>
 	</string>
 	<string id="simulation_task_149_about">
-		<text>数日前、ある場所へ向かった仲間たちが戻ってこないんだ･･････ 嫌な予感しかしない。
+		<text>数日前、ある場所へ向かった仲間たちが戻ってこないんだ⋯ 嫌な予感しかしない。
 \nちょうどその辺りで、化け物の中の化け物─「主」みたいな奴を見たって噂があってな。
 \nあんた、その場所へ行って様子を見てきてくれないか？
 \nもしヤバそうなのがいたら、誰かがまた犠牲になる前に仕留めてほしいんだ。頼めるか？</text>
@@ -1301,7 +1301,7 @@
 	<string id="simulation_task_45_finish">
 		<text>ははっ、やったな！あんたならやってくれると思ってたよ。ありがとな、マジで助かる。
 \n俺もみんなも“怪我”を治さないといけなくてな、まさにタイミングばっちりだよ。
-\nまさか、何か試したりしてないよな？あれは普通のストーカーにはキツすぎる代物だ･･････
+\nまさか、何か試したりしてないよな？あれは普通のストーカーにはキツすぎる代物だ⋯
 \n─まあいいさ、これが報酬だ。本当にありがとよ。</text>
 	</string>
 
@@ -1314,7 +1314,7 @@
 	</string>
 	<string id="simulation_task_46_about">
 		<text>さっきミュータントに襲われて、重要な文書を隠し場所に残したまま逃げちまった。
-\n正直、もう一度あそこに戻る勇気はない･･････ 代わりに取ってきてくれたら、報酬を払うよ。</text>
+\n正直、もう一度あそこに戻る勇気はない⋯ 代わりに取ってきてくれたら、報酬を払うよ。</text>
 	</string>
 	<string id="simulation_task_46_finish">
 		<text>感謝するよ、ストーカー！</text>
@@ -1362,13 +1362,13 @@
 \n代わりに、あんたが届けてくれないか？報酬は向こうで俺の友人から受け取ってくれ。</text>
 	</string>
 	<string id="simulation_task_47_finish">
-		<text>ありがとう･･････</text>
+		<text>ありがとう⋯</text>
 	</string>
 	<string id="st_simulation_task_47_0">
 		<text>渡したい荷物がある。$nameから頼まれたものだ。</text>
 	</string>
 	<string id="st_simulation_task_47_1">
-		<text>ようやく来たか･･････ ありがとう。
+		<text>ようやく来たか⋯ ありがとう。
 \n友人にはこっちから連絡しておくよ。その前に、これが配達の料金だ。</text>
 	</string>
 	<string id="simulation_task_48_name">
@@ -1386,7 +1386,7 @@
 \n荷物を任せることは、あらかじめ伝えておくよ。報酬は本人から受け取ってくれ。</text>
 	</string>
 	<string id="simulation_task_48_finish">
-		<text>ありがとう･･････</text>
+		<text>ありがとう⋯</text>
 	</string>
 	<string id="st_simulation_task_48_0">
 		<text>渡したい荷物がある。$nameから頼まれたものだ。</text>
@@ -1410,14 +1410,14 @@
 \n支払いはあいつにやらせる。だから頼む、これを持っていってくれ。</text>
 	</string>
 	<string id="simulation_task_49_finish">
-		<text>ありがとう･･････</text>
+		<text>ありがとう⋯</text>
 	</string>
 	<string id="st_simulation_task_49_0">
 		<text>渡したい荷物がある。$nameから頼まれたものだ。</text>
 	</string>
 	<string id="st_simulation_task_49_1">
 		<text>やっとあの野郎に俺のメッセージが届いたか！
-\nおっと、報酬だったな･･････ これだ、受け取ってくれ。よくやったぞ。</text>
+\nおっと、報酬だったな⋯ これだ、受け取ってくれ。よくやったぞ。</text>
 	</string>
 
 	<!-- Take Measurements of Anomaly Field Simulation Task -->
@@ -1501,8 +1501,8 @@
 \nそれを使えば、分隊の最後の居場所を突き止められるはずだ。</text>
 	</string>
 	<string id="simulation_task_52_finish">
-		<text>気の毒な奴らだ･･････ このPDAには彼らの最後の瞬間が記録されている。
-\n･･････どうやら、待ち伏せされたようだな。ありがとう。これがあんたの報酬だ。</text>
+		<text>気の毒な奴らだ⋯ このPDAには彼らの最後の瞬間が記録されている。
+\n⋯どうやら、待ち伏せされたようだな。ありがとう。これがあんたの報酬だ。</text>
 	</string>
 	
 	<!-- FIND SUPPLIES FOR RENEGADE TASK -->
@@ -1555,7 +1555,7 @@
 	</string>
 	<string id="simulation_task_55_fetch_about">
 		<text>%sをいくつか持ってこい。報酬はきっちり出すぜ。
-\n･･････クソッ、アレを思い浮かべるだけでよだれが止まらねえ。</text>
+\n⋯クソッ、アレを思い浮かべるだけでよだれが止まらねえ。</text>
 	</string>
 	<string id="simulation_task_55_fetch_finish">
 		<text>やったぜ！これで今夜は飢えずに済む！ありがとよ、これが約束の取り分だ。
@@ -1640,7 +1640,7 @@
 	</string>
 	<string id="simulation_task_60_fetch_about">
 		<text>依頼主がアーティファクトの研究をしていて、「%s」が必要だ。
-\nそして、その回収任務に選ばれた幸運な男は･･････ そう、俺だ。
+\nそして、その回収任務に選ばれた幸運な男は⋯ そう、俺だ。
 \n頼む、このアーティファクトを見つけてきてくれ。かなりいい報酬を用意してある。</text>
 	</string>
 	<string id="simulation_task_60_fetch_finish">
@@ -1748,7 +1748,7 @@
 \nだから、朝になる前にあのクソ野郎を狩りに行こうと思ってる。お前も参加するか？</text>
 	</string>
 	<string id="simulation_task_66_finish">
-		<text>ふぅ。危なかった･･････ 本当に助かったよ。これがあんたの分だ、お疲れさん。</text>
+		<text>ふぅ。危なかった⋯ 本当に助かったよ。これがあんたの分だ、お疲れさん。</text>
 	</string>
 	<string id="simulation_task_67_name">
 		<text>獣退治</text>
@@ -1763,7 +1763,7 @@
 \n一緒にあの獣を討ち倒そう。どうだ？</text>
 	</string>
 	<string id="simulation_task_67_finish">
-		<text>やった･･････ よくやったぞ、友よ。これを受け取ってくれ。
+		<text>やった⋯ よくやったぞ、友よ。これを受け取ってくれ。
 \nあんたにはひとつ借りができたな。</text>
 	</string>
 	
@@ -1801,7 +1801,7 @@
 \n良い報酬を用意しておくよ、きっと気に入るはずさ。</text>
 	</string>
 	<string id="simulation_task_69_fetch_finish">
-		<text>ついに見つけてくれたか！どれだけこれを探し求めていたことか･･････
+		<text>ついに見つけてくれたか！どれだけこれを探し求めていたことか⋯
 \n報酬だ、受け取ってくれ。</text>
 	</string>
 	
@@ -1839,7 +1839,7 @@
 \n報酬は用意してある。きっと気に入るはずだ。</text>
 	</string>
 	<string id="simulation_task_71_fetch_finish">
-		<text>やっとか！どれだけこいつを探し回ってたか、お前にはわからないだろうな･･････
+		<text>やっとか！どれだけこいつを探し回ってたか、お前にはわからないだろうな⋯
 \nほら、約束の報酬だ。</text>
 	</string>
 	
@@ -1858,7 +1858,7 @@
 \nあんたが喜びそうな、素晴らしい報酬を用意しとくよ。</text>
 	</string>
 	<string id="simulation_task_72_fetch_finish">
-		<text>やっとか！俺がこいつをどれだけ探していたか、あんたにはわからないだろうな･･････
+		<text>やっとか！俺がこいつをどれだけ探していたか、あんたにはわからないだろうな⋯
 \nこれを受け取ってくれ。報酬だ。</text>
 	</string>
 	
@@ -1871,7 +1871,7 @@
 	</string>
 	<string id="simulation_task_73_about">
 		<text>なあ、ちょっと聞いてくれ。
-\nこれが軍規違反に当たることはわかっているが･･････ 俺の任期はもうすぐ終わりだ。
+\nこれが軍規違反に当たることはわかっているが⋯ 俺の任期はもうすぐ終わりだ。
 \nだから、土産を持ち帰りたいと思ってる。アーティファクトを持ってきてくれないか？</text>
 	</string>
 	<string id="simulation_task_73_fetch_about">
@@ -1896,7 +1896,7 @@
 	</string>
 	<string id="simulation_task_74_fetch_about">
 		<text>%sを手に入れてくれたら、相応の報酬を出そう。
-\nふむ･･････ どう調理してやるか、考えるだけで腹が減ってきた。</text>
+\nふむ⋯ どう調理してやるか、考えるだけで腹が減ってきた。</text>
 	</string>
 	<string id="simulation_task_74_fetch_finish">
 		<text>よし、助かるよ。今夜の夕食が楽しみだ！ありがとう。これが報酬だ。
@@ -1917,7 +1917,7 @@
 	</string>
 	<string id="simulation_task_75_fetch_about">
 		<text>%sがいくつか手に入ったら、俺のところに持ってきてくれ。
-\nあんたが満足するだけの礼はするぜ･･････ ああ、想像しただけでよだれが出てきた。</text>
+\nあんたが満足するだけの礼はするぜ⋯ ああ、想像しただけでよだれが出てきた。</text>
 	</string>
 	<string id="simulation_task_75_fetch_finish">
 		<text>よし！今夜はうまいもんが食えそうだ！ありがとう、ストーカー。これが報酬だ。
@@ -1936,7 +1936,7 @@
 	</string>
 	<string id="simulation_task_76_fetch_about">
 		<text>%sをいくつか持ってきてくれたら、きっちり払ってやるぜ。
-\n･･････クソ、想像しただけでよだれが出てきやがった。</text>
+\n⋯クソ、想像しただけでよだれが出てきやがった。</text>
 	</string>
 	<string id="simulation_task_76_fetch_finish">
 		<text>よっしゃ！今夜はご馳走だな！ありがとよ、これが約束の報酬だ。
@@ -1955,7 +1955,7 @@
 	</string>
 	<string id="simulation_task_77_fetch_about">
 		<text>%sをいくつか持ってこい。報酬はきっちり出すぜ。
-\n･･････クソッ、アレを思い浮かべるだけでよだれが止まらねえ。</text>
+\n⋯クソッ、アレを思い浮かべるだけでよだれが止まらねえ。</text>
 	</string>
 	<string id="simulation_task_77_fetch_finish">
 		<text>やったぜ！これで今夜は飢えずに済む！ありがとよ、これが約束の取り分だ。
@@ -1973,11 +1973,11 @@
 	</string>
 	<string id="simulation_task_78_fetch_about">
 		<text>%sを捧げれば、相応の対価を授けよう。
-\nああ･･････ 想像するだけで、渇きが止まらん。</text>
+\nああ⋯ 想像するだけで、渇きが止まらん。</text>
 	</string>
 	<string id="simulation_task_78_fetch_finish">
 		<text>来たか。今夜、聖なる糧を得たのだ。感謝する。これが授かりものだ。
-\nそれと･･････ この弾薬は私の武器には適合しない。お前に与えよう。</text>
+\nそれと⋯ この弾薬は私の武器には適合しない。お前に与えよう。</text>
 	</string>
 	<string id="simulation_task_79_name">
 		<text>%sを手に入れる</text>
@@ -1992,7 +1992,7 @@
 	</string>
 	<string id="simulation_task_79_fetch_about">
 		<text>%sをいくつか調達してこい。見返りは約束する。
-\n･･････くそ、想像しただけで唾液が出てきやがる。</text>
+\n⋯くそ、想像しただけで唾液が出てきやがる。</text>
 	</string>
 	<string id="simulation_task_79_fetch_finish">
 		<text>よし！これで今夜はマシな飯を拝める。感謝するぞ。これが報酬だ。
@@ -2010,7 +2010,7 @@
 	</string>
 	<string id="simulation_task_80_fetch_about">
 		<text>なあ、%sを分けてくれよ。埋め合わせはたっぷりしてやるからさ。
-\n･･････おっと、想像しただけでよだれが止まらねえぜ。</text>
+\n⋯おっと、想像しただけでよだれが止まらねえぜ。</text>
 	</string>
 	<string id="simulation_task_80_fetch_finish">
 		<text>最高だ！今夜は宴会だな！ありがとよ。これが報酬だ。
@@ -2029,7 +2029,7 @@
 	</string>
 	<string id="simulation_task_81_fetch_about">
 		<text>%sを採取できたら、私のところへ持ってきてほしい。
-\n報酬はきっちり払おう･･････ おっと、つい味を想像してしまったよ。</text>
+\n報酬はきっちり払おう⋯ おっと、つい味を想像してしまったよ。</text>
 	</string>
 	<string id="simulation_task_81_fetch_finish">
 		<text>素晴らしい！今夜の夕食が楽しみだよ。ありがとう、ストーカー。これが報酬だ。
@@ -2048,11 +2048,11 @@
 	</string>
 	<string id="simulation_task_82_fetch_about">
 		<text>%sを調達してこい。こちらには相応の報酬を支払う用意がある。
-\n･･････ふむ、想像しただけで食欲が湧いてきた。</text>
+\n⋯ふむ、想像しただけで食欲が湧いてきた。</text>
 	</string>
 	<string id="simulation_task_82_fetch_finish">
 		<text>よくやった。今夜はまともな飯にありつけそうだ。恩に切るぞ。これが報酬だ。
-\n･･････それと、この弾薬も持っていけ。俺のライフルには不要なものだからな。</text>
+\n⋯それと、この弾薬も持っていけ。俺のライフルには不要なものだからな。</text>
 	</string>
 	
 		<!-- FIND MUTANT PARTS FOR LONERS TASK -->
@@ -2711,8 +2711,8 @@
 		<text>Freedomのメンバーから%sを持ってくるよう頼まれた。</text>
 	</string>
 	<string id="simulation_task_122_about">
-		<text>よぉ、兄弟、%sを･･････ その･･････ 持ってきてくれないか？
-\n俺は中毒者じゃないんだけどさ･･････ ちょっとしたストレスを解消したいんだよ、な？
+		<text>よぉ、兄弟、%sを⋯ その⋯ 持ってきてくれないか？
+\n俺は中毒者じゃないんだけどさ⋯ ちょっとしたストレスを解消したいんだよ、な？
 \nゾーンにいるとマジでストレスが溜まるんだよ。この緊張を落ち着かせるには
 \nどうしても必要なものなんだ。頼むよ、困ってる兄弟を助けてくれないか？</text>
 	</string>
@@ -2745,7 +2745,7 @@
 		<text>Clear Skyの隊員から請け負った暗殺任務を代行する。</text>
 	</string>
 	<string id="simulation_task_124_about">
-		<text>ああ･･････ 仕事を抱え込みすぎたな。なあ、俺の仕事を一つ引き受けてくれないか？
+		<text>ああ⋯ 仕事を抱え込みすぎたな。なあ、俺の仕事を一つ引き受けてくれないか？
 \nもちろん、報酬の大部分はあんたに譲るよ。どうだ？</text>
 	</string>
 	<string id="simulation_task_124_finish">
@@ -2764,7 +2764,7 @@
 \n教えてやってもいいが、お前には近づくことすら無理だろうな。これは賭けだ。</text>
 	</string>
 	<string id="simulation_task_125_finish">
-		<text>マジかよ？本当にやりやがったのか？クソッ･･････
+		<text>マジかよ？本当にやりやがったのか？クソッ⋯
 \nお前に少しでも勝ち目があるなんて知っていれば、こんな賭けはしなかったのにな。
 \nまあいい、約束は約束だ。これを持っていきな。</text>
 	</string>
@@ -2800,7 +2800,7 @@
 
 	<!-- HOSTAGE INTERACTION  TEXT -->
 	<string id="hostage_companion_task_1_start_dialog_1">
-		<text>助かった！あと数分遅かったらどうなっていたか･･････
+		<text>助かった！あと数分遅かったらどうなっていたか⋯
 \nいや、考えたくもない。命を救ってくれた恩は忘れないよ。</text>
 	</string>
 	<string id="hostage_companion_task_1_actor_reply">

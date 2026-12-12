@@ -3,7 +3,7 @@
 
 <!-- (Bandit ground leader) -->
 	<string id="st_agr_u_bandit_boss_dialog_start_0">
-		<text>誰だお前･･････ こんなクソみたいな場所に何の用だ！？</text>
+		<text>誰だお前⋯ こんなクソみたいな場所に何の用だ！？</text>
 	</string>
 	<string id="st_agr_u_bandit_boss_dialog_start_1a">
 		<text>宝探しだよ。そっちは何か手に入れたか？</text>
@@ -16,46 +16,46 @@
 		<text>ただの探索だ。こんな場所でも、何が見つかるかわからないからな。</text>
 	</string>
 	<string id="st_agr_u_bandit_boss_dialog_start_1b_1">
-		<text>ゾーンの中なら行ける場所は山ほどあるってのに、わざわざここを選ぶとはな･･････
+		<text>ゾーンの中なら行ける場所は山ほどあるってのに、わざわざここを選ぶとはな⋯
 \nお前、変わってるな。</text>
 	</string>
 	<string id="st_agr_u_bandit_boss_dialog_start_1c">
 		<text>任務で来たんだ。</text>
 	</string>
 	<string id="st_agr_u_bandit_boss_dialog_start_1c_1">
-		<text>あー、そうか･･････ ここに来るとはツイてねえな。俺らも似たようなもんさ。</text>
+		<text>あー、そうか⋯ ここに来るとはツイてねえな。俺らも似たようなもんさ。</text>
 	</string>
 	<string id="st_agr_u_bandit_boss_dialog_ask_0">
 		<text>それで、あんたは？何しにここへ来たんだ？</text>
 	</string>
 	<string id="st_agr_u_bandit_boss_dialog_ask_1">
-		<text>俺はリーファーだ。数日前に仲間とここに来たんだが･･････ 全部スルタンのせいさ。
+		<text>俺はリーファーだ。数日前に仲間とここに来たんだが⋯ 全部スルタンのせいさ。
 \n「安心しろよ、あそこはもう廃墟だ」とか、「怖いものなんて何もねえよ」って言われてな。
-\nどこが廃墟だよ？ふざけやがって･･････ 昨日の夜、どっから湧いたかわからねえ化け物に
+\nどこが廃墟だよ？ふざけやがって⋯ 昨日の夜、どっから湧いたかわからねえ化け物に
 \n襲われて、命からがら逃げてきた。ここまで引き返して、それっきり身動きが取れねえ。
 
 \n\n一応、この辺に落ちてる使えそうなブツを探せって指示なんだがな。
 \n噂じゃ、この辺にストレロックの隠れ家があって、ヤツの私物が残ってるんだとよ。
-\nスルタンがそれを欲しがってる理由はわからねえが･･････
+\nスルタンがそれを欲しがってる理由はわからねえが⋯
 \n手ぶらで帰ったらスードウドッグのエサにするって脅されたんだ。</text>
 	</string>
 	<string id="st_agr_u_bandit_boss_dialog_ask_2">
 		<text>それはひどいな。俺が手伝おうか？</text>
 	</string>
 	<string id="st_agr_u_bandit_boss_dialog_ask_5">
-		<text>お前が？そうだな･･････ 猫の手でも借りたい気分だが、マジで危険だぞ？</text>
+		<text>お前が？そうだな⋯ 猫の手でも借りたい気分だが、マジで危険だぞ？</text>
 	</string>
 	<string id="st_agr_u_bandit_boss_dialog_ask_6">
 		<text>様子を見ながら、一緒に探すのはどうだ？</text>
 	</string>
 	<string id="st_agr_u_bandit_boss_dialog_ask_7">
-		<text>クソッ･･････ どうすりゃいいんだよ･･････ あんな化け物、もう二度と見たくねえんだ･･････</text>
+		<text>クソッ⋯ どうすりゃいいんだよ⋯ あんな化け物、もう二度と見たくねえんだ⋯</text>
 	</string>
 	<string id="st_agr_u_bandit_boss_dialog_ask_72">
-		<text>･･････</text>
+		<text>⋯</text>
 	</string>
 	<string id="st_agr_u_bandit_boss_dialog_ask_73">
-		<text>ああ、クソが･･････ どうせ手ぶらじゃ戻れねえしな。やるしかねえか。</text>
+		<text>ああ、クソが⋯ どうせ手ぶらじゃ戻れねえしな。やるしかねえか。</text>
 	</string>
 	<string id="st_agr_u_bandit_boss_dialog_ask_71">
 		<text>行くぞ。</text>
@@ -76,7 +76,7 @@
 		<text>ほら。ブリーフケースを見つけたぞ。</text>
 	</string>
 	<string id="st_agr_u_bandit_boss_dialog_ask_9">
-		<text>なんだそりゃ･･････ 偽物じゃねえよな！？</text>
+		<text>なんだそりゃ⋯ 偽物じゃねえよな！？</text>
 	</string>
 	<string id="st_agr_u_bandit_boss_dialog_ask_10">
 		<text>それは考えすぎだな。ほら、自分で見てみろ。</text>
@@ -85,7 +85,7 @@
 		<text>悪いが、これは俺が預かっておく。</text>
 	</string>
 	<string id="st_agr_u_bandit_boss_dialog_ask_12">
-		<text>おい･･････ 本気でそう言ってるのかよ？</text>
+		<text>おい⋯ 本気でそう言ってるのかよ？</text>
 	</string>
 	<string id="st_agr_u_bandit_boss_dialog_ask_13">
 		<text>そうだ。</text>
@@ -97,7 +97,7 @@
 		<text>おい、ふざけんなよ。こっちは忙しいんだ。</text>
 	</string>
 	<string id="st_agr_u_bandit_boss_dialog_give_docs_1">
-		<text>マジで･･････ 何て言ったらいいかわからねえ。
+		<text>マジで⋯ 何て言ったらいいかわからねえ。
 \nやっとこのクソったれな場所から出られる。俺はこれを持ってスルタンのところに戻る。
 \nここにいる仲間たちには、色々と片付けてから合流させよう。
 
@@ -107,7 +107,7 @@
 		<text>他に用事があるんでな。また今度な。</text>
 	</string>
 	<string id="st_agr_u_bandit_boss_dialog_give_docs_3">
-		<text>そうか。じゃあその前に･･････ これをやるよ。
+		<text>そうか。じゃあその前に⋯ これをやるよ。
 \n探索してたときに、光ってるアノマリーの中で見つけたんだ。
 \n助けてくれた礼だと思ってくれ。お前ならうまく使えるだろう。</text>
 	</string>
@@ -125,7 +125,7 @@
 	</string>
 	<string id="st_agr_u_bandit_boss_dialog_arrived_1">
 		<text>助かったよ、相棒。お前のことは忘れねえ。ほら、これを受け取ってくれ。
-\n俺が･･････ あー･･････ 俺らが探索してたときに見つけた、キラキラ光るアーティファクトだ。
+\n俺が⋯ あー⋯ 俺らが探索してたときに見つけた、キラキラ光るアーティファクトだ。
 \n手間をかけさせた礼だと思ってくれ。</text>
 	</string>
 	<string id="st_agr_u_bandit_boss_dialog_arrived_2">

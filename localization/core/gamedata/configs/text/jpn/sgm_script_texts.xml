@@ -41,7 +41,7 @@
 -->
 
     <string id="zat_sich_minigame_21_point_dialog_1">
-		<text>ちょっと聞いてもいいかな･･････%c[d_orange] [ブラックジャック]</text>
+		<text>ちょっと聞いてもいいかな⋯%c[d_orange] [ブラックジャック]</text>
 	</string>
         <string id="zat_sich_minigame_21_point_dialog_2">
 		<text>何の用だ？</text>
@@ -79,7 +79,7 @@
 
 
     <string id="skraga_21_point_dialog_1">
-		<text>なあ、ちょっと聞いてもいいか･･････%c[d_orange] [ブラックジャック]</text>
+		<text>なあ、ちょっと聞いてもいいか⋯%c[d_orange] [ブラックジャック]</text>
 	</string>
         <string id="skraga_21_point_dialog_2">
 		<text>何だ？</text>
@@ -180,7 +180,7 @@
 		<text>ブラックジャックはどうだ？</text>
 	</string>
         <string id="saxarov_21_point_dialog_4">
-		<text>まあ、忙しくないこともないが･･････ 1試合くらいなら時間はある。</text>
+		<text>まあ、忙しくないこともないが⋯ 1試合くらいなら時間はある。</text>
 	</string>
         <string id="saxarov_21_point_dialog_5">
 		<text>よし、やろう。</text>
@@ -235,7 +235,7 @@
 		<text>ああ、言ってみな。</text>
 	</string>
         <string id="jup_barmen_minigame_21_point_dialog_3">
-		<text>この店のどこかにトランプがあるはずなんだが･･････ ゲームでもどうだ？</text>
+		<text>この店のどこかにトランプがあるはずなんだが⋯ ゲームでもどうだ？</text>
 	</string>
         <string id="jup_barmen_minigame_21_point_dialog_4">
 		<text>いいぞ、やるか！</text>

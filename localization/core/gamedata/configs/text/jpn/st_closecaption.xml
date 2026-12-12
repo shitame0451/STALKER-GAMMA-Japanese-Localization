@@ -205,10 +205,10 @@
     <text>もしアーティファクトを見つけたら、俺に見せに来いよ。</text>
   </string>
   <string id="zat_a2_stalker_barmen_farewell_angry_1">
-    <text>俺たちがここで何しているかって？･･････は？そうだ･･････ 出口はあっちだ。出て行きな。</text>
+    <text>俺たちがここで何しているかって？⋯は？そうだ⋯ 出口はあっちだ。出て行きな。</text>
   </string>
   <string id="zat_a2_stalker_barmen_farewell_angry_2">
-    <text>おいおい･･････ さっさと出て行けよ。お前みたいな寄生虫に関わってる暇はないんだ。</text>
+    <text>おいおい⋯ さっさと出て行けよ。お前みたいな寄生虫に関わってる暇はないんだ。</text>
   </string>
   <string id="zat_a2_stalker_barmen_greeting_1">
     <text>やぁ、これはごきげんよう！俺たちの粗末な船に今日は何を持ってきてくれたんだ？</text>
@@ -232,7 +232,7 @@
     <text>我々のアナリストが長い間調べていたんだが、ゾーンにおける機密研究情報を見つけることができるのは、おそらくX-8研究所だな。</text>
   </string>
   <string id="zat_b100_heli_2_maps">
-    <text>おそらく、まだ飛行している間に操縦士が死んだことにより、ヘリは制御不能に陥ったようだな。搭載されていたコンピュータは幸運に恵まれていたようだが。何か使える物がないか見てみよう･･････ ほう、いくつかマーキングの付いた、この辺りの地図か。使えそうだ。</text>
+    <text>おそらく、まだ飛行している間に操縦士が死んだことにより、ヘリは制御不能に陥ったようだな。搭載されていたコンピュータは幸運に恵まれていたようだが。何か使える物がないか見てみよう⋯ ほう、いくつかマーキングの付いた、この辺りの地図か。使えそうだ。</text>
   </string>
   <string id="zat_b101_both_heli_info">
     <text>これも電子機器が焼けている、だがエミッション保護システムは何事もない。どういうことだ？</text>
@@ -337,7 +337,7 @@
     <text>おいベアード、見ろよ、古い浚渫船で見つけてきたんだ。こりゃいったいなんだと思う？</text>
   </string>
   <string id="zat_b14_scene_1_linker_reply">
-    <text>おお、こいつは奇妙なモンだな･･････！こんなモン今まで見たことがないな。よし、俺が買い取ろう。</text>
+    <text>おお、こいつは奇妙なモンだな⋯！こんなモン今まで見たことがないな。よし、俺が買い取ろう。</text>
   </string>
   <string id="zat_b14_scene_1_stalker_bye">
     <text>そうだな、もっとたくさん仕事をこなしていけば、どこへ行けば俺に会えるかわかるようになるさ。</text>
@@ -346,10 +346,10 @@
     <text>よし、そのまま行け。今のことを忘れるな、絶対だ。</text>
   </string>
   <string id="zat_b14_scene_1_stalker_teach_actor">
-    <text>おぉ、お前･･････ 俺には金が必要で、それはお前も一緒。だろ？</text>
+    <text>おぉ、お前⋯ 俺には金が必要で、それはお前も一緒。だろ？</text>
   </string>
   <string id="zat_b18_noah_breakdown">
-    <text>ああぁぁ･･････ ここだ！もう終わりだ！ミュータント･･････ ミュータントがそこらじゅうに！</text>
+    <text>ああぁぁ⋯ ここだ！もう終わりだ！ミュータント⋯ ミュータントがそこらじゅうに！</text>
   </string>
   <string id="zat_b18_noah_gave_first_artefact">
     <text>ゾーンがミュータントでごった返すようになれば、こんなガラクタじゃ助からん。ほら、そいつを持って失せろ！</text>
@@ -367,7 +367,7 @@
     <text>失せろ怪物ども、もしくは皆殺しされてぇか！</text>
   </string>
   <string id="zat_b18_noah_greetings_3">
-    <text>またミュータントが･･････ ゲス野郎どもめ！</text>
+    <text>またミュータントが⋯ ゲス野郎どもめ！</text>
   </string>
   <string id="zat_b18_noah_no_talk_1">
     <text>ほっといてくれ。</text>
@@ -400,7 +400,7 @@
     <text>やぁ、ストーカー。調子はどうだい？</text>
   </string>
   <string id="zat_b22_stalker_medic_diary">
-    <text>録音番号12。私の研究はもうオシマイだ･･････ 野営地の人間たちが何かを疑い始めている。グラウスとダニラはブラッドサッカー狩りを計画している･･････ いつ彼らにバレてしまうんだろう･･････ 血の入った瓶を分類して、どれが汚染されているかを調べないと･･････ 誰か来る･･････ 録音番号13。私はもうオシマイだ。すべてが悪い方へ向かってしまった。最初はあのおせっかいなハンター、そして今度はグラウス･･････ このままでは逃げられない。彼らは迎えに来る。わかっているんだ･･････ そんなことはどうでもいい･･････ このままだと私はヘモグロビン依存症の症状ですぐに死ぬだろう。病気で死ぬより、銃弾で死ぬほうがマシだ。</text>
+    <text>録音番号12。私の研究はもうオシマイだ⋯ 野営地の人間たちが何かを疑い始めている。グラウスとダニラはブラッドサッカー狩りを計画している⋯ いつ彼らにバレてしまうんだろう⋯ 血の入った瓶を分類して、どれが汚染されているかを調べないと⋯ 誰か来る⋯ 録音番号13。私はもうオシマイだ。すべてが悪い方へ向かってしまった。最初はあのおせっかいなハンター、そして今度はグラウス⋯ このままでは逃げられない。彼らは迎えに来る。わかっているんだ⋯ そんなことはどうでもいい⋯ このままだと私はヘモグロビン依存症の症状ですぐに死ぬだろう。病気で死ぬより、銃弾で死ぬほうがマシだ。</text>
   </string>
   <string id="zat_b22_stalker_medic_farewell_1">
     <text>やぁどうも、それじゃ。</text>
@@ -412,13 +412,13 @@
     <text>今回はなんだ？ケガかい？それとも放射線障害かい？</text>
   </string>
   <string id="zat_b22_stalker_medic_greeting_2">
-    <text>今はダメだ･･････ いいか？</text>
+    <text>今はダメだ⋯ いいか？</text>
   </string>
   <string id="zat_b22_stalker_medic_hello">
-    <text>いつまでも隠し通せるとは思ってなかったさ･･････ 聞きたいことがあるんだろ？何でも聞いてくれ。</text>
+    <text>いつまでも隠し通せるとは思ってなかったさ⋯ 聞きたいことがあるんだろ？何でも聞いてくれ。</text>
   </string>
   <string id="zat_b28_heli_3_evacuation_points">
-    <text>うーむ、搭載機器からのデータは･･････ おや、スティングレイ3のエンジンは2基とも停止したのか。さて、他には？･･････地図の想定撤収地点「B2」「B28」「B205」にマークがある。面白い。</text>
+    <text>うーむ、搭載機器からのデータは⋯ おや、スティングレイ3のエンジンは2基とも停止したのか。さて、他には？⋯地図の想定撤収地点「B2」「B28」「B205」にマークがある。面白い。</text>
   </string>
   <string id="zat_b29_stalker_rival_1_order_ready">
     <text>注文の品を見つけた。アーティファクトを受け取れ。</text>
@@ -430,43 +430,43 @@
     <text>どうよ、ストーカー？</text>
   </string>
   <string id="zat_b3_tech_drunk">
-    <text>うぅ･･････ 何がいるんだ･･････？</text>
+    <text>うぅ⋯ 何がいるんだ⋯？</text>
   </string>
   <string id="zat_b3_tech_drunk_discount">
-    <text>うん･･････ 何か忘れ物か？</text>
+    <text>うん⋯ 何か忘れ物か？</text>
   </string>
   <string id="zat_b3_tech_no_sleep_1">
-    <text>んぁぁぁ？なんなんだぁ？おい、寝かせてくれよ。んぁ･･････</text>
+    <text>んぁぁぁ？なんなんだぁ？おい、寝かせてくれよ。んぁ⋯</text>
   </string>
   <string id="zat_b3_tech_no_sleep_2">
-    <text>おいおい、ほっといてくれ･･････！</text>
+    <text>おいおい、ほっといてくれ⋯！</text>
   </string>
   <string id="zat_b3_tech_no_sleep_3">
-    <text>これは･･････ もう1本持ってこい！</text>
+    <text>これは⋯ もう1本持ってこい！</text>
   </string>
   <string id="zat_b3_tech_realy_drunk">
-    <text>何だ･･････ お前のためになんかできるか？･･････</text>
+    <text>何だ⋯ お前のためになんかできるか？⋯</text>
   </string>
   <string id="zat_b3_tech_realy_drunk_discount">
-    <text>あぁ･･････ えー、お前か･･････ 来いよほら！</text>
+    <text>あぁ⋯ えー、お前か⋯ 来いよほら！</text>
   </string>
   <string id="zat_b3_tech_see_produce_62">
-    <text>うあぁぁあ？まさか6･･････ 62･･････？有り得ねぇ。</text>
+    <text>うあぁぁあ？まさか6⋯ 62⋯？有り得ねぇ。</text>
   </string>
   <string id="zat_b3_tech_sleep_1">
     <text>［眠りに落ちた］</text>
   </string>
   <string id="zat_b3_tech_sleep_2">
-    <text>･･････お前に言っとくが、ジュースが足りねぇ･･････</text>
+    <text>⋯お前に言っとくが、ジュースが足りねぇ⋯</text>
   </string>
   <string id="zat_b3_tech_sleep_3">
     <text>［眠りに落ちた］</text>
   </string>
   <string id="zat_b3_tech_sleep_4">
-    <text>へい、みんな、おい、どこ行くんだ･･････？あー、俺は･･････ 俺はここにいるよ･･････</text>
+    <text>へい、みんな、おい、どこ行くんだ⋯？あー、俺は⋯ 俺はここにいるよ⋯</text>
   </string>
   <string id="zat_b3_tech_sober">
-    <text>よぉ･･････</text>
+    <text>よぉ⋯</text>
   </string>
   <string id="zat_b3_tech_take_first_dose">
     <text>俺の手腕に乾杯！</text>
@@ -484,7 +484,7 @@
     <text>さあ、むこうへ行った！行った！</text>
   </string>
   <string id="zat_b30_owl_stalker_trader_farewell_2">
-    <text>ドアにぶつからないようにな･･････</text>
+    <text>ドアにぶつからないようにな⋯</text>
   </string>
   <string id="zat_b30_owl_stalker_trader_greeting_1">
     <text>で、何か目新しい物が？</text>
@@ -502,7 +502,7 @@
     <text>危ない！別の奴だ！</text>
   </string>
   <string id="zat_b38_stalker_cop_appear">
-    <text>聞こえたか？･･････あぁ、忘れてくれ</text>
+    <text>聞こえたか？⋯あぁ、忘れてくれ</text>
   </string>
   <string id="zat_b38_stalker_cop_bloodsuckers_no_sleep">
     <text>奴らが目を覚ました！逃げろ！</text>
@@ -511,7 +511,7 @@
     <text>シーッ！クソッ。おねんねしてるブラッドサッカーで一杯だ。気をつけろ、通り抜ける間どんな物音でも立てるな。</text>
   </string>
   <string id="zat_b38_stalker_cop_come_here_1">
-    <text>おい、あいつを見ろ！･･････あれが地下室への道に違いない。</text>
+    <text>おい、あいつを見ろ！⋯あれが地下室への道に違いない。</text>
   </string>
   <string id="zat_b38_stalker_cop_come_here_2">
     <text>拍手を頼む！ってね。じゃ、中を見てみるとするか。</text>
@@ -520,7 +520,7 @@
     <text>おい、大丈夫か？よし、この地下室を調べてみよう。</text>
   </string>
   <string id="zat_b38_stalker_cop_fear_end">
-    <text>ヒュー･･････ やりきったぜ。やつらの昼寝を邪魔せずにな。</text>
+    <text>ヒュー⋯ やりきったぜ。やつらの昼寝を邪魔せずにな。</text>
   </string>
   <string id="zat_b38_stalker_cop_find_lair_pda">
     <text>どうやら巣穴らしき場所を見つけたぜ。こっちに来てくれ、できるだけ急いでな！</text>
@@ -532,7 +532,7 @@
     <text>いったいなにやってんだお前？お前が撃ってるのは俺だぞ！</text>
   </string>
   <string id="zat_b38_stalker_cop_jump_down_1">
-    <text>さて、飛び込むしかないってことか･･････ ついてこい！</text>
+    <text>さて、飛び込むしかないってことか⋯ ついてこい！</text>
   </string>
   <string id="zat_b38_stalker_cop_jump_down_2">
     <text>あれが出口だ！飛び込め！</text>
@@ -544,10 +544,10 @@
     <text>よし、こいつでお終いだ。</text>
   </string>
   <string id="zat_b38_stalker_cop_not_a_hunter">
-    <text>ハンターはいない･･････ なんてこった！見ろよ、爪痕だよ。前に見つけた奴は爪痕がなかった。奇妙だな。</text>
+    <text>ハンターはいない⋯ なんてこった！見ろよ、爪痕だよ。前に見つけた奴は爪痕がなかった。奇妙だな。</text>
   </string>
   <string id="zat_b38_stalker_cop_not_a_hunter_1">
-    <text>この爪痕を見てみろ！おかしいな･･････</text>
+    <text>この爪痕を見てみろ！おかしいな⋯</text>
   </string>
   <string id="zat_b38_stalker_cop_not_a_hunter_2">
     <text>以前見つけた死体とはまるで違うな。</text>
@@ -559,7 +559,7 @@
     <text>警戒しろ！奴らはどこに潜んでいるかわからんぞ。</text>
   </string>
   <string id="zat_b38_stalker_cop_see_bloodsucker">
-    <text>そこに何かいるぞ･･････ 援護しろっ！</text>
+    <text>そこに何かいるぞ⋯ 援護しろっ！</text>
   </string>
   <string id="zat_b38_stalker_cop_sit">
     <text>伏せろ！</text>
@@ -592,7 +592,7 @@
     <text>息の根を止められる前に失せろ。</text>
   </string>
   <string id="zat_b44_stalker_barge_pda">
-    <text>カーダンは飲んだくれのジジイだ。それだけじゃない。奴は飲んだら、ケツを椅子から上げようともしないんだ。そのくせ、俺やジョーカーには「若いのに何もわかってない」と暴言を吐くんだ！･･････ははは。まあ、ジョーカーもたいしたもんだよ。怒られてカバンを持って消えていった。俺がカーダンを落ち着かせようとしている間に奴は出て行きやがって、どこに行ったのかもわからないのさ。俺はどうすればいいんだ？あのバカなジジイと飲むのか？いいや、あいつのウォッカは最悪だ！まったく。最初の頃はどれだけ期待されていたことか･･････</text>
+    <text>カーダンは飲んだくれのジジイだ。それだけじゃない。奴は飲んだら、ケツを椅子から上げようともしないんだ。そのくせ、俺やジョーカーには「若いのに何もわかってない」と暴言を吐くんだ！⋯ははは。まあ、ジョーカーもたいしたもんだよ。怒られてカバンを持って消えていった。俺がカーダンを落ち着かせようとしている間に奴は出て行きやがって、どこに行ったのかもわからないのさ。俺はどうすればいいんだ？あのバカなジジイと飲むのか？いいや、あいつのウォッカは最悪だ！まったく。最初の頃はどれだけ期待されていたことか⋯</text>
   </string>
   <string id="zat_b5_bandit_dealer_speak_1">
     <text>手短に言うと、俺たちはアーティファクトをいくつか持ってて、更に手に入れる事もできる。それで超一流の銃と金が必要ってわけだ、わかったか？</text>
@@ -646,7 +646,7 @@
     <text>よし、今すぐさっさと出て行きな、俺の気が変わらないうちにな！</text>
   </string>
   <string id="zat_b52_port_bandits_after_pay_snd_2">
-    <text>お前まだいるのか？俺はお前が思ってるほど我慢強くないぞ･･････</text>
+    <text>お前まだいるのか？俺はお前が思ってるほど我慢強くないぞ⋯</text>
   </string>
   <string id="zat_b52_port_bandits_after_pay_snd_3">
     <text>よし、これで終いだ！くたばれ！</text>
@@ -676,7 +676,7 @@
     <text>ストーカー！助けてくれ！</text>
   </string>
   <string id="zat_b7_bandit_boss_sultan_farewell_1">
-    <text>また会おうや･･････ もし無事でいられたらな。</text>
+    <text>また会おうや⋯ もし無事でいられたらな。</text>
   </string>
   <string id="zat_b7_bandit_boss_sultan_farewell_2">
     <text>またあとで話そう。お互い楽しい時間をな！</text>
@@ -688,7 +688,7 @@
     <text>ほう、ココまでたどり着けたって訳か？ブラボー！</text>
   </string>
   <string id="zat_b7_raider_after_bad">
-    <text>よし、終わったな･･････ それでお前はいったい何してやがったんだ？風景にでも見とれてたのか？</text>
+    <text>よし、終わったな⋯ それでお前はいったい何してやがったんだ？風景にでも見とれてたのか？</text>
   </string>
   <string id="zat_b7_raider_after_ok">
     <text>よし、終わったな！お前の手際には見惚れてしまったぜ。</text>
@@ -709,7 +709,7 @@
     <text>何をやっている、いつまで待たせるんだ。</text>
   </string>
   <string id="zat_b7_raiders_sneak_confuse">
-    <text>なんだ･･････！？奴ら姿をくらませたり、何かしてるのか？</text>
+    <text>なんだ⋯！？奴ら姿をくらませたり、何かしてるのか？</text>
   </string>
   <string id="zat_b7_raiders_to_boss">
     <text>おい、そこのお前、スルタンさんが話をしたいとよ。</text>
@@ -730,10 +730,10 @@
     <text>銃を納めろ、ストーカー。それとも、地面に這いつくばらせてやろうか！</text>
   </string>
   <string id="jup_a10_vano_need_help">
-    <text>クソ、どうすりゃいいんだ･･････？奴らの所に行けば、また利子を払わされる。だがもし行かなかったら、今度は命を払う羽目になっちまうし･･････</text>
+    <text>クソ、どうすりゃいいんだ⋯？奴らの所に行けば、また利子を払わされる。だがもし行かなかったら、今度は命を払う羽目になっちまうし⋯</text>
   </string>
   <string id="jup_a12_bandit_say_jump">
-    <text>さて･･････ お前のポケットの中でジャラジャラいっているモノに聞くって事か？･･････で、それは？</text>
+    <text>さて⋯ お前のポケットの中でジャラジャラいっているモノに聞くって事か？⋯で、それは？</text>
   </string>
   <string id="jup_a12_bandit_threat_to_prisoner">
     <text>一歩でも動くとコイツは死ぬぞ！</text>
@@ -772,7 +772,7 @@
     <text>俺たちが攻撃しながらそこに出てったら、あいつらは確実に彼を撃つぞ。</text>
   </string>
   <string id="jup_a12_stalker_diplomat_3_argue">
-    <text>俺たちは屈服したわけじゃない･･････！だが、あいつらの要求を満たすことが俺たちにできる唯一の選択だ。</text>
+    <text>俺たちは屈服したわけじゃない⋯！だが、あいつらの要求を満たすことが俺たちにできる唯一の選択だ。</text>
   </string>
   <string id="jup_a12_stalker_diplomat_no_talk">
     <text>俺はお前のことを信用していない。</text>
@@ -853,7 +853,7 @@
     <text>エミッションは過ぎ去った。皆が無事だといいがな。もし怪我をしたのならヤノフに来るといい、我々が助けよう。</text>
   </string>
   <string id="jup_a6_stalker_medik_farewell_1">
-    <text>次の患者！･･････じゃなくて･･････ お大事に！</text>
+    <text>次の患者！⋯じゃなくて⋯ お大事に！</text>
   </string>
   <string id="jup_a6_stalker_medik_farewell_2">
     <text>トラブルを起こさないようにな！</text>
@@ -871,7 +871,7 @@
     <text>警告！警告！エミッションが発生した！すぐに退避場所を見つけろ！</text>
   </string>
   <string id="jup_a9_actor_conservation_info">
-    <text>ふむ･･････ 地下道は閉鎖された後、何らかのガスで充満させられたみたいだな。</text>
+    <text>ふむ⋯ 地下道は閉鎖された後、何らかのガスで充満させられたみたいだな。</text>
   </string>
   <string id="jup_a9_actor_power_info">
     <text>これが地下道への入り口だ。発電機を起動させれば、通路を開けるはずだ。</text>
@@ -883,13 +883,13 @@
     <text>なああんた！「時は金なり」だ。待ちくたびれたから、分隊は引き上げるぞ。</text>
   </string>
   <string id="jup_b1_stalker_warning">
-    <text>きっ気を･･････ 気をつけろ、コントロ･･････ コントロー･･････「コントローラー」だ！</text>
+    <text>きっ気を⋯ 気をつけろ、コントロ⋯ コントロー⋯「コントローラー」だ！</text>
   </string>
   <string id="jup_b1_stalkers_aftershock_1">
-    <text>うう･･････ まったく･･････ 何だってんだ？また･･････ 何か･･････</text>
+    <text>うう⋯ まったく⋯ 何だってんだ？また⋯ 何か⋯</text>
   </string>
   <string id="jup_b1_stalkers_aftershock_2">
-    <text>おお･･････ 衝動･･････ ブレッ･･････ ひどい･･････！やばい、頭が死ぬほど痛い！</text>
+    <text>おお⋯ 衝動⋯ ブレッ⋯ ひどい⋯！やばい、頭が死ぬほど痛い！</text>
   </string>
   <string id="jup_b1_stalkers_first_stay">
     <text>俺たちはここであんたを待つよ。何が起きても援護は任せときな。</text>
@@ -898,10 +898,10 @@
     <text>ああっクソ！逃げたほうがいいぜ、プロント！</text>
   </string>
   <string id="jup_b1_stalkers_greeting">
-    <text>それで、あんたが穴の専門家かい？へへへ･･････ 心配ご無用、俺たちに任しとけばミュータント共なんざあっという間に片付けるぜ。</text>
+    <text>それで、あんたが穴の専門家かい？へへへ⋯ 心配ご無用、俺たちに任しとけばミュータント共なんざあっという間に片付けるぜ。</text>
   </string>
   <string id="jup_b1_stalkers_lair_check">
-    <text>うーん･･････ 落ち着いているようだな。前進するぞ。</text>
+    <text>うーん⋯ 落ち着いているようだな。前進するぞ。</text>
   </string>
   <string id="jup_b1_stalkers_monsters_beat_off">
     <text>大丈夫だ。少しばかりトゥシュカノがいるが、俺たちで片付ける。</text>
@@ -910,7 +910,7 @@
     <text>いまのやつで最後みたいだな。</text>
   </string>
   <string id="jup_b1_stalkers_psy_wound_1">
-    <text>あああ俺の中に！うわああ･･････</text>
+    <text>あああ俺の中に！うわああ⋯</text>
   </string>
   <string id="jup_b1_stalkers_second_stay">
     <text>行け！入り口をカバーする！</text>
@@ -919,13 +919,13 @@
     <text>ゾンビだ！</text>
   </string>
   <string id="jup_b10_stalker_drunk_no_meet_1">
-    <text>えーと･･････ あー･･････ え、えーと･･････</text>
+    <text>えーと⋯ あー⋯ え、えーと⋯</text>
   </string>
   <string id="jup_b10_stalker_drunk_no_meet_2">
     <text>は？何？</text>
   </string>
   <string id="jup_b10_stalker_drunk_no_meet_3">
-    <text>えー･･････ うーん･･････</text>
+    <text>えー⋯ うーん⋯</text>
   </string>
   <string id="jup_b10_ufo_memory_repaired_nitro">
     <text>よっ！ニトロだ。こっちに寄ってくれ、メモリモジュールの件だ。あんたを待ってるぜ。</text>
@@ -937,7 +937,7 @@
     <text>よし、一緒に行こうじゃないか。どんな戦士でも、俺のところに送ってくれれば、チームを作るよ。準備ができたら、声をかけてくれ。ニトロを拾ってジュピターに向かおう。</text>
   </string>
   <string id="jup_b19_freedom_yar_about_zombie_1">
-    <text>静かな村のようだ･･････ 俺たちが地元住民の邪魔をしなければな。</text>
+    <text>静かな村のようだ⋯ 俺たちが地元住民の邪魔をしなければな。</text>
   </string>
   <string id="jup_b19_freedom_yar_about_zombie_2">
     <text>とても静かで、まるでリゾートのようだ。</text>
@@ -991,7 +991,7 @@
     <text>Freedomに警告する！ここはDutyの縄張りだ。すぐにその倉庫から立ち去れ！</text>
   </string>
   <string id="jup_b207_duty_security_squad_to_freedom_start_attack">
-    <text>この野郎･･････！どうやら、ヤツらはこいつが欲しいようだ。諸君、攻撃開始！</text>
+    <text>この野郎⋯！どうやら、ヤツらはこいつが欲しいようだ。諸君、攻撃開始！</text>
   </string>
   <string id="jup_b207_freedom_guards_warning_actor">
     <text>ここは公共の場所じゃないぜ、ボウズ。そのままさっさと行っちまったほうがベストだと思うがな。</text>
@@ -1048,7 +1048,7 @@
     <text>準備完了！</text>
   </string>
   <string id="jup_b219_tech_damn">
-    <text>ガッ･･････！来い！</text>
+    <text>ガッ⋯！来い！</text>
   </string>
   <string id="jup_b219_tech_opening">
     <text>了解。激しくいこうぜ！</text>
@@ -1171,7 +1171,7 @@
     <text>そう、その通りだ。できるだけ多くの護衛を連れてきてくれ。今、ゾーンの半分の連中がおまえの装備倉庫のことを知っているから、訪問者を予想してみろ。</text>
   </string>
   <string id="jup_b25_revage_senya">
-    <text>待て･･････！探せ！最悪の事態はこれからだ･･････ ああ･･････</text>
+    <text>待て⋯！探せ！最悪の事態はこれからだ⋯ ああ⋯</text>
   </string>
   <string id="jup_b25_story_artefact">
     <text>先日、俺がこのアーティファクトを手に入れた時の様子を見るべきだったな。あれは何だったんだろう。採石場について何か知っているか？まあね。昔のまともな物はとっくに無くなってる。フリントが見たというアノマリーを探しても意味がないぜ。誰でも知ってることだ。</text>
@@ -1192,10 +1192,10 @@
     <text>やあ、悪くないぜ。</text>
   </string>
   <string id="jup_b25_story_guide">
-    <text>さて、ザトンからの道のりについては知っていると思うが･･････ 知らない？昔のガイドは大回りしていたんだ。俺は直線を横切ることで近道を作ったんだが、斬新なアイデアだぜ。いくつかの場所を試してみたら、アノマリーを通る方法がすぐにわかったんだ。それで、その情報をガイド役に売って、今では誰でもその道を通るようになったのさ。</text>
+    <text>さて、ザトンからの道のりについては知っていると思うが⋯ 知らない？昔のガイドは大回りしていたんだ。俺は直線を横切ることで近道を作ったんだが、斬新なアイデアだぜ。いくつかの場所を試してみたら、アノマリーを通る方法がすぐにわかったんだ。それで、その情報をガイド役に売って、今では誰でもその道を通るようになったのさ。</text>
   </string>
   <string id="jup_b25_story_oasis">
-    <text>「オアシス」について聞いたことはあるか？もちろん聞いたことあるだろう。俺は実際にそこに行ったことがある。俺はそこへ行く方法を最初に見つけ出した、いわば開拓者だ。そこには、ミュータントもいなければ、アノマリーもない。墓場のように静かで、アーティファクトであふれている。数日前に行ったばかりだよ。日曜日だ、知ってるか･･････ そこにあんたを案内しろだと？ハッ！悪いけど、混むと困るんだ。悪気はないんだがな。</text>
+    <text>「オアシス」について聞いたことはあるか？もちろん聞いたことあるだろう。俺は実際にそこに行ったことがある。俺はそこへ行く方法を最初に見つけ出した、いわば開拓者だ。そこには、ミュータントもいなければ、アノマリーもない。墓場のように静かで、アーティファクトであふれている。数日前に行ったばかりだよ。日曜日だ、知ってるか⋯ そこにあんたを案内しろだと？ハッ！悪いけど、混むと困るんだ。悪気はないんだがな。</text>
   </string>
   <string id="jup_b25_story_scientist">
     <text>さて、俺はたくさんの話をしてきた。科学者のために働いていた時の話はしたかな？ある日、俺は彼らの移動研究所に行ってみた。最初はみんなショックを受けていました。でも、「君は今、我々が必要としている人材だ」と言ってくれたんだ。彼らはアノマリーの元で装置を設置したいと考えていたことがわかった。明らかに頭脳派の彼らは自分ではやりたくないと思っていて、俺に現金やその他のグッズを約束してくれた。俺は「それはいいけど、そのグッズは価値のあるものにしてくれよ！」と思った。俺はその地域を這いずり回ってアノマリーを探さなければならなかったが、オタクたちに報酬金の半分を出させることに比べれば、大した苦労ではなかった。</text>
@@ -1210,7 +1210,7 @@
     <text>わお！</text>
   </string>
   <string id="jup_b25_story_zaton">
-    <text>フリントが嘘を言っていると思っている奴も少なからずいるだろう。基地の誰にでも、俺のことを聞けばいい。プロのハンター分隊も、先日俺を見かけたときには、「君が必要なんだ、フリント。君なしではやっていけない」と言っていた。彼らはキメラを狩っていたから、俺はプロたちにそのやり方を見せてやらなきゃならなかった。俺のやり方は実にシンプルだ。隠れ家にまっすぐ向かうだけだ。入り口には新人がひとりいて、見張っていてくれた。もちろん、朝になると、新人は獣を見るや否や、パンツを脱ぎ捨てて逃げ出したから、俺が対処することになった。うまくいったのは、見ての通りだ、へっへっへ･･････</text>
+    <text>フリントが嘘を言っていると思っている奴も少なからずいるだろう。基地の誰にでも、俺のことを聞けばいい。プロのハンター分隊も、先日俺を見かけたときには、「君が必要なんだ、フリント。君なしではやっていけない」と言っていた。彼らはキメラを狩っていたから、俺はプロたちにそのやり方を見せてやらなきゃならなかった。俺のやり方は実にシンプルだ。隠れ家にまっすぐ向かうだけだ。入り口には新人がひとりいて、見張っていてくれた。もちろん、朝になると、新人は獣を見るや否や、パンツを脱ぎ捨てて逃げ出したから、俺が対処することになった。うまくいったのは、見ての通りだ、へっへっへ⋯</text>
   </string>
   <string id="jup_b4_duty_squad_leader_align">
     <text>整列！</text>
@@ -1219,7 +1219,7 @@
     <text>一列に並べ、今すぐだ！</text>
   </string>
   <string id="jup_b4_duty_squad_leader_final">
-    <text>Dutyへの加入おめでとう。ついてこい！左、右、左、右･･････</text>
+    <text>Dutyへの加入おめでとう。ついてこい！左、右、左、右⋯</text>
   </string>
   <string id="jup_b4_duty_squad_leader_praise">
     <text>ほらな。やろうと思えばできるんだよ。誓いを立てる時だ。</text>
@@ -1300,16 +1300,16 @@
     <text>聞こえないのか？武器を納めるんだ！</text>
   </string>
   <string id="jup_b46_duty_founder_pda_diary">
-    <text>どの道を通っても、いつも同じ場所にたどり着く。いまだにこの霧には慣れない。チェプルノイが跡形もなく消えたのは不思議だ。もしかしたら、出口を見つけたのかもしれない･･････ 6日目、水が足りなくなった。大佐は手のひらを返したように2人を至近距離から撃ち、そして自分自身も撃った。このクソったれアノマリーの中で、俺はひとりで行動している。俺が本部との通信を遮断しなければ、彼らは俺たちを救出できただろう。そして、Dutyは存在しなかっただろう。どうなっていたんだろう･･････ ああ、もうだめだ。あのタチェンコ将軍はとっくの昔に死んでいる。そして、Dutyのタチェンコ将軍は彼の後を追うことになるだろう。それが･･････ 正義だと思う。</text>
+    <text>どの道を通っても、いつも同じ場所にたどり着く。いまだにこの霧には慣れない。チェプルノイが跡形もなく消えたのは不思議だ。もしかしたら、出口を見つけたのかもしれない⋯ 6日目、水が足りなくなった。大佐は手のひらを返したように2人を至近距離から撃ち、そして自分自身も撃った。このクソったれアノマリーの中で、俺はひとりで行動している。俺が本部との通信を遮断しなければ、彼らは俺たちを救出できただろう。そして、Dutyは存在しなかっただろう。どうなっていたんだろう⋯ ああ、もうだめだ。あのタチェンコ将軍はとっくの昔に死んでいる。そして、Dutyのタチェンコ将軍は彼の後を追うことになるだろう。それが⋯ 正義だと思う。</text>
   </string>
   <string id="jup_b46_spatial_bubble_sos_1">
-    <text>･･････出口を見つけろ。助けてくれ！･･････が足りない。</text>
+    <text>⋯出口を見つけろ。助けてくれ！⋯が足りない。</text>
   </string>
   <string id="jup_b46_spatial_bubble_sos_2">
-    <text>･･････かなり長い。2日前から水が尽きた。救助隊を要請する！助け･･････</text>
+    <text>⋯かなり長い。2日前から水が尽きた。救助隊を要請する！助け⋯</text>
   </string>
   <string id="jup_b46_spatial_bubble_sos_3">
-    <text>･･････すぐに助けが必要だ！俺たちはもう3日以上は持たな･･････</text>
+    <text>⋯すぐに助けが必要だ！俺たちはもう3日以上は持たな⋯</text>
   </string>
   <string id="jup_b47_merc_leader_regret">
     <text>こんなところに来るんじゃなかったな、ストーカー！今度は虫の餌にでもなりな。</text>
@@ -1345,7 +1345,7 @@
     <text>これで全部か？なら、さよならだ。</text>
   </string>
   <string id="jup_b6_scientist_nuclear_physicist_greeting_1">
-    <text>えー･･････ なるほど、また来てくれ。何か用はあるか？</text>
+    <text>えー⋯ なるほど、また来てくれ。何か用はあるか？</text>
   </string>
   <string id="jup_b6_scientist_nuclear_physicist_greeting_2">
     <text>そうだ、俺はおまえに注目している。</text>
@@ -1384,7 +1384,7 @@
     <text>ストーカー！こんなところで何をしているんだ？</text>
   </string>
   <string id="jup_b6_stalker_1_monsters_coming_6">
-    <text>奴らが攻撃してきている！ストーカー、何を･･････</text>
+    <text>奴らが攻撃してきている！ストーカー、何を⋯</text>
   </string>
   <string id="jup_b6_stalker_1_second_measurement_done">
     <text>電磁場スキャン完了。</text>
@@ -1399,10 +1399,10 @@
     <text>これまでに2つの帯域で音響データを収集。</text>
   </string>
   <string id="jup_b9_blackbox_records">
-    <text>スティングレイ4、応答しろ！応答しろ、だめだ！スティングレイ4、聞こえるか？･･････スティングレイ分隊！こちらスティングレイ1。緊急避難位置はB28だ。繰り返す、B28だ！</text>
+    <text>スティングレイ4、応答しろ！応答しろ、だめだ！スティングレイ4、聞こえるか？⋯スティングレイ分隊！こちらスティングレイ1。緊急避難位置はB28だ。繰り返す、B28だ！</text>
   </string>
   <string id="jup_b9_heli_1_blackbox">
-    <text>死体が2つ･･････ 墜落事故で亡くなったようだ･･････ 価値のあるものはすべて略奪され、搭載されていたコンピュータは完全に消去されている。しかし、ブラックボックスは無傷のままだ･･････ 興味深いね･･････ 腕のいい技術者なら、情報を取り出して解読できるだろう。</text>
+    <text>死体が2つ⋯ 墜落事故で亡くなったようだ⋯ 価値のあるものはすべて略奪され、搭載されていたコンピュータは完全に消去されている。しかし、ブラックボックスは無傷のままだ⋯ 興味深いね⋯ 腕のいい技術者なら、情報を取り出して解読できるだろう。</text>
   </string>
   <string id="pas_b400_sokolov_about_control_gates_1">
     <text>塞がれていて、ボタンがない。この問題を解決するためには、誰かが制御室に行かなければならないと思う。</text>
@@ -1441,10 +1441,10 @@
     <text>まったく、飽きさせないもんだな。</text>
   </string>
   <string id="pas_b400_sokolov_about_train_1">
-    <text>うーん･･････ 何か違和感がある。</text>
+    <text>うーん⋯ 何か違和感がある。</text>
   </string>
   <string id="pas_b400_sokolov_about_train_gates_1">
-    <text>うーん･･････ ここも何かがおかしい。</text>
+    <text>うーん⋯ ここも何かがおかしい。</text>
   </string>
   <string id="pas_b400_sokolov_about_transformer_1">
     <text>おい、それは気をつけろよ、いいな？</text>
@@ -1477,13 +1477,13 @@
     <text>正気か？</text>
   </string>
   <string id="pas_b400_sokolov_on_actor_hit_1">
-    <text>おっと･･････ 見てろよ、バカヤロー！</text>
+    <text>おっと⋯ 見てろよ、バカヤロー！</text>
   </string>
   <string id="pas_b400_sokolov_on_actor_hit_2">
-    <text>ああ･･････ やめろ！おまえは俺を撃っているぞ！</text>
+    <text>ああ⋯ やめろ！おまえは俺を撃っているぞ！</text>
   </string>
   <string id="pas_b400_sokolov_on_actor_hit_3">
-    <text>うっ･･････ 糞サイコ野郎！</text>
+    <text>うっ⋯ 糞サイコ野郎！</text>
   </string>
   <string id="pas_b400_sokolov_on_death_1">
     <text>［ソコロフが死んだ］</text>
@@ -1522,7 +1522,7 @@
     <text>違うアノマリーだ。どれどれ。</text>
   </string>
   <string id="pas_b400_vano_about_anomaly_second_2">
-    <text>フム･･････ この道を一度行けば、それが最後になるかもしれないな。</text>
+    <text>フム⋯ この道を一度行けば、それが最後になるかもしれないな。</text>
   </string>
   <string id="pas_b400_vano_about_anomaly_second_3">
     <text>よし、ここには抜け道がある。命取りにならない場所につながっていることを祈ろう。</text>
@@ -1531,13 +1531,13 @@
     <text>いいだろう、動こう。</text>
   </string>
   <string id="pas_b400_vano_about_control_gates_1">
-    <text>そうか･･････ 扉が塞がれているのか。うーん･･････ どうだろうな･･････ 制御室から開けられるのでは？</text>
+    <text>そうか⋯ 扉が塞がれているのか。うーん⋯ どうだろうな⋯ 制御室から開けられるのでは？</text>
   </string>
   <string id="pas_b400_vano_about_cover_1">
     <text>走り続けろ、相棒！おまえの後ろは俺がカバーする。心配するな。</text>
   </string>
   <string id="pas_b400_vano_about_dome_1">
-    <text>さて、俺はというと･･････ きれいだね！</text>
+    <text>さて、俺はというと⋯ きれいだね！</text>
   </string>
   <string id="pas_b400_vano_about_door_1">
     <text>あそこのドアが開いている。そっちに行こうか？</text>
@@ -1546,7 +1546,7 @@
     <text>見ろよ！ボタンか何かを押せばいいんだろ、なあ？</text>
   </string>
   <string id="pas_b400_vano_about_railway_1">
-    <text>停電になってしまった、ハァハァ･･････</text>
+    <text>停電になってしまった、ハァハァ⋯</text>
   </string>
   <string id="pas_b400_vano_about_room_closed">
     <text>おい、そこには行くなよ！閉鎖されてるぞ。</text>
@@ -1555,7 +1555,7 @@
     <text>見ろ！今開くぞ。</text>
   </string>
   <string id="pas_b400_vano_about_sniper_first_1">
-    <text>銃口の火花を右･･････ えっと･･････ つまり、左だ。</text>
+    <text>銃口の火花を右⋯ えっと⋯ つまり、左だ。</text>
   </string>
   <string id="pas_b400_vano_about_snorks_1">
     <text>いいねえ、奴ら全員死んでるぜ。</text>
@@ -1570,7 +1570,7 @@
     <text>おい！時間を無駄にするのはやめよう。長引くと俺たちも疲れちまう。</text>
   </string>
   <string id="pas_b400_vano_idle_1">
-    <text>ここも悪くないんじゃないかな･･････ と思っちまってる。</text>
+    <text>ここも悪くないんじゃないかな⋯ と思っちまってる。</text>
   </string>
   <string id="pas_b400_vano_idle_2">
     <text>素晴らしい友がそばにいれば、こんな状況も悪くないな。</text>
@@ -1588,10 +1588,10 @@
     <text>正直に言おう。ここは話すべき時でも場所でもない。</text>
   </string>
   <string id="pas_b400_vano_on_actor_assault_1">
-    <text>なんだよ･･････ この野郎！</text>
+    <text>なんだよ⋯ この野郎！</text>
   </string>
   <string id="pas_b400_vano_on_actor_hit_1">
-    <text>なぜだ、お前？なんでだよ？･･････</text>
+    <text>なぜだ、お前？なんでだよ？⋯</text>
   </string>
   <string id="pas_b400_vano_on_actor_hit_2">
     <text>俺は敵じゃないぜ、おい！</text>
@@ -1666,7 +1666,7 @@
     <text>ある時期にここに来ていたかもしれない。確信はないが。</text>
   </string>
   <string id="pas_b400_wanderer_idle_3">
-    <text>変だな･･････ この場所のすべてが変だ。</text>
+    <text>変だな⋯ この場所のすべてが変だ。</text>
   </string>
   <string id="pas_b400_wanderer_no_meet_1">
     <text>黙っててくれよ！</text>
@@ -1681,7 +1681,7 @@
     <text>裏切り者！</text>
   </string>
   <string id="pas_b400_wanderer_on_actor_hit_1">
-    <text>うーん、それは･･････ 余計なお世話だ。</text>
+    <text>うーん、それは⋯ 余計なお世話だ。</text>
   </string>
   <string id="pas_b400_wanderer_on_actor_hit_2">
     <text>今すぐやめたほうがいい！</text>
@@ -1735,7 +1735,7 @@
     <text>こん畜生！</text>
   </string>
   <string id="pas_b400_zulus_about_obstacle_1">
-    <text>ふむ･･････ どうやら直行する経路は無理のようだな。</text>
+    <text>ふむ⋯ どうやら直行する経路は無理のようだな。</text>
   </string>
   <string id="pas_b400_zulus_about_obstacle_2">
     <text>安心しろ。真の男はよく裏道を使うんだぜ。</text>
@@ -1744,16 +1744,16 @@
     <text>まあ、少なくとも防護スーツは使えるだろう。</text>
   </string>
   <string id="pas_b400_zulus_about_railway_1">
-    <text>フム･･････ 扉の電源が切れている。</text>
+    <text>フム⋯ 扉の電源が切れている。</text>
   </string>
   <string id="pas_b400_zulus_about_sniper_first_1">
     <text>スナイパー！</text>
   </string>
   <string id="pas_b400_zulus_about_snorks_1">
-    <text>落ち着け。う･･････ 撃て！</text>
+    <text>落ち着け。う⋯ 撃て！</text>
   </string>
   <string id="pas_b400_zulus_about_train_gates_1">
-    <text>さて、兄弟よ･･････ 楽しもうぜ！</text>
+    <text>さて、兄弟よ⋯ 楽しもうぜ！</text>
   </string>
   <string id="pas_b400_zulus_about_train_gates_2">
     <text>最大の厄介ごと、眠るような死。</text>
@@ -1870,16 +1870,16 @@
     <text>誰が誰のために働いているかなんて、知ったことではない。</text>
   </string>
   <string id="pri_a15_zulus_go">
-    <text>･･････USSであろうがな。</text>
+    <text>⋯USSであろうがな。</text>
   </string>
   <string id="pri_a15_zulus_no_business_with_army">
-    <text>俺は軍とは無関係だ･･････</text>
+    <text>俺は軍とは無関係だ⋯</text>
   </string>
   <string id="pri_a15_zulus_not_me">
     <text>俺は行かねえ。</text>
   </string>
   <string id="pri_a15_zulus_wonder">
-    <text>USS？･･････なに･･････？</text>
+    <text>USS？⋯なに⋯？</text>
   </string>
   <string id="pri_a16_army_1_talk_to_commander_1">
     <text>少佐、何かあれば大佐に話してください。</text>
@@ -1975,13 +1975,13 @@
     <text>大尉に聞いてみてください。</text>
   </string>
   <string id="pri_a18_actor_report">
-    <text>コヴァルスキー、ここでは何か変なことが起こっているようです。建物の中にはMonolithの戦闘員がたくさんいました。奴らはトランス状態で、話しかけていたのは･･････ ゴミの山です。私がこのゴミ山を調べ、ゴミを取り払うと、原始的なアンテナに似ているものでした。このアンテナを通して誰かが奴らに話しかけているようです･･････ そして、奴らはそれを神の介入だと信じています。</text>
+    <text>コヴァルスキー、ここでは何か変なことが起こっているようです。建物の中にはMonolithの戦闘員がたくさんいました。奴らはトランス状態で、話しかけていたのは⋯ ゴミの山です。私がこのゴミ山を調べ、ゴミを取り払うと、原始的なアンテナに似ているものでした。このアンテナを通して誰かが奴らに話しかけているようです⋯ そして、奴らはそれを神の介入だと信じています。</text>
   </string>
   <string id="pri_a18_kovalskiy_guard">
-    <text>おそろしく奇妙だな。誰かが狂信者たちを操っている･･････ うーん。この話は後にしよう。</text>
+    <text>おそろしく奇妙だな。誰かが狂信者たちを操っている⋯ うーん。この話は後にしよう。</text>
   </string>
   <string id="pri_a18_kovalskiy_squad">
-    <text>おそろしく奇妙だな。誰かが狂信者たちを操っている･･････ うーん。この話は後にしよう。偵察だった隊員はまだ姿を見せていないから、見つけたら教えてくれ。通信終わり。</text>
+    <text>おそろしく奇妙だな。誰かが狂信者たちを操っている⋯ うーん。この話は後にしよう。偵察だった隊員はまだ姿を見せていないから、見つけたら教えてくれ。通信終わり。</text>
   </string>
   <string id="pri_a18_monolith_pray_1">
     <text>モノリス様、あなたの声は聞こえません。</text>
@@ -2020,10 +2020,10 @@
     <text>偵察隊を見つけました。全員死んでいます。撃たれたようですが、敵の痕跡はありません。</text>
   </string>
   <string id="pri_a20_colonel_about_sentry">
-    <text>痕跡を残さずにどうやって彼らを急襲したのか、私にはわからない･･････ 少佐、偵察部隊の信号を受信した。座標は、彼が食料品店の近くにいることを示している。できれば確認してほしい。頼りにしているぞ、少佐。通信終わり。</text>
+    <text>痕跡を残さずにどうやって彼らを急襲したのか、私にはわからない⋯ 少佐、偵察部隊の信号を受信した。座標は、彼が食料品店の近くにいることを示している。できれば確認してほしい。頼りにしているぞ、少佐。通信終わり。</text>
   </string>
   <string id="pri_a20_colonel_ask_check_recon_squad">
-    <text>偵察隊を見つけなければならない。少佐、何が起こったのか調べてくれ！ちくしょう･･････ うーん。気をつけて行くんだ。それと、少佐･･････ 報告を怠るな！</text>
+    <text>偵察隊を見つけなければならない。少佐、何が起こったのか調べてくれ！ちくしょう⋯ うーん。気をつけて行くんだ。それと、少佐⋯ 報告を怠るな！</text>
   </string>
   <string id="pri_a20_colonel_give_next_task_1">
     <text>それは、あの忌まわしい狂信者たちだ。奴らに対処しなければならない。</text>
@@ -2035,7 +2035,7 @@
     <text>よろしい、2名をおまえのところに送る。彼らとは攻撃目標の近くで会えるだろう。通信終了。</text>
   </string>
   <string id="pri_a20_colonel_send_reinforcement_a21_about_sentry">
-    <text>よろしい、2名を君のところに送る。彼らとは攻撃目標の近くで会えるだろう。それと、もうひとつ･･････ 偵察だった隊員の信号を受信した。彼の座標は食料品店の近くにある。できるだけ確認してくれ。頼んだぞ、少佐。通信終わり。</text>
+    <text>よろしい、2名を君のところに送る。彼らとは攻撃目標の近くで会えるだろう。それと、もうひとつ⋯ 偵察だった隊員の信号を受信した。彼の座標は食料品店の近くにある。できるだけ確認してくれ。頼んだぞ、少佐。通信終わり。</text>
   </string>
   <string id="pri_a20_colonel_talk_in_radio">
     <text>偵察隊、到着したぞ！何が起きているんだ？</text>
@@ -2047,7 +2047,7 @@
     <text>偵察隊からのメッセージを受け取った。</text>
   </string>
   <string id="pri_a20_recon_squad_attacked">
-    <text>ダメだ！･･････いったい何なんだ？･･････待て！･･････みんな死んだのか･･････ ああ･･････ 助けてくれ！誰か助けてくれ！俺から離れろ！やめろ･･････</text>
+    <text>ダメだ！⋯いったい何なんだ？⋯待て！⋯みんな死んだのか⋯ ああ⋯ 助けてくれ！誰か助けてくれ！俺から離れろ！やめろ⋯</text>
   </string>
   <string id="pri_a20_sokolov_with_garick_new_way_to_pripyat_1">
     <text>無傷でプリピャチに辿り着いたなんて信じられないよ。どうやってこの道を見つけたんだ？</text>
@@ -2092,7 +2092,7 @@
     <text>あなたの部下のひとりを見つけました。手榴弾で自爆したようです。銃撃戦の痕跡はなく、攻撃された形跡もありません。</text>
   </string>
   <string id="pri_a22_base_to_actor_has_rfi_coordinates">
-    <text>コヴァルスキーだ･･････ 了解、少佐。朗報だ。妨害源の正確な座標がわかった。信号は幼稚園の建物から出ている。</text>
+    <text>コヴァルスキーだ⋯ 了解、少佐。朗報だ。妨害源の正確な座標がわかった。信号は幼稚園の建物から出ている。</text>
   </string>
   <string id="pri_a22_colonel_about_rfi_and_lost_suad">
     <text>我々の通信担当員は、信号が我々の近くから妨害されていると考えている。今、座標を調べている。妨害されている可能性のある場所を調べるために何人かの部下を送った。だが、彼らは行方不明になり、彼らの個別信号も残されていない。</text>
@@ -2131,7 +2131,7 @@
     <text>[デグチャレフ大佐] ストレロックはヘリコプターがアノマリーに突っ込んだと考えている。アノマリーの位置はエミッションのたびに変化しますが、これはフェアウェイ作戦の地図を作るときに見落とされた事実です。</text>
   </string>
   <string id="pri_a28_actor_to_strelok">
-    <text>ヘリに乗れ！その価値があるといいのだが･･････</text>
+    <text>ヘリに乗れ！その価値があるといいのだが⋯</text>
   </string>
   <string id="pri_a28_army_about_evacuation_1">
     <text>ヘリに乗ってから、空の上で話そう、いいな？</text>
@@ -2149,7 +2149,7 @@
     <text>別のエミッションだ、もううんざりだ。</text>
   </string>
   <string id="pri_a28_army_about_surge_3">
-    <text>ああ･･････ 戦車に攻撃される塹壕の中にいるような気分だ。</text>
+    <text>ああ⋯ 戦車に攻撃される塹壕の中にいるような気分だ。</text>
   </string>
   <string id="pri_a28_army_confusion">
     <text>はあ？わかった、走れ！</text>
@@ -2167,7 +2167,7 @@
     <text>なんだよ、うるさいな。まだ耳が痛くて、耳が聞こえないような感じだ。</text>
   </string>
   <string id="pri_a28_army_surge_talk_2_second">
-    <text>えっ、へへへ･･････ ただ、おまえをからかっただけだ。</text>
+    <text>えっ、へへへ⋯ ただ、おまえをからかっただけだ。</text>
   </string>
   <string id="pri_a28_army_surge_talk_3_first">
     <text>はあ、いつもエミッションのたびに頭が痛くなる。</text>
@@ -2194,7 +2194,7 @@
     <text>よし、これからは彼が指揮を執る。じっとしているように伝えてくれ。すぐに上官から連絡があるだろう。</text>
   </string>
   <string id="pri_a28_colonel_about_heli">
-    <text>あれを見ろ！あいつら本当に成功したんだな･･････ 君は正しかったよ、ストレロック。</text>
+    <text>あれを見ろ！あいつら本当に成功したんだな⋯ 君は正しかったよ、ストレロック。</text>
   </string>
   <string id="pri_a28_colonel_about_snork">
     <text>時間がない！武器を確認して撃ちまくれ！</text>
@@ -2224,7 +2224,7 @@
     <text>左に移動して、お互いにカバーしよう！</text>
   </string>
   <string id="pri_a28_colonel_instructions">
-    <text>さっきのニュースを聞いただろう、同志諸君。私たちが行くときは、団結してストーカーを守ろう。何か質問は？･･････準備はいいか！？</text>
+    <text>さっきのニュースを聞いただろう、同志諸君。私たちが行くときは、団結してストーカーを守ろう。何か質問は？⋯準備はいいか！？</text>
   </string>
   <string id="pri_a28_colonel_ok_go_here">
     <text>アーチを通れ！</text>
@@ -2296,7 +2296,7 @@
     <text>デグチャレフ大佐、正体不明の敵から猛烈な攻撃を受けている！長くは持たない！</text>
   </string>
   <string id="pri_a28_medic_about_snork">
-    <text>あいつら･･････ またあの野郎か。建物の周りを回ってみようか。</text>
+    <text>あいつら⋯ またあの野郎か。建物の周りを回ってみようか。</text>
   </string>
   <string id="pri_a28_signaller_after_surge_1">
     <text>了解！</text>
@@ -2368,7 +2368,7 @@
     <text>問題が発生した。我々のヘリは墜落しているようだが、その理由がまだわかっていない。</text>
   </string>
   <string id="pri_b305_actor_wondered">
-    <text>そういうことなのか･･････</text>
+    <text>そういうことなのか⋯</text>
   </string>
   <string id="pri_b305_army_what_freezer">
     <text>ははは！なんだと、初めて聞いた！冷蔵庫だと？</text>
@@ -2383,7 +2383,7 @@
     <text>ご協力ありがとうございます。ところで、大佐があなたに会いたいと言ってます。</text>
   </string>
   <string id="pri_b305_kirilov_give_coordinates">
-    <text>ああ、座標は把握していますが、信号が断続的で･･････ 動いています！</text>
+    <text>ああ、座標は把握していますが、信号が断続的で⋯ 動いています！</text>
   </string>
   <string id="pri_b305_kirilov_give_new_coordinates">
     <text>信号が返ってきました！座標を送信しています。</text>
@@ -2392,7 +2392,7 @@
     <text>本物のおまえか？驚いた！もう俺たちの医者には再会できないんじゃないかと思い始めてたよ。</text>
   </string>
   <string id="pri_b305_kirilov_ok">
-    <text>オーケー･･････</text>
+    <text>オーケー⋯</text>
   </string>
   <string id="pri_b305_kirilov_order_agree">
     <text>はい、わかりました！</text>
@@ -2422,7 +2422,7 @@
     <text>だから？教えろ！おまえはどこにいたんだ？</text>
   </string>
   <string id="pri_b305_kovalskiy_about_anomaly_map">
-    <text>我々は、アノマリーに対して安全な航路地図を持っていた･･････ そして、ヘリにはエミッション保護システムが付いていた！</text>
+    <text>我々は、アノマリーに対して安全な航路地図を持っていた⋯ そして、ヘリにはエミッション保護システムが付いていた！</text>
   </string>
   <string id="pri_b305_kovalskiy_about_deal">
     <text>それが解決するまでは、我々はヘリの支援を受けられない。ゾーンの境界に行くには、徒歩で行くしかない。</text>
@@ -2458,22 +2458,22 @@
     <text>うーん、どう表現したらいいのかわからない。</text>
   </string>
   <string id="pri_b305_medik_excuse">
-    <text>俺がどこで見つけたと思う･･････？俺と同じ状況で、君たちが見つけられるか拝見したいね。</text>
+    <text>俺がどこで見つけたと思う⋯？俺と同じ状況で、君たちが見つけられるか拝見したいね。</text>
   </string>
   <string id="pri_b305_medik_in_freezer">
-    <text>どうせ信じてもらえないだろうけど･･････ 冷蔵庫の中だ。</text>
+    <text>どうせ信じてもらえないだろうけど⋯ 冷蔵庫の中だ。</text>
   </string>
   <string id="pri_b305_medik_talk_later">
-    <text>ふう･･････ 話が長くなってしまった･･････ また別の機会に話そう。</text>
+    <text>ふう⋯ 話が長くなってしまった⋯ また別の機会に話そう。</text>
   </string>
   <string id="pri_b305_strelok_about_anomaly_randomize">
-    <text>それはおかしいな･･････ エミッションの後にアノマリーが移動することに気づかないとでも言うのか？あるものは消え、あるものは別の場所に現れ、アノマリーの地図は事実上役に立たなくなる。</text>
+    <text>それはおかしいな⋯ エミッションの後にアノマリーが移動することに気づかないとでも言うのか？あるものは消え、あるものは別の場所に現れ、アノマリーの地図は事実上役に立たなくなる。</text>
   </string>
   <string id="pri_b305_strelok_about_heli">
     <text>理由は明白だ。空中には多くのアノマリーがあり、特にゾーンの中心部にはアノマリーが多い。</text>
   </string>
   <string id="pri_b305_strelok_about_zone_destroying">
-    <text>そうだ･･････ しかし、俺の計画はうまくいかなかった。俺がここに来たのは、君たちの司令官と話すためだ。軍がゾーンを制御して破壊できるような情報を、俺が持っているんだ。</text>
+    <text>そうだ⋯ しかし、俺の計画はうまくいかなかった。俺がここに来たのは、君たちの司令官と話すためだ。軍がゾーンを制御して破壊できるような情報を、俺が持っているんだ。</text>
   </string>
   <string id="pri_b305_strelok_give_up">
     <text>撃つな！正面玄関に出向く！</text>
@@ -2659,10 +2659,10 @@
     <text>この場所に来たのは偶然か、それとも何か？</text>
   </string>
   <string id="val_bandit_trader_meet_1">
-    <text>･･････</text>
+    <text>⋯</text>
   </string>
   <string id="val_bandit_trader_meet_2">
-    <text>･･････</text>
+    <text>⋯</text>
   </string>
   <string id="yan_sakharov_meet_1">
     <text>やあ、若者よ！</text>
@@ -2674,7 +2674,7 @@
     <text>君は私の質素な研究所に何をもたらすんだ？</text>
   </string>
   <string id="yan_sakharov_meet_4">
-    <text>はい･･････ はい？</text>
+    <text>はい⋯ はい？</text>
   </string>
   <string id="yan_sakharov_meet_bye_1">
     <text>よろしく頼むよ。</text>

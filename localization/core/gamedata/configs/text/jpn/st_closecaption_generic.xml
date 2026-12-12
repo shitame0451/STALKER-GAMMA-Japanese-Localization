@@ -43,7 +43,7 @@
     <text>おしゃべりしている場合か！いいから撃て！</text>
   </string>
   <string id="cc_generic-bandit-meet_use_no_fight_3">
-    <text>話すにはいいタイミングだ･･････</text>
+    <text>話すにはいいタイミングだ⋯</text>
   </string>
   <string id="cc_generic-bandit-meet_use_no_talk_leader_1">
     <text>ボスと話しな。</text>
@@ -82,7 +82,7 @@
     <text>なあ、たのむから銃をしまってくれ！</text>
   </string>
   <string id="cc_generic-csky-meet_use_no_talk_leader_1">
-    <text>何か用があるならボスと話せ･･････</text>
+    <text>何か用があるならボスと話せ⋯</text>
   </string>
   <string id="cc_generic-csky-meet_use_no_talk_leader_2">
     <text>ボスと話しな。</text>
@@ -127,7 +127,7 @@
     <text>ゾーンにはあらゆる「最悪」を抱えている奴らが集まってくるんだ。</text>
   </string>
   <string id="cc_generic-csky-meet_stop_2">
-    <text>まぁ確かにその通りだが ･･････ そう言ってくれるな。</text>
+    <text>まぁ確かにその通りだが ⋯ そう言ってくれるな。</text>
   </string>
   <string id="cc_generic-csky-meet_stop_3">
     <text>ああそうか、あんた今までに英語を学んだことがないのか。</text>
@@ -184,7 +184,7 @@
     <text>ゾーンにはいろんな「最悪」を抱えた奴らが転がり込んでくるからな。</text>
   </string>
   <string id="cc_generic-csky-meet_comander_stop_2">
-    <text>まぁその通りなんだが･･････ そう言うなよ。</text>
+    <text>まぁその通りなんだが⋯ そう言うなよ。</text>
   </string>
   <string id="cc_generic-csky-meet_comander_stop_3">
     <text>ああそうか、あんた今まで英語のお勉強はしたことがないのか。</text>
@@ -229,7 +229,7 @@
     <text>あんたと話をするのに武器は必要ないだろう？</text>
   </string>
   <string id="cc_generic-dolg-meet_hide_weapon_11">
-    <text>あんた･･････ 武器を下ろしな。</text>
+    <text>あんた⋯ 武器を下ろしな。</text>
   </string>
   <string id="cc_generic-dolg-meet_use_no_default_1">
     <text>だめだ、今は話せない。</text>
@@ -475,7 +475,7 @@
     <text>なんのようだい？</text>
   </string>
   <string id="cc_generic-military-meet_hello_3">
-    <text>はい？聞いてるよ･･････</text>
+    <text>はい？聞いてるよ⋯</text>
   </string>
   <string id="cc_generic-military-meet_hide_weapon_1">
     <text>武器を下ろせ。</text>
@@ -532,16 +532,16 @@
     <text>あまり覚えてちゃいないが、このいくつかのポイントには行ったことがある気がする。</text>
   </string>
   <string id="cc_generic-monolith-meet_hello_4">
-    <text>妙だ･･････ ここはすべてが変な感じだ。</text>
+    <text>妙だ⋯ ここはすべてが変な感じだ。</text>
   </string>
   <string id="cc_generic-monolith-meet_use_no_fight_1">
-    <text>モノリス･･････ 偉大なモノリス様。</text>
+    <text>モノリス⋯ 偉大なモノリス様。</text>
   </string>
   <string id="cc_generic-monolith-meet_use_no_fight_2">
     <text>敵が近くにいる、たぶんMonolithだ。</text>
   </string>
   <string id="cc_generic-monolith-meet_use_no_fight_3">
-    <text>モノリス様･･････ 私は忠実な信徒です。</text>
+    <text>モノリス様⋯ 私は忠実な信徒です。</text>
   </string>
   <string id="cc_generic-monolith-meet_use_no_talk_leader_1">
     <text>我々はらしく行こう。</text>
@@ -598,7 +598,7 @@
     <text>あんたはここでくだらねぇ戯言でもしに来たのか。</text>
   </string>
   <string id="cc_generic-stalker-meet_use_no_talk_leader_1">
-    <text>何か用があるんならボスと話せ･･････</text>
+    <text>何か用があるんならボスと話せ⋯</text>
   </string>
   <string id="cc_generic-stalker-meet_use_no_talk_leader_2">
     <text>ボスと話しな。</text>

@@ -89,7 +89,7 @@
 		<text>ヤンターの陰気な研究所の文書に目をつけてる奴がいてな。結構な額を積むって話だぜ。
 \nだが、ここの腰抜けどもときたら、あそこが呪われてるとか言って誰も行きたがらねえ。
 \nお前がその文書を持ってきてくれたら、報酬の半分をやる。どうだ？
-\n･･････まさかお前も幽霊が怖いってわけじゃねぇよな？</text>
+\n⋯まさかお前も幽霊が怖いってわけじゃねぇよな？</text>
 	</string>
 	<string id="drx_sl_zat_b7_bandit_boss_sultan_task_4_finish">
 		<text>よくやった。これがお前の取り分だ。</text>
@@ -123,7 +123,7 @@
 		<text>Militaryにいるオレの取引相手を知ってるか？
 \n武器を検問所に持ち込んだ時、見て見ぬふりをしてくれたアイツだよ。
 \nあの野郎が、今になってオレに分け前を要求してきやがったんだ。信じられるか？
-\nまったく調子に乗りやがって･･････ そういうことで、次のブツはオマエに任せたい。
+\nまったく調子に乗りやがって⋯ そういうことで、次のブツはオマエに任せたい。
 \nヤツの目をなんとかごまかして、オレのところに届けてくれ。</text>
 	</string>
 	<string id="drx_sl_val_smart_terrain_7_4_bandit_trader_stalker_task_1_fetch_about">
@@ -147,7 +147,7 @@
 \nタバコを恵んでやれば、武器の持ち込みを見逃してくれてたアイツだよ。
 \nそれがあのクソ野郎、今度は毎回取り分を寄こせだと？しかも払わなきゃ密告するってよ。
 \n野郎、誰に取引を持ちかけてるかわかってんのか？ヤツには死んでもらう必要があるな。
-\n･･････おい、聞いてるか？死だ！野郎の首を取って来い！</text>
+\n⋯おい、聞いてるか？死だ！野郎の首を取って来い！</text>
 	</string>
 	<string id="drx_sl_val_smart_terrain_7_4_bandit_trader_stalker_task_2_finish">
 		<text>よくやった。まったく、あのクソ野郎め。</text>
@@ -186,10 +186,10 @@
 		<text>スルタンは、ある浮浪者を始末してほしいと思っている。</text>
 	</string>
 	<string id="zat_b7_bandit_boss_sultan_task_1_about">
-		<text>このリストが見えるか？全部、俺が始末しなきゃならねぇクソ野郎どもの名前だ･･････
+		<text>このリストが見えるか？全部、俺が始末しなきゃならねぇクソ野郎どもの名前だ⋯
 \n借金を踏み倒して逃げやがったケチな野郎、うちの連中がパンを分けてくれと頼んだら
 \n弾丸で返しやがった守銭奴、さらにはダークバレーを捨ててロストクやシドロヴィッチに
-\n尻尾を振りやがった裏切り者までな･･････ どいつもこいつも、まとめて地獄送りだ。
+\n尻尾を振りやがった裏切り者までな⋯ どいつもこいつも、まとめて地獄送りだ。
 \nここに載ってる名前の一つを教えてやる。始末したら、俺に知らせるんだ。</text>
 	</string>
 	<string id="zat_b7_bandit_boss_sultan_task_1_finish">
@@ -207,7 +207,7 @@
 	</string>
 	<string id="zat_b7_bandit_boss_sultan_task_2_about">
 		<text>またMilitaryのクソどもがこの辺を嗅ぎ回ってやがる。
-\nどうせ俺たちへの嫌がらせか、近くの研究所で何か企んでんだろ･･････ バカどもめ。
+\nどうせ俺たちへの嫌がらせか、近くの研究所で何か企んでんだろ⋯ バカどもめ。
 \n放っておいても死ぬような連中だが、仲間に被害が出る前に始末してこい。礼はする。</text>
 	</string>
 	<string id="zat_b7_bandit_boss_sultan_task_2_finish">
@@ -230,7 +230,7 @@
 \n奴らは仲間を殺そうとした。その報いがどうなるか、クソ野郎どもに思い知らせてやれ。</text>
 	</string>
 	<string id="zat_b7_bandit_boss_sultan_task_3_finish">
-		<text>終わったのか？･･････よくやった。</text>
+		<text>終わったのか？⋯よくやった。</text>
 	</string>
 
 
@@ -282,7 +282,7 @@
 	</string>
 	<string id="zat_b7_bandit_boss_sultan_task_6_about">
 		<text>また一匹、悪夢のような奴があの研究所から這い出てきやがった。
-\nうちの若いのをズタズタにしやがって･･････ 奴が最後に目撃された場所を教えてやる。
+\nうちの若いのをズタズタにしやがって⋯ 奴が最後に目撃された場所を教えてやる。
 \nさっさと見つけて、ぶちのめしてこい。</text>
 	</string>
 	<string id="zat_b7_bandit_boss_sultan_task_6_finish">
@@ -300,7 +300,7 @@
 	<string id="val_smart_terrain_7_4_bandit_trader_stalker_task_1_about">
 		<text>最近、ストーカーどもが寄りつかなくなってきてる。何故かって？
 \nミュータントを見て、ビビって逃げ出すからさ。
-\nこのままじゃ家賃も取れねえし、物資の流れも止まっちまう･･････ わかるよな？
+\nこのままじゃ家賃も取れねえし、物資の流れも止まっちまう⋯ わかるよな？
 \nそういうことで、「ダークバレーの春の大掃除」といこうじゃねぇか。</text>
 	</string>
 	<string id="val_smart_terrain_7_4_bandit_trader_stalker_task_1_finish">
@@ -333,7 +333,7 @@
 		<text>Banditの集団を案内して、彼らが近くのストーカーたちから「借り物」をする手助けをする。</text>
 	</string>
 	<string id="val_smart_terrain_7_4_bandit_trader_stalker_task_3_about">
-		<text>“買い物”に行きたいって連中が何人かいてな･･････ 言いたいことはわかるだろ？
+		<text>“買い物”に行きたいって連中が何人かいてな⋯ 言いたいことはわかるだろ？
 \n美味しい標的を見つけて案内してやれば、終わった後にちょっとした分け前がもらえるぜ。</text>
 	</string>
 	<string id="val_smart_terrain_7_4_bandit_trader_stalker_task_3_finish">

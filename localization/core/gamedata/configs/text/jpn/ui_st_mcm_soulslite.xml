@@ -92,7 +92,7 @@
         <text>アイテム紛失確率にランクを考慮しない</text>
     </string>
     <string id="ui_mcm_soulslike_items_ignore_rank_when_computing_item_loss_chance_desc">
-        <text>ガラスにタマを擦りつけてからアルコールに浸すのがあなたの趣味なのかもしれませんが･･････ 私がとやかく言う立場ではありませんね。この設定を有効にすると、アイテム紛失確率の計算時にキャラクターのランクが無視されるため、紛失するリスクが上昇します。</text>
+        <text>ガラスにタマを擦りつけてからアルコールに浸すのがあなたの趣味なのかもしれませんが⋯ 私がとやかく言う立場ではありませんね。この設定を有効にすると、アイテム紛失確率の計算時にキャラクターのランクが無視されるため、紛失するリスクが上昇します。</text>
 	</string>
 	<string id="ui_mcm_soulslike_items_item_condition_loss_scalar">
 		<text>アイテム耐久値の劣化率</text>
@@ -104,7 +104,7 @@
         <text>アイテム耐久値の劣化率にランクを考慮しない</text>
     </string>
     <string id="ui_mcm_soulslike_items_ignore_rank_when_computing_item_condition_loss_desc">
-        <text>ハイヒールでタマを踏みつけられるのがあなたの趣味なのかもしれませんが･･････ 好みは人それぞれですからね。この設定を有効にすると、アイテム耐久値の劣化率計算時にキャラクターのランクが無視されるため、耐久値が減りやすくなります。</text>
+        <text>ハイヒールでタマを踏みつけられるのがあなたの趣味なのかもしれませんが⋯ 好みは人それぞれですからね。この設定を有効にすると、アイテム耐久値の劣化率計算時にキャラクターのランクが無視されるため、耐久値が減りやすくなります。</text>
     </string>
     
     <!--Scenarios-->
