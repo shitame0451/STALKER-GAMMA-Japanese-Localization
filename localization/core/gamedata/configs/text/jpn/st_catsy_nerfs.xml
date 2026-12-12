@@ -147,7 +147,7 @@
 	</string>
 
 	<string id="ui_mcm_nerfs_nerfpresets_kb_preset1">
-		<text>プリセット 1 キー</text>
+		<text>プリセット周波数1の選択 (NERF Sources)</text>
 	</string>
 
 	<string id="ui_mcm_nerfs_nerfpresets_preset2_freq">
@@ -155,7 +155,7 @@
 	</string>
 
 	<string id="ui_mcm_nerfs_nerfpresets_kb_preset2">
-		<text>プリセット 2 キー</text>
+		<text>プリセット周波数2の選択 (NERF Sources)</text>
 	</string>
 
 	<string id="ui_mcm_nerfs_nerfpresets_preset3_freq">
@@ -163,7 +163,7 @@
 	</string>
 
 	<string id="ui_mcm_nerfs_nerfpresets_kb_preset3">
-		<text>プリセット 3 キー</text>
+		<text>プリセット周波数3の選択 (NERF Sources)</text>
 	</string>
 
 	<string id="ui_mcm_nerfs_nerfpresets_preset4_freq">
@@ -171,7 +171,7 @@
 	</string>
 
 	<string id="ui_mcm_nerfs_nerfpresets_kb_preset4">
-		<text>プリセット 4 キー</text>
+		<text>プリセット周波数4の選択 (NERF Sources)</text>
 	</string>
 
 	<string id="ui_mcm_nerfs_nerfpresets_preset5_freq">
@@ -179,7 +179,7 @@
 	</string>
 
 	<string id="ui_mcm_nerfs_nerfpresets_kb_preset5">
-		<text>プリセット 5 キー</text>
+		<text>プリセット周波数5の選択 (NERF Sources)</text>
 	</string>
 
 	<string id="ui_mcm_nerfs_nerfpresets_preset6_freq">
@@ -187,7 +187,7 @@
 	</string>
 
 	<string id="ui_mcm_nerfs_nerfpresets_kb_preset6">
-		<text>プリセット 6 キー</text>
+		<text>プリセット周波数6の選択 (NERF Sources)</text>
 	</string>
 
 	<string id="ui_mcm_nerfs_nerfpresets_preset7_freq">
@@ -195,7 +195,7 @@
 	</string>
 
 	<string id="ui_mcm_nerfs_nerfpresets_kb_preset7">
-		<text>プリセット 7 キー</text>
+		<text>プリセット周波数7の選択 (NERF Sources)</text>
 	</string>
 
 	<string id="ui_mcm_nerfs_nerfpresets_preset8_freq">
@@ -203,7 +203,7 @@
 	</string>
 
 	<string id="ui_mcm_nerfs_nerfpresets_kb_preset8">
-		<text>プリセット 8 キー</text>
+		<text>プリセット周波数8の選択 (NERF Sources)</text>
 	</string>
 
 	<string id="ui_mcm_nerfs_nerfpresets_preset9_freq">
@@ -211,7 +211,7 @@
 	</string>
 
 	<string id="ui_mcm_nerfs_nerfpresets_kb_preset9">
-		<text>プリセット 9 キー</text>
+		<text>プリセット周波数9の選択 (NERF Sources)</text>
 	</string>
 
 	<string id="st_nerfs_freq_preset">

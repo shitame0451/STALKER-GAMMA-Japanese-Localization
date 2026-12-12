@@ -332,7 +332,7 @@
 	</string>
 
 	<string id="ui_mcm_dotmarks_dmarksec_bind_sec_interact">
-		<text>サブ操作のキー割り当て</text>
+		<text>サブ操作 (DotMarks)</text>
 	</string>
 
 	<string id="ui_mcm_dotmarks_dmarksec_bind_sec_interact_desc">
@@ -1310,7 +1310,7 @@
 \n%c[pda_yellow]Interaction Dot Marks%c[pda_white]へようこそ。これはインタラクトUIを近代化するアドオンです。
 \nSTALKER 2のQoL機能をAnomalyに取り入れつつ、さらに強力な機能を追加しました。
 
-\n\nとはいえSTALKER 2ほどスタイリッシュではありません。元がゴツい作りですから･･････
+\n\nとはいえSTALKER 2ほどスタイリッシュではありません。元がゴツい作りですから⋯
 \nこのアドオンでAnomalyの“ゴツさ”が減り、現代的なUIに一歩でも近づければ幸いです。
 
 \n\n人それぞれ好みが違うのは当然ですよね。Dot Marksは%c[pda_blue]徹底的なカスタマイズが可能%c[pda_white]です。
@@ -1448,7 +1448,7 @@
 <!-- Added in 1.5.0 -->
 
 	<string id="ui_mcm_dotmarks_dmarkadv_bind_toggle_marks">
-		<text>キー長押しでマーカー表示／非表示</text>
+		<text>マーカーの表示／非表示（長押し） (DotMarks)</text>
 	</string>
 	<string id="ui_mcm_dotmarks_dmarkadv_bind_toggle_marks_desc">
 		<text>このキーを長押ししている間、「インタラクションドットを隠す」設定（詳細メニュー内）が、一時的に通常とは反対の値に切り替わります。

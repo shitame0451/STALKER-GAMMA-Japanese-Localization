@@ -92,7 +92,7 @@
 	</string>
 
 	<string id = "ui_mcm_pawsys_pawbinds_bind_wptoggle">
-		<text>現在のアクティブな目的地を切り替えるためのキー</text>
+		<text>目的地の表示切り替え (Adjustable Waypoint)</text>
 	</string>
 
 	<string id = "ui_mcm_pawsys_pawbinds_bind_wptoggle_desc">
@@ -100,7 +100,7 @@
 	</string>
 
 	<string id = "ui_mcm_pawsys_pawbinds_bind_quickpin">
-		<text>クイックピンを設置するためのキー</text>
+		<text>クイックピンの設置 (Adjustable Waypoint)</text>
 	</string>
 
 	<string id = "ui_mcm_pawsys_pawbinds_bind_quickpin_desc">
@@ -108,7 +108,7 @@
 	</string>
 
 	<string id = "ui_mcm_pawsys_pawbinds_bind_cartmode">
-		<text>カートグラフィーモードのキー設定</text>
+		<text>カートグラフィーモードの切り替え (Adjustable Waypoint)</text>
 	</string>
 
 	<string id = "ui_mcm_pawsys_pawbinds_bind_cartmode_desc">
@@ -216,7 +216,7 @@
 	</string>
 
 	<string id="st_paw_no_last_wp">
-		<text>以前の目的地または有効な目的地がありません</text>
+		<text>有効な目的地がない</text>
 	</string>
 
 	<string id="ui_mcm_lst_paw_pin_redround32">
@@ -643,7 +643,7 @@
 	</string>
 
 	<string id="ui_mcm_pawsys_pawbinds_bind_set_next">
-		<text>次のセットへ切り替える</text>
+		<text>ピンセットの切り替え（次） (Adjustable Waypoint)</text>
 	</string>
 
 	<string id="ui_mcm_pawsys_pawbinds_bind_set_next_desc">
@@ -651,7 +651,7 @@
 	</string>
 
 	<string id="ui_mcm_pawsys_pawbinds_bind_set_prev">
-		<text>前のセットへ切り替える</text>
+		<text>ピンセットの切り替え（前） (Adjustable Waypoint)</text>
 	</string>
 
 	<string id="ui_mcm_pawsys_pawbinds_bind_set_prev_desc">
@@ -659,7 +659,7 @@
 	</string>
 
 	<string id="ui_mcm_pawsys_pawbinds_bind_ico_next">
-		<text>現在のセットの次のアイコンに切り替える</text>
+		<text>ピンアイコンの切り替え（次） (Adjustable Waypoint)</text>
 	</string>
 
 	<string id="ui_mcm_pawsys_pawbinds_bind_ico_next_desc">
@@ -667,7 +667,7 @@
 	</string>
 
 	<string id="ui_mcm_pawsys_pawbinds_bind_ico_prev">
-		<text>現在のセットの前のアイコンに切り替える</text>
+		<text>ピンアイコンの切り替え（前） (Adjustable Waypoint)</text>
 	</string>
 
 	<string id="ui_mcm_pawsys_pawbinds_bind_ico_prev_desc">
@@ -675,7 +675,7 @@
 	</string>
 
 	<string id="ui_mcm_pawsys_pawbinds_bind_set_scroll">
-		<text>マウスホイールでセットを変更するのに使用するキー</text>
+		<text>ホイールでのピンセット変更（長押し） (Adjustable Waypoint)</text>
 	</string>
 
 	<string id="ui_mcm_pawsys_pawbinds_bind_set_scroll_desc">
@@ -683,7 +683,7 @@
 	</string>
 
 	<string id="ui_mcm_pawsys_pawbinds_bind_ico_scroll">
-		<text>マウスホイールでアイコンを変更するのに使用するキー</text>
+		<text>ホイールでのピンアイコン変更（長押し） (Adjustable Waypoint)</text>
 	</string>
 
 	<string id="ui_mcm_pawsys_pawbinds_bind_ico_scroll_desc">
@@ -1138,7 +1138,7 @@
 	</string>
 
 	<string id="ui_mcm_pawsys_pawbinds_bind_wp_target_obj">
-		<text>オブジェクトに目的地を設置するキー</text>
+		<text>照準対象への目的地設定 (Adjustable Waypoint)</text>
 	</string>
 
 	<string id="ui_mcm_pawsys_pawbinds_bind_wp_target_obj_desc">
@@ -1146,7 +1146,7 @@
 	</string>
 
 	<string id="ui_mcm_pawsys_pawbinds_bind_pin_target_obj">
-		<text>オブジェクトにピンを設置するキー</text>
+		<text>照準対象へのピン設置 (Adjustable Waypoint)</text>
 	</string>
 
 	<string id="ui_mcm_pawsys_pawbinds_bind_pin_target_obj_desc">

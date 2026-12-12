@@ -86,7 +86,7 @@
 		<text>銃の手動傾けを有効にする</text>
 	</string>
 	<string id="ui_mcm_weapon_cover_tilt_manual_tilt_key_bind">
-		<text>銃を傾ける (Weapon Cover Tilt)</text>
+		<text>銃の手動傾け (Weapon Cover Tilt)</text>
 	</string>
 	
 </string_table>

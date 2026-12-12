@@ -276,19 +276,19 @@
 	</string>
 	
 	<string id="ui_mcm_scop_keybind_add">
-		<text>武器をより遠くに表示 (Adjust Scope HUD)</text>
+		<text>武器表示位置の調整（遠く） (Adjust Scope HUD)</text>
 	</string>
 	<string id="ui_mcm_scop_keybind_add_desc">
 		<text>HUD FOVを上げ、現在構えている武器の表示位置を遠ざけます。</text>
 	</string>
 	<string id="ui_mcm_scop_keybind_subtract">
-		<text>武器をより近くに表示 (Adjust Scope HUD)</text>
+		<text>武器表示位置の調整（近く） (Adjust Scope HUD)</text>
 	</string>
 	<string id="ui_mcm_scop_keybind_subtract_desc">
 		<text>HUD FOVを下げ、現在構えている武器の表示位置をより手前に近づけます。</text>
 	</string>
 	<string id="ui_mcm_scop_keybind_reset">
-		<text>現在の武器の表示位置をリセット (Adjust Scope HUD)</text>
+		<text>武器表示位置のリセット (Adjust Scope HUD)</text>
 	</string>
 	<string id="ui_mcm_scop_keybind_reset_desc">
 		<text>現在構えている武器のHUD FOVをデフォルトの値に戻します。</text>

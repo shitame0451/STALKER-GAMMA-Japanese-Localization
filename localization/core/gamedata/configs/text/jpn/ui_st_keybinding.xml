@@ -25,10 +25,10 @@
     <text>後ろに歩く</text>
   </string>
   <string id="kb_left_strafe">
-    <text>左に並行移動</text>
+    <text>左に平行移動</text>
   </string>
   <string id="kb_right_strafe">
-    <text>右に並行移動</text>
+    <text>右に平行移動</text>
   </string>
   <string id="kb_jump">
     <text>ジャンプ</text>

@@ -21,7 +21,7 @@
         <text>デバッグ</text>
     </string>
 	<string id="ui_mcm_skill_system_ui_keybind">
-        <text>スキルメニューを表示 (Skill System)</text>
+        <text>スキルメニューの表示 (Skill System)</text>
     </string>
 	<string id="ui_mcm_skill_system_ui_keybind_desc">
         <text>スキル習熟度を確認できるメニューを開きます。</text>

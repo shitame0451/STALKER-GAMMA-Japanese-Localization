@@ -4,7 +4,7 @@
         <text>Lower Weapon Sprint</text>
     </string>
 	<string id="ui_mcm_lower_weapon_sprint_keybind">
-        <text>ブラックリストに追加／削除（Lower Weapon Sprint）</text>
+        <text>ブラックリストへの追加／削除 (Lower Weapon Sprint)</text>
     </string>
 	<string id="ui_mcm_lower_weapon_sprint_apply_for_all_wpn_variations">
         <text>すべての武器バリエーションに適用</text>

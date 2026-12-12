@@ -638,7 +638,7 @@
 	</string>
 
 	<string id="ui_mcm_fftd_gen_squad_tp_bind">
-		<text>分隊を瞬間移動させる (Fair Fast Travel)</text>
+		<text>分隊の瞬間移動 (Fair Fast Travel)</text>
 	</string>
 
 	<string id="ui_mcm_fftd_gen_squad_tp_bind_desc">

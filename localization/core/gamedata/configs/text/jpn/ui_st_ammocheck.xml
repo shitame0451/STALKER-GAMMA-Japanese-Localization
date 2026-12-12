@@ -502,7 +502,7 @@
 
     <!-- Keybind Settings -->
     <string id="ui_mcm_rax_ammo_check_keybind_keybind">
-        <text>残弾確認実行キー</text>
+        <text>残弾確認 (Ammo Check)</text>
     </string>
     <string id="ui_mcm_rax_ammo_check_keybind_keybind_desc">
         <text>残弾を確認するためのキーを設定します。修飾キーとの組み合わせも可能です。バニラのリロードキーと同じキーを割り当てると競合するため、リロードキーと統合したい場合は「ワンキー武器操作」の設定を利用してください。</text>
@@ -617,7 +617,7 @@
         <text>本機能の全体スイッチです。オンにすると、1つのメインキーにすべての武器操作アクションを集約します。</text>
     </string>
     <string id="ui_mcm_rax_ammo_check_onekey_key_reload">
-        <text>アクション実行キー</text>
+        <text>ワンキー武器操作 (Ammo Check)</text>
     </string>
     <string id="ui_mcm_rax_ammo_check_onekey_key_reload_desc">
         <text>ワンキー操作のすべての起点となるメインキーを設定します。バニラのリロードキー（標準では[R]）と同じキーを割り当てても問題ありません。その場合、本アドオンが自動的にキー操作を引き継いでリロードを実行するため、動作が重複することなくスムーズに機能します。もちろん、別のキーを割り当ててバニラのリロード設定と分けることも可能です。</text>
@@ -760,7 +760,7 @@
         <text>本機能の全体スイッチです。デフォルトはオフです。</text>
     </string>
     <string id="ui_mcm_rax_ammo_check_firemode_key">
-        <text>射撃モード実行キー</text>
+        <text>射撃モードの切り替え (Ammo Check)</text>
     </string>
     <string id="ui_mcm_rax_ammo_check_firemode_key_desc">
         <text>射撃モードを操作するキーを設定します。押すと次のモードへ、修飾キーとの組み合わせで前のモードへ切り替わり、長押しで現在のモードを表示します。</text>
@@ -1009,7 +1009,7 @@
         <text>薬室内の弾薬を手動で排出する機能の全体スイッチです。</text>
     </string>
     <string id="ui_mcm_rax_ammo_check_eject_key">
-        <text>排出キーの設定</text>
+        <text>薬室内の弾薬排出 (Ammo Check)</text>
     </string>
     <string id="ui_mcm_rax_ammo_check_eject_key_desc">
         <text>薬室の弾を排出するためのキーを設定します。デフォルトでは未割り当てです。リロードキーとの重複は避けてください。</text>

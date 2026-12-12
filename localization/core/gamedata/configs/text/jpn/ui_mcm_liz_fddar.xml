@@ -190,7 +190,7 @@
     </string>
 
     <string id="ui_mcm_fddar_headgear_anm_keybind">
-        <text>ガスマスクの装着／取り外し</text>
+        <text>ガスマスクの着脱 (FDDA Redone)</text>
     </string>
 
     <string id="ui_mcm_fddar_update_mcm">
@@ -232,7 +232,7 @@
 
 
     <string id="ui_mcm_fddar_outfit_anm_keybind">
-        <text>スーツ確認アニメーションを実行</text>
+        <text>スーツ確認アニメーションの再生 (FDDA Redone)</text>
     </string>
 
     <!-- <string id="ui_mcm_fddar_outfit_anm_mode">

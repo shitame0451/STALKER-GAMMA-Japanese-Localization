@@ -59,13 +59,13 @@
         <text>キー入力によって、周囲の環境やプレイヤーの状態に応じたコメント（ボイス）を発します。※不適切な表現（暴言）が含まれる場合があります。プレイ中いつでも変更可能です。</text>
     </string>
     <string id="ui_mcm_varefined_varefined_main_comments_shouts_key">
-        <text>状況コメント</text>
+        <text>状況コメントの再生 (VA Refined)</text>
     </string>
     <string id="ui_mcm_varefined_varefined_main_random_shouts_key_description">
         <text>キー入力によって、周囲の環境や状態とは無関係にランダムなセリフを発します。※不適切な表現（暴言）が含まれる場合があります。プレイ中いつでも変更可能です。</text>
     </string>
     <string id="ui_mcm_varefined_varefined_main_random_shouts_key">
-        <text>ランダムセリフ</text>
+        <text>ランダムセリフの再生 (VA Refined)</text>
     </string>
     <string id="ui_mcm_varefined_varefined_main_shouts_volume_description">
         <text>このアドオンによって追加されるすべてのボイスの音量を調整します。</text>

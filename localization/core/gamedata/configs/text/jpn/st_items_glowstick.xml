@@ -71,4 +71,7 @@
     <string id="ui_mcm_glowsticks_throw_key_desc">
         <text>グロースティックを投げる際に使用するキーを設定します。</text>
     </string>
+	<string id="ui_mcm_glowsticks_keybind">
+        <text>グロースティックの投擲 (Glowsticks)</text>
+    </string>
 </string_table>

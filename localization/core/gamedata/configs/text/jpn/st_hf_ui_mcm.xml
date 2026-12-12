@@ -10,15 +10,15 @@
 	</string>
 
 	<string id="ui_mcm_aol_hf_controls_bind_collision">
-		<text>衝突判定の切り替え</text>
+		<text>衝突判定の切り替え (Hideout Furniture)</text>
 	</string>
 
 	<string id="ui_mcm_aol_hf_controls_bind_alignment">
-		<text>アライメントモードの切り替え（プレイヤー／平面）</text>
+		<text>アライメントモードの切り替え (Hideout Furniture)</text>
 	</string>
 
 	<string id="ui_mcm_aol_hf_controls_bind_place_mode">
-		<text>配置モードの切り替え（ノーマル／アドバンス／プレビュー）</text>
+		<text>配置モードの切り替え (Hideout Furniture)</text>
 	</string>
 
 	<!-- Gameplay -->
@@ -48,7 +48,7 @@
 	</string>
 
 	<string id="ui_mcm_aol_hf_world_obj_bind_record">
-		<text>オブジェクトを記録する</text>
+		<text>オブジェクトの記録 (Hideout Furniture)</text>
 	</string>
 
 	<!-- Debug -->
@@ -57,7 +57,7 @@
 	</string>
 
 	<string id="ui_mcm_aol_hf_debug_bind_creative_mode">
-		<text>クリエイティブモードの切り替え</text>
+		<text>クリエイティブモードの切り替え (Hideout Furniture)</text>
 	</string>
 
 	<string id="ui_mcm_aol_hf_debug_location_offset">
