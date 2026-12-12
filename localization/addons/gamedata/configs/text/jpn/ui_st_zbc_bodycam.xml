@@ -1,0 +1,507 @@
+<?xml version="1.0" encoding="utf-8"?>
+<string_table>
+  <string id="ui_mcm_menu_zone_bodycam">
+    <text>Zone Bodycam</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_aberration">
+    <text>色収差</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_breathing">
+    <text>呼吸の揺れ</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_custom_device_label">
+    <text>カスタム端末名</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_custom_device_label_desc">
+    <text>オンにすると、下の入力欄の文字でカメラの実モデル名を上書きします。オフ（初期設定）では、所持しているカメラのモデル名（AXON BODY / AXON BODY 2 ～ AXON BODY 5）を自動で表示します。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_device_label">
+    <text>端末名</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_device_label_desc">
+    <text>オーバーレイ2行目のシリアル番号の前に表示する文字列です。「カスタム端末名」がオンのときのみ使用されます（半角英数字のみ対応）。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_distortion">
+    <text>魚眼歪み</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_edge_in_image">
+    <text>レンズ縁を映像内に描画</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_edge_in_image_desc">
+    <text>オン（初期設定）では、レンズ縁・ビネット・ノイズを映像の一部としてゲームHUDの下に描画します（フレーム生成と安全に共存）。オフでは全HUDの最前面レイヤーに描画します。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_edge_radius">
+    <text>レンズ縁のサイズ</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_edge_shape">
+    <text>レンズ縁の形状</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_edge_shape_desc">
+    <text>0 ＝ 円形、1 ＝ 画面の縦横比に沿った形状。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_edge_softness">
+    <text>レンズ縁のぼかし</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_enabled">
+    <text>Zone Bodycam を有効化</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_font_size">
+    <text>オーバーレイ文字サイズ</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_grain">
+    <text>センサーノイズ</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_impacts">
+    <text>衝撃の揺れ（足音・着地・射撃・被弾）</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_intensity">
+    <text>レンズ効果の強度</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_iso_t">
+    <text>時刻の前にISO形式の「T」を表示</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_lens_enabled">
+    <text>Bodycamレンズ効果</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_lens_enabled_desc">
+    <text>魚眼レンズ・筐体縁・シャープ化・センサーノイズを適用します。DLSS/FSRの後に処理されるため、アップスケーラーの品質を損ないません。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_logo_opacity">
+    <text>ロゴの不透明度</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_logo_style">
+    <text>ロゴ</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_motion">
+    <text>体の揺れ（全体）</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_overlay">
+    <text>Bodycamオーバーレイ（右上）</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_lens_housing">
+    <text>レンズ筐体の縁</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_lens_housing_desc">
+    <text>画面周囲に表示されるカメラ筐体の黒い丸縁です。オフにすると映像が画面いっぱいに広がります（ビネットは別スライダーで調整できます）。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_battery_gauge">
+    <text>バッテリーゲージ</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_battery_gauge_desc">
+    <text>録画インジケーターの上にVHS風のバッテリー残量バーを表示します。Bodycamアイテム機能と録画タイマーが必要です。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_rec_timer">
+    <text>録画タイマー（左上）</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_rec_timer_desc">
+    <text>点滅する赤点と、このプレイデータでの累計録画時間を表示します。実時間でカウントされ、セーブデータに保存されます。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_roll">
+    <text>カメラの傾き</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_sharpen">
+    <text>センサーシャープ化</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_show_name">
+    <text>キャラクター名を表示</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_text_opacity">
+    <text>文字の不透明度</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_timezone">
+    <text>タイムゾーン</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_title">
+    <text>Zone Bodycam</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_turn_invert">
+    <text>旋回遅延の向きを反転</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_turn_lag">
+    <text>旋回遅延</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_vignette">
+    <text>ビネット</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_walk_bob">
+    <text>歩行時の揺れ</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_zoom">
+    <text>レンズズーム</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_zoom_desc">
+    <text>最小トリミング倍率です。現在の魚眼歪みと画面比率に合わせて黒縁が出ないよう自動でズームしますが、値を上げるとさらに拡大して切り抜きます。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_allies">
+    <text>人物マーカー</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_allies_color_companion">
+    <text>色: コンパニオン</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_allies_enemies">
+    <text>敵対NPCをマーク</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_allies_enemies_desc">
+    <text>敵対ストーカーにも枠を表示し、白から敵対色へデコード表示します。オフでは友好・中立のストーカーのみマークします。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_allies_color_friend">
+    <text>色: 友好・中立</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_allies_color_enemy">
+    <text>色: 敵対</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_allies_desc">
+    <text>カメラの視界内にいるストーカーに識別枠を表示します。識別前は白で表示され、名前が解析されると緑（友好）または赤（敵対）へ変化します。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_allies_dot_ratio">
+    <text>ドット表示に切り替える距離比率</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_allies_los">
+    <text>視線が通るNPCのみ表示</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_allies_opacity">
+    <text>マーカーの不透明度</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_allies_range">
+    <text>マーカー表示距離（m）</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_allies_size">
+    <text>マーカーサイズ</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_allies_names">
+    <text>名前を表示</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_allies_names_desc">
+    <text>各マーカー枠の上にオーバーレイフォントでストーカー名を表示します。遠距離でドット表示になっている間は非表示になります。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_allies_style">
+    <text>マーカースタイル</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_edge_follow">
+    <text>動きに合わせたレンズ縁の追従</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_edge_follow_desc">
+    <text>胸に装着したカメラのように、体の動きに応じてレンズ縁とビネットがどれだけ動くかを調整します。0 ＝ 固定。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_rig_occlusion">
+    <text>チェストリグ／肩の映り込み</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_rig_occlusion_desc">
+    <text>リーン・しゃがみ・照準・下向き視線の際に、プレートキャリアや肩・銃が画面端へ映り込む強さを調整します。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_housing_roundness">
+    <text>筐体の角丸（円形 ～ 角丸四角）</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_housing_roundness_desc">
+    <text>0 ＝ なめらかな楕円ベゼル、1 ＝ 角丸四角のAxon筐体フレーム。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_edge_soft_blur">
+    <text>周辺部の光学ぼけ</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_edge_soft_blur_desc">
+    <text>中央の鮮明さを保ったまま、広角レンズ特有の画面端のにじみを再現します。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_highlight_blowout">
+    <text>ハイライト白飛び</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_highlight_blowout_desc">
+    <text>小型センサー特有のダイナミックレンジ飽和により、空・照明・マズルフラッシュの強い光が白飛びする表現を加えます。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_compression">
+    <text>デジタル圧縮ノイズ</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_compression_desc">
+    <text>Bodycam動画エンコーダー特有の微細なブロック感とクロマサブサンプリングの質感を再現します。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_rolling_shutter">
+    <text>ローリングシャッター歪み</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_rolling_shutter_desc">
+    <text>素早い旋回・発砲・被弾時にCMOSスキャンラインの傾き歪みを発生させます。0 ＝ オフ。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_face_blur">
+    <text>顔にモザイク処理</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_face_blur_desc">
+    <text>公開されたBodycam映像のように、視界内のストーカーの顔にモザイクをかけます。レンズ効果のオン／オフを問わず動作します。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_sensor_grade">
+    <text>CMOSカラーグレーディング</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_sensor_grade_desc">
+    <text>最新のAxon CMOSセンサー風のコントラストカーブ、わずかな低彩度化、寒色寄りのデジタル色調を適用します。</text>
+  </string>
+  <string id="ui_mcm_lst_zbc_logo_official">
+    <text>公式ロゴ</text>
+  </string>
+  <string id="ui_mcm_lst_zbc_logo_swirl">
+    <text>渦巻き三角（シェーダー描画）</text>
+  </string>
+  <string id="ui_mcm_lst_zbc_logo_plain">
+    <text>シンプル三角（シェーダー描画）</text>
+  </string>
+  <string id="ui_mcm_lst_zbc_none">
+    <text>なし</text>
+  </string>
+  <string id="ui_mcm_lst_zbc_tz_zone">
+    <text>ゾーン時間（+0200、夏時間 +0300）</text>
+  </string>
+  <string id="ui_mcm_lst_zbc_tz_utc">
+    <text>UTC（+0000）</text>
+  </string>
+  <string id="ui_mcm_lst_zbc_size_small">
+    <text>小</text>
+  </string>
+  <string id="ui_mcm_lst_zbc_size_real">
+    <text>実機オーバーレイサイズ</text>
+  </string>
+  <string id="ui_mcm_lst_zbc_size_large">
+    <text>大</text>
+  </string>
+  <string id="ui_mcm_lst_zbc_style_brackets">
+    <text>四隅ブラケット</text>
+  </string>
+  <string id="ui_mcm_lst_zbc_style_box">
+    <text>フルボックス</text>
+  </string>
+  <string id="ui_mcm_lst_zbc_col_white">
+    <text>白</text>
+  </string>
+  <string id="ui_mcm_lst_zbc_col_green">
+    <text>緑</text>
+  </string>
+  <string id="ui_mcm_lst_zbc_col_cyan">
+    <text>シアン</text>
+  </string>
+  <string id="ui_mcm_lst_zbc_col_blue">
+    <text>青</text>
+  </string>
+  <string id="ui_mcm_lst_zbc_col_yellow">
+    <text>黄</text>
+  </string>
+  <string id="ui_mcm_lst_zbc_col_red">
+    <text>赤</text>
+  </string>
+  <string id="ui_mcm_lst_zbc_col_purple">
+    <text>紫</text>
+  </string>
+  <string id="ui_mcm_lst_zbc_col_none">
+    <text>なし（非表示）</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_allies_mutants">
+    <text>ミュータントをマーク</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_allies_mutants_desc">
+    <text>ミュータントにも種別ラベル付きの枠を表示し、ストーカーと同様に白から敵対色へデコード表示します。</text>
+  </string>
+  <string id="st_zbc_mutant">
+    <text>Mutant</text>
+  </string>
+  <string id="st_zbc_mutant_bloodsucker">
+    <text>Bloodsucker</text>
+  </string>
+  <string id="st_zbc_mutant_boar">
+    <text>Boar</text>
+  </string>
+  <string id="st_zbc_mutant_burer">
+    <text>Burer</text>
+  </string>
+  <string id="st_zbc_mutant_cat">
+    <text>Cat</text>
+  </string>
+  <string id="st_zbc_mutant_chimera">
+    <text>Chimera</text>
+  </string>
+  <string id="st_zbc_mutant_controller">
+    <text>Controller</text>
+  </string>
+  <string id="st_zbc_mutant_dog">
+    <text>Blind dog</text>
+  </string>
+  <string id="st_zbc_mutant_flesh">
+    <text>Flesh</text>
+  </string>
+  <string id="st_zbc_mutant_fracture">
+    <text>Fracture</text>
+  </string>
+  <string id="st_zbc_mutant_gigant">
+    <text>Pseudogiant</text>
+  </string>
+  <string id="st_zbc_mutant_poltergeist">
+    <text>Poltergeist</text>
+  </string>
+  <string id="st_zbc_mutant_pseudodog">
+    <text>Pseudodog</text>
+  </string>
+  <string id="st_zbc_mutant_psy_dog_phantom">
+    <text>Psy phantom</text>
+  </string>
+  <string id="st_zbc_mutant_psy_dog">
+    <text>Psy dog</text>
+  </string>
+  <string id="st_zbc_mutant_rat">
+    <text>Rat</text>
+  </string>
+  <string id="st_zbc_mutant_snork">
+    <text>Snork</text>
+  </string>
+  <string id="st_zbc_mutant_tushkano">
+    <text>Tushkano</text>
+  </string>
+  <string id="st_zbc_mutant_zombie">
+    <text>Zombie</text>
+  </string>
+  <string id="st_zbc_mutant_karlik">
+    <text>Karlik</text>
+  </string>
+  <string id="st_zbc_mutant_psysucker">
+    <text>Psysucker</text>
+  </string>
+  <string id="st_zbc_mutant_lurker">
+    <text>Lurker</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_fx_glitch">
+    <text>映像ノイズ・干渉</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_fx_glitch_desc">
+    <text>エミッションや精神波の嵐の最中、精神波の及ぶ領域内、強い放射線、アノマリー付近、および強い被弾時に映像が乱れます。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_fx_glitch_strength">
+    <text>映像ノイズの強度</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_fx_glitch_strength_desc">
+    <text>映像の乱れ具合を調整します。通常の精神波の及ぶ領域では軽くちらつく程度ですが、精神状態が危険域に達したときや、エミッション・精神波の嵐・アノマリー至近では激しく乱れます。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_signal_lost">
+    <text>死亡時に信号途絶演出を表示</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_signal_lost_desc">
+    <text>死亡時に映像が乱れて暗転し、最終タイムスタンプと「SIGNAL LOST」を表示します。オンの間は死亡画面を置き換えます（Death Like Romeo 等の他Modは、オフまたは電池切れ時に元に戻ります）。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_night_mode">
+    <text>暗所モード</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_night_mode_desc">
+    <text>暗所で粒子感のあるほぼモノクロの赤外線風映像に切り替える任意機能です。実機のAxon Bodyに赤外線機能はないため初期設定はオフで、全機種共通で動作します。「自動」では夜間と地下で有効になります。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_lens_rain">
+    <text>レンズの雨滴</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_lens_rain_desc">
+    <text>ゲーム本体の雨滴エフェクト（GAMMAのDynamic Visor Drops）を、マスク装着の有無や雨滴オプション設定にかかわらずカメラ映像に適用します。マスク未装着時は雨滴描画に必要な無傷バイザーガラスが有効化され、マスク拭きキーで拭き取れます。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_lens_dirt">
+    <text>レンズの血しぶき</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_lens_dirt_desc">
+    <text>目の前で誰かが撃たれた際にレンズへ血しぶきが飛び散り、時間経過で消えていきます。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_event_marker">
+    <text>イベントマーカー</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_event_marker_desc">
+    <text>発砲時や強い被弾時に、実機のイベントボタンのように録画タイマーの横へ数秒間「EVENT」と表示します。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_gps_line">
+    <text>GPS座標行</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_gps_line_desc">
+    <text>オーバーレイの名前表示の下に現在座標を表示し、移動に合わせて更新します。</text>
+  </string>
+  <string id="ui_mcm_lst_zbc_night_auto">
+    <text>自動（夜間・地下）</text>
+  </string>
+  <string id="ui_mcm_lst_zbc_night_always">
+    <text>常時オン</text>
+  </string>
+  <string id="ui_mcm_lst_zbc_night_off">
+    <text>オフ</text>
+  </string>
+  <string id="st_zbc_signal_lost">
+    <text>Signal lost</text>
+  </string>
+  <string id="st_zbc_kia">
+    <text>KIA</text>
+  </string>
+  <string id="st_zbc_ident">
+    <text>Ident</text>
+  </string>
+  <string id="st_zbc_m">
+    <text>m</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_allies_companion_edge">
+    <text>画面外のコンパニオン表示</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_allies_companion_edge_desc">
+    <text>視界外にいるコンパニオンの方向を示すドットを画面端に表示します。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_allies_decode_random">
+    <text>ランダム順デコード</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_allies_decode_random_desc">
+    <text>名前が解析される際、左から順ではなくランダムな順序で文字が確定します。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_allies_known_only">
+    <text>会話済みの人物のみ名前を表示</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_allies_known_only_desc">
+    <text>一度会話したストーカーのみ名前を表示し、未会話の相手は「UNKNOWN」と表示します。派閥・ランク・色は通常通り解析されます。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_allies_lens">
+    <text>スコープのレンズ径</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_allies_lens_desc">
+    <text>PiPスコープの画面上でのレンズ半径を画面高さ比で指定します。0 ＝ 自動計測。レンズ端でマーカー位置がずれるスコープ用の補正値です。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_event_log">
+    <text>イベントログ</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_event_log_desc">
+    <text>録画タイマーの下に短い証拠タグ（SHOTS FIRED / CONTACT / OFFICER HIT / OFFICER DOWN / SUBJECT DOWN / EMISSION）を表示します。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_review_key">
+    <text>録画履歴を開くキー</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_review_key_desc">
+    <text>カメラが記録したイベントのタイムラインを矢印キーで辿れる「録画履歴」画面を開きます。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_auto_exposure">
+    <text>自動露出</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_auto_exposure_desc">
+    <text>現在地の明るさに合わせて小型センサー特有の追従遅延付きで露出が変化します。暗い屋内から屋外へ出ると一瞬白飛びし、徐々に落ち着きます。</text>
+  </string>
+  <string id="st_zbc_unknown">
+    <text>Unknown</text>
+  </string>
+  <string id="st_zbc_ev_shots">
+    <text>Shots fired</text>
+  </string>
+  <string id="st_zbc_ev_hit">
+    <text>Officer hit</text>
+  </string>
+  <string id="st_zbc_ev_officer_down">
+    <text>Officer down</text>
+  </string>
+  <string id="st_zbc_ev_subject_down">
+    <text>Subject down</text>
+  </string>
+  <string id="st_zbc_ev_contact">
+    <text>Contact</text>
+  </string>
+  <string id="st_zbc_ev_emission">
+    <text>Emission</text>
+  </string>
+  <string id="st_zbc_ev_ident">
+    <text>Identified</text>
+  </string>
+  <string id="st_zbc_review_title">
+    <text>録画履歴</text>
+  </string>
+  <string id="st_zbc_review_hint">
+    <text>左右キー: 移動   Home / End: 先頭 / 末尾   Esc: 閉じる</text>
+  </string>
+  <string id="st_zbc_review_empty">
+    <text>記録されたイベントはまだない</text>
+  </string>
+</string_table>

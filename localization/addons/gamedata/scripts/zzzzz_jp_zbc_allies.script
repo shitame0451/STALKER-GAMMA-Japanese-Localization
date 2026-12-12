@@ -1,0 +1,279 @@
+-- zbc_allies.script
+-- Zone Bodycamの人物上ラベルはASCII/CP1251専用ビットマップフォント(zbc_font.dds)で1バイト描画するため、
+-- 日本語UTF-8の文字化けを防ぐ目的で、ストーカーの名前・派閥・ランクだけを英語(ASCII)で返す
+
+if not zbc_allies
+or not zbc_allies.label_text
+or not zbc_allies.faction_text
+or not zbc_allies.npc_name
+or not zbc_allies.npc_rank
+then
+	return
+end
+
+-- ===================================================================
+--  英語名前XMLの読み込み（初回参照時に1回だけ解析してキャッシュ）
+--  無印のst_generate_fnames/snamesは.dbアーカイブ内のためディスク→VFS順で読む
+-- ===================================================================
+local ENG_NAME_XML_FILES = {
+	[[text\eng\st_generate_fnames.xml]],
+	[[text\eng\st_generate_snames.xml]],
+	[[text\eng\st_generate_fnames_isg.xml]],
+	[[text\eng\st_generate_snames_isg.xml]],
+	[[text\eng\st_generate_fnames_women.xml]],
+	[[text\eng\st_generate_snames_women.xml]],
+	[[text\eng\st_characters.xml]],
+	[[text\eng\st_characters_ah.xml]],
+	[[text\eng\st_characters_hidden_threat.xml]],
+	[[text\eng\st_ah_quest_ah.xml]],
+	[[text\eng\st_new_tasks_addon_tasks.xml]],
+}
+
+local XML_ENTITIES = {
+	amp  = "&",
+	lt   = "<",
+	gt   = ">",
+	quot = "\"",
+	apos = "\x27",
+}
+
+local eng_name_cache = nil
+
+local function is_ascii_text(s)
+	return type(s) == "string" and s ~= "" and not s:find("[\128-\255]")
+end
+
+local function decode_xml_text(s)
+	s = s:gsub("^%s+", ""):gsub("%s+$", "")
+	s = s:gsub("&(%a+);", XML_ENTITIES)
+	return s
+end
+
+local function read_from_disk(relative_path)
+	local fs = getFS and getFS()
+	if not fs or type(fs.update_path) ~= "function" then
+		return nil
+	end
+	local path = fs:update_path("$game_config$", "") .. relative_path
+	local file = io.open(path, "rb")
+	if not file then
+		return nil
+	end
+	local contents = file:read("*a")
+	file:close()
+	return contents
+end
+
+local function read_from_vfs(relative_path)
+	local fs = getFS and getFS()
+	if not fs or type(fs.r_open) ~= "function" then
+		return nil
+	end
+	local ok, contents = pcall(function()
+		local reader = fs:r_open("$game_config$", relative_path)
+		if not reader then
+			return nil
+		end
+		local bytes = {}
+		while not reader:r_eof() do
+			bytes[#bytes + 1] = string.char(reader:r_u8())
+		end
+		if type(fs.r_close) == "function" then
+			fs:r_close(reader)
+		end
+		return table.concat(bytes)
+	end)
+	return ok and contents or nil
+end
+
+local function parse_eng_strings(contents, out)
+	if type(contents) ~= "string" or contents == "" then
+		return
+	end
+	-- XMLコメント内の無効エントリを除外してから <string id="..."><text>...</text> を抽出
+	local cleaned = contents:gsub("<!%-%-.-%-%->", "")
+	for sid, text in cleaned:gmatch("<string%s+id%s*=%s*\"([^\"]+)\"%s*>%s*<text>(.-)</text>") do
+		local val = decode_xml_text(text)
+		if is_ascii_text(val) then
+			out[sid] = val
+		end
+	end
+end
+
+local function get_eng_name_table()
+	if eng_name_cache then
+		return eng_name_cache
+	end
+	eng_name_cache = {}
+	for _, rel_path in ipairs(ENG_NAME_XML_FILES) do
+		local contents = read_from_disk(rel_path) or read_from_vfs(rel_path)
+		if contents then
+			parse_eng_strings(contents, eng_name_cache)
+		end
+	end
+	return eng_name_cache
+end
+
+-- ===================================================================
+--  ストーカーの英語派閥名・ランク名テーブル（zbc_font.dds用ASCII表記）
+-- ===================================================================
+local FACTION_EN = {
+	actor          = "Loner",
+	actor_stalker  = "Loner",
+	stalker        = "Loner",
+	army           = "Military",
+	actor_army     = "Military",
+	army_npc       = "SSU",
+	bandit         = "Bandit",
+	actor_bandit   = "Bandit",
+	csky           = "Clear Sky",
+	actor_csky     = "Clear Sky",
+	dolg           = "Duty",
+	actor_dolg     = "Duty",
+	ecolog         = "Ecologist",
+	actor_ecolog   = "Ecologist",
+	freedom        = "Freedom",
+	actor_freedom  = "Freedom",
+	killer         = "Mercenary",
+	actor_killer   = "Mercenary",
+	monolith       = "Monolith",
+	actor_monolith = "Monolith",
+	renegade       = "Renegade",
+	actor_renegade = "Renegade",
+	greh           = "Sin",
+	actor_greh     = "Sin",
+	greh_npc       = "Sin",
+	isg            = "UNISG",
+	actor_isg      = "UNISG",
+	zombied        = "Zombified",
+	actor_zombied  = "Zombified",
+	trader         = "Trader",
+}
+
+local RANK_EN = {
+	novice       = "Rookie",
+	trainee      = "Trainee",
+	experienced  = "Experienced",
+	professional = "Professional",
+	veteran      = "Veteran",
+	expert       = "Expert",
+	master       = "Master",
+	legend       = "Legend",
+}
+
+-- ===================================================================
+--  ストーカーの元ID（character_name_str）から英語表示名を解決
+-- ===================================================================
+local function resolve_stalker_name_en(obj)
+	local raw_name = nil
+	if obj and obj.id and alife_object then
+		local ok, se_obj = pcall(alife_object, obj:id())
+		if ok and se_obj and se_obj.character_name_str then
+			local ok_raw, val = pcall(se_obj.character_name_str, se_obj)
+			if ok_raw and type(val) == "string" and val ~= "" then
+				raw_name = val
+			end
+		end
+	end
+
+	if raw_name then
+		local tbl = get_eng_name_table()
+		-- ランダム生成NPC: "name_<group>_<n>:lname_<group>_<n>"（C++ TranslateNameと同形式）
+		local first_id, second_id = raw_name:match("^([^:]+):(lname_[^:]+)$")
+		if first_id and second_id then
+			local first = tbl[first_id]
+			local second = tbl[second_id]
+			if first and second then
+				return first .. " " .. second
+			end
+		else
+			-- 固有NPC: XML文字列IDで英語名を引く
+			local unique_name = tbl[raw_name]
+			if unique_name then
+				return unique_name
+			end
+		end
+	end
+
+	-- 既にASCII表記のカスタム名であればそのまま利用
+	local disp = obj and obj.character_name and obj:character_name()
+	if is_ascii_text(disp) then
+		return disp
+	end
+	if is_ascii_text(raw_name) and not raw_name:find("_", 1, true) then
+		return raw_name
+	end
+
+	return "Unknown"
+end
+
+-- ===================================================================
+--  zbc_allies.npc_name / faction_text / npc_rank のラップ
+--  （元のnpc_factionはストーカー時にグローバルのfaction_text(obj)を呼ぶためラップ不要）
+-- ===================================================================
+local original_npc_name = zbc_allies.npc_name
+zbc_allies.npc_name = function(obj, ...)
+	if not (IsStalker and IsStalker(obj)) then
+		return original_npc_name(obj, ...)
+	end
+		return zbc_allies.label_text(resolve_stalker_name_en(obj))
+	end
+
+local original_faction_text = zbc_allies.faction_text
+zbc_allies.faction_text = function(obj, ...)
+	local comm = obj and obj.character_community and obj:character_community()
+	if type(comm) == "string" and comm ~= "" then
+		local en = FACTION_EN[comm]
+		if en then
+			return zbc_allies.label_text(en, zbc_allies.FACTION_CHARS)
+		end
+		if is_ascii_text(comm) then
+			return zbc_allies.label_text(comm:gsub("_", " "), zbc_allies.FACTION_CHARS)
+		end
+	end
+
+	local orig = original_faction_text(obj, ...)
+	if is_ascii_text(orig) then
+		return orig
+	end
+	return ""
+end
+
+local original_npc_rank = zbc_allies.npc_rank
+zbc_allies.npc_rank = function(obj, ...)
+	if not (IsStalker and IsStalker(obj) and ranks and ranks.get_obj_rank_name) then
+		return ""
+	end
+	local ok, r = pcall(ranks.get_obj_rank_name, obj)
+	if ok and type(r) == "string" and r ~= "" then
+		local en = RANK_EN[r] or (is_ascii_text(r) and r:gsub("_", " "))
+		if en then
+			return zbc_allies.label_text(en, zbc_allies.INFO_CHARS)
+		end
+	end
+
+	local orig = original_npc_rank(obj, ...)
+	if is_ascii_text(orig) then
+		return orig
+	end
+	return ""
+end
+
+-- ===================================================================
+--  zbc_allies.upper_cp1251 のUTF-8安全化
+--  zbc_review.script（録画履歴画面・letterica18描画）が翻訳文へ upper_cp1251 を通すため、
+--  UTF-8日本語のマルチバイト（0xE0〜0xFF等）をCP1251キリル小文字と誤認して破壊するのを防ぐ
+-- ===================================================================
+if zbc_allies.upper_cp1251 then
+	local original_upper_cp1251 = zbc_allies.upper_cp1251
+	zbc_allies.upper_cp1251 = function(s, ...)
+		if type(s) ~= "string" then
+			return ""
+		end
+		-- 3バイト以上のUTF-8シーケンス（日本語等）を含む場合はASCII英小文字のみ大文字化
+		if s:find("[\224-\239][\128-\191][\128-\191]") then
+			return (s:gsub("[a-z]", string.upper))
+		end
+		return original_upper_cp1251(s, ...)
+	end
+end

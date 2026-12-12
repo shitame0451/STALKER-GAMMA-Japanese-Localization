@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<string_table>
+  <string id="st_zbc_bodycam_1_name">
+    <text>Axon Body カメラ（第1世代）</text>
+  </string>
+  <string id="st_zbc_bodycam_1_descr">
+    <text>広角レンズ、右上の機械式電源スライダー、RapidLock以前の旧式ホルスターマウントを備えた第1世代の胸部装着型カメラ（TASER Axon Body #73002）。インベントリに入れておくだけで自動録画する。\n\n全5世代の中で最も基本的な、2013年の実機相当モデル。画角130度（最も狭い視野）の480p画質で、ノイズや圧縮劣化が強く、色収差・ローリングシャッター歪み・白飛びに加え、暗所ノイズも目立つ。オーバーレイ表示は日時と端末名のみ。自動露出と録画履歴には対応するが、LTE非搭載のためマーカーやイベントログは使えない。トレーダーから購入できるほか、ベーシックツールで作成可能。\n\nバッテリーパック1個でゲーム内12時間稼働する（初期設定）。バッテリーパックをカメラにドラッグすれば交換可能。バッテリーが切れるとカメラは停止するが、録画タイマー自体はカウントを続ける。</text>
+  </string>
+  <string id="st_zbc_bodycam_2_name">
+    <text>Axon Body 2 カメラ</text>
+  </string>
+  <string id="st_zbc_bodycam_2_descr">
+    <text>ラバー製バンパー外装、側面電源スイッチ、RapidLock背面マウント、黄色いDeltaイベントボタンを備えた堅牢な第2世代の胸部装着型カメラ（#74001）。インベントリに入れておくだけで自動録画する。\n\n2015年の実機相当モデル（全5世代中の第2世代）。画角143度の1080p画質だが、ノイズや圧縮劣化、暗所ノイズが残る。オーバーレイ表示は日時・端末名・キャラクター名に対応。自動露出と録画履歴を備えるが、LTE非搭載のためマーカーやイベントログは使えない。Axon Body カメラ（第1世代）から作成可能（ベーシックツール・『電子工学ハンドブック』 第1号）。\n\nバッテリーパック1個でゲーム内12時間稼働する（初期設定）。バッテリーパックをカメラにドラッグすれば交換可能。バッテリーが切れるとカメラは停止するが、録画タイマー自体はカウントを続ける。</text>
+  </string>
+  <string id="st_zbc_bodycam_3_name">
+    <text>Axon Body 3 カメラ</text>
+  </string>
+  <string id="st_zbc_bodycam_3_descr">
+    <text>八角形の装甲ハウジング、天面のモノクロ状態表示LCD、4基のマイク、RapidLockマウントを備えた第3世代の胸部装着型カメラ。インベントリに入れておくだけで自動録画する。\n\n2019年の実機相当モデル（全5世代中の第3世代）。画角約143度の1080p画質でモーションブラーは抑えられているが、ノイズと圧縮劣化は多少残る。GPS内蔵により座標行が追加され、LTE通信でイベントログ・敵味方マーカー・画面外のコンパニオン表示に対応する。ただし、ミュータント識別やスコープ越しのタグ表示には非対応。Axon Body 2 カメラから作成可能（アドバンスドツール・『電子工学ハンドブック』 第2号）。\n\nバッテリーパック1個でゲーム内12時間稼働する（初期設定）。バッテリーパックをカメラにドラッグすれば交換可能。バッテリーが切れるとカメラは停止するが、録画タイマー自体はカウントを続ける。</text>
+  </string>
+  <string id="st_zbc_bodycam_item_name">
+    <text>Axon Body 4 カメラ</text>
+  </string>
+  <string id="st_zbc_bodycam_item_descr">
+    <text>広角レンズ、天面ステータスディスプレイ、タイムスタンプ付きオーバーレイ、敵味方識別タグ機能を備えた第4世代の胸部装着型カメラ。インベントリに入れておくだけで自動録画する。\n\n2023年の実機相当モデル（全5世代の基準となる第4世代）。画角160度の1440p画質で、MCMの設定通りの映像を出力する。イベントログ、ストーカー・ミュータント識別、スコープ越しのタグ表示、自動露出、録画履歴のすべてに対応。Axon Body 3 カメラから作成可能（アドバンスドツール・『電子工学ハンドブック』 第2号）。\n\nバッテリーパック1個でゲーム内14時間稼働する（初期設定）。バッテリーパックをカメラにドラッグすれば交換可能。バッテリーが切れるとカメラは停止するが、録画タイマー自体はカウントを続ける。</text>
+  </string>
+  <string id="st_zbc_bodycam_5_name">
+    <text>Axon Body 5 Pro カメラ</text>
+  </string>
+  <string id="st_zbc_bodycam_5_descr">
+    <text>サファイアガラスで保護された奥まった広角レンズ、高視認性の天面OLEDディスプレイ、2つの側面プログラマブルボタン、高効率電子回路を備えた第5世代の胸部装着型カメラ。インベントリに入れておくだけで自動録画する。\n\n2026年の実機相当モデル（全5世代中の最上位）。最大4K画質で最も鮮明かつクリアな映像を出力し、圧縮劣化や暗所ノイズも最小限に抑えられている。全機能を搭載し、対象の識別速度も最速。Axon Body 4 カメラから作成可能（エキスパートツール・『電子工学ハンドブック』 第3号）。\n\nバッテリーパック1個でゲーム内約16.8時間稼働する（実機同様、Axon Body 4比で+20%、初期設定）。バッテリーパックをカメラにドラッグすれば交換可能。バッテリーが切れるとカメラは停止するが、録画タイマー自体はカウントを続ける。</text>
+  </string>
+  <string id="st_zbc_bodycam_item_dead">
+    <text>Bodycam: バッテリー切れ</text>
+  </string>
+  <string id="ui_mcm_menu_zone_bodycam_item">
+    <text>Zone Bodycam: Item</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_item_title">
+    <text>Bodycamアイテム</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_item_battery_game_hours">
+    <text>バッテリー駆動時間（ゲーム内時間）</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_item_battery_game_hours_desc">
+    <text>Axon Body 4の満充電時の録画時間をゲーム内時間で設定します（実機同様、初期値は14時間）。他機種は実機仕様に準拠します（Body 1〜3: 12時間、Body 5: 約16.8時間）。ゲーム内時間基準のためタイムファクターが速いほど実時間での消耗も早くなりますが、睡眠中やロード中は消耗しません。難易度のバッテリー消費倍率も適用され、複数所持時は残量が最も多く新しい世代のカメラが自動選択されます。</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_item_animations">
+    <text>手元アニメーション</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_item_animations_desc">
+    <text>バッテリー切れ時（カメラを外して確認し仕舞う）とバッテリー交換時（新しい電池を差し込み装着し直す）に一人称アニメーションを再生します。オフにするとアニメーションなしで電源が切り替わります。</text>
+  </string>
+  <string id="st_zbc_bodycam_item_low">
+    <text>Bodycam: バッテリー残量低下</text>
+  </string>
+  <string id="st_zbc_no_review">
+    <text>Bodycam: このモデルには録画再生機能がない</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_item_tier_limits">
+    <text>カメラ世代ごとの性能差</text>
+  </string>
+  <string id="ui_mcm_zone_bodycam_item_tier_limits_desc">
+    <text>各世代のAxon Bodyを実機の公称スペック（解像度・視野角・暗所ノイズ・圧縮劣化・駆動時間、およびBody 3以降のLTEによるライブ識別・イベントログ）に準拠させます。オーバーレイにはBody 2から名前、Body 3からGPS行が追加されます。MCMのエフェクト設定自体は維持され、機種に応じて強弱の調整や非対応機能の無効化が行われます。オフにすると全機種がAxon Body 4相当の画質・全機能で動作します（駆動時間のみ異なります）。</text>
+  </string>
+</string_table>
