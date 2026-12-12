@@ -1,0 +1,51 @@
+-- scripted_canted_irons.script
+
+if not scripted_canted_irons then
+	return
+end
+
+-- ===================================================================
+--  precond_remove_standard （右クリックメニューの標準アイアンサイト取り外し）
+-- ===================================================================
+if scripted_canted_irons.precond_remove_standard then
+	local original_precond_remove_standard = scripted_canted_irons.precond_remove_standard
+
+	scripted_canted_irons.precond_remove_standard = function(weapon, ...)
+		local result = original_precond_remove_standard(weapon, ...)
+		if result == "Remove standard irons" then
+			return "標準アイアンサイトを取り外す"
+		end
+		return result
+	end
+end
+
+-- ===================================================================
+--  update_visuals （スコープ干渉によるオフセットサイト自動取り外し通知）
+--  news_manager.send_tipにフック
+-- ===================================================================
+if scripted_canted_irons.update_visuals
+and news_manager
+and news_manager.send_tip
+then
+	local original_update_visuals = scripted_canted_irons.update_visuals
+	local SCOPE_BLOCKED_MSG = "The scope takes every canted slot; the canted sight went back to the inventory."
+	local SCOPE_BLOCKED_MSG_JP = "このスコープはすべてのオフセットスロットを占有するため、オフセットサイトをインベントリに戻した"
+
+	scripted_canted_irons.update_visuals = function(...)
+		local backup_send_tip = news_manager.send_tip
+
+		news_manager.send_tip = function(actor, text, sender, header, show_time, ...)
+			if text == SCOPE_BLOCKED_MSG then
+				text = SCOPE_BLOCKED_MSG_JP
+			end
+			return backup_send_tip(actor, text, sender, header, show_time, ...)
+		end
+
+		local ok, res = pcall(original_update_visuals, ...)
+		news_manager.send_tip = backup_send_tip
+		if not ok then
+			error(res, 0)
+		end
+		return res
+	end
+end

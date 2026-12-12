@@ -142,11 +142,33 @@ local function has_side_extra_content(self)
 	return false
 end
 
-if utils_ui.UIInfoItem
-and utils_ui.UIInfoItem.Update
+local active_item_update_token
+local active_item_update_wrapper
+
+local function install_item_info_update_patch()
+	if not utils_ui
+	or not utils_ui.UIInfoItem
+	or not utils_ui.UIInfoItem.Update
 then
+		return
+	end
+
+	if active_item_update_wrapper
+	and utils_ui.UIInfoItem.Update == active_item_update_wrapper
+	then
+		return
+	end
+
 	local original_UIInfoItem_Update = utils_ui.UIInfoItem.Update
-	utils_ui.UIInfoItem.Update = function(self, obj, sec, flags, ...)
+	local my_token = {}
+	active_item_update_token = my_token
+
+	local function wrapper(self, obj, sec, flags, ...)
+		-- on_game_startで最外側へ再ラップ済みの場合は旧ラッパーを素通りさせる
+		if active_item_update_token ~= my_token then
+			return original_UIInfoItem_Update(self, obj, sec, flags, ...)
+		end
+
 		-- 同一アイテムの再表示で余白が累積しないよう、前回追加分を先に戻す
 		local ipairs_ = ipairs
 		if self
@@ -422,10 +444,16 @@ then
 			self.desc:SetTextColor(GetARGB(255, 255, 255, 255))
 		end
 
-		-- 重量ラベルを追加
+		-- 重量ラベルを追加（ish_total_weightsによる「合計 ...」表示は重複を避けて維持）
 		if self and self.weight and self.weight.GetText and self.weight.SetText then
 			local text = self.weight:GetText()
-			if text and text ~= "" and not text:find("^重量") then
+			local total_prefix = game.translate_string("st_tw8_total")
+			local is_total_weight = type(total_prefix) == "string"
+				and total_prefix ~= ""
+				and total_prefix ~= "st_tw8_total"
+				and text
+				and text:sub(1, #total_prefix) == total_prefix
+			if text and text ~= "" and not text:find("^重量") and not is_total_weight then
 				self.weight:SetText("重量: " .. text)
 			end
 		end
@@ -525,6 +553,16 @@ then
 
 		return result
 	end
+
+	active_item_update_wrapper = wrapper
+	utils_ui.UIInfoItem.Update = wrapper
+end
+
+install_item_info_update_patch()
+
+function on_game_start()
+	-- on_game_startでUIInfoItem.Updateをラップする他アドオン（zzz_craft_use_in_tooltip_mcm等）より後に最外側へ再配置
+	install_item_info_update_patch()
 end
 
 -- ===================================================================

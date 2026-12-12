@@ -958,6 +958,10 @@ local function install_options_hooks()
 	local callback_input = options.Callback_Input
 	options.Callback_Input = function(self, ctrl, path, opt, entry, ...)
 		if path == options_path and opt == english_id and ini_sys:r_string_ex("string_table", "language") == "jpn" then
+			-- 日本語名表示で無効化した英字欄に対するFlush_Inputsの再設定を抑止
+			if ctrl and ctrl.IsEnabled and not ctrl:IsEnabled() then
+				return
+			end
 			local name, prefix = pending_name(self)
 			if name and not prefix then
 				-- 復帰先の英字名も、適用までは日本語名設定の保留値に置く
@@ -976,6 +980,10 @@ local function install_options_hooks()
 
 	local on_accept = options.On_Accept
 	options.On_Accept = function(self, ...)
+		-- Enter未押下の英字入力を先に確定してから日本語名設定を適用
+		if type(self.Flush_Inputs) == "function" then
+			self:Flush_Inputs()
+		end
 		apply_player_name(self)
 		return on_accept(self, ...)
 	end

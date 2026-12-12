@@ -1,0 +1,43 @@
+-- zzz_cxv_wpn_armor_selling.script
+
+if not zzz_cxv_wpn_armor_selling
+or not ui_item
+or not ui_item.build_desc_footer
+then
+	return
+end
+
+-- ===================================================================
+--  build_desc_footer （銃器ツールチップの総合耐久値表示を日本語化・余分な先頭改行を除去）
+--  上流が先頭に付与する "\n" により「重量」との間が約2行分空くため除去し、
+--  直後が別Modの先頭改行と重なる場合も空行1行分へ整える
+-- ===================================================================
+local original_build_desc_footer = ui_item.build_desc_footer
+
+ui_item.build_desc_footer = function(obj, sec, str, ...)
+	local text = original_build_desc_footer(obj, sec, str, ...)
+	if type(text) ~= "string" then
+		return text
+	end
+
+	-- CP1251/1252の箇条書き記号(\149)をUTF-8の「•」へ正規化し、先頭の余分な\nを除去
+	local replaced, count = text:gsub(
+		"(%%c%[[^%]]-%])\\n \149 (%%c%[[^%]]-%])Effective Condition: ",
+		"%1 • %2総合耐久値: ",
+		1
+	)
+	if count == 0 then
+		replaced, count = text:gsub("Effective Condition: ", "総合耐久値: ", 1)
+	end
+
+	-- 総合耐久値の直後に別Mod由来の先頭改行が連続している場合は空行1行へ正規化
+	if count > 0 then
+		replaced = replaced:gsub(
+			"(総合耐久値: %%c%[[^%]]-%]%d+%%)\\n \\n(%%c%[[^%]]-%])\\n ?",
+			"%1\\n \\n%2",
+			1
+		)
+	end
+
+	return replaced
+end

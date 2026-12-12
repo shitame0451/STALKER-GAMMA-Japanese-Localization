@@ -1,0 +1,76 @@
+-- ui_mcm.script
+
+if not ui_mcm
+or not ui_mcm.UI_MCM
+or not ui_mcm.UI_MCM.Register_Cap
+then
+	return
+end
+
+-- ===================================================================
+--  UI_MCM:Register_Cap （2階層以上アドオンのキー設定で hint 内の "/" を "_" へ正規化）
+--  init_opt_coder の kb_meta 収集時に生成される hint（例: aol_hf/controls_bind_collision）が
+--  そのまま翻訳IDに使われ生ID表示になるのを防ぎ、見出しとホバー説明（_desc）を正しく表示する
+-- ===================================================================
+local original_Register_Cap = ui_mcm.UI_MCM.Register_Cap
+
+ui_mcm.UI_MCM.Register_Cap = function(self, xml, handler, id, hint, ...)
+	if type(hint) == "string" and hint:find("/", 1, true) then
+		hint = hint:gsub("/", "_")
+	end
+
+	return original_Register_Cap(self, xml, handler, id, hint, ...)
+end
+
+-- ===================================================================
+--  UI_MCM:Register_Key_Bind （Useful Idiots の共有キー見出しを個別アクション名へ展開）
+--  「すべてのキー設定」「キー設定の競合」一覧（v.kb_path あり）では、
+--  すべての項目が「キー」とだけ表示されるのを防ぎ「グループ: アクション (Useful Idiots)」へ整形する
+-- ===================================================================
+if ui_mcm.UI_MCM.Register_Key_Bind then
+	local original_Register_Key_Bind = ui_mcm.UI_MCM.Register_Key_Bind
+
+	local function format_idiots_keybind_label(kb_path)
+		local group, action = kb_path:match("^idiots/keybinds/([^/]+)/(.+)_key$")
+		if not group or not action then
+			return nil
+		end
+
+		local action_id = (group == "point")
+			and ("ui_mcm_idiots_subtitle_point_" .. action)
+			or ("ui_mcm_idiots_subtitle_" .. action)
+		local action_label = game.translate_string(action_id)
+		if not action_label or action_label == "" or action_label == action_id then
+			return nil
+		end
+
+		local group_id = "ui_mcm_menu_idiots_" .. group
+		local group_label = game.translate_string(group_id)
+		local addon_label = game.translate_string("ui_mcm_menu_idiots")
+		if not addon_label or addon_label == "" or addon_label == "ui_mcm_menu_idiots" then
+			addon_label = "Useful Idiots"
+		end
+
+		if group_label and group_label ~= "" and group_label ~= group_id then
+			return group_label .. ": " .. action_label .. " (" .. addon_label .. ")"
+		end
+		return action_label .. " (" .. addon_label .. ")"
+	end
+
+	ui_mcm.UI_MCM.Register_Key_Bind = function(self, xml, handler, path, opt, v, flags, ...)
+		local h = original_Register_Key_Bind(self, xml, handler, path, opt, v, flags, ...)
+
+		if v and v.hint == "idiots_keybinds_key" and type(v.kb_path) == "string" then
+			local label = format_idiots_keybind_label(v.kb_path)
+			if label and self and self._Cap then
+				local cap_id = (tostring(path) .. "_" .. tostring(opt)):gsub("/", "_")
+				local cap = self._Cap[cap_id]
+				if cap and cap.TextControl then
+					cap:TextControl():SetText(label)
+				end
+			end
+		end
+
+		return h
+	end
+end
