@@ -297,7 +297,7 @@
 		<text>走行を支援する試作型システムを取り付ける。</text>
 	</string>
 	<string id="st_up_helm_stamina_1_name">
-		<text>蒸気浄化&amp;呼吸フィルター</text>
+		<text>呼吸フィルター「パル」</text>
 	</string>
 	<string id="st_up_helm_stamina_1_descr">
 		<text>汚染空気や極端な温度環境での呼吸を助けるフィルターセット。</text>
