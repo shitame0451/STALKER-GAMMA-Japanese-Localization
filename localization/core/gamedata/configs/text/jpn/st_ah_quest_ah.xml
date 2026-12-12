@@ -189,10 +189,10 @@
 		<text>アグロプロムでアノマリーサンプルを探す必要がある。正確な場所はコバレフのノートパソコンを回収すれば判明するはずだ。</text>
 	</string>
 	<string id="ah_agr_g1_title">
-		<text>「どん底の鉤爪」アノマリー領域でサンプルを探す</text>
+		<text>「岩盤の鉤爪」アノマリー領域でサンプルを探す</text>
 	</string>
 	<string id="ah_agr_g1_desc">
-		<text>アノマリーサンプルは「どん底の鉤爪」アノマリー領域にある。</text>
+		<text>アノマリーサンプルは「岩盤の鉤爪」アノマリー領域にある。</text>
 	</string>
 	<string id="ah_agr_g2_title">
 		<text>「奇襲隊」アノマリー領域でサンプルを探す</text>
@@ -243,16 +243,16 @@
 		<text>このアノマリー領域は地図に載っていない。目標の建物はMercenaryの狙撃拠点の近くにあり、全体が強い放射能に包まれている。</text>
 	</string>
 	<string id="ah_dt_e1_title">
-		<text>「サクサク列車」アノマリー領域でサンプルを探す</text>
+		<text>「感電列車」アノマリー領域でサンプルを探す</text>
 	</string>
 	<string id="ah_dt_e1_desc">
-		<text>アノマリーサンプルは「サクサク列車」アノマリー領域にある。ボルトか空薬莢を多めに用意しておいたほうがいいだろう。</text>
+		<text>アノマリーサンプルは「感電列車」アノマリー領域にある。ボルトか空薬莢を多めに用意しておいたほうがいいだろう。</text>
 	</string>
 	<string id="ah_dt_e2_title">
 		<text>「閃光の手詰まり」アノマリー領域でサンプルを探す</text>
 	</string>
 	<string id="ah_dt_e2_desc">
-		<text>このアノマリー領域は地下トンネルにある。安全な通路があると聞いたが･･････</text>
+		<text>このアノマリー領域は地下トンネルにある。安全な通路があると聞いたが⋯</text>
 	</string>
 	<string id="ah_markov_quest3_title">
 		<text>研究者たち: X-16研究所の周辺にある3つのアノマリーサンプルをマルコフ准教授に届ける</text>
@@ -315,10 +315,10 @@
 		<text>アノマリーサンプルは「バスのわだち」アノマリー領域にある。</text>
 	</string>
 	<string id="ah_kt_o1_title">
-		<text>「木炭の忍耐」アノマリー領域でサンプルを探す</text>
+		<text>「黒炭の住処」アノマリー領域でサンプルを探す</text>
 	</string>
 	<string id="ah_kt_o1_desc">
-		<text>アノマリーサンプルは「木炭の忍耐」アノマリー領域にある。</text>
+		<text>アノマリーサンプルは「黒炭の住処」アノマリー領域にある。</text>
 	</string>
 	<string id="ah_kt_h1_title">
 		<text>「イバラの風呂」アノマリー領域でサンプルを探す</text>
@@ -459,10 +459,10 @@
 		<text>ジュク教授は、ジュピターのアノマリー領域からサンプルを集め、スペクトログラムを作成しようとしている。教授から、3箇所のアノマリー領域からサンプルを集めるよう頼まれた。</text>
 	</string>
 	<string id="ah_up_g1_title">
-		<text>「歴青」アノマリー領域でサンプルを探す</text>
+		<text>「瀝青」アノマリー領域でサンプルを探す</text>
 	</string>
 	<string id="ah_up_g1_desc">
-		<text>アノマリーサンプルは「歴青」アノマリー領域にある。ここは熱性アノマリー領域だ。サンプルの採取には適切な防護が必要になるだろう。</text>
+		<text>アノマリーサンプルは「瀝青」アノマリー領域にある。ここは熱性アノマリー領域だ。サンプルの採取には適切な防護が必要になるだろう。</text>
 	</string>
 	<string id="ah_up_h1_title">
 		<text>「コンクリート風呂」アノマリー領域でサンプルを探す</text>
@@ -498,7 +498,7 @@
 		<text>ヴォルホフ対空ミサイル施設でアーティファクトを探す</text>
 	</string>
 	<string id="ah_up_g2_desc">
-		<text>かつての対空ミサイル施設は、地下でアノマリーが多発したため放棄された。そこに必要なサンプルがあるだろう･･････ ミュータントと共に眠っているに違いない。</text>
+		<text>かつての対空ミサイル施設は、地下でアノマリーが多発したため放棄された。そこに必要なサンプルがあるだろう⋯ ミュータントと共に眠っているに違いない。</text>
 	</string>
 	<string id="ah_juk_quest3_title">
 		<text>研究者たち: プリピャチで4つのアノマリーサンプルを見つける</text>
@@ -600,7 +600,7 @@
 		<text>最後の夜明け: スキャナーをスポアに届ける</text>
 	</string>
 	<string id="cs_story_task0_name1">
-		<text>最後の夜明け: 沼地の南西にあるアノマリー領域からスキャナーを回収する</text>
+		<text>最後の夜明け: グレートスワンプの南西にあるアノマリー領域からスキャナーを回収する</text>
 	</string>
 	<string id="cs_task0_ambush_renegade_story_name">
 		<text>最後の夜明け: コールドのところに戻る</text>
@@ -633,7 +633,7 @@
 		<text>最後の夜明け: 行方不明の偵察兵を捜す</text>
 	</string>
 	<string id="cs_story_task1_descr">
-		<text>クラッチという名のClear Skyの偵察員が行方不明だ。化け物にやられる前に見つけ出さなければならない。スポアによると、彼の最後の信号は沼地の北の道路沿いから送られてきたようだ。</text>
+		<text>クラッチという名のClear Skyの偵察員が行方不明だ。化け物にやられる前に見つけ出さなければならない。スポアによると、彼の最後の信号はグレートスワンプの北の道路沿いから送られてきたようだ。</text>
 	</string>
 	<string id="cs_story_task3_start_name">
 		<text>最後の夜明け: コールドに会う</text>
@@ -717,7 +717,7 @@
 		<text>それで、スカーの情報を得るには何をすればいいんだ？</text>
 	</string>
 	<string id="prinesi_military_docs_start_1">
-		<text>取引はこうだ･･････
+		<text>取引はこうだ⋯
 \nあるケースがゾーンの奥地から前哨基地に運ばれて保管されている。
 \n中には、北部へ向かった調査隊の報告書が入っているらしい。
 \n昼間はまるでプルトニウムでも入ってるかのように厳重に守られているが、
@@ -731,14 +731,14 @@
 		<text>いや、やめておく。自分の命が惜しいんでね。</text>
 	</string>
 	<string id="prinesi_military_docs_start_31">
-		<text>金は用意してあるが･･････ 騒ぎは起こすなよ。いいな？
+		<text>金は用意してあるが⋯ 騒ぎは起こすなよ。いいな？
 \nMilitaryの連中を怒らせたら、俺たち全員がひどい目に遭うからな。</text>
 	</string>
 	<string id="prinesi_military_docs_done_0">
 		<text>例のケースだ、ほら。</text>
 	</string>
 	<string id="cs_task0_ambush_renegade_story_descr3">
-		<text>沼地の北へ行き、機械置き場をMilitaryから奪取するClear Skyの突撃部隊を援護する。</text>
+		<text>グレートスワンプの北へ行き、機械置き場をMilitaryから奪取するClear Skyの突撃部隊を援護する。</text>
 	</string>
 	<string id="cs_task0_ambush_renegade_story_name6">
 		<text>最後の夜明け: Militaryの兵士を倒し、機械置き場を奪取する</text>

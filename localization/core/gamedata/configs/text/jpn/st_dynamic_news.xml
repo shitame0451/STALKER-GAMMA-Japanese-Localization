@@ -889,7 +889,7 @@
 		<text>ふるぅぅぅぅ！</text>
 	</string>
 	<string id="st_dyn_news_comm_zombied_14">
-		<text>うぅぅぅあ･･････</text>
+		<text>うぅぅぅあ⋯</text>
 	</string>
 	<string id="st_dyn_news_comm_freedom_1">
 		<text>Freedomのストーカー</text>
@@ -1605,7 +1605,7 @@
 		<text>検問所</text>
 	</string>
 	<string id="st_dyn_jupiter_daleko_14">
-		<text>「歴青」アノマリー領域</text>
+		<text>「瀝青」アノマリー領域</text>
 	</string>
 	<string id="st_dyn_jupiter_daleko_15">
 		<text>東のトンネル</text>
@@ -1638,7 +1638,7 @@
 		<text>陸軍倉庫へ向かう道</text>
 	</string>
 	<string id="st_dyn_l07_military_daleko_1">
-		<text>「褐炭色の喪服」アノマリー領域</text>
+		<text>「褐炭色の荒れ草」アノマリー領域</text>
 	</string>
 	<string id="st_dyn_l07_military_daleko_2">
 		<text>南の丘のアノマリー</text>
@@ -1878,7 +1878,7 @@
 		<text>南の研究所</text>
 	</string>
 	<string id="st_dyn_l03_agroprom_daleko_5">
-		<text>「どん底の鉤爪」アノマリー領域</text>
+		<text>「岩盤の鉤爪」アノマリー領域</text>
 	</string>
 	<string id="st_dyn_l03_agroprom_daleko_6">
 		<text>沼地</text>
@@ -2099,7 +2099,7 @@
 		<text>検問所</text>
 	</string>
 	<string id="st_dyn_jupiter_blizko_14">
-		<text>「歴青」アノマリー領域</text>
+		<text>「瀝青」アノマリー領域</text>
 	</string>
 	<string id="st_dyn_jupiter_blizko_15">
 		<text>東にあるトンネル</text>
@@ -2132,7 +2132,7 @@
 		<text>陸軍倉庫へ向かう道</text>
 	</string>
 	<string id="st_dyn_l07_military_blizko_1">
-		<text>「褐炭色の喪服」アノマリー領域</text>
+		<text>「褐炭色の荒れ草」アノマリー領域</text>
 	</string>
 	<string id="st_dyn_l07_military_blizko_2">
 		<text>南にある丘の上</text>
@@ -2372,7 +2372,7 @@
 		<text>南にある研究所</text>
 	</string>
 	<string id="st_dyn_l03_agroprom_blizko_5">
-		<text>「どん底の鉤爪」アノマリー領域</text>
+		<text>「岩盤の鉤爪」アノマリー領域</text>
 	</string>
 	<string id="st_dyn_l03_agroprom_blizko_6">
 		<text>沼地</text>
@@ -2584,7 +2584,7 @@
 		<text>何が起きてるんだ？</text>
 	</string>
 	<string id="st_dyn_news_builder_ending_4">
-		<text>･･････耳障りな音だ。</text>
+		<text>⋯耳障りな音だ。</text>
 	</string>
 	<string id="st_dyn_news_builder_ending_5">
 		<text>何が起きているんだ、誰かわかるか？</text>
@@ -2785,22 +2785,22 @@
 		<text>あのクソ野郎、俺の仲間を殺しやがった！</text>
 	</string>
 	<string id="st_dyn_news_res_death_stalker_3">
-		<text>気の毒に･･････ 運が悪かったんだな。</text>
+		<text>気の毒に⋯ 運が悪かったんだな。</text>
 	</string>
 	<string id="st_dyn_news_res_death_stalker_4">
 		<text>そいつとは知り合いだった。残念だよ。</text>
 	</string>
 	<string id="st_dyn_news_res_death_stalker_5">
-		<text>お前のことは忘れない･･････</text>
+		<text>お前のことは忘れない⋯</text>
 	</string>
 	<string id="st_dyn_news_res_death_stalker_6">
 		<text>安らかに眠れ。こんなことをしたクソ野郎は必ず見つけてやる。</text>
 	</string>
 	<string id="st_dyn_news_res_death_stalker_7">
-		<text>いい奴だった。あんな奴はめったにいない･･････</text>
+		<text>いい奴だった。あんな奴はめったにいない⋯</text>
 	</string>
 	<string id="st_dyn_news_res_death_stalker_8">
-		<text>そいつは俺の親友だ･･････</text>
+		<text>そいつは俺の親友だ⋯</text>
 	</string>
 	<string id="st_dyn_news_res_death_stalker_9">
 		<text>こいつは俺のダチだったんだぞ、クソ野郎ども！</text>
@@ -2821,22 +2821,22 @@
 		<text>あいつの思い出に乾杯。</text>
 	</string>
 	<string id="st_dyn_news_res_death_stalker_15">
-		<text>昨日まで一緒に飲んでたんだぞ。気の毒に･･････</text>
+		<text>昨日まで一緒に飲んでたんだぞ。気の毒に⋯</text>
 	</string>
 	<string id="st_dyn_news_res_death_stalker_16">
-		<text>気の毒に･･････</text>
+		<text>気の毒に⋯</text>
 	</string>
 	<string id="st_dyn_news_res_death_stalker_17">
-		<text>気の毒な奴だ･･････</text>
+		<text>気の毒な奴だ⋯</text>
 	</string>
 	<string id="st_dyn_news_res_death_stalker_18">
 		<text>安らかに眠れ。友よ。</text>
 	</string>
 	<string id="st_dyn_news_res_death_stalker_19">
-		<text>安らかに眠れ。あいつはいい奴だった･･････</text>
+		<text>安らかに眠れ。あいつはいい奴だった⋯</text>
 	</string>
 	<string id="st_dyn_news_res_death_stalker_20">
-		<text>惜しい奴を亡くした･･････</text>
+		<text>惜しい奴を亡くした⋯</text>
 	</string>
 	<string id="st_dyn_news_res_death_stalker_21">
 		<text>あいつらが殺したんだ！</text>
@@ -2845,13 +2845,13 @@
 		<text>奴らがあいつを殺しやがった！</text>
 	</string>
 	<string id="st_dyn_news_res_death_stalker_23">
-		<text>運がなかったな･･････</text>
+		<text>運がなかったな⋯</text>
 	</string>
 	<string id="st_dyn_news_res_death_stalker_24">
-		<text>なんてこった･･････</text>
+		<text>なんてこった⋯</text>
 	</string>
 	<string id="st_dyn_news_res_death_stalker_25">
-		<text>なんてことだ。あんなにいい奴を、あいつら殺しやがったのか･･････</text>
+		<text>なんてことだ。あんなにいい奴を、あいつら殺しやがったのか⋯</text>
 	</string>
 	<string id="st_dyn_news_res_death_stalker_26">
 		<text>友よ、お前のことは忘れない。</text>
@@ -2863,7 +2863,7 @@
 		<text>あのクソ野郎どもがやったんだ！</text>
 	</string>
 	<string id="st_dyn_news_res_death_stalker_29">
-		<text>焚き火を囲んで話してた与太話が、現実になっちまった･･････</text>
+		<text>焚き火を囲んで話してた与太話が、現実になっちまった⋯</text>
 	</string>
 	<string id="st_dyn_news_res_death_stalker_30">
 		<text>こいつを殺したクソ野郎を捕まえろ！</text>
@@ -2872,10 +2872,10 @@
 		<text>いったい何が起きたんだ！？</text>
 	</string>
 	<string id="st_dyn_news_res_death_stalker_32">
-		<text>昨日の夜まで一緒に笑ってたのに。信じられない･･････</text>
+		<text>昨日の夜まで一緒に笑ってたのに。信じられない⋯</text>
 	</string>
 	<string id="st_dyn_news_res_death_stalker_33">
-		<text>ああ、またかよ･･････</text>
+		<text>ああ、またかよ⋯</text>
 	</string>
 
 	<!-- Response - death by mutant -->
@@ -2892,16 +2892,16 @@
 		<text>あいつのことは知ってる。気の毒に。</text>
 	</string>
 	<string id="st_dyn_news_res_death_mutant_5">
-		<text>お前のことは忘れないぞ･･････</text>
+		<text>お前のことは忘れないぞ⋯</text>
 	</string>
 	<string id="st_dyn_news_res_death_mutant_6">
 		<text>安らかに眠れ。こんなことをしたクソ野郎は始末してやるからな。</text>
 	</string>
 	<string id="st_dyn_news_res_death_mutant_7">
-		<text>あいつはいい奴だった。あんな奴、そうそういないのに･･････</text>
+		<text>あいつはいい奴だった。あんな奴、そうそういないのに⋯</text>
 	</string>
 	<string id="st_dyn_news_res_death_mutant_8">
-		<text>あいつとは親友だったんだ･･････</text>
+		<text>あいつとは親友だったんだ⋯</text>
 	</string>
 	<string id="st_dyn_news_res_death_mutant_9">
 		<text>こいつは俺のダチだったんだ、ちくしょう！</text>
@@ -2925,19 +2925,19 @@
 		<text>昨日一緒に飲んだばかりだったのに。気の毒な奴だ。</text>
 	</string>
 	<string id="st_dyn_news_res_death_mutant_16">
-		<text>気の毒に･･････</text>
+		<text>気の毒に⋯</text>
 	</string>
 	<string id="st_dyn_news_res_death_mutant_17">
-		<text>気の毒な奴だ･･････</text>
+		<text>気の毒な奴だ⋯</text>
 	</string>
 	<string id="st_dyn_news_res_death_mutant_18">
 		<text>安らかに眠れ、友よ。</text>
 	</string>
 	<string id="st_dyn_news_res_death_mutant_19">
-		<text>安らかに眠ってくれ。あいつはいい奴だった･･････</text>
+		<text>安らかに眠ってくれ。あいつはいい奴だった⋯</text>
 	</string>
 	<string id="st_dyn_news_res_death_mutant_20">
-		<text>本当に惜しい奴を亡くした･･････</text>
+		<text>本当に惜しい奴を亡くした⋯</text>
 	</string>
 	<string id="st_dyn_news_res_death_mutant_21">
 		<text>奴らがあいつを殺した！</text>
@@ -2946,10 +2946,10 @@
 		<text>化け物があいつを殺しやがった！</text>
 	</string>
 	<string id="st_dyn_news_res_death_mutant_23">
-		<text>運がなかったな･･････</text>
+		<text>運がなかったな⋯</text>
 	</string>
 	<string id="st_dyn_news_res_death_mutant_24">
-		<text>なんてこった･･････</text>
+		<text>なんてこった⋯</text>
 	</string>
 	<string id="st_dyn_news_res_death_mutant_25">
 		<text>なんてことだ、ミュータントにやられたのか！</text>
@@ -2958,13 +2958,13 @@
 		<text>お前のことは忘れないぞ、友よ。</text>
 	</string>
 	<string id="st_dyn_news_res_death_mutant_27">
-		<text>その男のことは知らなかったが、それでも残念だよ･･････</text>
+		<text>その男のことは知らなかったが、それでも残念だよ⋯</text>
 	</string>
 	<string id="st_dyn_news_res_death_mutant_28">
 		<text>あの化け物どもがやったんだ！</text>
 	</string>
 	<string id="st_dyn_news_res_death_mutant_29">
-		<text>焚き火を囲んで話したばかりなのに、こんなことになるとは･･････</text>
+		<text>焚き火を囲んで話したばかりなのに、こんなことになるとは⋯</text>
 	</string>
 	<string id="st_dyn_news_res_death_mutant_30">
 		<text>あいつを殺した化け物を始末してくれ！</text>
@@ -2973,7 +2973,7 @@
 		<text>一体どうなってんだ！？</text>
 	</string>
 	<string id="st_dyn_news_res_death_mutant_32">
-		<text>昨夜は楽しく話してたってのに、俺は信じないぞ･･････</text>
+		<text>昨夜は楽しく話してたってのに、俺は信じないぞ⋯</text>
 	</string>
 
 	<!-- Response fake - death by stalker -->
@@ -2984,34 +2984,34 @@
 		<text>あいつのことは知ってた。残念だ。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_3">
-		<text>もしかしたら自分で終わらせたのかもな･･････</text>
+		<text>もしかしたら自分で終わらせたのかもな⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_4">
 		<text>こんなことはしばらく起きてなかったんだがな。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_5">
-		<text>あいつがこうなる気はしてたんだがな･･････</text>
+		<text>あいつがこうなる気はしてたんだがな⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_6">
 		<text>お前のことは忘れない。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_7">
-		<text>また一人･･････</text>
+		<text>また一人⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_8">
-		<text>ああ、そうか･･････</text>
+		<text>ああ、そうか⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_9">
-		<text>ああ、ゾーンで誰も死なずに終わる一日なんてないのか･･････</text>
+		<text>ああ、ゾーンで誰も死なずに終わる一日なんてないのか⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_10">
-		<text>また一人死んだのか･･････？</text>
+		<text>また一人死んだのか⋯？</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_11">
 		<text>遅かれ早かれ、誰もが同じ結末を迎えるんだ。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_12">
-		<text>お前のことは忘れない･･････</text>
+		<text>お前のことは忘れない⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_13">
 		<text>安らかに眠れ。</text>
@@ -3026,20 +3026,20 @@
 		<text>これがあいつの終わりか。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_17">
-		<text>あいつはツイてるから大丈夫だって言ってたんだ！はぁ･･････</text>
+		<text>あいつはツイてるから大丈夫だって言ってたんだ！はぁ⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_18">
 		<text>ああ、行っちまったか。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_19">
-		<text>また一人、ゾーンに消えた･･････</text>
+		<text>また一人、ゾーンに消えた⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_20">
-		<text>さてバーキープ、どうすりゃいい･･････？
+		<text>さてバーキープ、どうすりゃいい⋯？
 \nフラッシュドライブか？わかった、死体に残ってるか確認してくる。他に何かあったら知らせてくれ。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_21">
-		<text>バカ野郎！奴ら、怖いもの知らずかよ･･････</text>
+		<text>バカ野郎！奴ら、怖いもの知らずかよ⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_22">
 		<text>ちくしょう！きっとあいつらが殺したんだ！見つけ出してぶちのめしてやる！</text>
@@ -3051,7 +3051,7 @@
 		<text>ミュータントに噛み殺されるくらいなら、頭に弾丸食らって死ぬほうがマシだ。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_25">
-		<text>あいつ、自分の身は守れなかったみたいだな。変わった銃を持ってたが･･････ ちょっと見に行くか。
+		<text>あいつ、自分の身は守れなかったみたいだな。変わった銃を持ってたが⋯ ちょっと見に行くか。
 \nおっと忘れんな、俺が最初だぜ！</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_26">
@@ -3062,7 +3062,7 @@
 		<text>クソッ、カラスが飛んでる。近くに死体があるかもしれん。気をつけろ。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_28">
-		<text>ちくしょう、気の毒に･･････ なんと言ったらいいか･･････</text>
+		<text>ちくしょう、気の毒に⋯ なんと言ったらいいか⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_29">
 		<text>死人よ。俺に何か良い物くれないか？</text>
@@ -3071,10 +3071,10 @@
 		<text>おい、あいつが死んだぞ！</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_31">
-		<text>毎日こんなことばかりだ･･････</text>
+		<text>毎日こんなことばかりだ⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_32">
-		<text>くそっ！全部うまくいったと思ったのに･･････</text>
+		<text>くそっ！全部うまくいったと思ったのに⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_33">
 		<text>クソ野郎が俺の仲間を殺しやがった！誰がやったか見たやつはいないか？俺に連絡してくれ！</text>
@@ -3086,7 +3086,7 @@
 		<text>あいつもダメだったか。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_36">
-		<text>へへっ･･････ さて、そいつは金目の物を持ってるかな？</text>
+		<text>へへっ⋯ さて、そいつは金目の物を持ってるかな？</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_37">
 		<text>ヤツは犬のように暮らし、犬のように死んだな。</text>
@@ -3098,19 +3098,19 @@
 		<text>やったぜ、あいつの物はもう俺のもんだ！</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_40">
-		<text>奴はしくじった･･････</text>
+		<text>奴はしくじった⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_41">
-		<text>あいつはいい奴だった。あんな奴、そうそういないのに･･････</text>
+		<text>あいつはいい奴だった。あんな奴、そうそういないのに⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_42">
-		<text>あいつはいい奴だった･･････</text>
+		<text>あいつはいい奴だった⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_43">
-		<text>あいつはお人好しだったが、ここではそんな奴は生き残れない･･････</text>
+		<text>あいつはお人好しだったが、ここではそんな奴は生き残れない⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_44">
-		<text>弾さえ喰らわなければ、あいつはピンピンしてたのに･･････</text>
+		<text>弾さえ喰らわなければ、あいつはピンピンしてたのに⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_45">
 		<text>おい、みんな！俺は近くにいるから手を貸せるぞ！</text>
@@ -3122,7 +3122,7 @@
 		<text>クソッたれ、あいつは俺に借金があったのに！</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_48">
-		<text>ふむ･･････ なあシドロヴィッチ、ヤツを始末したのは俺じゃないが、報酬は期待していいよな？</text>
+		<text>ふむ⋯ なあシドロヴィッチ、ヤツを始末したのは俺じゃないが、報酬は期待していいよな？</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_49">
 		<text>これをやったやつを絶対に見つけてやる！</text>
@@ -3137,7 +3137,7 @@
 		<text>近くにいる。いつでも手伝えるぜ！</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_53">
-		<text>賭けてもいい、こいつはろくな死に方じゃねえ･･････</text>
+		<text>賭けてもいい、こいつはろくな死に方じゃねえ⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_54">
 		<text>待ってくれ、理解が追いつかない。</text>
@@ -3152,7 +3152,7 @@
 		<text>放射性廃棄物を食って太ったボアの群れを見たぞ。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_58">
-		<text>ブレイン・スコーチャーがまた動き始めたって本当か？このままじゃスカドフスクへ行けないぞ･･････</text>
+		<text>ブレイン・スコーチャーがまた動き始めたって本当か？このままじゃスカドフスクへ行けないぞ⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_59">
 		<text>あのクズどもを見つけてぶちのめしてやる。</text>
@@ -3176,7 +3176,7 @@
 		<text>昨日会ったばかりなのに。気の毒なやつだ。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_66">
-		<text>ミュータント、Bandit、ゾンビ、狂信者、兵士･･････ 誰もがあんたを狙ってるぜ。</text>
+		<text>ミュータント、Bandit、ゾンビ、狂信者、兵士⋯ 誰もがあんたを狙ってるぜ。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_67">
 		<text>お、ラッキーだ！そいつの契約を受けたばかりだってのに、もうくたばってやがる。手間が省けたぜ！</text>
@@ -3188,23 +3188,23 @@
 		<text>ヒュー！助かったぜ。今日はあいつと一緒に行かなかったんだ。嫌な予感がしたからな。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_70">
-		<text>気の毒に･･････</text>
+		<text>気の毒に⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_71">
-		<text>あいつを棺に入れてやったよ。身体は安らかに眠ってた。ムスコの方はそうでもなかったが･･････</text>
+		<text>あいつを棺に入れてやったよ。身体は安らかに眠ってた。ムスコの方はそうでもなかったが⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_72">
 		<text>安らかに眠れよ、相棒。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_73">
-		<text>安らかに眠れ。あいつはいいストーカーだった･･････
+		<text>安らかに眠れ。あいつはいいストーカーだった⋯
 \nPDAだけ回収して、他の持ち物には手を付けないでおこう。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_74">
 		<text>よし、死体を調べるぞ！</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_75">
-		<text>こんなことになるなんて･･････</text>
+		<text>こんなことになるなんて⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_76">
 		<text>自業自得だな！</text>
@@ -3225,7 +3225,7 @@
 		<text>チャンネルを占領するな！死人が出たんだぞ。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_82">
-		<text>残念だな･･････</text>
+		<text>残念だな⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_83">
 		<text>それが現実さ。</text>
@@ -3243,10 +3243,10 @@
 		<text>あれが目立ちたがり屋の末路だ。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_88">
-		<text>あの若造、かなりひどい目に遭ったみたいだな･･････</text>
+		<text>あの若造、かなりひどい目に遭ったみたいだな⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_89">
-		<text>あのガキ、殺されちまった･･････</text>
+		<text>あのガキ、殺されちまった⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_90">
 		<text>信仰だかに染まらない、まともなやつの数が減ってきている。</text>
@@ -3288,20 +3288,20 @@
 		<text>おやおや！ここで何してるんだ？</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_102">
-		<text>やれやれ･･････</text>
+		<text>やれやれ⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_103">
 		<text>それで？他に卑怯者を捕まえたいやつはいるか？</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_104">
-		<text>焚き火を囲んで話してたのに、こんなことになるなんて･･････</text>
+		<text>焚き火を囲んで話してたのに、こんなことになるなんて⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_105">
-		<text>ゾーンで一体何が起こってる？前はミュータントとアノマリーだけ心配していればよかったのに･･････
+		<text>ゾーンで一体何が起こってる？前はミュータントとアノマリーだけ心配していればよかったのに⋯
 \n今では仲間のストーカーでさえも危険だ。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_106">
-		<text>なんて不運なやつだ･･････</text>
+		<text>なんて不運なやつだ⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_107">
 		<text>なんと言えばいい？いつも通りのクソッタレだ。</text>
@@ -3313,7 +3313,7 @@
 		<text>戦利品で何をしようか？</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_110">
-		<text>なんてこった･･････</text>
+		<text>なんてこった⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_111">
 		<text>なんてことだ。あんな良い奴を殺したのか？</text>
@@ -3331,7 +3331,7 @@
 		<text>クソ、今のはここからでも聞こえたぞ！</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_stalker_116">
-		<text>今日もまた一つ、死体が増えた･･････</text>
+		<text>今日もまた一つ、死体が増えた⋯</text>
 	</string>
 
 	<!-- Response fake - death by mutant -->
@@ -3339,17 +3339,17 @@
 		<text>また誰かが死んだ。そんなもんだ。どうせ俺たちも同じ運命を辿るさ。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_2">
-		<text>ああ、ゾーンはどれだけの命を奪ったんだ･･････</text>
+		<text>ああ、ゾーンはどれだけの命を奪ったんだ⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_3">
-		<text>また一人、ミュータントの餌になったか･･････</text>
+		<text>また一人、ミュータントの餌になったか⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_4">
 		<text>また一人ゾーンに舞い込んできたか。みんないつになったら学ぶんだ？
 \n一人で行動するのは無謀だってわかってるはずだ！</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_5">
-		<text>そいつは赤ん坊か？ミュータント一匹すら殺せねえのか･･････</text>
+		<text>そいつは赤ん坊か？ミュータント一匹すら殺せねえのか⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_6">
 		<text>一歩前に踏み出せば、ミュータントに出くわすってことだ！</text>
@@ -3362,13 +3362,13 @@
 		<text>クソッ、カラスの数が多すぎる。この辺りで死体が腐ってるに違いない。気をつけろよ。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_9">
-		<text>クソ･･････ 略奪なんかするからこうなるんだ。なんて結末だ。</text>
+		<text>クソ⋯ 略奪なんかするからこうなるんだ。なんて結末だ。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_10">
 		<text>クソ、また一人消えたか。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_11">
-		<text>クソッ、俺はそいつを知ってる。昨日一緒に飲んでたばかりなのに、こんなことになるとはな･･････</text>
+		<text>クソッ、俺はそいつを知ってる。昨日一緒に飲んでたばかりなのに、こんなことになるとはな⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_12">
 		<text>ミュータントの餌になったのか！？</text>
@@ -3378,11 +3378,11 @@
 \nこんな無責任な話があるか？</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_14">
-		<text>あいつはいい奴だった。危ない橋を何度も渡って、苦しい時には俺たちを励ましてくれた･･････ 
+		<text>あいつはいい奴だった。危ない橋を何度も渡って、苦しい時には俺たちを励ましてくれた⋯ 
 \n安心して休んでくれ、兄弟！</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_15">
-		<text>あいつはいい奴だった･･････</text>
+		<text>あいつはいい奴だった⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_16">
 		<text>あの化け物どものタマを引きちぎって、もう二度と繁殖できないようにしてやる！</text>
@@ -3391,8 +3391,8 @@
 		<text>気になるな、どんな生き物がこんなことをしたんだ？</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_18">
-		<text>俺は今ゾッとしてる･･････ あいつはそこが安全だと言ってたが･･････
-\nあの時、一緒に行くのを断って正解だった。さもなきゃ俺もあそこで倒れてただろうな･･････</text>
+		<text>俺は今ゾッとしてる⋯ あいつはそこが安全だと言ってたが⋯
+\nあの時、一緒に行くのを断って正解だった。さもなきゃ俺もあそこで倒れてただろうな⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_19">
 		<text>死体を見つけた！誰もこんな死に方をするべきじゃない。</text>
@@ -3404,7 +3404,7 @@
 		<text>危険だから立ち入り禁止だって言っただろ！誰もネットワークで知らせなかったのか？</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_22">
-		<text>あそこはミュータントだらけだって警告したんだ！あいつは聞かなかった。そしてこの有様だ･･････</text>
+		<text>あそこはミュータントだらけだって警告したんだ！あいつは聞かなかった。そしてこの有様だ⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_23">
 		<text>そこに行かなくて良かったぜ！</text>
@@ -3413,13 +3413,13 @@
 		<text>とんでもないデカブツを仕留めたぞ！蹄だけで10キロもある！</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_25">
-		<text>化け物どもを片っ端から殺してるが、奴らは勢いを増していくばかりだ･･････</text>
+		<text>化け物どもを片っ端から殺してるが、奴らは勢いを増していくばかりだ⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_26">
-		<text>負け犬が･･････</text>
+		<text>負け犬が⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_27">
-		<text>おい、俺は化け物どもにマジでムカついてるぞ･･････</text>
+		<text>おい、俺は化け物どもにマジでムカついてるぞ⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_28">
 		<text>みんな覚えておけ、ブラッドサッカーを止めるには頭に弾を撃ち込むしかない。</text>
@@ -3428,31 +3428,31 @@
 		<text>誰か連絡をくれ！一緒にミュータントを襲撃しようぜ。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_30">
-		<text>気の毒に、奴は真っ二つに引き裂かれてた！俺なら自分で頭を撃ち抜くぜ･･････</text>
+		<text>気の毒に、奴は真っ二つに引き裂かれてた！俺なら自分で頭を撃ち抜くぜ⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_31">
-		<text>放射線まみれのご馳走で太った豚の群れを見かけた･･････</text>
+		<text>放射線まみれのご馳走で太った豚の群れを見かけた⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_32">
 		<text>ざまあみろ！</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_33">
-		<text>なんてひどい･･････</text>
+		<text>なんてひどい⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_34">
-		<text>とても悲しい･･････</text>
+		<text>とても悲しい⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_35">
 		<text>あのバカは豚一匹さえ殺せなかったのか！</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_36">
-		<text>それで面白い話を思い出したよ･･････</text>
+		<text>それで面白い話を思い出したよ⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_37">
 		<text>その化け物は、ただあいつを傷つけただけだ。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_38">
-		<text>これは本当に最悪だよ、みんな。犠牲者があまり苦しまなかったことを願うよ･･････</text>
+		<text>これは本当に最悪だよ、みんな。犠牲者があまり苦しまなかったことを願うよ⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_39">
 		<text>ミュータントどもは至る所にいるぞ！</text>
@@ -3461,7 +3461,7 @@
 		<text>ミュータントは本当に厄介だ。Dutyに知らせて、この惨状を片付けてもらうよ。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_41">
-		<text>昨日あそこを片付けたばかりだったんだが、目印を残しておくべきだったな･･････ ちくしょう･･････</text>
+		<text>昨日あそこを片付けたばかりだったんだが、目印を残しておくべきだったな⋯ ちくしょう⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_42">
 		<text>まあ、あいつなんてどうでもいいさ！</text>
@@ -3473,19 +3473,19 @@
 		<text>また一人逝ったな。仲間にミュータントに気をつけるように伝えておこう。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_45">
-		<text>さて、やつはどこでやられたんだ？座標を記録しないと･･････</text>
+		<text>さて、やつはどこでやられたんだ？座標を記録しないと⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_46">
-		<text>特に言うことはないな･･････ あいつは間抜けだった。</text>
+		<text>特に言うことはないな⋯ あいつは間抜けだった。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_47">
 		<text>言うことはないな。ゾーンは気軽に散歩できるような所じゃないってことさ。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_48">
-		<text>なんてひどい死に様だ。この男があまり苦しまなかったことを願うよ･･････</text>
+		<text>なんてひどい死に様だ。この男があまり苦しまなかったことを願うよ⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_49">
-		<text>いったい何が起こってるんだ･･････？</text>
+		<text>いったい何が起こってるんだ⋯？</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_mutant_50">
 		<text>おっと、あいつは運がなかったな！</text>
@@ -3499,25 +3499,25 @@
 
 	<!-- Response fake - death by surge -->
 	<string id="st_dyn_news_res_fake_death_surge_1">
-		<text>こいつらは本当に死んだのか？それとも･･････ ゾンビになっただけか？</text>
+		<text>こいつらは本当に死んだのか？それとも⋯ ゾンビになっただけか？</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_surge_2">
 		<text>遅かれ早かれ、誰もが同じ結末を迎えるんだ。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_surge_3">
-		<text>お前のことは忘れない･･････</text>
+		<text>お前のことは忘れない⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_surge_4">
 		<text>安らかに眠れ。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_surge_5">
-		<text>ゾーンに消えていった･･････</text>
+		<text>ゾーンに消えていった⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_surge_6">
 		<text>あいつらを偲んで一杯やろう。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_surge_7">
-		<text>気の毒な奴らだ･･････</text>
+		<text>気の毒な奴らだ⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_surge_8">
 		<text>もっと注意すべきだった。もう遅いけどな。</text>
@@ -3529,13 +3529,13 @@
 		<text>みんなこの嵐に巻き込まれてしまうんだ。その多くは無事に帰ってこない。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_surge_11">
-		<text>こいつらは間に合わなかった。気の毒に･･････</text>
+		<text>こいつらは間に合わなかった。気の毒に⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_surge_12">
 		<text>常に警戒し、素早く行動することが大事なんだ。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_surge_13">
-		<text>みんな焼かれちまったのか･･････</text>
+		<text>みんな焼かれちまったのか⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_surge_14">
 		<text>焼け焦げたストーカーたちだぞ、みんな！</text>
@@ -3548,7 +3548,7 @@
 		<text>ゾーンは本当に容赦ないな。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_surge_17">
-		<text>おい、知ってる奴の名前があるぞ･･････</text>
+		<text>おい、知ってる奴の名前があるぞ⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_surge_18">
 		<text>あいつらに何が起きたのか、考えたくもないな。</text>
@@ -3566,16 +3566,16 @@
 		<text>こんなの不公平だ！ゾーンめ、ふざけるな！</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_surge_23">
-		<text>いまだにこんなことが起きるなんて･･････</text>
+		<text>いまだにこんなことが起きるなんて⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_surge_24">
 		<text>犬どもに引き裂かれるほうがマシだな。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_surge_25">
-		<text>埋葬しに行こう･･････ まだ動き出さないうちにな。</text>
+		<text>埋葬しに行こう⋯ まだ動き出さないうちにな。</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_surge_26">
-		<text>最悪の死に方だな･･････</text>
+		<text>最悪の死に方だな⋯</text>
 	</string>
 	<string id="st_dyn_news_res_fake_death_surge_27">
 		<text>一瞬で死ねたならいいが、どうだかな。</text>
@@ -3633,7 +3633,7 @@
 		<text>よし、もう行くか。「$what」を手に入れたぞ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_arte_14">
-		<text>うわ、何かが脈打ってるぞ･･････ 見たところ「$what」のようだ。</text>
+		<text>うわ、何かが脈打ってるぞ⋯ 見たところ「$what」のようだ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_arte_15">
 		<text>「$what」を回収した。最近じゃ滅多に見かけない代物だ。</text>
@@ -3642,7 +3642,7 @@
 		<text>よし、「$what」を手に入れた。そろそろここを出る時かもな。</text>
 	</string>
 	<string id="st_dyn_news_gossip_arte_17">
-		<text>これは「$what」だと思う。こいつを欲しがってる研究者がいるんだ･･････</text>
+		<text>これは「$what」だと思う。こいつを欲しがってる研究者がいるんだ⋯</text>
 	</string>
 	<string id="st_dyn_news_gossip_arte_18">
 		<text>「$what」を手に入れた！思ってたより重いな。</text>
@@ -3652,7 +3652,7 @@
 \n目当ての物じゃないが、十分だ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_arte_20">
-		<text>まずい、放射線を浴びたみたいだ･･････
+		<text>まずい、放射線を浴びたみたいだ⋯
 \nこの「$what」を売れば薬が手に入るだろうか。</text>
 	</string>
 	<!-- Response - found artefact-->
@@ -3663,7 +3663,7 @@
 		<text>ツイてるな！</text>
 	</string>
 	<string id="st_dyn_news_res_artefact_3">
-		<text>おいおい、お前は本当にラッキーだな･･････</text>
+		<text>おいおい、お前は本当にラッキーだな⋯</text>
 	</string>
 	<string id="st_dyn_news_res_artefact_4">
 		<text>どうして俺には何も見つけられないんだ？</text>
@@ -3672,7 +3672,7 @@
 		<text>それをすぐにバラすのは、いい考えとは思えないぜ。</text>
 	</string>
 	<string id="st_dyn_news_res_artefact_6">
-		<text>クソ野郎･･････</text>
+		<text>クソ野郎⋯</text>
 	</string>
 	<string id="st_dyn_news_res_artefact_7">
 		<text>あんたは大したもんだな！</text>
@@ -3687,7 +3687,7 @@
 		<text>一方、俺が見つけたのは石ころとゴミだけだ。</text>
 	</string>
 	<string id="st_dyn_news_res_artefact_11">
-		<text>ああ、哀れな俺･･････</text>
+		<text>ああ、哀れな俺⋯</text>
 	</string>
 	<string id="st_dyn_news_res_artefact_12">
 		<text>あんたは今、何人か敵を作ったぜ。</text>
@@ -3699,7 +3699,7 @@
 		<text>そんなもん、この辺りじゃ見たことないな。</text>
 	</string>
 	<string id="st_dyn_news_res_artefact_15">
-		<text>良いのを見つけたな！ちょっと買い取らせてくれよ･･････</text>
+		<text>良いのを見つけたな！ちょっと買い取らせてくれよ⋯</text>
 	</string>
 	<string id="st_dyn_news_res_artefact_16">
 		<text>冗談だろ！？さっきまでそこにいたが、何も見つからなかったぞ！</text>
@@ -3714,22 +3714,22 @@
 		<text>おお！ちょうどそいつの調達依頼を受けてるんだ！</text>
 	</string>
 	<string id="st_dyn_news_res_artefact_20">
-		<text>ふむ、もしかしたら他にも落ちてるかもしれないな･･････</text>
+		<text>ふむ、もしかしたら他にも落ちてるかもしれないな⋯</text>
 	</string>
 	<string id="st_dyn_news_res_artefact_21">
 		<text>悪くないな。</text>
 	</string>
 	<string id="st_dyn_news_res_artefact_22">
-		<text>俺の探知機は壊れてるに違いない･･････</text>
+		<text>俺の探知機は壊れてるに違いない⋯</text>
 	</string>
 	<string id="st_dyn_news_res_artefact_23">
 		<text>次はあいつに付いていく。あの野郎、運を全部持ってやがる！</text>
 	</string>
 	<string id="st_dyn_news_res_artefact_24">
-		<text>気をつけろよ、狙われる機会が増えるかもな･･････</text>
+		<text>気をつけろよ、狙われる機会が増えるかもな⋯</text>
 	</string>
 	<string id="st_dyn_news_res_artefact_25">
-		<text>このままだと俺たちの分がなくなるぞ･･････</text>
+		<text>このままだと俺たちの分がなくなるぞ⋯</text>
 	</string>
 	<string id="st_dyn_news_res_artefact_26">
 		<text>よかったな、俺も先週同じものを見つけたんだ。</text>
@@ -3806,14 +3806,14 @@
 		<text>$whoがこのまま価格を上げ続けるなら、すぐに破産しちまうよ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_buy_5">
-		<text>$whatが高すぎる･･････ クソッ。</text>
+		<text>$whatが高すぎる⋯ クソッ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_buy_6">
 		<text>どこに行けば$whatを買えるのか、誰か知らないか？
 \n$whoのところは品切れだ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_buy_7">
-		<text>おいおい･･････ 今日は$whatがお買い得だな。</text>
+		<text>おいおい⋯ 今日は$whatがお買い得だな。</text>
 	</string>
 	<string id="st_dyn_news_gossip_buy_8">
 		<text>$whatをいくつか買ったんだ。かなり手頃な価格だったよ。</text>
@@ -3848,7 +3848,7 @@
 		<text>$whatが必要なら、$whoの所へ行け。</text>
 	</string>
 	<string id="st_dyn_news_gossip_buy_17">
-		<text>$who、この欲張り野郎が･･････ わかったよ！ほら、代金だ。</text>
+		<text>$who、この欲張り野郎が⋯ わかったよ！ほら、代金だ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_buy_18">
 		<text>セミョン、まだ$whatを探してるか？
@@ -3887,7 +3887,7 @@
 		<text>そいつはよかったな。</text>
 	</string>
 	<string id="st_dyn_news_res_trade_8">
-		<text>最近は何でも手に入るな･･････</text>
+		<text>最近は何でも手に入るな⋯</text>
 	</string>
 	<string id="st_dyn_news_res_trade_9">
 		<text>俺のところに来れば、何か売ってやれたかもしれないのにな。</text>
@@ -3902,10 +3902,10 @@
 		<text>前に買ったときは、そいつに騙されたぞ。</text>
 	</string>
 	<string id="st_dyn_news_res_trade_13">
-		<text>俺の時は違ったな･･････</text>
+		<text>俺の時は違ったな⋯</text>
 	</string>
 	<string id="st_dyn_news_res_trade_14">
-		<text>そろそろあいつのところへ行ってみるか･･････</text>
+		<text>そろそろあいつのところへ行ってみるか⋯</text>
 	</string>
 	<string id="st_dyn_news_res_trade_15">
 		<text>ああ、それで思い出した。</text>
@@ -3917,10 +3917,10 @@
 		<text>新しい入荷はあったのか？俺もそろそろ向かうところだ。</text>
 	</string>
 	<string id="st_dyn_news_res_trade_18">
-		<text>どうせ賭けに使っちまうんだろ･･････</text>
+		<text>どうせ賭けに使っちまうんだろ⋯</text>
 	</string>
 	<string id="st_dyn_news_res_trade_19">
-		<text>その話、ヴァーサにも伝えておくか･･････</text>
+		<text>その話、ヴァーサにも伝えておくか⋯</text>
 	</string>
 	<string id="st_dyn_news_res_trade_20">
 		<text>俺ならもっと大事なことに金を使うよ。</text>
@@ -3936,11 +3936,11 @@
 \n$upgradeの改造はできるのか、誰か知らないか？</text>
 	</string>
 	<string id="st_dyn_news_gossip_upgrade_3">
-		<text>$upgradeの改造は高くついたな･･････
+		<text>$upgradeの改造は高くついたな⋯
 \nまあ、おかげで$whatの調子は良くなったけどな。</text>
 	</string>
 	<string id="st_dyn_news_gossip_upgrade_4">
-		<text>$upgradeの改造は金をかけるだけの価値があると言われたが･･････
+		<text>$upgradeの改造は金をかけるだけの価値があると言われたが⋯
 \n俺は$whoに騙されたみたいだ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_upgrade_5">
@@ -3985,7 +3985,7 @@
 \n$whoがどんな魔法を使ったのか知らないがな。</text>
 	</string>
 	<string id="st_dyn_news_gossip_upgrade_15">
-		<text>$whoに乗せられて$upgradeの改造をしてみたが･･････
+		<text>$whoに乗せられて$upgradeの改造をしてみたが⋯
 \nまあ、しばらく様子見だな。</text>
 	</string>
 	<string id="st_dyn_news_gossip_upgrade_16">
@@ -4019,7 +4019,7 @@
 		<text>降伏しろ、クソ野郎！負傷してるのはわかってるんだ！</text>
 	</string>
 	<string id="st_dyn_news_gossip_kill_wounded_9">
-		<text>奴は傷を負ってる･･････ 殺せ！</text>
+		<text>奴は傷を負ってる⋯ 殺せ！</text>
 	</string>
 	<string id="st_dyn_news_gossip_kill_wounded_10">
 		<text>泣き言はやめて、潔く死にな。</text>
@@ -4028,7 +4028,7 @@
 		<text>捕虜はいらんな─殺せ！</text>
 	</string>
 	<string id="st_dyn_news_gossip_kill_wounded_12">
-		<text>お前の人生もここまでだな。少しじっとしてろ･･････</text>
+		<text>お前の人生もここまでだな。少しじっとしてろ⋯</text>
 	</string>
 	<string id="st_dyn_news_gossip_kill_wounded_13">
 		<text>奴はあそこにいる！地面に伏せてるぞ！</text>
@@ -4037,7 +4037,7 @@
 		<text>まだ息をしてるのか？確かめろ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_kill_wounded_15">
-		<text>勇敢な敵もこのザマか･･････ 殺せ。</text>
+		<text>勇敢な敵もこのザマか⋯ 殺せ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_kill_wounded_16">
 		<text>見えるか？─待て、奴だ！見つけたぞ！</text>
@@ -4106,7 +4106,7 @@
 		<text>まだ仲間がいるのか？応援を呼ばれる前に始末しろ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_kill_wounded_38">
-		<text>こんな死に方はあんまりだ･･････</text>
+		<text>こんな死に方はあんまりだ⋯</text>
 	</string>
 	<string id="st_dyn_news_gossip_kill_wounded_39">
 		<text>ああ、奴の声だ！ここにいたぞ！まだ生きてるが、もう戦えないな。</text>
@@ -4144,7 +4144,7 @@
 		<text>少しでも動いたら撃ち殺せ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_hostage_10">
-		<text>さて、少し落ち着いた所でおしゃべりでもしようか･･････</text>
+		<text>さて、少し落ち着いた所でおしゃべりでもしようか⋯</text>
 	</string>
 	<string id="st_dyn_news_gossip_hostage_11">
 		<text>なんて情けない野郎だ！降参しやがった！</text>
@@ -4168,10 +4168,10 @@
 		<text>危なかったな。頭を吹っ飛ばされなかっただけでも幸運だと思え。</text>
 	</string>
 	<string id="st_dyn_news_gossip_hostage_18">
-		<text>このクソ野郎を知ってる奴はいるか？あまり先は長くなさそうだが･･････</text>
+		<text>このクソ野郎を知ってる奴はいるか？あまり先は長くなさそうだが⋯</text>
 	</string>
 	<string id="st_dyn_news_gossip_hostage_19">
-		<text>今さら命乞いか、ストーカー？俺は今日、機嫌が悪いんだよ･･････</text>
+		<text>今さら命乞いか、ストーカー？俺は今日、機嫌が悪いんだよ⋯</text>
 	</string>
 	<string id="st_dyn_news_gossip_hostage_20">
 		<text>今すぐ殺されずに済む理由を言ってみろ！</text>
@@ -4248,7 +4248,7 @@
 		<text>お前の苦しみは終わったぞ、相棒。持ち物は俺が有効に使ってやる。</text>
 	</string>
 	<string id="st_dyn_news_loot_good_19">
-		<text>安らかな顔をしてやがる･･････ そしてバッグの中にはご褒美が入ってる。</text>
+		<text>安らかな顔をしてやがる⋯ そしてバッグの中にはご褒美が入ってる。</text>
 	</string>
 	<string id="st_dyn_news_loot_good_20">
 		<text>生きてるうちにこの物資を使うべきだったな。残念だ。</text>
@@ -4294,7 +4294,7 @@
 		<text>こいつが良い物を持ってた。役に立ちそうだ。</text>
 	</string>
 	<string id="st_dyn_news_loot_good_34">
-		<text>おやおや、死んじまったか。しかし、装備まで無駄にすることはないさ･･････</text>
+		<text>おやおや、死んじまったか。しかし、装備まで無駄にすることはないさ⋯</text>
 	</string>
 	<string id="st_dyn_news_loot_good_35">
 		<text>ミュータントに荒らされる前に回収できてよかったよ。</text>
@@ -4318,13 +4318,13 @@
 		<text>うわ、こいつの目がずっとこっちを見てる。どうせ使えないんだ、俺が持っていってもいいだろ？</text>
 	</string>
 	<string id="st_dyn_news_loot_good_42">
-		<text>ふむ、こいつの持ち物はこれで全部か。いくつかは役に立ちそうだ･･････</text>
+		<text>ふむ、こいつの持ち物はこれで全部か。いくつかは役に立ちそうだ⋯</text>
 	</string>
 	<string id="st_dyn_news_loot_good_43">
 		<text>すまんな、死者の邪魔はしたくないんだ。それでもこういうことをしなきゃならない。</text>
 	</string>
 	<string id="st_dyn_news_loot_good_44">
-		<text>この荷物、何度人の手を渡ってきたんだろうな･･････</text>
+		<text>この荷物、何度人の手を渡ってきたんだろうな⋯</text>
 	</string>
 	<string id="st_dyn_news_loot_good_45">
 		<text>おい、この野郎！これは俺の装備だぞ！なんでお前が持ってるんだ？</text>
@@ -4333,7 +4333,7 @@
 		<text>埋葬してやれないのが残念だ。荷物を売って、弔いの一杯をやらせてもらうぜ！</text>
 	</string>
 	<string id="st_dyn_news_loot_good_47">
-		<text>いつか誰かが俺の装備を漁る日も来るんだろうな。結局、みんな死ぬんだ･･････</text>
+		<text>いつか誰かが俺の装備を漁る日も来るんだろうな。結局、みんな死ぬんだ⋯</text>
 	</string>
 	<string id="st_dyn_news_loot_good_48">
 		<text>おお、いいぞ！これを探してた奴を知ってるんだ。</text>
@@ -4351,25 +4351,25 @@
 		<text>めぼしい物は何もなし、金も持ってねえな。</text>
 	</string>
 	<string id="st_dyn_news_loot_bad_3">
-		<text>なんにも持ってねえ･･････ こいつ、一文無しだったんだな。</text>
+		<text>なんにも持ってねえ⋯ こいつ、一文無しだったんだな。</text>
 	</string>
 	<string id="st_dyn_news_loot_bad_4">
 		<text>使えそうな物は持ってなかったが、何もないよりはマシだ。</text>
 	</string>
 	<string id="st_dyn_news_loot_bad_5">
-		<text>ポケットに入ってたのはゴミばかりだ。まったく、ツイてないな･･････</text>
+		<text>ポケットに入ってたのはゴミばかりだ。まったく、ツイてないな⋯</text>
 	</string>
 	<string id="st_dyn_news_loot_bad_6">
 		<text>この野郎、何も持たずにほっつき歩いて何がしたかったんだ？</text>
 	</string>
 	<string id="st_dyn_news_loot_bad_7">
-		<text>こいつのバックパックから何が出てきたと思う？『PLAYBOY』だ･･････ 悪くないだろ？な？</text>
+		<text>こいつのバックパックから何が出てきたと思う？『PLAYBOY』だ⋯ 悪くないだろ？な？</text>
 	</string>
 	<string id="st_dyn_news_loot_bad_8">
-		<text>こいつのバックパックは空っぽだ･･････ ふざけんな！</text>
+		<text>こいつのバックパックは空っぽだ⋯ ふざけんな！</text>
 	</string>
 	<string id="st_dyn_news_loot_bad_9">
-		<text>嘘だよな？こいつ、何も持ってないじゃないか･･････</text>
+		<text>嘘だよな？こいつ、何も持ってないじゃないか⋯</text>
 	</string>
 	<string id="st_dyn_news_loot_bad_10">
 		<text>こいつは使える物を持ってないな。</text>
@@ -4387,7 +4387,7 @@
 		<text>こいつは貧乏なストーカーだったんだな。</text>
 	</string>
 	<string id="st_dyn_news_loot_bad_15">
-		<text>何も持ってないぞ･･････ 近くにこいつの隠し場所があるに違いない。</text>
+		<text>何も持ってないぞ⋯ 近くにこいつの隠し場所があるに違いない。</text>
 	</string>
 	<string id="st_dyn_news_loot_bad_16">
 		<text>どうやら、こいつは死ぬ直前に身ぐるみ剥がされたみたいだな。</text>
@@ -4414,13 +4414,13 @@
 		<text>こいつ、1ルーブルも持ってなかった！まあ、これで苦しみからは解放されたな。</text>
 	</string>
 	<string id="st_dyn_news_loot_bad_24">
-		<text>そして･･････ こいつは何も持ってない。おいおい、最近は本当にツイてないな。</text>
+		<text>そして⋯ こいつは何も持ってない。おいおい、最近は本当にツイてないな。</text>
 	</string>
 	<string id="st_dyn_news_loot_bad_25">
 		<text>ポケットには小さい骨がいっぱい入ってた。それ以外は何も持ってないぞ。</text>
 	</string>
 	<string id="st_dyn_news_loot_bad_26">
-		<text>安らかに眠ってくれ、兄弟。金持ちも貧乏も、結局はみんな同じさ･･････</text>
+		<text>安らかに眠ってくれ、兄弟。金持ちも貧乏も、結局はみんな同じさ⋯</text>
 	</string>
 	<string id="st_dyn_news_loot_bad_27">
 		<text>調べる価値もなかったな。こいつは何も持ってねえ。</text>
@@ -4429,7 +4429,7 @@
 		<text>期待してた物はなかったな。PDAすら見つからないとは。</text>
 	</string>
 	<string id="st_dyn_news_loot_bad_29">
-		<text>こいつも苦労してたみたいだな。少しくらい俺に残してくれてもよかったのにな･･････</text>
+		<text>こいつも苦労してたみたいだな。少しくらい俺に残してくれてもよかったのにな⋯</text>
 	</string>
 	<string id="st_dyn_news_loot_bad_30">
 		<text>ふむ、このストーカーは本を持ってたのか。こいつは俺が貰っておこう。</text>
@@ -4454,7 +4454,7 @@
 		<text>こいつ、$whatを持ってた。俺がうまく使ってやるよ。</text>
 	</string>
 	<string id="st_dyn_news_loot_item_7">
-		<text>誰か$whatを探してる奴はいるか？まあ、一応俺がもらっておくか･･････</text>
+		<text>誰か$whatを探してる奴はいるか？まあ、一応俺がもらっておくか⋯</text>
 	</string>
 	<string id="st_dyn_news_loot_item_8">
 		<text>一番興味深い収穫は$whatだったな。悪くない。</text>
@@ -4476,7 +4476,7 @@
 	</string>
 	<string id="st_dyn_news_loot_item_14">
 		<text>良い知らせは、こいつが$whatを持ってたことだ。
-\n悪い知らせは、こいつはもうそれを使えないってことだな･･････</text>
+\n悪い知らせは、こいつはもうそれを使えないってことだな⋯</text>
 	</string>
 	<string id="st_dyn_news_loot_item_15">
 		<text>ちくしょう、感染症にでもかかったかもしれん。
@@ -4484,27 +4484,27 @@
 	</string>
 	<string id="st_dyn_news_loot_item_16">
 		<text>こいつはまだ若いのに、殺されちまったみたいだな！
-\n$whatやいろんな物を持ってたが･･････ もう必要ないだろう。</text>
+\n$whatやいろんな物を持ってたが⋯ もう必要ないだろう。</text>
 	</string>
 	<string id="st_dyn_news_loot_item_17">
 		<text>$whatを見つけた。高く売れるといいんだが。</text>
 	</string>
 	<string id="st_dyn_news_loot_item_18">
 		<text>$whatを買い取ってくれそうな奴を知らないか？
-\n元の持ち主にはもう必要ないみたいだからな･･････</text>
+\n元の持ち主にはもう必要ないみたいだからな⋯</text>
 	</string>
 	<string id="st_dyn_news_loot_item_19">
 		<text>バックパックの中身はほとんどゴミだったが、$whatを見つけたぞ。</text>
 	</string>
 	<string id="st_dyn_news_loot_item_20">
-		<text>このストーカーには同情するよ、苦労したんだな･･････
+		<text>このストーカーには同情するよ、苦労したんだな⋯
 \n$whatはもらっていく。これが幸運を呼んでくれるといいが。</text>
 	</string>
 	<string id="st_dyn_news_loot_item_21">
 		<text>おい！これを見てくれ、$whatだ！</text>
 	</string>
 	<string id="st_dyn_news_loot_item_22">
-		<text>$whatか･･････ またかよ？そろそろこいつの収集を趣味にでもするか。</text>
+		<text>$whatか⋯ またかよ？そろそろこいつの収集を趣味にでもするか。</text>
 	</string>
 	<string id="st_dyn_news_loot_item_23">
 		<text>こいつ、いいセンスしてるな！$whatを持ってたぞ！</text>
@@ -4546,7 +4546,7 @@
 		<text>$whatだけかよ？こいつ、きっとどこかにブツを隠してるな。</text>
 	</string>
 	<string id="st_dyn_news_loot_item_35">
-		<text>ゴミだらけ･･････ 大したものはなし･･････ ん？$whatを持ってるじゃないか。</text>
+		<text>ゴミだらけ⋯ 大したものはなし⋯ ん？$whatを持ってるじゃないか。</text>
 	</string>
 	<string id="st_dyn_news_loot_item_36">
 		<text>持っていくのは気が引けるが、背に腹は代えられない。
@@ -4554,7 +4554,7 @@
 	</string>
 	<string id="st_dyn_news_loot_item_37">
 		<text>よし、$whatを手に入れた。
-\nまさか、ここまで来て収穫がこれだけじゃないよな･･････</text>
+\nまさか、ここまで来て収穫がこれだけじゃないよな⋯</text>
 	</string>
 	<string id="st_dyn_news_loot_item_38">
 		<text>この仕事も悪いことばかりじゃないな。$whatを見つけたぞ。</text>
@@ -4572,22 +4572,22 @@
 		<text>俺の隠し場所を漁ったのは誰だ！？</text>
 	</string>
 	<string id="st_dyn_news_found_stash_2">
-		<text>俺の隠し場所が･･････</text>
+		<text>俺の隠し場所が⋯</text>
 	</string>
 	<string id="st_dyn_news_found_stash_3">
 		<text>おい！俺の荷物に手を出すな！</text>
 	</string>
 	<string id="st_dyn_news_found_stash_4">
-		<text>隠し場所から通信が届いた･･････ まさか誰かに見つかったのか･･････？</text>
+		<text>隠し場所から通信が届いた⋯ まさか誰かに見つかったのか⋯？</text>
 	</string>
 	<string id="st_dyn_news_found_stash_5">
-		<text>PDAに警告が届いた･･････ 俺の隠し場所を荒らした奴は、誰だろうと後悔させてやる。誓ってな。</text>
+		<text>PDAに警告が届いた⋯ 俺の隠し場所を荒らした奴は、誰だろうと後悔させてやる。誓ってな。</text>
 	</string>
 	<string id="st_dyn_news_found_stash_6">
-		<text>あの野郎･･････ 俺の隠し場所を荒らしやがった！</text>
+		<text>あの野郎⋯ 俺の隠し場所を荒らしやがった！</text>
 	</string>
 	<string id="st_dyn_news_found_stash_7">
-		<text>くそっ･･････ 完璧な隠し場所なんて、やっぱり存在しねえのか？もういい、諦めた。</text>
+		<text>くそっ⋯ 完璧な隠し場所なんて、やっぱり存在しねえのか？もういい、諦めた。</text>
 	</string>
 	<string id="st_dyn_news_res_found_stash_1">
 		<text>おっと、それは気の毒だな。</text>
@@ -4632,7 +4632,7 @@
 \n報酬の話、本当なんだろうな？</text>
 	</string>
 	<string id="st_dyn_news_gossip_bounty_7">
-		<text>$whoはもうダメかもな･･････ 誰かがあいつを狙ってるらしいぞ。</text>
+		<text>$whoはもうダメかもな⋯ 誰かがあいつを狙ってるらしいぞ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_bounty_8">
 		<text>$who、背後に気をつけな。</text>
@@ -4671,7 +4671,7 @@
 		<text>仕事が欲しい奴はいるか？%sがストーカーを探してるらしいぜ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_task_4">
-		<text>%sが新しい依頼を出してる。興味があるなら行ってみな･･････</text>
+		<text>%sが新しい依頼を出してる。興味があるなら行ってみな⋯</text>
 	</string>
 	<string id="st_dyn_news_gossip_task_LL_1">
 		<text>この間、アグロプロムの近くでヘルメットのないSEVAスーツを着たストーカーを見たんだ。
@@ -4696,7 +4696,7 @@
 	</string>
 	<string id="st_dyn_news_gossip_task_MS_2">
 		<text>お前ら、変な男に会ったことはあるか？こいつは俺に派閥に加入しろと言ってきやがった。
-\n「ダークストーカー」と名乗ってたな･･････ いったい何が起きてるんだ？</text>
+\n「ダークストーカー」と名乗ってたな⋯ いったい何が起きてるんだ？</text>
 	</string>
 	<string id="st_dyn_news_gossip_task_MS_3">
 		<text>「我々は新時代の先駆者である」─数時間前に出会ったイカれ野郎がそう言っていた。
@@ -4736,13 +4736,13 @@
 
 	<!-- Post-surge -->
 	<string id="st_dyn_news_surge_after_1">
-		<text>こいつは驚いた･･････</text>
+		<text>こいつは驚いた⋯</text>
 	</string>
 	<string id="st_dyn_news_surge_after_2">
 		<text>みんな、俺たちは無事だ。$whatを生き延びたんだ！</text>
 	</string>
 	<string id="st_dyn_news_surge_after_3">
-		<text>大荒れだったな･･････ みんな大丈夫か？</text>
+		<text>大荒れだったな⋯ みんな大丈夫か？</text>
 	</string>
 	<string id="st_dyn_news_surge_after_4">
 		<text>みんな、まだ生きてるか？</text>
@@ -4751,16 +4751,16 @@
 		<text>終わったぞ。さあ、持ち場に戻りな。</text>
 	</string>
 	<string id="st_dyn_news_surge_after_6">
-		<text>とんでもない$whatだったな･･････</text>
+		<text>とんでもない$whatだったな⋯</text>
 	</string>
 	<string id="st_dyn_news_surge_after_7">
-		<text>終わったか･･････ ようやく静かになるな。</text>
+		<text>終わったか⋯ ようやく静かになるな。</text>
 	</string>
 	<string id="st_dyn_news_surge_after_8">
 		<text>クソッ、震えが止まらねえ！みんな無事か？</text>
 	</string>
 	<string id="st_dyn_news_surge_after_9">
-		<text>なんてこった･･････ 頭が割れそうだ･･････</text>
+		<text>なんてこった⋯ 頭が割れそうだ⋯</text>
 	</string>
 	<string id="st_dyn_news_surge_after_10">
 		<text>よし、みんな。もう安全だぞ。</text>
@@ -4775,19 +4775,19 @@
 		<text>終わったか。今日は一日中頭痛がしそうだな。</text>
 	</string>
 	<string id="st_dyn_news_surge_after_14">
-		<text>このまま終わらないかと思ったぜ･･････</text>
+		<text>このまま終わらないかと思ったぜ⋯</text>
 	</string>
 	<string id="st_dyn_news_surge_after_15">
 		<text>なんだか前より長くなってないか？</text>
 	</string>
 	<string id="st_dyn_news_surge_after_16">
-		<text>よし！仕事に戻るか･･････</text>
+		<text>よし！仕事に戻るか⋯</text>
 	</string>
 	<string id="st_dyn_news_surge_after_17">
 		<text>俺は$whatが大嫌いだ。</text>
 	</string>
 	<string id="st_dyn_news_surge_after_18">
-		<text>あいつ、間に合わなかったみたいだな･･････ 安らかに眠れ、ストーカー。</text>
+		<text>あいつ、間に合わなかったみたいだな⋯ 安らかに眠れ、ストーカー。</text>
 	</string>
 	<string id="st_dyn_news_surge_after_19">
 		<text>やっと終わったか！飲みに行かないか？</text>
@@ -4800,13 +4800,13 @@
 	</string>
 	<string id="st_dyn_news_surge_after_22">
 		<text>Monolithの連中は$whatを気にしないって話は本当なのか？
-\nあいつら、今この瞬間も外を歩き回ってるかもしれないぞ･･････</text>
+\nあいつら、今この瞬間も外を歩き回ってるかもしれないぞ⋯</text>
 	</string>
 	<string id="st_dyn_news_surge_after_23">
 		<text>$whatの後はいつも空気が薄く感じる。</text>
 	</string>
 	<string id="st_dyn_news_surge_after_24">
-		<text>よし･･････ もう大丈夫だ！出発しよう。</text>
+		<text>よし⋯ もう大丈夫だ！出発しよう。</text>
 	</string>
 	<string id="st_dyn_news_surge_after_25">
 		<text>いつかこの避難所も耐えきれなくなる日が来るんだろうな。</text>
@@ -4821,7 +4821,7 @@
 		<text>おお、空を見てみろよ。</text>
 	</string>
 	<string id="st_dyn_news_surge_after_29">
-		<text>また歩く死体の相手をしなきゃならないのか･･････</text>
+		<text>また歩く死体の相手をしなきゃならないのか⋯</text>
 	</string>
 	<string id="st_dyn_news_surge_after_30">
 		<text>$whatも悪くないな！なんだか気分がスッキリするんだ。</text>
@@ -4866,13 +4866,13 @@
 \nその時間帯は避難場所から離れすぎるなよ。</text>
 	</string>
 	<string id="st_dyn_news_surge_template_12">
-		<text>ゾーンが怒り狂ってやがる･･････ $when$whatが始まるぞ。</text>
+		<text>ゾーンが怒り狂ってやがる⋯ $when$whatが始まるぞ。</text>
 	</string>
 	<string id="st_dyn_news_surge_template_13">
 		<text>状況はますます最悪だな。また$when$whatが来るぞ。</text>
 	</string>
 	<string id="st_dyn_news_surge_template_14">
-		<text>最悪の事態に備えろ･･････ $when$whatが来る。</text>
+		<text>最悪の事態に備えろ⋯ $when$whatが来る。</text>
 	</string>
 	<string id="st_dyn_news_surge_template_15">
 		<text>旧友たちに忠告だ。嵐が近づいている。$when$whatが起こるぞ。</text>
@@ -4893,7 +4893,7 @@
 \n$when$whatが来るからな。外にいる奴は気を付けろ。</text>
 	</string>
 	<string id="st_dyn_news_surge_template_20">
-		<text>これは秘密にしておくべき情報だが･･････ まあいい。
+		<text>これは秘密にしておくべき情報だが⋯ まあいい。
 \nよく聞いてくれ。$when$whatが起きるぞ。</text>
 	</string>
 	<string id="st_dyn_news_surge_template_21">
@@ -4918,7 +4918,7 @@
 	</string>
 	<string id="st_dyn_news_surge_template_26">
 		<text>良い知らせだ。強い酒をもう一箱見つけたぜ！
-\n悪い知らせは･･････ $when$whatが来ることだ。
+\n悪い知らせは⋯ $when$whatが来ることだ。
 \nまあ運が良ければ、その頃にはすっかり酔っ払ってるだろうさ。</text>
 	</string>
 	<string id="st_dyn_news_surge_template_27">
@@ -4963,10 +4963,10 @@
 		<text>全隊員へ告ぐ。</text>
 	</string>
 	<string id="st_dyn_news_surge_builder_start_bandit_1">
-		<text>ガベージから手に入れた情報だぜ･･････ </text>
+		<text>ガベージから手に入れた情報だぜ⋯ </text>
 	</string>
 	<string id="st_dyn_news_surge_builder_start_bandit_2">
-		<text>バーでやべえ話を聞いたんだがよ･･････ </text>
+		<text>バーでやべえ話を聞いたんだがよ⋯ </text>
 	</string>
 	<string id="st_dyn_news_surge_builder_start_bandit_3">
 		<text>仲間の誰かが言ってたんだが、たしか</text>
@@ -4978,7 +4978,7 @@
 		<text>ジュピターの兄弟たちの話によるとだな、</text>
 	</string>
 	<string id="st_dyn_news_surge_builder_start_bandit_6">
-		<text>バーで盗み聞きしたんだが、たしか･･････ </text>
+		<text>バーで盗み聞きしたんだが、たしか⋯ </text>
 	</string>
 	<string id="st_dyn_news_surge_builder_start_bandit_7">
 		<text>スルタンからの伝言だ、よく聞いとけよ。</text>
@@ -4996,7 +4996,7 @@
 		<text>我らの計器が異常な値を示している。おそらく</text>
 	</string>
 	<string id="st_dyn_news_surge_builder_start_csky_5">
-		<text>この測定値は只事ではないぞ･･････ </text>
+		<text>この測定値は只事ではないぞ⋯ </text>
 	</string>
 	<string id="st_dyn_news_surge_builder_start_csky_6">
 		<text>センサーによると</text>
@@ -5014,7 +5014,7 @@
 		<text>チェルノブイリ原子力発電所から入手した情報によると、</text>
 	</string>
 	<string id="st_dyn_news_surge_builder_start_dolg_4">
-		<text>測定値が異常だ･･････ 注意してよく聞け、</text>
+		<text>測定値が異常だ⋯ 注意してよく聞け、</text>
 	</string>
 	<string id="st_dyn_news_surge_builder_start_dolg_5">
 		<text>科学者からの重大な警告だ。</text>
@@ -5041,13 +5041,13 @@
 		<text>我々の計器が異常な値を示している。</text>
 	</string>
 	<string id="st_dyn_news_surge_builder_start_ecolog_6">
-		<text>測定値が警告レベルに達している･･････ </text>
+		<text>測定値が警告レベルに達している⋯ </text>
 	</string>
 	<string id="st_dyn_news_surge_builder_start_ecolog_7">
 		<text>センサーのデータによると、</text>
 	</string>
 	<string id="st_dyn_news_surge_builder_start_freedom_1">
-		<text>ドクターがここに来て言い残した･･････ </text>
+		<text>ドクターがここに来て言い残した⋯ </text>
 	</string>
 	<string id="st_dyn_news_surge_builder_start_freedom_2">
 		<text>陸軍倉庫からの情報だ、</text>
@@ -5056,7 +5056,7 @@
 		<text>信頼できる筋からの情報だ。</text>
 	</string>
 	<string id="st_dyn_news_surge_builder_start_freedom_4">
-		<text>ルーカッシュがメッセージを送ってきた･･････ </text>
+		<text>ルーカッシュがメッセージを送ってきた⋯ </text>
 	</string>
 	<string id="st_dyn_news_surge_builder_start_freedom_5">
 		<text>俺たちの仲間からお知らせだ、</text>
@@ -5077,7 +5077,7 @@
 		<text>先ほど入手した情報によると、</text>
 	</string>
 	<string id="st_dyn_news_surge_builder_start_killer_4">
-		<text>ボスから聞いた話だ･･････ </text>
+		<text>ボスから聞いた話だ⋯ </text>
 	</string>
 	<string id="st_dyn_news_surge_builder_start_killer_5">
 		<text>科学者の通信を傍受した、</text>
@@ -5086,16 +5086,16 @@
 		<text>情報筋によると、</text>
 	</string>
 	<string id="st_dyn_news_surge_builder_start_killer_7">
-		<text>ボスがこう言ってた･･････ </text>
+		<text>ボスがこう言ってた⋯ </text>
 	</string>
 	<string id="st_dyn_news_surge_builder_start_monolith_1">
 		<text>共同意識体からの合図があった、</text>
 	</string>
 	<string id="st_dyn_news_surge_builder_start_monolith_2">
-		<text>モノリスのご判断だ･･････ </text>
+		<text>モノリスのご判断だ⋯ </text>
 	</string>
 	<string id="st_dyn_news_surge_builder_start_monolith_3">
-		<text>モノリスのお言葉だ･･････ </text>
+		<text>モノリスのお言葉だ⋯ </text>
 	</string>
 	<string id="st_dyn_news_surge_builder_start_monolith_4">
 		<text>共同意識体の科学者たちはこう語った、</text>
@@ -5116,7 +5116,7 @@
 		<text>サハロフがくれた情報によると、</text>
 	</string>
 	<string id="st_dyn_news_surge_builder_start_stalker_6">
-		<text>シドロヴィッチが言ってた･･････ </text>
+		<text>シドロヴィッチが言ってた⋯ </text>
 	</string>
 	<string id="st_dyn_news_surge_builder_start_stalker_7">
 		<text>沼地のドクターからの情報だ。奴の話では</text>
@@ -5125,7 +5125,7 @@
 		<text>指導者たちがお示しを授けてくださった、</text>
 	</string>
 	<string id="st_dyn_news_surge_builder_start_greh_2">
-		<text>モノリスの決定だ･･････ </text>
+		<text>モノリスの決定だ⋯ </text>
 	</string>
 	<string id="st_dyn_news_surge_builder_start_greh_3">
 		<text>モノリスは語った、</text>
@@ -5305,7 +5305,7 @@
 		<text>おいおい、こんな基地にいるより塹壕で暴れてた頃の方が楽しかったぜ。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_bandit_8">
-		<text>オレたちの中に裏切り者がいるんじゃねえのか？これまでの襲撃は全部失敗してるだろ･･････
+		<text>オレたちの中に裏切り者がいるんじゃねえのか？これまでの襲撃は全部失敗してるだろ⋯
 \nこの前のストーカーどもなんて、オレらが気づく前にぶっ放してきやがったからな。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_bandit_9">
@@ -5331,7 +5331,7 @@
 		<text>クソッ、訳がわからねえ。オレの銃はどこいった？</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_bandit_16">
-		<text>はあ･･････ この仕事を始めてから、お袋の顔もずいぶん見てねえな。</text>
+		<text>はあ⋯ この仕事を始めてから、お袋の顔もずいぶん見てねえな。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_bandit_17">
 		<text>本当にクソッタレな国だぜ。
@@ -5358,14 +5358,14 @@
 		<text>違う、違う、違うんだよ、このマヌケ！こいつは「パチモン」だ。本物はどこにある？</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_bandit_24">
-		<text>カラシニコフの新型が入ったぜ。オリビアスが配ってるぞ･･････ それなりの値段でな。</text>
+		<text>カラシニコフの新型が入ったぜ。オリビアスが配ってるぞ⋯ それなりの値段でな。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_bandit_25">
 		<text>ここに女がいたらなあ。クソつまんねえ夜だぜ。まあ、こんな所じゃすぐに死んじまうだろうな。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_bandit_26">
 		<text>昔が懐かしいか？まあ、あの頃もクソみたいな日々だったけどな。
-\nでもよ･･････ あの頃のカモは、今みたいにガッツリ武装してなかったぜ。</text>
+\nでもよ⋯ あの頃のカモは、今みたいにガッツリ武装してなかったぜ。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_bandit_27">
 		<text>ダークバレーからジュピターにまともな通信を飛ばせる天才野郎はここにいねえのか？
@@ -5379,18 +5379,18 @@
 \nその鈍い脳みそに叩き込んどけよ。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_bandit_30">
-		<text>軍のクソ野郎どもにやられた。何人生き残ったかわからねえ･･････ オレは一人で逃げ延びた。</text>
+		<text>軍のクソ野郎どもにやられた。何人生き残ったかわからねえ⋯ オレは一人で逃げ延びた。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_bandit_31">
-		<text>ヤツには悪いが･･････ 周りも見ずに突っ走って、結局ツケを払う羽目になったんだ。
+		<text>ヤツには悪いが⋯ 周りも見ずに突っ走って、結局ツケを払う羽目になったんだ。
 \n放っておけ。オレたちにはどうしようもねえよ。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_bandit_32">
 		<text>おおっ！こいつ、アーティファクトコレクターだったのかよ！
-\n今のうちに奪っちまえ･･････ 安く流してやるぜ！</text>
+\n今のうちに奪っちまえ⋯ 安く流してやるぜ！</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_bandit_33">
-		<text>あいつがいなくなってから随分経つな･･････ 何かおかしいぞ。オレたちを裏切ったんだ。</text>
+		<text>あいつがいなくなってから随分経つな⋯ 何かおかしいぞ。オレたちを裏切ったんだ。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_bandit_34">
 		<text>ナイルズ！応答しろ！ナイルズ！</text>
@@ -5405,7 +5405,7 @@
 		<text>おい、インテリの先生方！護衛はいらねえか？仕事を探してるんだ。本物の「男」に守られたいだろ？</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_bandit_38">
-		<text>例の場所に潜り込んでたオレらの仲間だけどよ･･････ アイツはもう終わりだな。
+		<text>例の場所に潜り込んでたオレらの仲間だけどよ⋯ アイツはもう終わりだな。
 \n何かドジを踏んで首が飛んだか、それとも正体がバレたのかは知らねえがな。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_bandit_39">
@@ -5655,13 +5655,13 @@
 	</string>
 	<string id="st_dyn_news_spam_faction_dolg_28">
 		<text>こちらペトレンコ。コーリャ、第十分隊が昨日の作戦から帰還していないという情報を確認してくれ。
-\n彼らのなれの果てと思われる遺留品を発見した･･････</text>
+\n彼らのなれの果てと思われる遺留品を発見した⋯</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_dolg_29">
 		<text>オープンチャンネルを無駄な雑談で埋めるな。お前の自慢話など誰も興味はない。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_dolg_30">
-		<text>これが強化外骨格を買う理由さ･･････ あの一撃は列車に跳ねられたような衝撃だったぞ。</text>
+		<text>これが強化外骨格を買う理由さ⋯ あの一撃は列車に跳ねられたような衝撃だったぞ。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_dolg_31">
 		<text>各分隊の狙撃手へ。グレベンコ伍長が照準器のゼロイン調整を請け負っている。
@@ -5762,7 +5762,7 @@
 		<text>サハロフ教授、Dutyから最新のアーティファクトが届きました。保管庫の開放をお願いします。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_ecolog_17">
-		<text>申し訳ないが、今日もまた助手を失った。彼は精神波の及ぶ領域の中に立っていることに気づかず･･････
+		<text>申し訳ないが、今日もまた助手を失った。彼は精神波の及ぶ領域の中に立っていることに気づかず⋯
 \n結局、こちらで“処理”することになったんだ。
 \nまともな志願者がいないのなら、再びMercenaryを雇うことを許可してもらえないだろうか？</text>
 	</string>
@@ -5910,7 +5910,7 @@
 \nMonolithどもが俺らを十字架にかけちまう前に、何をすればいいか教えてくれないか？</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_freedom_13">
-		<text>おいミシュカ、昨日お前に伝えることがあったんだが･･････ 忘れちまった。
+		<text>おいミシュカ、昨日お前に伝えることがあったんだが⋯ 忘れちまった。
 \nああそうだ、基地の西にある農場の近くで怪しい連中を見たんだよ。
 \nこのことをルーカッシュに報告しといてくれ、頼んだぜ。ハイになるとつい忘れちまうからな！</text>
 	</string>
@@ -5964,7 +5964,7 @@
 \nさあ、“本物”のFreedomに参加して、この秩序をぶっ壊そう！</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_freedom_27">
-		<text>スキンフリントだ。数冊だがアメリカのエロ雑誌を仕入れたぜ･･････
+		<text>スキンフリントだ。数冊だがアメリカのエロ雑誌を仕入れたぜ⋯
 
 \n\n%c[255,160,160,160]匿名
 \n%c[default]誰が今さらそんなもん欲しがるんだよ、この間抜け。
@@ -5975,7 +5975,7 @@
 \nあいつら、毎日ズボンをちゃんと穿けてるのが不思議なくらいだ。救いようのないバカだからな！</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_freedom_29">
-		<text>ヤンターではゾンビの軍勢が日に日に増えてやがる･･････ 一体どうしろってんだよ･･････</text>
+		<text>ヤンターではゾンビの軍勢が日に日に増えてやがる⋯ 一体どうしろってんだよ⋯</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_freedom_30">
 		<text>今日はクリエイティブな気分だ！そうだ、Dutyの連中を木に吊るして自己表現でもしてみるか！</text>
@@ -5990,7 +5990,7 @@
 	</string>
 	<string id="st_dyn_news_spam_faction_freedom_33">
 		<text>おい、何かヤバい奴がこの辺りをうろついてる─マジで鳥肌が立つぜ。
-\n一応言っておくと、俺が言ってるのはソリッドのことじゃないからな･･････</text>
+\n一応言っておくと、俺が言ってるのはソリッドのことじゃないからな⋯</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_freedom_34">
 		<text>よう、お前らスキンフリントの所に来い、奴の商品を無料で配ってやるぜ！もうどうにでもなれ！
@@ -6004,10 +6004,10 @@
 	</string>
 	<string id="st_dyn_news_spam_faction_freedom_36">
 		<text>いつまで経ってもヤノフ駅はDuty臭いな。
-\n何て言うか･･････ 防錆剤とストレスが混ざった匂いだ。</text>
+\n何て言うか⋯ 防錆剤とストレスが混ざった匂いだ。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_freedom_37">
-		<text>何だか最近、“仕事”っぽくなりすぎてないか･･････？</text>
+		<text>何だか最近、“仕事”っぽくなりすぎてないか⋯？</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_freedom_38">
 		<text>なあアショット、どうしたんだ？この俺と面と向かって話す勇気もないのか？
@@ -6016,11 +6016,11 @@
 	</string>
 	<string id="st_dyn_news_spam_faction_freedom_39">
 		<text>プリピャチの近くでまた分隊を失った。
-\nくそ･･････ 知ってる奴もいたのに。せめて何があったのか知りたい。</text>
+\nくそ⋯ 知ってる奴もいたのに。せめて何があったのか知りたい。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_freedom_40">
 		<text>お前がヴィーガンだろうが何だろうが知ったことか。あの放射能まみれの化け物を倒す準備をしておけ。
-\nちゃんと銃は持っていけよ、わかってるか？まったく、どうしてこういう連中ばかりなんだ･･････</text>
+\nちゃんと銃は持っていけよ、わかってるか？まったく、どうしてこういう連中ばかりなんだ⋯</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_killer_1">
 		<text>シンジケートは新たな構成員を募集している。参加したければ仲介人を探せ。
@@ -6047,23 +6047,23 @@
 		<text>モルファー、工場で仲間がミュータントにやられたようだ。後始末をする必要がある。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_killer_8">
-		<text>優秀なスナイパーを至急募集する。報酬は契約金の15%を保証しよう･･････</text>
+		<text>優秀なスナイパーを至急募集する。報酬は契約金の15%を保証しよう⋯</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_killer_9">
 		<text>シンジケートの構成員へ告ぐ。キリル・ヤタガンの分隊は、すでに我々との提携を解消した。
-\nどうやら、彼には彼なりの計画があるようだ･･････</text>
+\nどうやら、彼には彼なりの計画があるようだ⋯</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_killer_10">
 		<text>アンドリュー・ルネフ、通称オールド。ヤツの首には賞金がかかっている。
 \n居場所に関する情報に高額な報酬を提供する。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_killer_11">
-		<text>ストーカーどもは諦めることを知らないようだ･･････
+		<text>ストーカーどもは諦めることを知らないようだ⋯
 \nああ、俺には見えてるぞ。湿地帯を進んで廃棄物処理場へ向かってるお前らのことがな。
 \n忠告してやる。頭に一発食らいたくなければ引き返せ。俺は本気だ。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_killer_12">
-		<text>なんとかプリピャチには入れたが、Monolith兵の動きが活発で先へ進めないぞ･･････</text>
+		<text>なんとかプリピャチには入れたが、Monolith兵の動きが活発で先へ進めないぞ⋯</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_killer_13">
 		<text>ジュピター工場には近づかないことを勧めておく。先ほど派遣した分隊との通信が途絶えた。</text>
@@ -6150,7 +6150,7 @@
 	</string>
 	<string id="st_dyn_news_spam_faction_killer_36">
 		<text>ヘリはまだ目視できない。操縦士はアノマリーマップを知ってるはずだよな？
-\n頼むからそうであってくれ･･････</text>
+\n頼むからそうであってくれ⋯</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_killer_37">
 		<text>プリピャチ書店の前哨基地より通達。大量の弾薬を取引したい。フリーのストーカーも歓迎する。</text>
@@ -6256,8 +6256,8 @@
 \nこれ以上怠慢を続けるなら、夜間の巡回任務に出てもらう。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_army_23">
-		<text>俺はここだ、ここにいる。俺は･･････ 一緒に来たはず･･････ 今は･･････
-\n6人･･････ 全滅だ･･････ 何だ？ここはどこだ･･････ 何も見えない。そこに･･････ 何かあるぞ･･････
+		<text>俺はここだ、ここにいる。俺は⋯ 一緒に来たはず⋯ 今は⋯
+\n6人⋯ 全滅だ⋯ 何だ？ここはどこだ⋯ 何も見えない。そこに⋯ 何かあるぞ⋯
 
 \n\n%c[255,160,160,160]不明
 \n%c[default]お前は誰だ？身元を明らかにしろ！</text>
@@ -6291,7 +6291,7 @@
 	</string>
 	<string id="st_dyn_news_spam_faction_army_32">
 		<text>交代はまだなのか？軍法会議にかけられても構わない。この陣地を俺たちだけで守るのはもう限界だ。
-\n軍曹なら同意してくれただろう･･････ まだ生きていたらな。</text>
+\n軍曹なら同意してくれただろう⋯ まだ生きていたらな。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_army_33">
 		<text>短く撃て、反動を制御しろ！弾薬を節約しろ！</text>
@@ -6311,7 +6311,7 @@
 \n科学的な現象ならまだしも、焚き火の周りで語られるくだらない噂なんて笑っちまうぜ。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_army_38">
-		<text>そのコールサインは記録にないな･･････ またSBUが何か企んでいるのか？
+		<text>そのコールサインは記録にないな⋯ またSBUが何か企んでいるのか？
 \nあいつらなら、こちらに知らせず誰かを送り込んできても不思議じゃない。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_army_39">
@@ -6356,7 +6356,7 @@
 	</string>
 	<string id="st_dyn_news_spam_faction_monolith_9">
 		<text>願望機は存在しない。だが、比類なき力を持ち、時代の先を行く者たちは存在する。
-\n夢を諦めてはならない･･････ あなたの協力があれば、我々は新しい世界、新しい現実を築くことができる。</text>
+\n夢を諦めてはならない⋯ あなたの協力があれば、我々は新しい世界、新しい現実を築くことができる。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_monolith_10">
 		<text>すべての新兵へ。直ちにメンターと面会するのだ。</text>
@@ -6423,7 +6423,7 @@
 		<text>病院での任務は連続5日以内に制限すること。二度と同じ失敗を繰り返すな。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_monolith_28">
-		<text>今日はモノリスを遠くに感じる･･････ カロン？カロンはどこだ？</text>
+		<text>今日はモノリスを遠くに感じる⋯ カロン？カロンはどこだ？</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_monolith_29">
 		<text>感染の封じ込めに成功した。この地域は安全と見なして良いだろう。</text>
@@ -6443,7 +6443,7 @@
 	</string>
 	<string id="st_dyn_news_spam_faction_monolith_34">
 		<text>兄弟たちよ、私はあの黒き深淵を覗き込み、その中に銀色の光の柱を見た。長い間、苦しみが続いた。
-\nそして目覚めた時、私は理解したのだ。何に仕えるべきかを･･････ 最も偉大なる建造物─モノリスに。</text>
+\nそして目覚めた時、私は理解したのだ。何に仕えるべきかを⋯ 最も偉大なる建造物─モノリスに。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_monolith_35">
 		<text>異教徒たちは屈服した。肉体は裂かれ、砕かれた。
@@ -6491,13 +6491,13 @@
 		<text>ゾーンが与え、ゾーンが奪うのだ。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_greh_8">
-		<text>おお、全能なるモノリスよ･･････</text>
+		<text>おお、全能なるモノリスよ⋯</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_greh_9">
 		<text>血に染まった我々の手で、平和な世界を創るのだ！</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_greh_10">
-		<text>悔い改めよ･･････</text>
+		<text>悔い改めよ⋯</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_greh_11">
 		<text>絶望に浸れ、異端者たちよ。審判の時が来たのだ。</text>
@@ -6506,7 +6506,7 @@
 		<text>私たちは新時代の先駆者である。</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_greh_13">
-		<text>私たちの行為は悍ましく、だがその志は崇高である･･････</text>
+		<text>私たちの行為は悍ましく、だがその志は崇高である⋯</text>
 	</string>
 	<string id="st_dyn_news_spam_faction_greh_14">
 		<text>私たちは必要悪なのだ。</text>
@@ -6544,9 +6544,9 @@
 
 	<!-- Zone Activity -->
 	<string id="st_dyn_news_zone_activity_troop_none_1">
-		<text>おかしいな･･････
+		<text>おかしいな⋯
 \n受信した救難信号は$locationを指していたはずだが。
-\n少なくとも10分は捜索したが、消えた分隊の痕跡はひとつも見つからない･･････</text>
+\n少なくとも10分は捜索したが、消えた分隊の痕跡はひとつも見つからない⋯</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_troop_none_2">
 		<text>$locationで他の分隊と合流する予定だったんだ。
@@ -6569,7 +6569,7 @@
 \nいつもの仕入れ先がちょっとトラブルを抱えてるみたいでな。大した問題にならなければいいが。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_troop_none_7">
-		<text>前回ここに来たときは、こんな数のボルテックスアノマリーはなかったはずだ･･････
+		<text>前回ここに来たときは、こんな数のボルテックスアノマリーはなかったはずだ⋯
 \n$mapを通り過ぎるときは、よく足元を確認したほうがいい。
 \n$speaker、通信終了。</text>
 	</string>
@@ -6610,7 +6610,7 @@
 \nもう6時間も遅れてるぞ。何があった？手をこまねいて待ってるほど暇じゃないんだ。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_troop_mutant_1">
-		<text>こちら$speaker･･････
+		<text>こちら$speaker⋯
 \n数分前、$targetに襲撃された。
 \n場所は$locationだ。直ちに支援を要請する！</text>
 	</string>
@@ -6625,12 +6625,12 @@
 	</string>
 	<string id="st_dyn_news_zone_activity_troop_mutant_4">
 		<text>我々の分隊が$locationで消息を絶った。
-\n最後の通信記録に残されたメッセージは、$targetの発見を知らせるものだった･･････
+\n最後の通信記録に残されたメッセージは、$targetの発見を知らせるものだった⋯
 \n近くにいる分隊で誰か、消息を絶った場所の確認をできる者はいないか？</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_troop_mutant_5">
 		<text>$speakerより報告。
-\n$targetが我々の区画へ接近するのを確認した。恐ろしい数だ･･････
+\n$targetが我々の区画へ接近するのを確認した。恐ろしい数だ⋯
 \n我々は$locationにいる。
 \n近くにいる分隊をこっちに送ってくれ。</text>
 	</string>
@@ -6824,9 +6824,9 @@
 \n我々も参加し、戦利品を分け合うつもりだ。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_group_none_1">
-		<text>妙だな･･････
+		<text>妙だな⋯
 \n受信した救難信号は$locationを指していたはずだ。
-\n少なくとも10分は捜索したが、消えた分隊の痕跡はひとつも見つからない･･････
+\n少なくとも10分は捜索したが、消えた分隊の痕跡はひとつも見つからない⋯
 \n何があったか見当もつかない。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_group_none_2">
@@ -6848,7 +6848,7 @@
 		<text>$traderだ。次の商品入荷はしばらく期待するな。現地の供給元と連絡が取れない。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_group_none_7">
-		<text>こちら$speakerだ。何かがおかしい･･････
+		<text>こちら$speakerだ。何かがおかしい⋯
 \nエレクトロアノマリーが$locationで大量発生している。
 \nこの辺りを通る予定がある奴は、足元に気をつけろよ。</text>
 	</string>
@@ -6890,14 +6890,14 @@
 \nまあ、俺たちの商売の邪魔にはならないだろう。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_group_mutant_1">
-		<text>こちら$speaker･･････
+		<text>こちら$speaker⋯
 \n俺たちは数分前に$locationで$targetに襲撃された。
 \n誰か近くにいるなら来てくれ！</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_group_mutant_2">
 		<text>助けてくれ！
 \n俺たちは$locationで$targetに襲われた。
-\nすでに仲間を2人失った。これ以上は持たない･･････</text>
+\nすでに仲間を2人失った。これ以上は持たない⋯</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_group_mutant_3">
 		<text>こちら$leaderだ。
@@ -6908,12 +6908,12 @@
 	<string id="st_dyn_news_zone_activity_group_mutant_4">
 		<text>$speakerだ。
 \n我々の分隊の1つが$locationで消息を絶った。
-\n最後に受け取ったメッセージは、$targetが彼らの方へ向かっているという内容だった･･････
+\n最後に受け取ったメッセージは、$targetが彼らの方へ向かっているという内容だった⋯
 \nこれから現場へ調査に向かうが、同行してくれる志願者はいるか？</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_group_mutant_5">
 		<text>$speakerだ。数分前に$targetがこちらへ向かってくるのを見た。
-\nかなりの数だ。嫌な予感がする･･････
+\nかなりの数だ。嫌な予感がする⋯
 \n俺たちは$locationにいる。幸運を祈ってくれ。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_group_mutant_6">
@@ -6959,7 +6959,7 @@
 \n今は$locationまで下がって身を隠してる。急いでくれ！</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_group_enemy_2">
-		<text>くそ･･････ 助けてくれ！$mapで$targetに襲われた。
+		<text>くそ⋯ 助けてくれ！$mapで$targetに襲われた。
 \n既に2人がやられた、これ以上は持ちこたえられない！</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_group_enemy_3">
@@ -6970,7 +6970,7 @@
 	<string id="st_dyn_news_zone_activity_group_enemy_4">
 		<text>数分前、$locationで$targetに攻撃を開始した。
 \n我々の分隊が2人排除すると、奴らは撤退していった。
-\nこれ以上ここには留まれない。別の場所へ移動を開始する･･････</text>
+\nこれ以上ここには留まれない。別の場所へ移動を開始する⋯</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_group_enemy_5">
 		<text>こちら$leader。
@@ -6987,7 +6987,7 @@
 	</string>
 	<string id="st_dyn_news_zone_activity_group_enemy_8">
 		<text>$targetに攻撃を仕掛けたが、そのバカどもが反撃してきやがった。
-\n連中は増援を呼んだらしい。大勢の敵がこっちに向かってきている･･････
+\n連中は増援を呼んだらしい。大勢の敵がこっちに向かってきている⋯
 \nクソッ、ここは一度$locationまで退避する。
 \n$speaker、通信終了。</text>
 	</string>
@@ -7049,7 +7049,7 @@
 		<text>おい、聞いてくれ。$targetが$locationをうろついてた。
 \nアーティファクトを探してるらしい。
 \n$speakerって奴は、少なくとも2つ見つけたそうだ。
-\nちくしょう･･････ なんで俺はこんな時にベアー探知機を忘れたんだ。</text>
+\nちくしょう⋯ なんで俺はこんな時にベアー探知機を忘れたんだ。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_group_friend_5">
 		<text>$locationで会った$targetと話した。
@@ -7057,7 +7057,7 @@
 \n向こうも手を貸してくれるそうだ。俺たちは身を伏せて迎え撃つ。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_group_friend_6">
-		<text>くそ･･････ $mapで$targetの死体を見つけたが･･････
+		<text>くそ⋯ $mapで$targetの死体を見つけたが⋯
 \nどうやらミュータントがこいつらを食い荒らしたようだ。
 \n俺はもうすぐ$locationに到着する予定だ。
 \n$speaker、通信終了。</text>
@@ -7065,7 +7065,7 @@
 	<string id="st_dyn_news_zone_activity_group_friend_7">
 		<text>帰り道で$targetと出くわした。
 \n$locationでミュータントの大規模な掃討を計画しているらしい。
-\n俺たちも同行して、肉を山分けさせてもらうとしよう･･････ へへっ･･････</text>
+\n俺たちも同行して、肉を山分けさせてもらうとしよう⋯ へへっ⋯</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_group_friend_8">
 		<text>ふう、$targetのおかげで待ち伏せに突っ込まずに済んだよ。
@@ -7091,9 +7091,9 @@
 \n数時間前のことらしい。調査に向かうべきだと思うか？</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_scientist_none_1">
-		<text>奇妙だ･･････
+		<text>奇妙だ⋯
 \n私が受信した救難信号は$locationを指していた。
-\n少なくとも10分は捜索したが、行方不明のグループの痕跡は何ひとつ見つからなかった･･････</text>
+\n少なくとも10分は捜索したが、行方不明のグループの痕跡は何ひとつ見つからなかった⋯</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_scientist_none_2">
 		<text>こちら$speaker。
@@ -7107,7 +7107,7 @@
 	</string>
 	<string id="st_dyn_news_zone_activity_scientist_none_4">
 		<text>$locationに置いた精神波測定器が駄目になってしまった。
-\nおそらくこの前のエミッションのせいだ。はぁ、あれはかなり高価な機器だったのに･･････</text>
+\nおそらくこの前のエミッションのせいだ。はぁ、あれはかなり高価な機器だったのに⋯</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_scientist_none_5">
 		<text>$traderだ。最近、新しいガスマスクを入荷した。
@@ -7118,7 +7118,7 @@
 \n近場のアノマリー領域から、できるだけ多く採取してきてくれ。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_scientist_none_7">
-		<text>$mapでこれほど多くのガスアノマリーを見たのは初めてだ･･････ この活動は普通じゃないぞ。
+		<text>$mapでこれほど多くのガスアノマリーを見たのは初めてだ⋯ この活動は普通じゃないぞ。
 \n必要な予防措置を講じるべきだろうが、何かが起きる前触れかもしれない。
 \n$speaker、通信終了。</text>
 	</string>
@@ -7159,12 +7159,12 @@
 	</string>
 	<string id="st_dyn_news_zone_activity_scientist_mutant_4">
 		<text>我々の科学者が$locationで行方不明になった。
-\n彼からの最後のメッセージは、移動中の$targetを発見したという内容だった･･････
+\n彼からの最後のメッセージは、移動中の$targetを発見したという内容だった⋯
 \n近くにいるチームで、彼の安否を確認できる者はいないか？</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_scientist_mutant_5">
 		<text>こちら$speaker。我々の区域に接近する$targetを確認した。
-\n奴らの数は多い。かなり危険な状況だ･･････
+\n奴らの数は多い。かなり危険な状況だ⋯
 \n我々は現在$locationにいる。至急増援を送ってくれ。</text>
 	</string>
 	<string id="st_dyn_news_zone_activity_scientist_mutant_6">
@@ -7270,7 +7270,7 @@
 	</string>
 	<string id="st_dyn_news_zone_activity_scientist_friend_6">
 		<text>$mapで$targetの死体を見つけた。
-\nめちゃくちゃだ･･････ おそらくミュータントの仕業だろう。
+\nめちゃくちゃだ⋯ おそらくミュータントの仕業だろう。
 \n私はもうすぐ目的地の$locationに到着するところだ。
 \n$speaker、通信終了。</text>
 	</string>
@@ -7325,7 +7325,7 @@
 	<string id="st_dyn_news_spam_5">
 		<text>$clr_1匿名
 \n$clr_2ハハハ、Militaryの奴らがとんでもない醜態をさらしてるぞ。
-\n何かの襲撃作戦中にヘリが攻撃されてな･･････ 今度はすぐに基地へ戻れって命令が出たらしい。</text>
+\n何かの襲撃作戦中にヘリが攻撃されてな⋯ 今度はすぐに基地へ戻れって命令が出たらしい。</text>
 	</string>
 	<string id="st_dyn_news_spam_6">
 		<text>$clr_1匿名
@@ -7333,8 +7333,8 @@
 	</string>
 	<string id="st_dyn_news_spam_7">
 		<text>$clr_1匿名
-\n$clr_2「ストレロック」という名前をよく聞くんだが･･････
-\nストレロックがどうだ、ストレロックがこうだって･･････ その話の何がそんなに重要なんだよ？</text>
+\n$clr_2「ストレロック」という名前をよく聞くんだが⋯
+\nストレロックがどうだ、ストレロックがこうだって⋯ その話の何がそんなに重要なんだよ？</text>
 	</string>
 	<string id="st_dyn_news_spam_8">
 		<text>$clr_1匿名
@@ -7362,7 +7362,7 @@
 	</string>
 	<string id="st_dyn_news_spam_14">
 		<text>$clr_1匿名
-\n$clr_2退屈だな･･････ 誰かに風穴でも開けてやりたい気分だ。</text>
+\n$clr_2退屈だな⋯ 誰かに風穴でも開けてやりたい気分だ。</text>
 	</string>
 	<string id="st_dyn_news_spam_15">
 		<text>$clr_1匿名
@@ -7371,7 +7371,7 @@
 	<string id="st_dyn_news_spam_16">
 		<text>$clr_1匿名
 \n$clr_2昨日、ずっと行方不明だった昔の友人と遭遇してな。俺のことなんて全く分かっていない様子だった。
-\nそれどころか、いきなり撃ってきたんだ！仕方なく始末したが･･････ 精神波の放射には気をつけろよ。
+\nそれどころか、いきなり撃ってきたんだ！仕方なく始末したが⋯ 精神波の放射には気をつけろよ。
 \nかつての仲間を撃つのは決して簡単なことじゃない。本当に過酷だ。</text>
 	</string>
 	<string id="st_dyn_news_spam_17">
@@ -7406,8 +7406,8 @@
 	</string>
 	<string id="st_dyn_news_spam_24">
 		<text>$clr_1匿名
-\n$clr_2疲れた･･････ もう何もかも嫌だ･･････
-\nミュータント･･････ クソストーカー･･････ クソアノマリー！</text>
+\n$clr_2疲れた⋯ もう何もかも嫌だ⋯
+\nミュータント⋯ クソストーカー⋯ クソアノマリー！</text>
 	</string>
 	<string id="st_dyn_news_spam_25">
 		<text>$clr_1匿名
@@ -7438,13 +7438,13 @@
 	<string id="st_dyn_news_spam_31">
 		<text>$clr_1匿名
 \n$clr_2俺の隠し場所から戦利品を根こそぎ盗んだのはどこのどいつだ？
-\nワイルドテリトリーにいるお前だよ。これを見てるのはわかってるぞ･･････ 覚悟しておけよ。</text>
+\nワイルドテリトリーにいるお前だよ。これを見てるのはわかってるぞ⋯ 覚悟しておけよ。</text>
 	</string>
 	<string id="st_dyn_news_spam_32">
 		<text>$clr_1未知の情報源:
 \n$clr_2こちらペレグリン・ファルコン、銃撃戦を監視中。
-\nストーカーたちが大型ミュータントと交戦している･･････ 詳細は不明･･････ こちらはこれより撤退する。
-\nそうだ、チャンネルを別の周波数に切り替えろ。この回線は何かがおかしいみたいだ･･････</text>
+\nストーカーたちが大型ミュータントと交戦している⋯ 詳細は不明⋯ こちらはこれより撤退する。
+\nそうだ、チャンネルを別の周波数に切り替えろ。この回線は何かがおかしいみたいだ⋯</text>
 	</string>
 	<string id="st_dyn_news_spam_33">
 		<text>$clr_1匿名
@@ -7457,7 +7457,7 @@
 	</string>
 	<string id="st_dyn_news_spam_35">
 		<text>$clr_1匿名
-\n$clr_2俺の隠し場所を荒らしやがったのはどこのどいつだ･･････？
+\n$clr_2俺の隠し場所を荒らしやがったのはどこのどいつだ⋯？
 \n勝手に俺のウォッカを飲みやがって、喉に詰まらせて死にやがれ、このクソ野郎！</text>
 	</string>
 	<string id="st_dyn_news_spam_36">
@@ -7471,7 +7471,7 @@
 	</string>
 	<string id="st_dyn_news_spam_38">
 		<text>$clr_1匿名
-\n$clr_2ワイルドテリトリーで黒い煙が浮いているのを見た奴はいるか？くそ･･････ 新種のポルターガイストか？</text>
+\n$clr_2ワイルドテリトリーで黒い煙が浮いているのを見た奴はいるか？くそ⋯ 新種のポルターガイストか？</text>
 	</string>
 	<string id="st_dyn_news_spam_39">
 		<text>$clr_1匿名
@@ -7529,7 +7529,7 @@
 		<text>$clr_1匿名
 \n$clr_2さっき複数のヘリが沼地の上を飛んでいったぞ。何か始めるつもりか？
 \nこの辺で掃討作戦があるなんて話は聞いてないし、俺の情報源だって信頼できる。
-\n何か胡散臭いことが起きてるな･･････ お前ら、気を抜くなよ。</text>
+\n何か胡散臭いことが起きてるな⋯ お前ら、気を抜くなよ。</text>
 	</string>
 	<string id="st_dyn_news_spam_52">
 		<text>$clr_1匿名
@@ -7542,12 +7542,12 @@
 	</string>
 	<string id="st_dyn_news_spam_54">
 		<text>$clr_1匿名
-\n$clr_2双眼鏡で周囲を見ていたんだが･･････ どうやら新手の兵士がゾーンに到着したようだ！
+\n$clr_2双眼鏡で周囲を見ていたんだが⋯ どうやら新手の兵士がゾーンに到着したようだ！
 \n数日間は出歩かないほうがいい。奴らは何か調査をしに来たようだが、いずれゾーンに呑まれるさ。</text>
 	</string>
 	<string id="st_dyn_news_spam_55">
 		<text>$clr_1匿名
-\n$clr_2沼地にいるんだが、体中が痛いんだよ･･････ 皮膚が剥がれて、髪まで抜けていきやがる･･････
+\n$clr_2沼地にいるんだが、体中が痛いんだよ⋯ 皮膚が剥がれて、髪まで抜けていきやがる⋯
 \n一体俺の体はどうしちまったんだ！？</text>
 	</string>
 	<string id="st_dyn_news_spam_56">
@@ -7569,7 +7569,7 @@
 	<string id="st_dyn_news_spam_59">
 		<text>$clr_1匿名
 \n$clr_2強化外骨格を無料で配布中！
-\n･･････さて、注目してくれたところで本題だ。「レンチド」を売りたい。価格は交渉次第だぜ。</text>
+\n⋯さて、注目してくれたところで本題だ。「レンチド」を売りたい。価格は交渉次第だぜ。</text>
 	</string>
 	<string id="st_dyn_news_spam_60">
 		<text>$clr_1匿名
@@ -7577,7 +7577,7 @@
 	</string>
 	<string id="st_dyn_news_spam_61">
 		<text>$clr_1匿名
-\n$clr_2ゾーンに来れば、新しい景色を見てミュータントをたくさん狩れると思っていたのに･･････ 現実はどうだ？
+\n$clr_2ゾーンに来れば、新しい景色を見てミュータントをたくさん狩れると思っていたのに⋯ 現実はどうだ？
 \nこのつまらない検問所で一日中警備任務だ！やることなんて何もない。</text>
 	</string>
 	<string id="st_dyn_news_spam_62">
@@ -7617,13 +7617,13 @@
 	</string>
 	<string id="st_dyn_news_spam_70">
 		<text>$clr_1匿名
-\n$clr_2眠い･･････</text>
+\n$clr_2眠い⋯</text>
 	</string>
 	<string id="st_dyn_news_spam_71">
 		<text>$clr_1匿名
 \n$clr_2ストーカー諸君、サハロフが戦利品をそれなりの値段で買い取ってくれるぞ！
-\nそれと･･････ X-16研究所へ向かう人員も探している。俺は行かないがな。危険すぎる。
-\nあそこは精神波の放射でいっぱいだし･･････ ゾンビもいるしな。</text>
+\nそれと⋯ X-16研究所へ向かう人員も探している。俺は行かないがな。危険すぎる。
+\nあそこは精神波の放射でいっぱいだし⋯ ゾンビもいるしな。</text>
 	</string>
 	<string id="st_dyn_news_spam_72">
 		<text>$clr_1匿名
@@ -7653,7 +7653,7 @@
 	<string id="st_dyn_news_spam_78">
 		<text>$clr_1匿名
 \n$clr_2ミュータントの部位をシドロヴィッチに売ってみたけど、騙されたような気がする。
-\nあのクソジジイめ･･････ みんな、取引するならバーキープの方がいいぞ。</text>
+\nあのクソジジイめ⋯ みんな、取引するならバーキープの方がいいぞ。</text>
 	</string>
 	<string id="st_dyn_news_spam_79">
 		<text>$clr_1匿名
@@ -7688,7 +7688,7 @@
 	</string>
 	<string id="st_dyn_news_spam_86">
 		<text>$clr_1匿名
-\n$clr_2俺のポケット、いつの間にか広がったか？そんな気がするんだが･･････</text>
+\n$clr_2俺のポケット、いつの間にか広がったか？そんな気がするんだが⋯</text>
 	</string>
 	<string id="st_dyn_news_spam_87">
 		<text>$clr_1匿名
@@ -7719,12 +7719,12 @@
 	</string>
 	<string id="st_dyn_news_spam_93">
 		<text>$clr_1沼地のドクター
-\n$clr_2ああ、ストレロック･･････ 今こそお前が必要なんだ。
+\n$clr_2ああ、ストレロック⋯ 今こそお前が必要なんだ。
 \n他に誰を頼ればいいのか、さっぱり分からんよ。</text>
 	</string>
 	<string id="st_dyn_news_spam_94">
 		<text>$clr_1ボルト
-\n$clr_2調子が悪い･･････ さっき食った缶詰、倉庫にあったヤツらしくてな。
+\n$clr_2調子が悪い⋯ さっき食った缶詰、倉庫にあったヤツらしくてな。
 \n賞味期限を見たんだが、どうも俺はやばい失敗をしちまったみてえだ。</text>
 	</string>
 	<string id="st_dyn_news_spam_95">
@@ -7801,7 +7801,7 @@
 	</string>
 	<string id="st_dyn_news_spam_112">
 		<text>$clr_1クズネツォフ
-\n$clr_2今朝、5人の二等兵が訓練に姿を見せなかった･･････
+\n$clr_2今朝、5人の二等兵が訓練に姿を見せなかった⋯
 \nおそらく脱走したのだろう。彼らを見つけた者には報酬を提供する。</text>
 	</string>
 	<string id="st_dyn_news_spam_113">
@@ -7839,7 +7839,7 @@
 		<text>$clr_1ルーカッシュ
 \n$clr_2フリーのストーカーたちよ！陸軍倉庫の仲間たちはいつでも君を歓迎する。
 \nここで真の友人や仲間、そして新しい考え方を見つけることができるだろう！ゾーンこそが我々の家だ。
-\nゾーンの外で生きる自分を想像できるか？デューティーを徹底的に始末するため、力を貸してくれ。</text>
+\nゾーンの外で生きる自分を想像できるか？Dutyを徹底的に始末するため、力を貸してくれ。</text>
 	</string>
 	<string id="st_dyn_news_spam_121">
 		<text>$clr_1ブッチャー
@@ -7899,7 +7899,7 @@
 	</string>
 	<string id="st_dyn_news_spam_134">
 		<text>$clr_1リンピド
-\n$clr_2狩りに出ている奴なら誰でもいい･･････ 不要なPDAを回収してくれたら、取引してやるよ。</text>
+\n$clr_2狩りに出ている奴なら誰でもいい⋯ 不要なPDAを回収してくれたら、取引してやるよ。</text>
 	</string>
 	<string id="st_dyn_news_spam_135">
 		<text>$clr_1ロゴヴェッツ
@@ -7929,7 +7929,7 @@
 	</string>
 	<string id="st_dyn_news_spam_141">
 		<text>$clr_1センカ
-\n$clr_2ふぅ、冷えたビールが恋しくなってきたぜ･･････ 誰かどこで手に入るか知らないか？</text>
+\n$clr_2ふぅ、冷えたビールが恋しくなってきたぜ⋯ 誰かどこで手に入るか知らないか？</text>
 	</string>
 	<string id="st_dyn_news_spam_142">
 		<text>$clr_1セルゲイ
@@ -7973,7 +7973,7 @@
 	</string>
 	<string id="st_dyn_news_spam_151">
 		<text>$clr_1スルタン
-\n$clr_2兄弟たち、居眠り野郎を見つけたら容赦なく片付けていいぞ･･････
+\n$clr_2兄弟たち、居眠り野郎を見つけたら容赦なく片付けていいぞ⋯
 \nだが、PDAだけは回収して俺のところへ持ってこい。</text>
 	</string>
 	<string id="st_dyn_news_spam_152">
@@ -7982,7 +7982,7 @@
 	</string>
 	<string id="st_dyn_news_spam_153">
 		<text>$clr_1カーダン
-\n$clr_2ええっと･･････ よう、お前ら。俺は今起きたところだ。誰か酒を持ってねえか？</text>
+\n$clr_2ええっと⋯ よう、お前ら。俺は今起きたところだ。誰か酒を持ってねえか？</text>
 	</string>
 	<string id="st_dyn_news_spam_154">
 		<text>$clr_1ビギー
@@ -8066,7 +8066,7 @@
 	</string>
 	<string id="st_dyn_news_spam_172">
 		<text>$clr_1匿名
-\n$clr_2こちら･･････ パベルだ。最後のマガジンを使い切ってしまった。他のメンバーは全員死亡。
+\n$clr_2こちら⋯ パベルだ。最後のマガジンを使い切ってしまった。他のメンバーは全員死亡。
 \n狂信者どもに包囲され、敵が接近してきている。もうだめだ。</text>
 	</string>
 	<string id="st_dyn_news_spam_173">
@@ -8080,8 +8080,8 @@
 	</string>
 	<string id="st_dyn_news_spam_175">
 		<text>$clr_1匿名
-\n$clr_2バジル･･････ すまない。多分お前はもう死んでいて、それはきっと俺のせいだ。
-\nわかるんだ。救えなかった･･････ 自分が憎くて仕方がない。友よ、本当にすまない、どうか許してくれ。</text>
+\n$clr_2バジル⋯ すまない。多分お前はもう死んでいて、それはきっと俺のせいだ。
+\nわかるんだ。救えなかった⋯ 自分が憎くて仕方がない。友よ、本当にすまない、どうか許してくれ。</text>
 	</string>
 	<string id="st_dyn_news_spam_176">
 		<text>$clr_1匿名
@@ -8090,8 +8090,8 @@
 	</string>
 	<string id="st_dyn_news_spam_177">
 		<text>$clr_1匿名
-\n$clr_2ああ、アントン･･････ お前は俺の親友だ。ええと、飲んだのは12本だったか？それとも21本か･･････
-\n俺たちって長い付き合いだよな、アントン･･････</text>
+\n$clr_2ああ、アントン⋯ お前は俺の親友だ。ええと、飲んだのは12本だったか？それとも21本か⋯
+\n俺たちって長い付き合いだよな、アントン⋯</text>
 	</string>
 	<string id="st_dyn_news_spam_178">
 		<text>$clr_1ジョージアン
@@ -8124,11 +8124,11 @@
 	</string>
 	<string id="st_dyn_news_spam_184">
 		<text>$clr_1ワルラス
-\n$clr_2ほら、こっちだよワンちゃん、いい子だ･･････</text>
+\n$clr_2ほら、こっちだよワンちゃん、いい子だ⋯</text>
 	</string>
 	<string id="st_dyn_news_spam_185">
 		<text>$clr_1匿名
-\n$clr_2アーティファクトが一つもねえじゃねえか･･････
+\n$clr_2アーティファクトが一つもねえじゃねえか⋯
 \n蒸し風呂みてえな場所で、瓦礫と化け物の間を何キロも歩いたんだぞ。
 \n言われたとおりに全部やって、見返りはゼロかよ。ふざけんな！</text>
 	</string>
@@ -8138,7 +8138,7 @@
 	</string>
 	<string id="st_dyn_news_spam_187">
 		<text>$clr_1ヴィンセント
-\n$clr_2あれだけ血を流してたんだ。遠くまで逃げられるはずがない･･････</text>
+\n$clr_2あれだけ血を流してたんだ。遠くまで逃げられるはずがない⋯</text>
 	</string>
 	<string id="st_dyn_news_spam_188">
 		<text>$clr_1匿名
@@ -8152,7 +8152,7 @@
 	<string id="st_dyn_news_spam_190">
 		<text>$clr_1匿名
 \n$clr_2アメリカ人がいた。通り過ぎるのを隠れて見てたんだが、会話が聞こえてきてな。
-\n相変わらず、ろくでもないことを企んでるな･･････</text>
+\n相変わらず、ろくでもないことを企んでるな⋯</text>
 	</string>
 	<string id="st_dyn_news_spam_191">
 		<text>$clr_1グラフ
@@ -8162,11 +8162,11 @@
 	<string id="st_dyn_news_spam_192">
 		<text>$clr_1ポポフ
 \n$clr_2銃を無料で譲る。ソビエト製のSKS、良好な状態だ。
-\nもう手元に置いておけない。なぜなら･･････ 呪われてるからだ。</text>
+\nもう手元に置いておけない。なぜなら⋯ 呪われてるからだ。</text>
 	</string>
 	<string id="st_dyn_news_spam_193">
 		<text>$clr_1匿名
-\n$clr_2愛しい人よ･･････ もうすぐ手紙が君の手に渡るだろう･･････ ラッパが鳴っている･･････</text>
+\n$clr_2愛しい人よ⋯ もうすぐ手紙が君の手に渡るだろう⋯ ラッパが鳴っている⋯</text>
 	</string>
 	<string id="st_dyn_news_spam_194">
 		<text>$clr_1ナビー
@@ -8174,8 +8174,8 @@
 	</string>
 	<string id="st_dyn_news_spam_195">
 		<text>$clr_1匿名
-\n$clr_2アリョーシャ･･････ あの部屋のことが頭から離れないんだ。
-\nずっとそこにあって、誰にも触れられず･･････ 俺を待っている。</text>
+\n$clr_2アリョーシャ⋯ あの部屋のことが頭から離れないんだ。
+\nずっとそこにあって、誰にも触れられず⋯ 俺を待っている。</text>
 	</string>
 	<string id="st_dyn_news_spam_196">
 		<text>$clr_1匿名
@@ -8194,7 +8194,7 @@
 	<string id="st_dyn_news_spam_199">
 		<text>$clr_1匿名
 \n$clr_2言いたくはないが、ミハイルは死んだ。
-\n頭に血が上って通りかかったヘリに発砲してな･･････ 後はわかるだろ。</text>
+\n頭に血が上って通りかかったヘリに発砲してな⋯ 後はわかるだろ。</text>
 	</string>
 	<string id="st_dyn_news_spam_200">
 		<text>$clr_1匿名
@@ -8202,7 +8202,7 @@
 	</string>
 	<string id="st_dyn_news_spam_201">
 		<text>$clr_1マルコ
-\n$clr_2目を離した隙に寝袋に何かが入り込んだみたいだ･･････ もう絶対に使いたくない。無理だ。</text>
+\n$clr_2目を離した隙に寝袋に何かが入り込んだみたいだ⋯ もう絶対に使いたくない。無理だ。</text>
 	</string>
 	<string id="st_dyn_news_spam_202">
 		<text>$clr_1グリツェンコ
@@ -8216,7 +8216,7 @@
 	<string id="st_dyn_news_spam_204">
 		<text>$clr_1匿名
 \n$clr_2この辺りに隠し場所があるはずなんだが、どこにも見当たらない。
-\nここに長居するのもまずそうだ。くそっ･･････</text>
+\nここに長居するのもまずそうだ。くそっ⋯</text>
 	</string>
 	<string id="st_dyn_news_spam_205">
 		<text>$clr_1グルム
@@ -8230,12 +8230,12 @@
 	</string>
 	<string id="st_dyn_news_spam_207">
 		<text>$clr_1匿名
-\n$clr_2レーダーの北の方で何か大きなものが墜落したみたいだ。
+\n$clr_2レーダー施設の北の方で何か大きなものが墜落したみたいだ。
 \n軍の奴らがまた騒ぎ始めたのか？それか単にNATOが痛い目を見てるだけかもな。</text>
 	</string>
 	<string id="st_dyn_news_spam_208">
 		<text>$clr_1匿名
-\n$clr_2誰かここから出してくれたら、戦利品の半分をやる。俺の座標は･･････ ああ、クソッ。</text>
+\n$clr_2誰かここから出してくれたら、戦利品の半分をやる。俺の座標は⋯ ああ、クソッ。</text>
 	</string>
 	<string id="st_dyn_news_spam_209">
 		<text>$clr_1ウォレス
@@ -8252,11 +8252,11 @@
 	</string>
 	<string id="st_dyn_news_spam_212">
 		<text>$clr_1匿名
-\n$clr_2ああ、くそ･･････ 水がない･･････ 死にそうだ。もう･･････ もう無理だ。ここで終わりだ･･････</text>
+\n$clr_2ああ、くそ⋯ 水がない⋯ 死にそうだ。もう⋯ もう無理だ。ここで終わりだ⋯</text>
 	</string>
 	<string id="st_dyn_news_spam_213">
 		<text>$clr_1ベサント
-\n$clr_2ふぅ･･････ 大したことなかったぜ、このクソ野郎。
+\n$clr_2ふぅ⋯ 大したことなかったぜ、このクソ野郎。
 \nあの醜い面に9x39mm弾を全部ぶち込んでやった。化け物は死んだぞ。</text>
 	</string>
 	<string id="st_dyn_news_spam_214">
@@ -8287,7 +8287,7 @@
 	</string>
 	<string id="st_dyn_news_spam_220">
 		<text>$clr_1ピジョン
-\n$clr_2腹が減った･･････ このまま何も手に入らなかったら、スノークの手を焼いて食うしかないな。</text>
+\n$clr_2腹が減った⋯ このまま何も手に入らなかったら、スノークの手を焼いて食うしかないな。</text>
 	</string>
 	<string id="st_dyn_news_spam_221">
 		<text>$clr_1ピョートル・サルカシアン
@@ -8300,8 +8300,8 @@
 	</string>
 	<string id="st_dyn_news_spam_223">
 		<text>$clr_1ナタン
-\n$clr_2今日は最悪な日だったよ。本当にひどかった。誰かに吐き出さないとやってられない･･････
-\nもう･･････ 何もかもめちゃくちゃだ。ここに残るべきか、少し考えたい。</text>
+\n$clr_2今日は最悪な日だったよ。本当にひどかった。誰かに吐き出さないとやってられない⋯
+\nもう⋯ 何もかもめちゃくちゃだ。ここに残るべきか、少し考えたい。</text>
 	</string>
 	<string id="st_dyn_news_spam_224">
 		<text>$clr_1トラッパー
@@ -8326,25 +8326,25 @@
 	<string id="st_dyn_news_spam_228">
 		<text>$clr_1匿名
 \n$clr_2粘土と電飾で作った偽物のアーティファクトを売りさばこうとしている哀れな連中がいるぞ。
-\nお前らなら騙されないと思うが･･････ まあ、ここはゾーンだからな。</text>
+\nお前らなら騙されないと思うが⋯ まあ、ここはゾーンだからな。</text>
 	</string>
 	<string id="st_dyn_news_spam_229">
 		<text>$clr_1チュリン
-\n$clr_2昔はこの船着場で貨物船からコンテナを降ろしてたんだ･･････
-\nわずかな給料だったが、太陽が沈む水平線をいつも眺めていたな･･････ まるで火の湖のようだった。
+\n$clr_2昔はこの船着場で貨物船からコンテナを降ろしてたんだ⋯
+\nわずかな給料だったが、太陽が沈む水平線をいつも眺めていたな⋯ まるで火の湖のようだった。
 \n今やあの場所は、化け物どもがうろつく枯れた沼地だ。</text>
 	</string>
 	<string id="st_dyn_news_spam_230">
 		<text>$clr_1匿名
 \n$clr_2みんな、また会おう。レッドフォレストの向こうにいる相棒へ荷物を届けなきゃならないんだ。
-\nえーっと･･････ まあ、幸運を祈ってくれよ。</text>
+\nえーっと⋯ まあ、幸運を祈ってくれよ。</text>
 	</string>
 	<string id="st_dyn_news_spam_231">
 		<text>$clr_1匿名
 \n$clr_2今朝医者のところに行ったら、癌かもしれないって言われたんだ。
-\nここの外でちゃんとした検査を受ける必要があるって･･････ なんでこんな話をしてるかって？
+\nここの外でちゃんとした検査を受ける必要があるって⋯ なんでこんな話をしてるかって？
 \nたぶん、話せる相手が他にいないからだろう。家族もいないし、友人もみんないなくなった。
-\n今は全財産を治療につぎ込むか･･････ それとも死ぬかってとこだ。
+\n今は全財産を治療につぎ込むか⋯ それとも死ぬかってとこだ。
 \nこれを治せるアーティファクトでもあればいいが、そんなもの俺には見つからないんだろうな。
 \nいいか、アノマリー領域には絶対に足を踏み入れるなよ。
 \nこんな死んだ土地のために人生を無駄にするな。家に帰れ。</text>
@@ -8377,8 +8377,8 @@
 \n$clr_2最近、あの沼地にいた時の話だ。俺は古い教会で一晩過ごすことにした。
 \nすると夜中に、外で誰かが地面を掘っているような奇妙な音が聞こえて目が覚めた。
 \n俺は銃を持って見に行ったんだ、こんな場所で土を掘り返すバカはどいつだってな。
-\n墓地のフェンスに近づくと･･････ 死体の入った棺桶が十字架の周りを飛び回ってた。
-\nその横には鎌を持ったゾンビたちが道路脇に立っていて･･････ そして突然、静かになった。</text>
+\n墓地のフェンスに近づくと⋯ 死体の入った棺桶が十字架の周りを飛び回ってた。
+\nその横には鎌を持ったゾンビたちが道路脇に立っていて⋯ そして突然、静かになった。</text>
 	</string>
 	<string id="st_dyn_news_spam_238">
 		<text>$clr_1バーキープ
@@ -8413,7 +8413,7 @@
 	</string>
 	<string id="st_dyn_news_spam_242">
 		<text>$clr_1匿名
-\n$clr_2サンタさんへ、もっとウォッカをください。3本じゃ足りなかったんだ･･････</text>
+\n$clr_2サンタさんへ、もっとウォッカをください。3本じゃ足りなかったんだ⋯</text>
 	</string>
 	<string id="st_dyn_news_spam_243">
 		<text>$clr_1匿名
@@ -8426,7 +8426,7 @@
 	</string>
 	<string id="st_dyn_news_spam_245">
 		<text>$clr_1匿名
-\n$clr_2ゾーンに女がいたらなあ･･････
+\n$clr_2ゾーンに女がいたらなあ⋯
 
 \n\n$clr_1匿名
 \n$clr_2それなら『PLAYBOY』を貸してやるよ。</text>
@@ -8434,12 +8434,12 @@
 	<string id="st_dyn_news_spam_246">
 		<text>$clr_1匿名
 \n$clr_2俺は今、沼地で泥まみれになってコートを乾かしている。
-\nまったく、今頃はヤルタのビーチでビールを飲んでたはずなんだがな･･････</text>
+\nまったく、今頃はヤルタのビーチでビールを飲んでたはずなんだがな⋯</text>
 	</string>
 	<string id="st_dyn_news_spam_247">
 		<text>$clr_1キール
 \n$clr_2お前たちは全員愚か者だ。願望機、オアシス、コンパス。そんな噂話ばかり信じている。
-\nだが私は･･････ 私は知っている。このゾーンにはタイムマシンがあるんだ。驚くなよ。これは本当だ。
+\nだが私は⋯ 私は知っている。このゾーンにはタイムマシンがあるんだ。驚くなよ。これは本当だ。
 \nそれは未来人が1984年に造ったものだ。未来は素晴らしい。まるで昔のソ連のSF映画のようだ。
 \n私がモスクワで見たあのマシンはもう存在しない。同じものを見つけるために何年も、何十年も費やした。
 \nそこで小さな新聞記事が手がかりをくれた。70年代に時空の障壁を研究していた若い科学者がいたんだ！
@@ -8450,7 +8450,7 @@
 \nこれは私がこの地で知り合った全員に送るメッセージだ。友よ、私は生きている。いつか必ず会いに行く。
 \n少なくとも君たちの孫に、君たちが私にとってどれだけ素晴らしい人々だったかを伝えるつもりだ。
 
-\n\nアリサ、泣かないでくれ。戻ると約束しただろう。もう少し待っててくれ、この装置を止めるから･･････</text>
+\n\nアリサ、泣かないでくれ。戻ると約束しただろう。もう少し待っててくれ、この装置を止めるから⋯</text>
 	</string>
 	<string id="st_dyn_news_spam_248">
 		<text>$clr_1匿名
@@ -8501,7 +8501,7 @@
 \n気を失いそうになりながら、どうにか受話器を取った。聞こえてきたのは若い女の声だ。
 \n「ディーマ、お疲れ様。今夜映画でも観ない？『クーリエ』がまた上映されるの。友達も観たって─」
 \nほとんど耳が聞こえなくなっていた俺は混乱し、慌てて「間違い電話だ！」と叫んで電話を切った。
-\nホッとしたと同時に、何故か･･････ 罪悪感に襲われた。その直後、玄関の方から誰かの泣き声が聞こえた。
+\nホッとしたと同時に、何故か⋯ 罪悪感に襲われた。その直後、玄関の方から誰かの泣き声が聞こえた。
 \n俺は窓から飛び出し、銃を置き去りにしてそこから必死で逃げた。これは本当の話だ。</text>
 	</string>
 	<string id="st_dyn_news_spam_255">
@@ -8528,7 +8528,7 @@
 	<string id="st_dyn_news_spam_258">
 		<text>$clr_1プロメテウス
 \n$clr_2モノリスを恐れるあまり、「理解不能で、破壊すべきもの」だと考えているのだろう。
-\nしかし、我々は違う。我々はモノリスの真の力を知っている。そう･･････ 世界を救うことができるのだ。
+\nしかし、我々は違う。我々はモノリスの真の力を知っている。そう⋯ 世界を救うことができるのだ。
 \n今、我々にはお前たちの助けが必要だ。兄弟となれば、共に全人類の未来を変えることができる。
 
 \n\n$clr_1ギリシャ
@@ -8545,7 +8545,7 @@
 \nゾーンが我々に、無限の叡智と引き換えにゾーンを守るように求めたからここにいるのだ。
 
 \n\n$clr_1ギリシャ
-\n$clr_2まあ、モノリス云々はともかくとして･･････ こいつ、案外まともなこと言ってないか？
+\n$clr_2まあ、モノリス云々はともかくとして⋯ こいつ、案外まともなこと言ってないか？
 \n頭がおかしくなったのかと思われそうだが、言ってること自体は筋が通ってる気がする。</text>
 	</string>
 	<string id="st_dyn_news_spam_260">
@@ -8563,7 +8563,7 @@
 \n俺はモノリスを愛するバカになってやるが、もう二度とお前らに付き合わなくていいんだ、クソどもが。
 
 \n\n$clr_1ヘラクレス
-\n$clr_2あいつ、本気で言ってるのか？おいおい、なんていうか･･････ 悲しいな。</text>
+\n$clr_2あいつ、本気で言ってるのか？おいおい、なんていうか⋯ 悲しいな。</text>
 	</string>
 	<string id="st_dyn_news_spam_261">
 		<text>$clr_1ルーカッシュ
@@ -8600,7 +8600,7 @@
 	</string>
 	<string id="st_dyn_news_spam_267">
 		<text>$clr_1匿名
-\n$clr_2なんだこりゃ･･････ うわ、トイレで死んでる奴を見つけたよ。上半身だけ便器にハマってる。
+\n$clr_2なんだこりゃ⋯ うわ、トイレで死んでる奴を見つけたよ。上半身だけ便器にハマってる。
 \n下半身はどこにも見当たらねえ。決めた。これからは茂みで用を足すことにする。</text>
 	</string>
 	<string id="st_dyn_news_spam_268">
@@ -8618,10 +8618,10 @@
 	</string>
 	<string id="st_dyn_news_spam_270">
 		<text>$clr_1イワン
-\n$clr_2いてえ、頭が割れそうだ･･････ サム！おいサム、いるか！？仕事は片付いたぞ！
-\n悪い、一週間ずっと飲んでて忘れてた･･････ サム、無事だよな？あの借金取りは本気だったからな。
-\nでも安心しろ、金は用意した！サム？ああ･･････ そういうことか。俺の隠し場所に入ってたあの指･･････
-\nまずい･･････ まずいまずいまずい！今行く！頼む、頭だけは切り落とさないでくれ！</text>
+\n$clr_2いてえ、頭が割れそうだ⋯ サム！おいサム、いるか！？仕事は片付いたぞ！
+\n悪い、一週間ずっと飲んでて忘れてた⋯ サム、無事だよな？あの借金取りは本気だったからな。
+\nでも安心しろ、金は用意した！サム？ああ⋯ そういうことか。俺の隠し場所に入ってたあの指⋯
+\nまずい⋯ まずいまずいまずい！今行く！頼む、頭だけは切り落とさないでくれ！</text>
 	</string>
 
 	<!-- Corpse findings-->
@@ -8701,7 +8701,7 @@
 		<text>強い重力の影響</text>
 	</string>
 	<string id="st_dyn_news_death_reason_26">
-		<text>地面に叩きつけられ圧殺された模様･･････ スードウジャイアントの仕業か？</text>
+		<text>地面に叩きつけられ圧殺された模様⋯ スードウジャイアントの仕業か？</text>
 	</string>
 	<string id="st_dyn_news_death_reason_27">
 		<text>傷跡から推測するに、スノークによる襲撃と思われる</text>
@@ -8728,7 +8728,7 @@
 		<text>放射線熱傷</text>
 	</string>
 	<string id="st_dyn_news_death_reason_35">
-		<text>両腕骨折、頸椎が不自然に折れ曲がっている･･････ ここで何が起きたんだ？</text>
+		<text>両腕骨折、頸椎が不自然に折れ曲がっている⋯ ここで何が起きたんだ？</text>
 	</string>
 	<string id="st_dyn_news_death_reason_36">
 		<text>全身が未知の粘液で覆われている。痕跡は損傷したPDAのみで、何にやられたのか見当もつかない</text>
@@ -8758,10 +8758,10 @@
 		<text>遺体の損傷が激しい。犬の仕業だろう</text>
 	</string>
 	<string id="st_dyn_news_death_reason_45">
-		<text>外傷はないが、何かを恐れている表情だ。コントローラーだろう･･････ 誰だ･･････ 誰かいるのか！？</text>
+		<text>外傷はないが、何かを恐れている表情だ。コントローラーだろう⋯ 誰だ⋯ 誰かいるのか！？</text>
 	</string>
 	<string id="st_dyn_news_death_reason_46">
-		<text>胸部全体が陥没しているように見えるが･･････ 詳細は不明だ</text>
+		<text>胸部全体が陥没しているように見えるが⋯ 詳細は不明だ</text>
 	</string>
 	<string id="st_dyn_news_death_reason_47">
 		<text>崖から転落し、衝撃で即死したと思われる。何かから逃げていた可能性が高い</text>
@@ -8779,13 +8779,13 @@
 		<text>有毒ガスの吸引</text>
 	</string>
 	<string id="st_dyn_news_death_reason_52">
-		<text>ガスボンベが爆発したようだ･･････ 事故か？</text>
+		<text>ガスボンベが爆発したようだ⋯ 事故か？</text>
 	</string>
 	<string id="st_dyn_news_death_reason_53">
-		<text>四肢を順番に撃たれている･･････ 執拗な拷問を受けた模様</text>
+		<text>四肢を順番に撃たれている⋯ 執拗な拷問を受けた模様</text>
 	</string>
 	<string id="st_dyn_news_death_reason_54">
-		<text>どうやら脳卒中のようだ･･････ なんと言えばいい？</text>
+		<text>どうやら脳卒中のようだ⋯ なんと言えばいい？</text>
 	</string>
 	<string id="st_dyn_news_death_reason_55">
 		<text>腹部の切り傷から感染症を併発したものと思われる</text>
@@ -8806,7 +8806,7 @@
 		<text>額の中央に一発の銃創がある</text>
 	</string>
 	<string id="st_dyn_news_death_reason_61">
-		<text>争った形跡はない･･････ ただ、頭部がなくなっている</text>
+		<text>争った形跡はない⋯ ただ、頭部がなくなっている</text>
 	</string>
 	<string id="st_dyn_news_death_reason_62">
 		<text>全身が紙のように白くなっている。ブラッドサッカーに吸血された模様</text>
@@ -8824,7 +8824,7 @@
 		<text>工業用化学薬品の過剰摂取だ。最大の敵は自分自身だったらしい</text>
 	</string>
 	<string id="st_dyn_news_death_reason_67">
-		<text>平原の中央で完全に炭化している･･････ ゾーンの過酷さを物語っている</text>
+		<text>平原の中央で完全に炭化している⋯ ゾーンの過酷さを物語っている</text>
 	</string>
 	<string id="st_dyn_news_death_reason_68">
 		<text>全身に妙な菌類が繁殖している。ひどい臭いだ</text>
@@ -8863,7 +8863,7 @@
 		<text>スペースアノマリーから落下したPDAがある。中には衰弱死していくストーカーの記録が残されている</text>
 	</string>
 	<string id="st_dyn_news_death_reason_80">
-		<text>死体に何か異変が起きている･･････ 存在そのものが消えかかっている！</text>
+		<text>死体に何か異変が起きている⋯ 存在そのものが消えかかっている！</text>
 	</string>
 	
 <!-- Special news -->
@@ -8879,25 +8879,25 @@
 		<text>全員キャンプに戻れ。</text>
 	</string>
 	<string id="st_dyn_news_time_night_4">
-		<text>狩りなんかに付き合ってられねえよ！夜に、しかもスノークだと･･････ イカれたサイコ野郎め。</text>
+		<text>狩りなんかに付き合ってられねえよ！夜に、しかもスノークだと⋯ イカれたサイコ野郎め。</text>
 	</string>
 	<string id="st_dyn_news_time_night_5">
-		<text>美しい夜だ･･････</text>
+		<text>美しい夜だ⋯</text>
 	</string>
 	<string id="st_dyn_news_time_night_6">
 		<text>そうか、やってみろよ。夜中にブラッドサッカーを追い回すなんて、バカの集まりだな。</text>
 	</string>
 	<string id="st_dyn_news_time_night_7">
-		<text>もうすぐ月が見えるな。クソ、近くで何かが這い回ってる気がするぜ･･････</text>
+		<text>もうすぐ月が見えるな。クソ、近くで何かが這い回ってる気がするぜ⋯</text>
 	</string>
 	<string id="st_dyn_news_time_night_8">
-		<text>ちくしょう！暗くて道がわからねえ･･････</text>
+		<text>ちくしょう！暗くて道がわからねえ⋯</text>
 	</string>
 	<string id="st_dyn_news_time_night_9">
-		<text>キメラは夜にしか現れないと聞いたが･･････ 本当なのか？</text>
+		<text>キメラは夜にしか現れないと聞いたが⋯ 本当なのか？</text>
 	</string>
 	<string id="st_dyn_news_time_night_10">
-		<text>いや、ここに泊まろう。もう遅いからな･･････</text>
+		<text>いや、ここに泊まろう。もう遅いからな⋯</text>
 	</string>
 	<string id="st_dyn_news_time_night_11">
 		<text>さあ腰抜けども、震える時間だぜ。</text>
@@ -8906,14 +8906,14 @@
 		<text>夜ってこんなに暗くなるものだったか？</text>
 	</string>
 	<string id="st_dyn_news_time_night_13">
-		<text>暗闇の中から水が跳ねるような音がする。ここは離れた方がよさそうだな･･････</text>
+		<text>暗闇の中から水が跳ねるような音がする。ここは離れた方がよさそうだな⋯</text>
 	</string>
 	<string id="st_dyn_news_time_night_14">
 		<text>今夜、このエリアのミュータントの活動レベルは最大だ。
-\n･･････まあ、どこも似たような状況だけどな。そういうわけで、全員キャンプから出るなよ！</text>
+\n⋯まあ、どこも似たような状況だけどな。そういうわけで、全員キャンプから出るなよ！</text>
 	</string>
 	<string id="st_dyn_news_time_night_15">
-		<text>バーラーは夜になると地上に出てくるそうだ･･････ 大人しくキャンプで寝てた方がいいな。</text>
+		<text>バーラーは夜になると地上に出てくるそうだ⋯ 大人しくキャンプで寝てた方がいいな。</text>
 	</string>
 	<string id="st_dyn_news_time_night_16">
 		<text>この道はもう安全じゃないぞ。</text>
@@ -8922,22 +8922,22 @@
 		<text>さて、野営地に戻ろう。慎重に行動しろよ。夜のゾーンは本当に危険だからな。</text>
 	</string>
 	<string id="st_dyn_news_time_night_18">
-		<text>クソ、お前らは好きにすればいい。俺は宝探しに行く気はないぜ。夜が来るからな･･････</text>
+		<text>クソ、お前らは好きにすればいい。俺は宝探しに行く気はないぜ。夜が来るからな⋯</text>
 	</string>
 	<string id="st_dyn_news_time_night_19">
-		<text>ちっ、日が沈んじまったな･･････ すでに嫌な気配を感じるぜ。</text>
+		<text>ちっ、日が沈んじまったな⋯ すでに嫌な気配を感じるぜ。</text>
 	</string>
 	<string id="st_dyn_news_time_night_20">
 		<text>夜は度胸のある奴の時間だ。観光客気分は終わりだ─夜のゾーンこそが本物のゾーンだ。</text>
 	</string>
 	<string id="st_dyn_news_time_night_21">
-		<text>Military所属のストーカーは夜に活動するって噂だ･･････ 絶対に遭遇したくない連中だな。</text>
+		<text>Military所属のストーカーは夜に活動するって噂だ⋯ 絶対に遭遇したくない連中だな。</text>
 	</string>
 	<string id="st_dyn_news_time_night_22">
 		<text>クソッ、今の聞いたか？あれは何だったんだ？</text>
 	</string>
 	<string id="st_dyn_news_time_night_23">
-		<text>おい、外には誰もいないはずだよな？絶対に何かいるぞ･･････</text>
+		<text>おい、外には誰もいないはずだよな？絶対に何かいるぞ⋯</text>
 	</string>
 	<string id="st_dyn_news_time_night_24">
 		<text>バカなこと言うなよ、朝になってから確認しろ。外に何がいるかなんて、神にしかわからねえんだ。</text>
@@ -8947,10 +8947,10 @@
 	</string>
 	<string id="st_dyn_news_time_morning_1">
 		<text>朝のこういう瞬間に、ふと子供の頃を思い出すんだ。故郷の村をな。
-\n早起きして、部屋に差し込む光と影の揺らめきを見てたもんさ･･････ 幻想的でな。魔法みたいだったぜ。</text>
+\n早起きして、部屋に差し込む光と影の揺らめきを見てたもんさ⋯ 幻想的でな。魔法みたいだったぜ。</text>
 	</string>
 	<string id="st_dyn_news_time_morning_2">
-		<text>まるで夕暮れみたいだな･･････</text>
+		<text>まるで夕暮れみたいだな⋯</text>
 	</string>
 	<string id="st_dyn_news_time_morning_3">
 		<text>昨夜はキャンプで一晩中ビビってたよ。最悪の夜だったな！</text>
@@ -8963,14 +8963,14 @@
 \n朝には戻るはずだったんだが、まだ連絡はない。これから捜索に出る。手を貸してくれ。</text>
 	</string>
 	<string id="st_dyn_news_time_morning_6">
-		<text>みんな、ヤンターの夜明けは見るべきだぜ。なんというか、恐ろしくて美しいんだ･･････
-\n朝日に照らされた湖面をスノークの死体が漂ってるんだぜ。最高だろ･･････ ロマンチックだ･･････</text>
+		<text>みんな、ヤンターの夜明けは見るべきだぜ。なんというか、恐ろしくて美しいんだ⋯
+\n朝日に照らされた湖面をスノークの死体が漂ってるんだぜ。最高だろ⋯ ロマンチックだ⋯</text>
 	</string>
 	<string id="st_dyn_news_time_morning_7">
 		<text>おい起きろ！もう朝だぞ！</text>
 	</string>
 	<string id="st_dyn_news_time_morning_8">
-		<text>おい、夜が明けたぞ･･････ きれいだな。</text>
+		<text>おい、夜が明けたぞ⋯ きれいだな。</text>
 	</string>
 	<string id="st_dyn_news_time_morning_9">
 		<text>お前ら、起きろ。そろそろ移動しても大丈夫だ。この時間ならヤバい連中は出てこないだろ。</text>
@@ -8985,10 +8985,10 @@
 		<text>美しい夜明けだ！ゾーンじゃなくてセヴァストポリにいるみたいだな！</text>
 	</string>
 	<string id="st_dyn_news_time_morning_13">
-		<text>夜が明ける･･････</text>
+		<text>夜が明ける⋯</text>
 	</string>
 	<string id="st_dyn_news_time_morning_14">
-		<text>はあ･･････ 昔は朝にこんなことしてなかったのにな。</text>
+		<text>はあ⋯ 昔は朝にこんなことしてなかったのにな。</text>
 	</string>
 	<string id="st_dyn_news_time_morning_15">
 		<text>もう起きる時間か。やれやれ。</text>
@@ -9000,17 +9000,17 @@
 		<text>もう朝か？ようやくだな。</text>
 	</string>
 	<string id="st_dyn_news_time_morning_18">
-		<text>クソッ、朝なんて誰が発明したんだ？こっちは一晩中飲んでたんだぞ･･････</text>
+		<text>クソッ、朝なんて誰が発明したんだ？こっちは一晩中飲んでたんだぞ⋯</text>
 	</string>
 	<string id="st_dyn_news_time_morning_19">
 		<text>こんな場所にも、美しいものはあるんだな！</text>
 	</string>
 	<string id="st_dyn_news_time_morning_20">
 		<text>おい、みんな！ついに夜が明けたぞ。暗闇の中で恐怖に怯えるのはもううんざりだ。
-\n震えるなら昼間の方がまだマシだな･･････</text>
+\n震えるなら昼間の方がまだマシだな⋯</text>
 	</string>
 	<string id="st_dyn_news_time_morning_21">
-		<text>最悪の夜だったな。ほとんど眠れなかった･･････ まったく、やることは山ほどあるのに。</text>
+		<text>最悪の夜だったな。ほとんど眠れなかった⋯ まったく、やることは山ほどあるのに。</text>
 	</string>
 	<string id="st_dyn_news_time_morning_22">
 		<text>ゾーンに挑むなら安眠は欠かせない。いい気分だ！</text>
@@ -9028,13 +9028,13 @@
 		<text>誰かコーヒーがどこにあるか知らないか？今なら一杯のために人も殺せそうだ。</text>
 	</string>
 	<string id="st_dyn_news_time_morning_27">
-		<text>一服しながらゾーンの目覚めでも眺めるか･･････ 危険だが、美しい。</text>
+		<text>一服しながらゾーンの目覚めでも眺めるか⋯ 危険だが、美しい。</text>
 	</string>
 	<string id="st_dyn_news_time_morning_28">
 		<text>昨夜から変わったことはあるか？外で何かが動く音が聞こえたが、正体は確認できなかった。</text>
 	</string>
 	<string id="st_dyn_news_time_morning_29">
-		<text>チェルノブイリの朝か･･････ 陽光を浴びて輝く原子炉の煙突。闇はまた地下へと退いていった。</text>
+		<text>チェルノブイリの朝か⋯ 陽光を浴びて輝く原子炉の煙突。闇はまた地下へと退いていった。</text>
 	</string>
 	<string id="st_dyn_news_time_morning_30">
 		<text>俺の探知機を盗んだ奴はいったい誰だ？クソ野郎、見つけたらタダじゃおかねえぞ！</text>
@@ -9046,7 +9046,7 @@
 		<text>今日も長い一日になりそうだな。</text>
 	</string>
 	<string id="st_dyn_news_time_noon_3">
-		<text>まだ日も暮れてないのに、もうヘトヘトだ･･････</text>
+		<text>まだ日も暮れてないのに、もうヘトヘトだ⋯</text>
 	</string>
 	<string id="st_dyn_news_time_noon_4">
 		<text>今日中に契約を片付けないとな。夜のゾーンなんて待ってられん。</text>
@@ -9064,7 +9064,7 @@
 		<text>さっさと仕事を終わらせろ。夜まで持ち越したいなら話は別だがな。</text>
 	</string>
 	<string id="st_dyn_news_time_noon_9">
-		<text>徹夜なんかするんじゃなかった･･････ 疲れて死にそうだ。</text>
+		<text>徹夜なんかするんじゃなかった⋯ 疲れて死にそうだ。</text>
 	</string>
 	<string id="st_dyn_news_time_noon_10">
 		<text>この時間帯はボアとフレッシュが凶暴化する。一人で狩りになんか行くなよ。</text>
@@ -9094,7 +9094,7 @@
 		<text>もう一日中こんな生活はうんざりだ。これほど家に帰りたいと思ったことはない。</text>
 	</string>
 	<string id="st_dyn_news_time_noon_19">
-		<text>出発するなら今だな･･････ まだ夜まで十分時間はある。</text>
+		<text>出発するなら今だな⋯ まだ夜まで十分時間はある。</text>
 	</string>
 	<string id="st_dyn_news_time_noon_20">
 		<text>今日は静かな一日だといいんだがな。最近は危険すぎる。</text>
@@ -9145,7 +9145,7 @@
 		<text>もうすぐ暗くなるぞ。野営地の近くにいろよ。</text>
 	</string>
 	<string id="st_dyn_news_time_evening_6">
-		<text>おいみんな、夕日を見てみろよ･･････ すげえキレイだ。</text>
+		<text>おいみんな、夕日を見てみろよ⋯ すげえキレイだ。</text>
 	</string>
 	<string id="st_dyn_news_time_evening_7">
 		<text>そろそろ焚き火に集まる時間じゃないか？どうだ？</text>
@@ -9160,7 +9160,7 @@
 		<text>いい景色だな。しばらく眺めていたくなる。</text>
 	</string>
 	<string id="st_dyn_news_time_evening_11">
-		<text>まずい･･････ 夜を越せる安全な場所を見つけないと。</text>
+		<text>まずい⋯ 夜を越せる安全な場所を見つけないと。</text>
 	</string>
 	<string id="st_dyn_news_time_evening_12">
 		<text>夜は思ったより早く訪れる。急いだ方がいいぞ。</text>
@@ -9175,7 +9175,7 @@
 		<text>また一日を無駄にしたな。もう寝るか。</text>
 	</string>
 	<string id="st_dyn_news_time_evening_16">
-		<text>あの連中、まだ外にいるらしいな･･････ まあ、夜のゾーンがどんなもんか思い知ればいいさ。</text>
+		<text>あの連中、まだ外にいるらしいな⋯ まあ、夜のゾーンがどんなもんか思い知ればいいさ。</text>
 	</string>
 	<string id="st_dyn_news_time_evening_17">
 		<text>よし、見張りは持ち場につけ。</text>
@@ -9237,7 +9237,7 @@
 		<text>油断するなよ。こんなに晴れた日は、スナイパーにとって格好の的だからな。</text>
 	</string>
 	<string id="st_dyn_news_weather_clear_11">
-		<text>外の視界は最高だ･･････ ここがゾーンだってことを忘れそうになるな。</text>
+		<text>外の視界は最高だ⋯ ここがゾーンだってことを忘れそうになるな。</text>
 	</string>
 	<string id="st_dyn_news_weather_clear_12">
 		<text>晴れてるからって、放射線がお休みしてくれるわけじゃないぞ。</text>
@@ -9261,7 +9261,7 @@
 		<text>高いところに登れば原子力発電所が見えるぜ。</text>
 	</string>
 	<string id="st_dyn_news_weather_clear_19">
-		<text>いい天気だ･･････ ここがゾーンじゃなければ完璧だったのにな。</text>
+		<text>いい天気だ⋯ ここがゾーンじゃなければ完璧だったのにな。</text>
 	</string>
 	<string id="st_dyn_news_weather_clear_20">
 		<text>この天気なら、境界線に忍び寄る奴がいても簡単に見つけられそうだ。</text>
@@ -9294,7 +9294,7 @@
 		<text>雨は降りそうにない─雲が少し出てるだけだ。</text>
 	</string>
 	<string id="st_dyn_news_weather_partly_10">
-		<text>素晴らしい天気だが･･････ 仕事があるのが惜しいな。</text>
+		<text>素晴らしい天気だが⋯ 仕事があるのが惜しいな。</text>
 	</string>
 	<string id="st_dyn_news_weather_partly_11">
 		<text>天気は持ちそうだな。計画通りにやるつもりか？</text>
@@ -9360,16 +9360,16 @@
 		<text>曇り空の下だと妙に景色がくっきり見えるな。輪郭がはっきりしてる。</text>
 	</string>
 	<string id="st_dyn_news_weather_cloudy_14">
-		<text>こういう天気だと故郷を思い出す･･････ 黒海の波をな･･････</text>
+		<text>こういう天気だと故郷を思い出す⋯ 黒海の波をな⋯</text>
 	</string>
 	<string id="st_dyn_news_weather_cloudy_15">
 		<text>雨だけは降らないでくれよ。</text>
 	</string>
 	<string id="st_dyn_news_weather_cloudy_16">
-		<text>外は涼しくて気持ちいいな。散歩日和だ･･････ ミュータントさえいなけりゃな。</text>
+		<text>外は涼しくて気持ちいいな。散歩日和だ⋯ ミュータントさえいなけりゃな。</text>
 	</string>
 	<string id="st_dyn_news_weather_foggy_1">
-		<text>霧が濃くなってきたな。何も見えねえぞ･･････</text>
+		<text>霧が濃くなってきたな。何も見えねえぞ⋯</text>
 	</string>
 	<string id="st_dyn_news_weather_foggy_2">
 		<text>この霧の中を歩き回るのは安全とは言えんな。</text>
@@ -9396,7 +9396,7 @@
 		<text>ミュータントが霧の中に潜んでるかもしれん。よく目を凝らすんだ。</text>
 	</string>
 	<string id="st_dyn_news_weather_foggy_10">
-		<text>くそっ、こんなひどい天気なんて･･････ 今は勘弁してくれ。</text>
+		<text>くそっ、こんなひどい天気なんて⋯ 今は勘弁してくれ。</text>
 	</string>
 	<string id="st_dyn_news_weather_foggy_11">
 		<text>野原の真ん中にいなくて本当に良かった。あの霧の中に何が潜んでるかわからないからな。</text>
@@ -9411,7 +9411,7 @@
 		<text>銃撃戦の音は聞こえるが、この霧のせいで何も見えない。</text>
 	</string>
 	<string id="st_dyn_news_weather_foggy_15">
-		<text>巡回任務をするには最悪の天気だな･･････ 簡単に背後を取られそうだ。</text>
+		<text>巡回任務をするには最悪の天気だな⋯ 簡単に背後を取られそうだ。</text>
 	</string>
 	<string id="st_dyn_news_weather_foggy_16">
 		<text>俺ならキャンプの近くに留まるね。この霧の中ではすぐに迷子になるぞ。</text>
@@ -9420,7 +9420,7 @@
 		<text>外に出るなら装備を整えたほうがいいぞ。あちこちで化け物に遭遇するだろうからな。</text>
 	</string>
 	<string id="st_dyn_news_weather_foggy_18">
-		<text>なんだか美しいな･･････ 不気味な感じだが。</text>
+		<text>なんだか美しいな⋯ 不気味な感じだが。</text>
 	</string>
 	<string id="st_dyn_news_weather_foggy_19">
 		<text>言うほど視界は悪くない。つまり、誰かに不意を突かれる言い訳はできないってことだ。</text>
@@ -9441,13 +9441,13 @@
 		<text>いや、俺は行かないよ。今日は濡れたくないんでな。</text>
 	</string>
 	<string id="st_dyn_news_weather_rain_6">
-		<text>ケツが濡れてきやがった･･････ もっとマシなスーツを買うべきだったな。</text>
+		<text>ケツが濡れてきやがった⋯ もっとマシなスーツを買うべきだったな。</text>
 	</string>
 	<string id="st_dyn_news_weather_rain_7">
 		<text>ミュータントも雨の日は引っ込んでると思うか？</text>
 	</string>
 	<string id="st_dyn_news_weather_rain_8">
-		<text>雨がマスクの中まで入り込んできやがる･･････</text>
+		<text>雨がマスクの中まで入り込んできやがる⋯</text>
 	</string>
 	<string id="st_dyn_news_weather_rain_9">
 		<text>少しくらい雨が降ったっていいだろ？</text>
@@ -9468,13 +9468,13 @@
 		<text>銃の手入れはしっかりしろよ。濡らさないのが一番だ。</text>
 	</string>
 	<string id="st_dyn_news_weather_rain_15">
-		<text>雨が降るとゾーン特有の臭いが一層強くなるな･･････ うえっ。</text>
+		<text>雨が降るとゾーン特有の臭いが一層強くなるな⋯ うえっ。</text>
 	</string>
 	<string id="st_dyn_news_weather_rain_16">
 		<text>雨は放射性の粉塵を洗い流すって聞いたことがある。そう考えれば悪いことばかりじゃないんだろう。</text>
 	</string>
 	<string id="st_dyn_news_weather_rain_17">
-		<text>うーん･･････ このスーツは防水仕様のはずなんだが。</text>
+		<text>うーん⋯ このスーツは防水仕様のはずなんだが。</text>
 	</string>
 	<string id="st_dyn_news_weather_rain_18">
 		<text>雨って落ち着くよな。そう思わないか？</text>
@@ -9499,22 +9499,22 @@
 \n焚き火、その隣で奏でるギター、そして一本のウォッカだ。</text>
 	</string>
 	<string id="st_dyn_news_weather_storm_7">
-		<text>くそ、俺のマスクが･･････ この嵐の中じゃほとんど見えないぞ。</text>
+		<text>くそ、俺のマスクが⋯ この嵐の中じゃほとんど見えないぞ。</text>
 	</string>
 	<string id="st_dyn_news_weather_storm_8">
 		<text>お前ら、ミュータントも嵐の日は隠れてると思うか？</text>
 	</string>
 	<string id="st_dyn_news_weather_storm_9">
-		<text>ああ、最高だな･･････ PDAがびしょ濡れだ。まったくツイてねえ･･････</text>
+		<text>ああ、最高だな⋯ PDAがびしょ濡れだ。まったくツイてねえ⋯</text>
 	</string>
 	<string id="st_dyn_news_weather_storm_10">
-		<text>ケツが濡れて冷えてきた･･････ もっとマシなスーツを買うべきだったな。</text>
+		<text>ケツが濡れて冷えてきた⋯ もっとマシなスーツを買うべきだったな。</text>
 	</string>
 	<string id="st_dyn_news_weather_storm_10">
 		<text>こんな日に外へ出るなんて最悪だ。</text>
 	</string>
 	<string id="st_dyn_news_weather_storm_11">
-		<text>これこそまさにゾーンの歓迎だな･･････ おまけに凍えるように寒い！</text>
+		<text>これこそまさにゾーンの歓迎だな⋯ おまけに凍えるように寒い！</text>
 	</string>
 	<string id="st_dyn_news_weather_storm_12">
 		<text>クソ、弾が濡れたかもしれん。まだ使えるよな？</text>
@@ -9529,7 +9529,7 @@
 		<text>ゾーンが俺たちに嫌がらせしてるだけだ。いつものことだろ？</text>
 	</string>
 	<string id="st_dyn_news_weather_storm_16">
-		<text>今のは銃声か･･････ それとも雷か？クソ、聞き分けがつかねえ。</text>
+		<text>今のは銃声か⋯ それとも雷か？クソ、聞き分けがつかねえ。</text>
 	</string>
 	<string id="st_dyn_news_weather_storm_17">
 		<text>この天気で襲撃を諦めてくれるといいんだが。</text>
@@ -9538,7 +9538,7 @@
 		<text>ああ、外では何も見えない。ボアの群れが目の前にいても気付けそうにないな。</text>
 	</string>
 	<string id="st_dyn_news_weather_storm_19">
-		<text>さて･･････ 誰かギターを持ってないか？</text>
+		<text>さて⋯ 誰かギターを持ってないか？</text>
 	</string>
 	<string id="st_dyn_news_weather_storm_20">
 		<text>泣き言はもういい。ただの嵐だろ。</text>
@@ -9597,7 +9597,7 @@
 		<text>哀れな化け物だな、まったく。</text>
 	</string>
 	<string id="st_dyn_news_res_enemy_activity_zombied_8">
-		<text>あいつらの中に知り合いがいるかもしれない･･････</text>
+		<text>あいつらの中に知り合いがいるかもしれない⋯</text>
 	</string>
 	<string id="st_dyn_news_res_enemy_activity_zombied_9">
 		<text>まったく、うるさい連中だ。誰かヤツを黙らせてくれ。</text>
@@ -9675,7 +9675,7 @@
 		<text>妙な真似をしたら、こいつを食らわせてやるさ。</text>
 	</string>
 	<string id="st_dyn_news_res_enemy_activity_stalker_4">
-		<text>くそ･･････ 銃の準備をしておくか。</text>
+		<text>くそ⋯ 銃の準備をしておくか。</text>
 	</string>
 	<string id="st_dyn_news_res_enemy_activity_stalker_5">
 		<text>本当か？こっちへ向かってきたら知らせてくれ。</text>
@@ -9699,7 +9699,7 @@
 		<text>またかよ？前回で懲りなかったのか？</text>
 	</string>
 	<string id="st_dyn_news_res_enemy_activity_stalker_12">
-		<text>厄介な奴らめ、まったく･･････ どういうつもりなんだ？</text>
+		<text>厄介な奴らめ、まったく⋯ どういうつもりなんだ？</text>
 	</string>
 	<string id="st_dyn_news_res_enemy_activity_stalker_13">
 		<text>俺は待ってるぞ。さあ、何かやってみろよ。</text>
@@ -9717,7 +9717,7 @@
 		<text>問題ない。こちらは武装も準備も万全だ。</text>
 	</string>
 	<string id="st_dyn_news_res_enemy_activity_stalker_18">
-		<text>いつも最悪のタイミングだな･･････</text>
+		<text>いつも最悪のタイミングだな⋯</text>
 	</string>
 	<string id="st_dyn_news_res_enemy_activity_stalker_19">
 		<text>おやおや。あいつら、ピクニックにでも来たのか？</text>
@@ -9729,31 +9729,31 @@
 		<text>まずいぞ。俺の仲間がこの近くで$whoを見つけた。</text>
 	</string>
 	<string id="st_dyn_news_enemy_activity_mutant_4_2">
-		<text>あそこにいるのは･･････ $whoか･･････？</text>
+		<text>あそこにいるのは⋯ $whoか⋯？</text>
 	</string>
 	<string id="st_dyn_news_enemy_activity_mutant_4_3">
-		<text>くそ･･････ $whoが近づいてきてるみたいだ。</text>
+		<text>くそ⋯ $whoが近づいてきてるみたいだ。</text>
 	</string>
 	<string id="st_dyn_news_enemy_activity_mutant_4_4">
 		<text>おい、気をつけろ！この近くで$whoが目撃されてる。</text>
 	</string>
 	<string id="st_dyn_news_enemy_activity_mutant_4_5">
-		<text>何か変だ。頭の中で声が聞こえる･･････ $whoが潜んでいるかもしれない･･････</text>
+		<text>何か変だ。頭の中で声が聞こえる⋯ $whoが潜んでいるかもしれない⋯</text>
 	</string>
 	<string id="st_dyn_news_enemy_activity_mutant_4_6">
-		<text>聞こえたか！？あれは$whoの声だったぞ･･････</text>
+		<text>聞こえたか！？あれは$whoの声だったぞ⋯</text>
 	</string>
 	<string id="st_dyn_news_enemy_activity_mutant_4_7">
-		<text>今日は最悪な一日になりそうだ･･････ 周辺で$whoが目撃された。</text>
+		<text>今日は最悪な一日になりそうだ⋯ 周辺で$whoが目撃された。</text>
 	</string>
 	<string id="st_dyn_news_enemy_activity_mutant_4_8">
-		<text>あの鳴き声、聞き覚えがある･･････ $whoだ。</text>
+		<text>あの鳴き声、聞き覚えがある⋯ $whoだ。</text>
 	</string>
 	<string id="st_dyn_news_enemy_activity_mutant_4_9">
 		<text>まずいぞ、$whoが見える。</text>
 	</string>
 	<string id="st_dyn_news_enemy_activity_mutant_4_10">
-		<text>まさか･･････！頼む、あれが$whoじゃないと言ってくれ！</text>
+		<text>まさか⋯！頼む、あれが$whoじゃないと言ってくれ！</text>
 	</string>
 	<string id="st_dyn_news_enemy_activity_mutant_4_11">
 		<text>クソッ、$whoがこっちに来てるぞ！</text>
@@ -9762,16 +9762,16 @@
 		<text>本気で言ってるのか！？</text>
 	</string>
 	<string id="st_dyn_news_res_enemy_activity_mutant_4_2">
-		<text>本当か？俺はあの化け物が大嫌いなんだ･･････</text>
+		<text>本当か？俺はあの化け物が大嫌いなんだ⋯</text>
 	</string>
 	<string id="st_dyn_news_res_enemy_activity_mutant_4_3">
-		<text>すでに頭痛がしてきたぞ･･････</text>
+		<text>すでに頭痛がしてきたぞ⋯</text>
 	</string>
 	<string id="st_dyn_news_res_enemy_activity_mutant_4_4">
-		<text>考えただけで気分が悪くなる･･････</text>
+		<text>考えただけで気分が悪くなる⋯</text>
 	</string>
 	<string id="st_dyn_news_res_enemy_activity_mutant_4_5">
-		<text>クソ･･････ 目を離すなよ。</text>
+		<text>クソ⋯ 目を離すなよ。</text>
 	</string>
 	<string id="st_dyn_news_res_enemy_activity_mutant_4_6">
 		<text>これは本当にまずいかもしれないぞ。</text>
@@ -9783,10 +9783,10 @@
 		<text>こちらに向かってくるなら、全力で始末しないとな。</text>
 	</string>
 	<string id="st_dyn_news_res_enemy_activity_mutant_4_9">
-		<text>なんてこった･･････</text>
+		<text>なんてこった⋯</text>
 	</string>
 	<string id="st_dyn_news_res_enemy_activity_mutant_4_10">
-		<text>あのまま寝てればよかった･･････</text>
+		<text>あのまま寝てればよかった⋯</text>
 	</string>
 	<string id="st_dyn_news_res_enemy_activity_mutant_4_11">
 		<text>頭を狙え、それしか生き残る道はない。</text>
@@ -9795,10 +9795,10 @@
 		<text>厄介な状況だ。仲間がこの近くで$whoを見つけた。</text>
 	</string>
 	<string id="st_dyn_news_enemy_activity_mutant_3_2">
-		<text>あそこにいるのは･･････ $whoか･･････？</text>
+		<text>あそこにいるのは⋯ $whoか⋯？</text>
 	</string>
 	<string id="st_dyn_news_enemy_activity_mutant_3_3">
-		<text>クソ･･････ $whoが近づいてきてるみたいだ。</text>
+		<text>クソ⋯ $whoが近づいてきてるみたいだ。</text>
 	</string>
 	<string id="st_dyn_news_enemy_activity_mutant_3_4">
 		<text>おい、気をつけろ！近くで$whoが目撃されてる。</text>
@@ -9807,7 +9807,7 @@
 		<text>注意しろ。この辺りに$whoが潜んでるぞ。</text>
 	</string>
 	<string id="st_dyn_news_enemy_activity_mutant_3_6">
-		<text>今の聞いたか？$whoみたいな声だ･･････ 絶対に$whoだ！間違いない！</text>
+		<text>今の聞いたか？$whoみたいな声だ⋯ 絶対に$whoだ！間違いない！</text>
 	</string>
 	<string id="st_dyn_news_enemy_activity_mutant_3_7">
 		<text>戦闘になるかもしれない。この近くで$whoが目撃された。</text>
@@ -9822,22 +9822,22 @@
 		<text>今、あそこで$whoを見た。どうすればいい？</text>
 	</string>
 	<string id="st_dyn_news_enemy_activity_mutant_3_11">
-		<text>クソ！$whoだ！まだ俺たちに気付いていないといいが･･････</text>
+		<text>クソ！$whoだ！まだ俺たちに気付いていないといいが⋯</text>
 	</string>
 	<string id="st_dyn_news_res_enemy_activity_mutant_3_1">
-		<text>距離を取れ。これ以上近づけるなよ。今日は死にたくないんだ･･････</text>
+		<text>距離を取れ。これ以上近づけるなよ。今日は死にたくないんだ⋯</text>
 	</string>
 	<string id="st_dyn_news_res_enemy_activity_mutant_3_2">
 		<text>無茶はするな。数日前にそいつと戦った分隊が全滅している。</text>
 	</string>
 	<string id="st_dyn_news_res_enemy_activity_mutant_3_3">
-		<text>まったく･･････ お前ら、弾をしっかり装填しておけ。</text>
+		<text>まったく⋯ お前ら、弾をしっかり装填しておけ。</text>
 	</string>
 	<string id="st_dyn_news_res_enemy_activity_mutant_3_4">
-		<text>ちくしょう･･････ 警戒しろ。こっちに来るかもしれない。</text>
+		<text>ちくしょう⋯ 警戒しろ。こっちに来るかもしれない。</text>
 	</string>
 	<string id="st_dyn_news_res_enemy_activity_mutant_3_5">
-		<text>よし、身を潜めろ･･････ 気付かれるまでは攻撃するな。</text>
+		<text>よし、身を潜めろ⋯ 気付かれるまでは攻撃するな。</text>
 	</string>
 	<string id="st_dyn_news_res_enemy_activity_mutant_3_6">
 		<text>応援を呼べないか？</text>
@@ -9849,7 +9849,7 @@
 		<text>後ろに回り込まれるなよ！</text>
 	</string>
 	<string id="st_dyn_news_res_enemy_activity_mutant_3_9">
-		<text>毎週、あいつらの数が増えている気がする･･････</text>
+		<text>毎週、あいつらの数が増えている気がする⋯</text>
 	</string>
 	<string id="st_dyn_news_enemy_activity_mutant_2_1">
 		<text>$whoの鳴き声が聞こえる。厄介なことになりそうだ。</text>
@@ -9861,7 +9861,7 @@
 		<text>気を付けろ。この辺りに$whoが潜んでいる。</text>
 	</string>
 	<string id="st_dyn_news_enemy_activity_mutant_2_4">
-		<text>あそこにいるのは$whoか？そんな気がする･･････</text>
+		<text>あそこにいるのは$whoか？そんな気がする⋯</text>
 	</string>
 	<string id="st_dyn_news_enemy_activity_mutant_2_5">
 		<text>油断するなよ。この近くで$whoが目撃された。</text>
@@ -9882,7 +9882,7 @@
 		<text>$whoが近づいてきているらしい。俺たちで倒せると思うか？</text>
 	</string>
 	<string id="st_dyn_news_res_enemy_activity_mutant_2_1">
-		<text>くそ･･････ あいつらは嫌いなんだ。</text>
+		<text>くそ⋯ あいつらは嫌いなんだ。</text>
 	</string>
 	<string id="st_dyn_news_res_enemy_activity_mutant_2_2">
 		<text>そうか。大丈夫だ、準備はできてる。</text>
@@ -9990,22 +9990,22 @@
 
 	<!-- Dumb zombies -->
 	<string id="st_dyn_news_dumb_zombie_1">
-		<text>ま･･････ まぁ･･････ あぁ･･････</text>
+		<text>ま⋯ まぁ⋯ あぁ⋯</text>
 	</string>
 	<string id="st_dyn_news_dumb_zombie_2">
-		<text>ま･･････ まぁ･･････ モ･･････ モノ･･････ リス</text>
+		<text>ま⋯ まぁ⋯ モ⋯ モノ⋯ リス</text>
 	</string>
 	<string id="st_dyn_news_dumb_zombie_3">
-		<text>た･･････ たぁ･･････ たす･･････ けて</text>
+		<text>た⋯ たぁ⋯ たす⋯ けて</text>
 	</string>
 	<string id="st_dyn_news_dumb_zombie_4">
-		<text>お･･････ おれ･･････ あ･･････ うぅ･･････ お･･････ あぁ･･････</text>
+		<text>お⋯ おれ⋯ あ⋯ うぅ⋯ お⋯ あぁ⋯</text>
 	</string>
 	<string id="st_dyn_news_dumb_zombie_5">
-		<text>わ･･････ かり･･････ ま･･････ た･･････</text>
+		<text>わ⋯ かり⋯ ま⋯ た⋯</text>
 	</string>
 	<string id="st_dyn_news_dumb_zombie_6">
-		<text>も･･････ もう･･････ すぐ･･････ あぁ･･････</text>
+		<text>も⋯ もう⋯ すぐ⋯ あぁ⋯</text>
 	</string>
 	<!-- Response - Dumb zombies -->
 	<string id="st_dyn_news_res_dumb_zombie_1">
@@ -10059,7 +10059,7 @@
 	</string>
 	<string id="st_dyn_news_companion_life_all_6">
 		<text>スードウジャイアントはあの不気味な地下研究所で行われた実験の失敗作らしいぞ。
-\n前に友人が教えてくれたんだが、本物の人間の手足が使われたって話だ･･････</text>
+\n前に友人が教えてくれたんだが、本物の人間の手足が使われたって話だ⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_life_all_7">
 		<text>あんな気味の悪い奴らと、道中で鉢合わせしなけりゃいいがな。</text>
@@ -10077,10 +10077,10 @@
 		<text>すっかり忘れてたが、ポケットにボルトが入ってた。あんたもこれが必要になるかもな。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_all_12">
-		<text>あの物資は別の場所に隠せばよかったな･･････ そのうち誰かに見つかるかもしれない。</text>
+		<text>あの物資は別の場所に隠せばよかったな⋯ そのうち誰かに見つかるかもしれない。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_all_13">
-		<text>最近は姿を消す奴が多いんだ。それも突然に、痕跡も残さずにな･･････ ゾーンで何が起きてるんだ？</text>
+		<text>最近は姿を消す奴が多いんだ。それも突然に、痕跡も残さずにな⋯ ゾーンで何が起きてるんだ？</text>
 	</string>
 	<string id="st_dyn_news_companion_life_all_14">
 		<text>なあ、$name。あんた、結構金持ちなんじゃないか？そんな風に見えるぜ。</text>
@@ -10103,10 +10103,10 @@
 	</string>
 	<string id="st_dyn_news_companion_life_all_20">
 		<text>百科事典には「スードウドッグはオオカミ系統のミュータントである」って書いてある。
-\n･･････だったら何で名前に“ドッグ”なんて付いてるんだ？</text>
+\n⋯だったら何で名前に“ドッグ”なんて付いてるんだ？</text>
 	</string>
 	<string id="st_dyn_news_companion_life_all_21">
-		<text>ナイフを研いでおくべきだった･･････ いつ必要になるかわからないからな。</text>
+		<text>ナイフを研いでおくべきだった⋯ いつ必要になるかわからないからな。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_all_22">
 		<text>これだけは譲れない。俺は生涯一度もキメラに遭遇したくない。</text>
@@ -10118,7 +10118,7 @@
 		<text>お互い離れずに行動したほうが良さそうだな、$name。後ろは任せろ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_all_25">
-		<text>余計なお世話かもしれないが･･････ $name。あんたはどうしてゾーンに来たんだ？</text>
+		<text>余計なお世話かもしれないが⋯ $name。あんたはどうしてゾーンに来たんだ？</text>
 	</string>
 	<string id="st_dyn_news_companion_life_all_26">
 		<text>サイドッグは人の脳を操れるって話、本当なのか？
@@ -10127,7 +10127,7 @@
 	<string id="st_dyn_news_companion_life_all_27">
 		<text>ダークストーカーの話は聞いたことあるか？
 \n奴らは影に潜み、油断したストーカーを襲ってはどこかへ連れ去ってしまうそうだ。
-\nそして、そのストーカーは二度と戻ってこないらしい･･････</text>
+\nそして、そのストーカーは二度と戻ってこないらしい⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_life_all_28">
 		<text>さっきから何か聞こえる気がするんだよ。本当だ。</text>
@@ -10139,7 +10139,7 @@
 		<text>俺の水、なんだか変な味がするぞ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_all_31">
-		<text>なあ、$name･･････ いや、何でもない。ちょっと話でもしようかと思ってな。</text>
+		<text>なあ、$name⋯ いや、何でもない。ちょっと話でもしようかと思ってな。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_all_32">
 		<text>あんた、無口なやつだな。</text>
@@ -10167,7 +10167,7 @@
 		<text>今のところは順調だな。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_all_40">
-		<text>相棒は犬の群れにやられ、別の仲間はボルテックスアノマリーに飲まれた･･････
+		<text>相棒は犬の群れにやられ、別の仲間はボルテックスアノマリーに飲まれた⋯
 \n次は俺の番だろうか？気になるな。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_all_41">
@@ -10177,7 +10177,7 @@
 		<text>クソ、今俺は何を踏んだんだ？</text>
 	</string>
 	<string id="st_dyn_news_companion_life_all_43">
-		<text>ああ･･････ 今は焚き火に当たりたい気分だ。</text>
+		<text>ああ⋯ 今は焚き火に当たりたい気分だ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_all_44">
 		<text>ゾーンにいるとちっとも眠れないよな。</text>
@@ -10204,7 +10204,7 @@
 		<text>次に何が起こるか、誰にも予測できない。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_all_52">
-		<text>タバコはやめようと思ってたんだがな･･････</text>
+		<text>タバコはやめようと思ってたんだがな⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_life_bandit_1">
 		<text>スルタンが新しい仕事を持ってきたらしい。後で見に行かねえとな。</text>
@@ -10220,7 +10220,7 @@
 		<text>この前、野郎どもと狩りに行ったんだ。犬を狩るのもなかなか楽しいぞ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_bandit_5">
-		<text>クソッ、ライターを忘れちまった･･････</text>
+		<text>クソッ、ライターを忘れちまった⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_life_bandit_6">
 		<text>考えてたんだが、アーティファクト探しなんて本当に割に合うのか？</text>
@@ -10255,7 +10255,7 @@
 	</string>
 	<string id="st_dyn_news_companion_life_bandit_15">
 		<text>Monolithって連中は理解できねえな。$name、お前はどう思う？
-\n自分で考えて行動してるのか、それとも操られてるだけなのか･･････ オレにはさっぱりわからねえ。</text>
+\n自分で考えて行動してるのか、それとも操られてるだけなのか⋯ オレにはさっぱりわからねえ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_bandit_16">
 		<text>FreedomとDutyの話はもう聞き飽きた。どっちもくたばっちまえよ。</text>
@@ -10300,10 +10300,10 @@
 		<text>何だこのひでえ臭いは？たまには風呂に入れよ、相棒。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_bandit_29">
-		<text>やれやれ、どこも同じだな･･････ いつも誰かにこき使われる。</text>
+		<text>やれやれ、どこも同じだな⋯ いつも誰かにこき使われる。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_bandit_30">
-		<text>ウォッカ持ってねえか？たしかお前、俺に借りがあったよな･･････</text>
+		<text>ウォッカ持ってねえか？たしかお前、俺に借りがあったよな⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_life_bandit_31">
 		<text>あのクソみたいな曲が頭から離れねえ！誰か俺を撃ち殺してくれよ。</text>
@@ -10312,13 +10312,13 @@
 		<text>お前は案外マシな奴かもしれねえな。最近のBanditは腰抜けばっかりだ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_bandit_33">
-		<text>今の聞いたか？あれは多分･･････ いや、忘れてくれ。</text>
+		<text>今の聞いたか？あれは多分⋯ いや、忘れてくれ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_bandit_34">
 		<text>ケツが痒くて痒くてたまらねえ時ってあるか？</text>
 	</string>
 	<string id="st_dyn_news_companion_life_bandit_35">
-		<text>まったく、外にいた頃の方がマシだったぜ･･････ 少なくともミュータント退治なんてなかった。</text>
+		<text>まったく、外にいた頃の方がマシだったぜ⋯ 少なくともミュータント退治なんてなかった。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_bandit_36">
 		<text>なあ、$name。ひと暴れしようぜ！この弾をぶっ放したくてウズウズしてるんだ。</text>
@@ -10328,7 +10328,7 @@
 \nゾーンがお前をどう調理するか、見ものだな。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_bandit_38">
-		<text>俺は酔ってる時のほうが射撃が上手いんだよ、本当だ。ちょうど手元にビールがあるしな･･････</text>
+		<text>俺は酔ってる時のほうが射撃が上手いんだよ、本当だ。ちょうど手元にビールがあるしな⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_life_bandit_39">
 		<text>ガラクタ装備だの意味不明なグラフだのに夢中な連中は全員バカだ。大事なのはカッコ良さだぜ。</text>
@@ -10355,7 +10355,7 @@
 		<text>ゾーンみたいな場所じゃ、兵士稼業も楽じゃないな。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_army_7">
-		<text>ちくしょう･･････ ライターを忘れた。</text>
+		<text>ちくしょう⋯ ライターを忘れた。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_army_8">
 		<text>Freedomの連中は根絶やしにしないとな。</text>
@@ -10379,7 +10379,7 @@
 		<text>もっと大人数で行動すべきだ。仲間が一人ずつやられていくのはもううんざりだ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_army_15">
-		<text>また無能が中尉に昇進したか･･････ 優秀な指揮官から順に死ぬんだよな。</text>
+		<text>また無能が中尉に昇進したか⋯ 優秀な指揮官から順に死ぬんだよな。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_army_16">
 		<text>ストーカーと取引して軍法会議送りになった伍長の話、聞いたか？</text>
@@ -10400,7 +10400,7 @@
 		<text>この地獄みたいな場所から出られるなら、どんな任務だって引き受けてやる。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_army_22">
-		<text>増援が来たな。新品の制服にピカピカのブーツを履いた新兵だ･･････ すぐに現実を思い知るさ。</text>
+		<text>増援が来たな。新品の制服にピカピカのブーツを履いた新兵だ⋯ すぐに現実を思い知るさ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_army_23">
 		<text>包帯はラジオポーチに入れておけ。血を流しながらバッグを漁る羽目にはなりたくないだろ。</text>
@@ -10409,13 +10409,13 @@
 		<text>ここじゃいつも敵の方が多い気がする。いったいどうなってるんだ？</text>
 	</string>
 	<string id="st_dyn_news_companion_life_army_25">
-		<text>あの燃えるコケには気を付けろ。訓練では教えてくれない危険が山ほどあるんだ･･････</text>
+		<text>あの燃えるコケには気を付けろ。訓練では教えてくれない危険が山ほどあるんだ⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_life_army_26">
 		<text>境界線でただ座って警備してる連中が本当に羨ましいよ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_army_27">
-		<text>こんな任務のために来たんじゃないぞ･･････ まあ、徴兵された身だがな。</text>
+		<text>こんな任務のために来たんじゃないぞ⋯ まあ、徴兵された身だがな。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_army_28">
 		<text>スポーナー軍曹は物資の一部をストーカーから仕入れてるって聞いたぞ。</text>
@@ -10425,7 +10425,7 @@
 \nなぜ俺たちが奴らを即座に排除するのか、これで理解できただろ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_army_30">
-		<text>あと一か月の任期か･･････ 手足が全部揃ったまま出られたら、それだけで満足だ。</text>
+		<text>あと一か月の任期か⋯ 手足が全部揃ったまま出られたら、それだけで満足だ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_army_31">
 		<text>こんな目に遭ってるんだから、もう少し給料が良くてもいいと思うんだがな。</text>
@@ -10469,7 +10469,7 @@
 	</string>
 	<string id="st_dyn_news_companion_life_csky_4">
 		<text>あの大規模なエミッションの後、レベデフたちがどうなったか考えたことはあるか？
-\nコールドは死んだと言ってるが、Monolith兵になったって話も聞くんだ･･････
+\nコールドは死んだと言ってるが、Monolith兵になったって話も聞くんだ⋯
 \nそう考えると、まだ生きてても不思議じゃないよな。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_csky_5">
@@ -10499,7 +10499,7 @@
 		<text>慎重に行動し、一つ一つ計画を立てろ。生き残るためには、常に考え続けないといけないんだ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_csky_13">
-		<text>研究者たちは無傷の生体サンプルを欲しがってるが･･････
+		<text>研究者たちは無傷の生体サンプルを欲しがってるが⋯
 \n突進してくるボアを傷つけずに仕留める方法があるなら、教えてほしいもんだぜ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_csky_14">
@@ -10535,7 +10535,7 @@
 \nもちろん、中に入るのは俺じゃないけどな。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_csky_24">
-		<text>Monolithはガウスライフルを何丁も持ってるらしい。気が滅入るよ･･････</text>
+		<text>Monolithはガウスライフルを何丁も持ってるらしい。気が滅入るよ⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_life_csky_25">
 		<text>スポアはPSIアーティファクトを探しているみたいだ。</text>
@@ -10557,7 +10557,7 @@
 		<text>時々、Militaryから脱走兵が来ることがある。奴らが持ってくる情報は本当に貴重なんだ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_csky_31">
-		<text>ソフトポイント弾を最後に見たのはいつだったか･･････ あれはミュータント相手によく効いたんだけどな。</text>
+		<text>ソフトポイント弾を最後に見たのはいつだったか⋯ あれはミュータント相手によく効いたんだけどな。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_csky_32">
 		<text>ノヴィコフの奴、余ったパーツで誰でも同じ武器が作れるような設計図を探してるんだ。
@@ -10665,8 +10665,8 @@
 		<text>本気でゾーンを守りたいと思っているMilitaryの兵士は、全員Dutyに加わるべきだ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_dolg_25">
-		<text>ヤノフ駅は本来デューティーの統治下にあるべきだ。
-\nデューティーの戦力がなければ、ロキたちはエミッションの直撃で灰になっていただろうよ。</text>
+		<text>ヤノフ駅は本来Dutyの統治下にあるべきだ。
+\nDutyの戦力がなければ、ロキたちはエミッションの直撃で灰になっていただろうよ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_dolg_26">
 		<text>酔っ払っている時の方が強い兵士なんて、俺が知る限りマンガンだけだ。</text>
@@ -10713,10 +10713,10 @@
 		<text>ペトレンコ大佐がいなかったら、俺たちは今頃どうなっていただろうな。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_dolg_40">
-		<text>技術と決意･･････ それがすべてだ。</text>
+		<text>技術と決意⋯ それがすべてだ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_ecolog_1">
-		<text>探知機を新しい物と交換しなければ･･････ 時々、おかしな測定値が表示されることがあるんだ。</text>
+		<text>探知機を新しい物と交換しなければ⋯ 時々、おかしな測定値が表示されることがあるんだ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_ecolog_2">
 		<text>この前、研究員がスヴァログ探知機を持っているのを見た。
@@ -10763,7 +10763,7 @@
 	</string>
 	<string id="st_dyn_news_companion_life_ecolog_14">
 		<text>ゾーンの生き物は極めて特異な変異を遂げている。
-\nフレッシュの嗅覚受容体を持つ眼球、スノークの強靭な腱、ブラッドサッカーの心臓が持つ再生能力･･････
+\nフレッシュの嗅覚受容体を持つ眼球、スノークの強靭な腱、ブラッドサッカーの心臓が持つ再生能力⋯
 \nカラスの生態にすら顕著な変化が観察されているんだ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_ecolog_15">
@@ -10771,7 +10771,7 @@
 \n慢性筋ジストロフィーの治療に高い効果があることが知られているんだ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_ecolog_16">
-		<text>銃撃戦にもだいぶ慣れてきたよ。まさか自分の専門分野がここに繋がるとは･･････</text>
+		<text>銃撃戦にもだいぶ慣れてきたよ。まさか自分の専門分野がここに繋がるとは⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_life_ecolog_17">
 		<text>研究対象が自ら俺を探しに来てくれる場所はここだけだ。</text>
@@ -10781,7 +10781,7 @@
 \n工場の規格はそう簡単に再現できるものじゃないからな。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_ecolog_19">
-		<text>これが終わったら終身雇用付きの職を狙いたい。本も出せるかもしれない･･････</text>
+		<text>これが終わったら終身雇用付きの職を狙いたい。本も出せるかもしれない⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_life_ecolog_20">
 		<text>コメットやテスラのような移動するアノマリーについては、まだ研究にすら着手できていない。</text>
@@ -10798,10 +10798,10 @@
 	</string>
 	<string id="st_dyn_news_companion_life_ecolog_24">
 		<text>昔は全部ストーカーたちが焚き火で話す冗談だと思っていたんだ。
-\nアノマリーも、ミュータントも、Monolithの兵士も･･････ 今ではよくわかるよ。</text>
+\nアノマリーも、ミュータントも、Monolithの兵士も⋯ 今ではよくわかるよ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_ecolog_25">
-		<text>「欠陥」アノマリー領域の話を聞いたことがある。
+		<text>「裂け目」アノマリー領域の話を聞いたことがある。
 \nバーナーアノマリーの熱が地中を突き破って噴出する、極めて危険な現象のようだ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_ecolog_26">
@@ -10826,7 +10826,7 @@
 \nロケットエンジンに使うと絶大な効果を発揮するそうだ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_ecolog_32">
-		<text>本当は今ごろ測定をしているべきなんだけどな･･････</text>
+		<text>本当は今ごろ測定をしているべきなんだけどな⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_life_ecolog_33">
 		<text>さっき研究レポートを読んでな、重力場の交差点がどう影響するかというと─
@@ -10907,7 +10907,7 @@
 \nまあ、逆にヤバいことになるかもしれんが。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_freedom_17">
-		<text>ここの連中はまったくのんびりさせてくれないんだ･･････</text>
+		<text>ここの連中はまったくのんびりさせてくれないんだ⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_life_freedom_18">
 		<text>この新鮮な空気を吸ってみろよ、相棒。</text>
@@ -10935,10 +10935,10 @@
 	</string>
 	<string id="st_dyn_news_companion_life_freedom_26">
 		<text>スキンフリントの奴、あの大量の物資をどこから仕入れてるんだ？
-\nさすがにグリーンピースからじゃないよな･･････</text>
+\nさすがにグリーンピースからじゃないよな⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_life_freedom_27">
-		<text>恐ろしく感じることもあるが･･････ それ以上にゾーンは美しい。</text>
+		<text>恐ろしく感じることもあるが⋯ それ以上にゾーンは美しい。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_freedom_28">
 		<text>そろそろ一晩ぐっすり眠りたいもんだ。</text>
@@ -10950,17 +10950,17 @@
 		<text>ハワイアンにしばらく会ってないな。あいつは本当に気楽な奴だよ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_freedom_31">
-		<text>先週もバリアで仲間を4人失った･･････ これはいつになったら終わるんだ？</text>
+		<text>先週もバリアで仲間を4人失った⋯ これはいつになったら終わるんだ？</text>
 	</string>
 	<string id="st_dyn_news_companion_life_freedom_32">
-		<text>頭がクソいてえ･･････ まあいい、俺は平気だ。</text>
+		<text>頭がクソいてえ⋯ まあいい、俺は平気だ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_freedom_33">
-		<text>やることばっかり増えやがる･･････ 俺はただ座ってのんびりしたいだけなんだけどな。</text>
+		<text>やることばっかり増えやがる⋯ 俺はただ座ってのんびりしたいだけなんだけどな。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_freedom_34">
 		<text>ここじゃ何もかもが環境に適応してる。だったら俺たちだって変異してもおかしくないよな？
-\n･･････そういや「放射線療法」を推してた変わり者がいたな。</text>
+\n⋯そういや「放射線療法」を推してた変わり者がいたな。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_freedom_35">
 		<text>Dutyをゾーンから追い出せれば、どれほど素晴らしい世界になるか。</text>
@@ -10997,7 +10997,7 @@
 		<text>殺し屋ってのも楽な仕事じゃない。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_killer_6">
-		<text>始末してほしい奴がいるなら引き受けるぞ･･････ もちろん、報酬次第だがな。</text>
+		<text>始末してほしい奴がいるなら引き受けるぞ⋯ もちろん、報酬次第だがな。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_killer_7">
 		<text>まずは分隊長を仕留めろ。そうすれば残りは混乱するからな。</text>
@@ -11013,14 +11013,14 @@
 	</string>
 	<string id="st_dyn_news_companion_life_killer_11">
 		<text>スカーに何があったんだろうな。あのエミッションの前にClear Skyを助けた伝説の傭兵さ。
-\n死んだって言う奴もいれば、Monolithの指揮官になったって噂もある･･････ まだどこかで生きてるのか？</text>
+\n死んだって言う奴もいれば、Monolithの指揮官になったって噂もある⋯ まだどこかで生きてるのか？</text>
 	</string>
 	<string id="st_dyn_news_companion_life_killer_12">
 		<text>FreedomとDutyが対立してるおかげで簡単に金を稼げる。
 \nあいつら、お互いに暗殺依頼を出し合ってるからな。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_killer_13">
-		<text>Monolith絡みの暗殺契約だけは緊張するな･･････ 今の話は誰にも言うなよ。</text>
+		<text>Monolith絡みの暗殺契約だけは緊張するな⋯ 今の話は誰にも言うなよ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_killer_14">
 		<text>契約の邪魔をしない限り、Banditのことは気にしないさ。</text>
@@ -11090,7 +11090,7 @@
 \n文句はないさ、あいつは優秀な兵士だからな。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_killer_35">
-		<text>戦争のプロ、傭兵･･････ 殺しの理由なんてどうでもいい。報酬さえもらえればな。</text>
+		<text>戦争のプロ、傭兵⋯ 殺しの理由なんてどうでもいい。報酬さえもらえればな。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_killer_36">
 		<text>多くの調査チームが地下研究所に進入したまま消息を絶っている。
@@ -11104,7 +11104,7 @@
 \n外の連中が高額な報酬を払うらしいが、ゾーンじゃ同じ価格で取引できないだろうな。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_killer_39">
-		<text>あの偵察任務は今でも忘れられない･･････ ゾーンの北部は他とは違うんだ。</text>
+		<text>あの偵察任務は今でも忘れられない⋯ ゾーンの北部は他とは違うんだ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_killer_40">
 		<text>最初の1発を当てた者が勝つ。注意を怠ると、何が起きたか理解する前に終わってしまうぞ。</text>
@@ -11135,7 +11135,7 @@
 		<text>DutyとFreedomには長いこと悩まされたよ。どちらにも一理あるし、掲げる理想も悪くない。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_stalker_9">
-		<text>Dutyの拡声器の声がまだ頭の中で響いてる。まったく何なんだよ･･････</text>
+		<text>Dutyの拡声器の声がまだ頭の中で響いてる。まったく何なんだよ⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_life_stalker_10">
 		<text>$name、アリーナには興味ないか？悪い話じゃなさそうだぜ。</text>
@@ -11147,7 +11147,7 @@
 		<text>コードンからロストクへ向かうのも一苦労さ。Banditどものせいでな。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_stalker_13">
-		<text>ベアードが特定のアーティファクトを探す仕事を募集してたよ。まともな探知機さえあればな･･････</text>
+		<text>ベアードが特定のアーティファクトを探す仕事を募集してたよ。まともな探知機さえあればな⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_life_stalker_14">
 		<text>昔、仲間に「傭兵だけは信用するな」って言われたよ。
@@ -11167,13 +11167,13 @@
 		<text>$name、お前みたいな仲間が増えるのはいつだって歓迎だ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_stalker_19">
-		<text>ゾーンではどんな奴に遭遇するかわからない･･････</text>
+		<text>ゾーンではどんな奴に遭遇するかわからない⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_life_stalker_20">
 		<text>Militaryの奴らは俺たちを狩る暇があるなら、Banditを何とかしてくれりゃいいのに。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_stalker_21">
-		<text>ゾーンに入るより、出るほうがずっと難しい気がしてきたぞ･･････</text>
+		<text>ゾーンに入るより、出るほうがずっと難しい気がしてきたぞ⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_life_stalker_22">
 		<text>時々思うんだ。俺たちLonerはもっと団結したほうがいいって。</text>
@@ -11207,7 +11207,7 @@
 \nフレッシュの肉は変な味だと思ってたが、最近は慣れてきた。ボアの肉は脂が少なすぎてダメだ。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_stalker_32">
-		<text>ウォッカは放射線を消してくれるって言う奴もいるが･･････
+		<text>ウォッカは放射線を消してくれるって言う奴もいるが⋯
 \n俺はただ単に酔いが回って気にならなくなるだけだと思ってる。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_stalker_33">
@@ -11232,7 +11232,7 @@
 		<text>Monolithがまた南へ大規模な攻勢を仕掛けてくるって噂だ。あれほど恐ろしい話はない。</text>
 	</string>
 	<string id="st_dyn_news_companion_life_stalker_40">
-		<text>ここには死に方なんていくらでもある･･････ 考えても仕方がない。全部忘れて突き進むだけだ！</text>
+		<text>ここには死に方なんていくらでもある⋯ 考えても仕方がない。全部忘れて突き進むだけだ！</text>
 	</string>
 	<string id="st_dyn_news_companion_life_monolith_1">
 		<text>モノリスの意志に逆らう者に慈悲はいらないぞ、兄弟よ。</text>
@@ -11298,19 +11298,19 @@
 		<text>ここなら気持ちよく眠れるんだ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l11_pripyat_1">
-		<text>ここはなんだか落ち着かないな･･････</text>
+		<text>ここはなんだか落ち着かないな⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l11_pripyat_2">
-		<text>この場所を見てみろよ･･････</text>
+		<text>この場所を見てみろよ⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l11_pripyat_3">
-		<text>ここは昔、チェルノブイリ原発で働く技術者や職員のために造られた街だ･･････</text>
+		<text>ここは昔、チェルノブイリ原発で働く技術者や職員のために造られた街だ⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l11_pripyat_4">
 		<text>かつては大きな街だったが、今ではミュータントとMonolithしか住んでいない。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l11_pripyat_5">
-		<text>有名な観覧車だ･･････ 想像していたよりもずっと大きいな。</text>
+		<text>有名な観覧車だ⋯ 想像していたよりもずっと大きいな。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l11_pripyat_6">
 		<text>かつてのプリピャチ・スタジアムは、Monolithがはびこる戦場になっちまった。</text>
@@ -11319,41 +11319,41 @@
 		<text>こんな場所に来るのが最高の考えだっていうのか！？</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l11_pripyat_8">
-		<text>ここは敵地のど真ん中だぞ。ちゃんと考えがあってのことなんだろうな･･････</text>
+		<text>ここは敵地のど真ん中だぞ。ちゃんと考えがあってのことなんだろうな⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l11_pripyat_9">
 		<text>Monolithと戦う準備をしろ。奴らはいつ現れてもおかしくない。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l11_pripyat_10">
-		<text>なんで俺はお前について来ちまったんだろう･･････</text>
+		<text>なんで俺はお前について来ちまったんだろう⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l11_pripyat_11">
-		<text>くそ･･････ ここはあまり遮蔽物がないな。丸見えって気分だ。</text>
+		<text>くそ⋯ ここはあまり遮蔽物がないな。丸見えって気分だ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l11_pripyat_12">
 		<text>用を済ませたら、とっととここを離れよう。いいな？</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l11_pripyat_13">
-		<text>ここがあの有名なプリピャチか･･････</text>
+		<text>ここがあの有名なプリピャチか⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l11_pripyat_14">
 		<text>ここは長居するような場所じゃないな。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l11_pripyat_15">
 		<text>この辺りには一級品のアーティファクトが眠っているという噂だ。
-\nあの殺人狂どもが俺たちを通してくれればの話だけどな･･････</text>
+\nあの殺人狂どもが俺たちを通してくれればの話だけどな⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l11_pripyat_16">
-		<text>ここで行方不明になった仲間がいたんだ。死ぬよりひどい結末もあるからな･･････</text>
+		<text>ここで行方不明になった仲間がいたんだ。死ぬよりひどい結末もあるからな⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l11_pripyat_17">
 		<text>こんなところ、20人で来ようが安心できないぞ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l11_pripyat_18">
-		<text>地下へ続くトンネルの噂を聞いたことがある。もしそれが本当なら･･････</text>
+		<text>地下へ続くトンネルの噂を聞いたことがある。もしそれが本当なら⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l11_pripyat_19">
-		<text>ここはMonolithの本拠地みたいなもんだ･･････</text>
+		<text>ここはMonolithの本拠地みたいなもんだ⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l11_pripyat_20">
 		<text>この場所はミュータントと洗脳された狂信者どもの街だ。</text>
@@ -11368,7 +11368,7 @@
 		<text>結局、ウクライナ軍の警備でもストーカーの侵入を防げなかったわけだ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l01_escape_4">
-		<text>あのデブ親父、最近はどうしてるかな･･････ 相変わらず人を騙して稼いでるんだろうな。</text>
+		<text>あのデブ親父、最近はどうしてるかな⋯ 相変わらず人を騙して稼いでるんだろうな。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l01_escape_5">
 		<text>昔、トンネルの近くでブラッドサッカーが目撃されたらしい。ここだって安全じゃないんだ。</text>
@@ -11381,7 +11381,7 @@
 \n今じゃMilitaryもあそこを押さえる気はなさそうだ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l01_escape_8">
-		<text>製粉所は隠し場所にちょうどいいぞ。あそこに居座るストーカーなんていないしな。</text>
+		<text>穀物倉庫は隠し場所にちょうどいいぞ。あそこに居座るストーカーなんていないしな。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l01_escape_9">
 		<text>俺の勘違いじゃなければ、北の農場に技術者がいたはずだ。</text>
@@ -11390,7 +11390,7 @@
 		<text>前哨基地の状況は不安定だ。多くの派閥があそこを奪い合っている。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l01_escape_11">
-		<text>外の世界はすぐそこなのにな･･････</text>
+		<text>外の世界はすぐそこなのにな⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l01_escape_12">
 		<text>発電所までの道のりは長いな。</text>
@@ -11414,7 +11414,7 @@
 		<text>この場所はミュータントの移動ルートのど真ん中らしい。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l01_escape_19">
-		<text>この辺は人が多すぎる･･････ さっさと北へ行くぞ！</text>
+		<text>この辺は人が多すぎる⋯ さっさと北へ行くぞ！</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l01_escape_20">
 		<text>この辺じゃアーティファクトはあまり期待できないな。</text>
@@ -11444,13 +11444,13 @@
 		<text>ここは寂しくて、誰からも見捨てられた場所なんだ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_k02_trucks_cemetery_9">
-		<text>誰も乗っていない、ただ錆びていくだけの抜け殻･･････ まるで俺たちみたいだ。</text>
+		<text>誰も乗っていない、ただ錆びていくだけの抜け殻⋯ まるで俺たちみたいだ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_k02_trucks_cemetery_10">
 		<text>ここにはキメラが出るって話をよく聞く。本当でも不思議じゃない。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_k02_trucks_cemetery_11">
-		<text>ここは墓場だ。ゾーンそのものが墓場なんだ･･････</text>
+		<text>ここは墓場だ。ゾーンそのものが墓場なんだ⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_k02_trucks_cemetery_12">
 		<text>錆、錆、錆だらけだ。</text>
@@ -11468,7 +11468,7 @@
 		<text>ここには財宝が隠されてるって言う奴もいるが、大抵の場合は死が待っている。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_k01_darkscape_1">
-		<text>はあ･･････ まだまだ先は長いな。</text>
+		<text>はあ⋯ まだまだ先は長いな。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_k01_darkscape_2">
 		<text>今いちばん必要なのは何だと思う？車だよ、車。</text>
@@ -11489,7 +11489,7 @@
 		<text>休憩するなら倉庫に立ち寄るといい。まあ、誰かいるかもしれないけどな。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_k01_darkscape_8">
-		<text>ちくしょう、ここは静かすぎる･･････ 妙に落ち着くな。</text>
+		<text>ちくしょう、ここは静かすぎる⋯ 妙に落ち着くな。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_k01_darkscape_9">
 		<text>誰もこの道を通らないのには、それなりの理由があるんだろう。</text>
@@ -11550,10 +11550,10 @@
 		<text>古い教会には行ったか？あそこは美しいが、不気味な場所だ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_k00_marsh_12">
-		<text>あんたなら農場で隠し場所を見つけられるさ･･････ 運が良ければな。</text>
+		<text>あんたなら農場で隠し場所を見つけられるさ⋯ 運が良ければな。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_k00_marsh_13">
-		<text>水の中に何が潜んでるのかなんて、知りたくもないな･･････</text>
+		<text>水の中に何が潜んでるのかなんて、知りたくもないな⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_k00_marsh_14">
 		<text>ここはゾーンで特に汚れている場所だな。</text>
@@ -11577,7 +11577,7 @@
 		<text>汗をかいてなくても、湿気だけでびしょ濡れだ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_k00_marsh_21">
-		<text>今の聞いたか？いったい何なんだ･･････</text>
+		<text>今の聞いたか？いったい何なんだ⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_k00_marsh_22">
 		<text>ここで暮らせなんて言われたら、気が狂いそうだ。</text>
@@ -11589,28 +11589,28 @@
 		<text>この素晴らしい匂いは何だ？まあ、泥の底で腐敗した死骸だろうな。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l12_stancia_1">
-		<text>お、おい･･････ 信じられない･･････ ついに中心部まで来たんだ！</text>
+		<text>お、おい⋯ 信じられない⋯ ついに中心部まで来たんだ！</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l12_stancia_2">
-		<text>俺はまだ生きている･･････</text>
+		<text>俺はまだ生きている⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l12_stancia_3">
-		<text>ゾーンの中心部･･････ チェルノブイリ原子力発電所が目の前にあるぞ･･････</text>
+		<text>ゾーンの中心部⋯ チェルノブイリ原子力発電所が目の前にあるぞ⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l12_stancia_4">
-		<text>ようやくたどり着いた･･････</text>
+		<text>ようやくたどり着いた⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l12_stancia_5">
-		<text>すべてはこの時、発電所に辿り着くためだった･･････</text>
+		<text>すべてはこの時、発電所に辿り着くためだった⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l12_stancia_6">
-		<text>中心部だ･･････ ついにゾーンの中心部まで来たんだ･･････</text>
+		<text>中心部だ⋯ ついにゾーンの中心部まで来たんだ⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l12_stancia_7">
-		<text>こんなに緊張したのは初めてだ･･････</text>
+		<text>こんなに緊張したのは初めてだ⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l12_stancia_8">
-		<text>これはいい土産話になりそうだ･･････</text>
+		<text>これはいい土産話になりそうだ⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l12_stancia_9">
 		<text>死ぬ気で周囲を警戒しろよ。</text>
@@ -11625,7 +11625,7 @@
 		<text>とんでもなく広い場所だな。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l12_stancia_13">
-		<text>コードンからずいぶん遠くまで来たな･･････</text>
+		<text>コードンからずいぶん遠くまで来たな⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l12_stancia_14">
 		<text>考えてみろ。願望機がすぐそこにあるかもしれないぜ。</text>
@@ -11667,7 +11667,7 @@
 		<text>死角だらけだ。アノマリー領域にも気を付けろ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l10_limansk_11">
-		<text>ここは昔、発電所職員のための街だった。何か秘密の計画も行われていたらしい･･････</text>
+		<text>ここは昔、発電所職員のための街だった。何か秘密の計画も行われていたらしい⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l10_limansk_12">
 		<text>丘の上の巨大なレーダー施設が見えるか？あれにはいろんな噂があるんだ。
@@ -11718,10 +11718,10 @@
 \nこの街にあるほとんどの建物と繋がっているそうだ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l09_deadcity_9">
-		<text>陰気な場所だな･･････ Mercenaryどもの愛想が悪いのも無理はない。</text>
+		<text>陰気な場所だな⋯ Mercenaryどもの愛想が悪いのも無理はない。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l09_deadcity_10">
-		<text>デッドシティ･･････ その名にぴったりの場所だ。</text>
+		<text>デッドシティ⋯ その名にぴったりの場所だ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l09_deadcity_11">
 		<text>薄気味悪い場所だ。</text>
@@ -11742,7 +11742,7 @@
 		<text>建物の外はアノマリーだらけだ。移動する時は足元に気をつけろよ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l09_deadcity_17">
-		<text>Mercenaryの連中は、拠点の周辺をうろつくことを気に入らないかもしれないな･･････</text>
+		<text>Mercenaryの連中は、拠点の周辺をうろつくことを気に入らないかもしれないな⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l09_deadcity_18">
 		<text>Mercenaryの連中はストーカーが近づけない場所を拠点に選んだつもりだったんだろう。
@@ -11767,10 +11767,10 @@
 		<text>ヤンターはこんな湿地帯の荒れ地じゃなかった。ずっと昔は大きな湖だったんだぜ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l08_yantar_7">
-		<text>悪名高いX-16研究所が俺たちのまさに真下にある。考えるだけで落ち着かない･･････</text>
+		<text>悪名高いX-16研究所が俺たちのまさに真下にある。考えるだけで落ち着かない⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l08_yantar_8">
-		<text>ゾーンが誕生してまもなく、ヤンターは移動研究所の主要地点として選ばれたんだ･･････
+		<text>ゾーンが誕生してまもなく、ヤンターは移動研究所の主要地点として選ばれたんだ⋯
 \n俺に言わせりゃ、最悪の選択だったな。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l08_yantar_9">
@@ -11805,7 +11805,7 @@
 \nミラクル・マシンが稼働していたら、ほぼ不可能だろう。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l07_military_1">
-		<text>あの村には本当にブラッドサッカーがいるのだろうか･･････ いや、やっぱり考えたくない。</text>
+		<text>あの村には本当にブラッドサッカーがいるのだろうか⋯ いや、やっぱり考えたくない。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l07_military_2">
 		<text>無政府主義者どもはこの辺りにいる。Monolithからバリアを守るのに苦戦してるらしいな。</text>
@@ -11847,7 +11847,7 @@
 		<text>バリアから離れて移動しないか？頼むよ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l07_military_15">
-		<text>行ける道はいくらでもあるが･･････ ほとんどは最悪の道だ。</text>
+		<text>行ける道はいくらでもあるが⋯ ほとんどは最悪の道だ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l07_military_16">
 		<text>どうしてゾーン中の厄介事が全部この場所に集まってるように感じるんだ？</text>
@@ -11879,7 +11879,7 @@
 	</string>
 	<string id="st_dyn_news_companion_level_l06_rostok_5">
 		<text>この場所の中央エリアには最悪のミュータントが巣食っている。
-\n多くのストーカーがそこで凄惨な死を遂げたって噂だ･･････</text>
+\n多くのストーカーがそこで凄惨な死を遂げたって噂だ⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l06_rostok_6">
 		<text>ヤンターへ続くトンネルにはバーナーアノマリーとコメットアノマリーがあるぞ。
@@ -11925,7 +11925,7 @@
 		<text>ここは昔から陰気な場所だ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l04_darkvalley_4">
-		<text>この辺りに研究所があるらしいな･･････</text>
+		<text>この辺りに研究所があるらしいな⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l04_darkvalley_5">
 		<text>大規模なエミッションが起こる前、Freedomがこの場所を占領してたんだ。
@@ -11985,7 +11985,7 @@
 		<text>東の丘の上には大きなアノマリー領域がある。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l03_agroprom_8">
-		<text>あの地下トンネルの真上に立ってると思うと気分が悪い･･････ ここは嫌な場所だ。</text>
+		<text>あの地下トンネルの真上に立ってると思うと気分が悪い⋯ ここは嫌な場所だ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l03_agroprom_9">
 		<text>昔はここも住みやすい場所だったんだろうな。</text>
@@ -12042,7 +12042,7 @@
 		<text>ここでアーティファクトを探すなら、車両墓場か反対側の汚染された沼地が狙い目だ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l02_garbage_13">
-		<text>ゾーンに来る奴は景色を楽しみに来るわけじゃない･･････</text>
+		<text>ゾーンに来る奴は景色を楽しみに来るわけじゃない⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l02_garbage_14">
 		<text>錆の匂いってやつがようやくわかった気がする。</text>
@@ -12065,7 +12065,7 @@
 		<text>なあ、100ラッズで一杯やらないか？</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l05_bar_2">
-		<text>あのクソでかい拡声器、うるさすぎるぞ･･････</text>
+		<text>あのクソでかい拡声器、うるさすぎるぞ⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l05_bar_3">
 		<text>ここに来るたびに、あのバカな警備兵に「出て行け」って言われるんだ。
@@ -12081,7 +12081,7 @@
 		<text>Dutyの本部には誰でも入れるわけじゃないぞ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l05_bar_7">
-		<text>昔はアリーナ観戦も好きだったが･･････ ゾーンで十分すぎるほど殺しを見てきた。もうたくさんだ。</text>
+		<text>昔はアリーナ観戦も好きだったが⋯ ゾーンで十分すぎるほど殺しを見てきた。もうたくさんだ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l05_bar_8">
 		<text>ここはゾーンで一番安全な場所だ。Dutyと良好な関係なら、だけどな。</text>
@@ -12096,7 +12096,7 @@
 		<text>ここなら大抵の物は買えるぞ。それでも手に入らないならFreedomの拠点へ行け。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l05_bar_12">
-		<text>バーキープはDutyの将軍と特別な取り決めを結んでるらしい。その内容は誰も知らないがな･･････</text>
+		<text>バーキープはDutyの将軍と特別な取り決めを結んでるらしい。その内容は誰も知らないがな⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l05_bar_13">
 		<text>信じられるか？ここは昔、ワイルドテリトリーみたいな場所だったんだぜ。</text>
@@ -12105,7 +12105,7 @@
 		<text>ゾーンの中心は原子力発電所かもしれないが、俺たち人間にとっての中心はここなんだ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l05_bar_15">
-		<text>本当は酒なんて飲むべきじゃないんだが･･････ まあいいさ。明日も生きてる保証なんてないしな。</text>
+		<text>本当は酒なんて飲むべきじゃないんだが⋯ まあいいさ。明日も生きてる保証なんてないしな。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l05_bar_16">
 		<text>Freedomは北へ勢力を広げたが、Dutyはいまだにこの要塞を死守しているんだ。</text>
@@ -12134,7 +12134,7 @@
 \nまあ、そうなればルーキーを騙して稼ぐのは諦めなきゃならないが。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l05_bar_24">
-		<text>この匂い、わかるか？いい匂いだ･･････ 何か料理してるんだろう。</text>
+		<text>この匂い、わかるか？いい匂いだ⋯ 何か料理してるんだろう。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l10_red_forest_1">
 		<text>ここは不気味だ、離れずに行動するぞ。警戒を緩めるなよ。</text>
@@ -12162,20 +12162,20 @@
 \nあの噂が本当なら、中心には様々なアーティファクトが眠ってるそうだ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l10_red_forest_9">
-		<text>南からFreedom、レーダー施設からMonolith、橋からBandit･･････
+		<text>南からFreedom、レーダー施設からMonolith、橋からBandit⋯
 \nそしてフォレスターの塔の方からストーカーがやってくる。レッドフォレストの日常的な光景だ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l10_red_forest_10">
-		<text>今の聞こえたか？何かいるぞ･･････</text>
+		<text>今の聞こえたか？何かいるぞ⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l10_red_forest_11">
-		<text>橋を渡って殺されるか、森に入って殺されるか･･････ 選択肢だけは豊富だな！</text>
+		<text>橋を渡って殺されるか、森に入って殺されるか⋯ 選択肢だけは豊富だな！</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l10_red_forest_12">
-		<text>ついに来ちまったか･･････ この場所は最悪だ。</text>
+		<text>ついに来ちまったか⋯ この場所は最悪だ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l10_red_forest_13">
-		<text>この場所は道に沿って進んだほうがいい。もっとも、ミュータントはそんなこと気にしないが･･････</text>
+		<text>この場所は道に沿って進んだほうがいい。もっとも、ミュータントはそんなこと気にしないが⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l10_red_forest_14">
 		<text>この辺りは洞窟や古い鉱山の跡だらけだ。こういう場所に関しては、まともな噂を聞いた試しがないな。</text>
@@ -12188,7 +12188,7 @@
 		<text>足元に気をつけろ。この辺じゃ何もかもがお前を殺そうとしてくるぞ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l10_radar_1">
-		<text>なあ、この場所から離れようぜ･･････</text>
+		<text>なあ、この場所から離れようぜ⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l10_radar_2">
 		<text>嫌な予感がする。</text>
@@ -12201,13 +12201,13 @@
 	</string>
 	<string id="st_dyn_news_companion_level_l10_radar_5">
 		<text>ブレイン・スコーチャーに近づいた奴は気が狂ってゾンビになる。
-\nそして永遠にゾーンをさまようことになるらしい･･････</text>
+\nそして永遠にゾーンをさまようことになるらしい⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l10_radar_6">
 		<text>こんな場所に来るなんて、良い案だとでも思ったのか！？</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l10_radar_7">
-		<text>少し緊張してきたな･･････</text>
+		<text>少し緊張してきたな⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l10_radar_8">
 		<text>Monolithの分隊が今にも現れそうな雰囲気だ。</text>
@@ -12223,44 +12223,44 @@
 		<text>気をつけろ！この辺の車両は放射線量が高すぎる。絶対に近づくなよ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l10_radar_12">
-		<text>頭の中で変な声が聞こえる･･････</text>
+		<text>頭の中で変な声が聞こえる⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l10_radar_13">
-		<text>クソ、クソ、クソ･･････ 俺たちはここで何をしてるんだ？</text>
+		<text>クソ、クソ、クソ⋯ 俺たちはここで何をしてるんだ？</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l10_radar_14">
 		<text>ここがどこなのかわかってるんだろうな、相棒。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l10_radar_15">
-		<text>ここは狂信者どもが陣取る射撃場みたいな場所だ。戦車でも持ってたら安心できるんだがな･･････
+		<text>ここは狂信者どもが陣取る射撃場みたいな場所だ。戦車でも持ってたら安心できるんだがな⋯
 \nいや、いっそ別の場所に行くべきだな。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l10_radar_16">
 		<text>この場所はゾーンに巣食う腫瘍みたいなもんだ。丸ごと吹き飛んじまえばいいのにな。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l12_stancia_2_1">
-		<text>う･･････ 嘘だろ･･････ ついに中心部まで来たのか！</text>
+		<text>う⋯ 嘘だろ⋯ ついに中心部まで来たのか！</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l12_stancia_2_2">
-		<text>俺はまだ生きている･･････</text>
+		<text>俺はまだ生きている⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l12_stancia_2_3">
-		<text>ゾーンの中心だ･･････ チェルノブイリ原子力発電所が目の前にある･･････</text>
+		<text>ゾーンの中心だ⋯ チェルノブイリ原子力発電所が目の前にある⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l12_stancia_2_4">
-		<text>やっと辿り着いた･･････</text>
+		<text>やっと辿り着いた⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l12_stancia_2_5">
-		<text>長い道のりだった･･････ 発電所が目の前に･･････</text>
+		<text>長い道のりだった⋯ 発電所が目の前に⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l12_stancia_2_6">
-		<text>中心部だ･･････ ついにここまで来たんだ･･････</text>
+		<text>中心部だ⋯ ついにここまで来たんだ⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l12_stancia_2_7">
-		<text>こんなに緊張したのは初めてだ･･････</text>
+		<text>こんなに緊張したのは初めてだ⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l12_stancia_2_8">
-		<text>土産話をたくさん持って帰れそうだな･･････</text>
+		<text>土産話をたくさん持って帰れそうだな⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l12_stancia_2_9">
 		<text>目をしっかり開けておけ。油断するなよ。</text>
@@ -12275,10 +12275,10 @@
 		<text>とんでもなく広い場所だな。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l12_stancia_2_13">
-		<text>コードンからずいぶん遠くまで来たもんだ･･････</text>
+		<text>コードンからずいぶん遠くまで来たもんだ⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l12_stancia_2_14">
-		<text>考えてみろ･･････ 願望機がすぐそこにあるかもしれない。</text>
+		<text>考えてみろ⋯ 願望機がすぐそこにあるかもしれない。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l12_stancia_2_15">
 		<text>この場所に来て、生きて帰った者はほとんどいない。</text>
@@ -12305,7 +12305,7 @@
 		<text>この辺のコインランドリーはストーカーたちの隠れ家になっている。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_pripyat_7">
-		<text>この場所にいると方向感覚がおかしくなるな･･････ 俺たちはどこから入ってきたんだ！？</text>
+		<text>この場所にいると方向感覚がおかしくなるな⋯ 俺たちはどこから入ってきたんだ！？</text>
 	</string>
 	<string id="st_dyn_news_companion_level_pripyat_8">
 		<text>あの学校には昔、Monolithの精神波の放射装置があったらしい。今は壊れてるがな。</text>
@@ -12317,7 +12317,7 @@
 		<text>病院はこの辺じゃ一番大きい建物だろうな。Monolithの分隊が潜んでるかもしれない。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_pripyat_11">
-		<text>そのうち、この街も全部･･････ 塵になって崩れ去るんだろうな。</text>
+		<text>そのうち、この街も全部⋯ 塵になって崩れ去るんだろうな。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_pripyat_12">
 		<text>昔は人々で賑わっていた大通りも、今はミュータントの通り道だ。</text>
@@ -12329,7 +12329,7 @@
 		<text>厄介な連中の縄張りは避けて通るぞ、いいな？</text>
 	</string>
 	<string id="st_dyn_news_companion_level_pripyat_15">
-		<text>人々が暮らし、死んでいった場所だ･･････ この空っぽの建物を見てみろよ。</text>
+		<text>人々が暮らし、死んでいった場所だ⋯ この空っぽの建物を見てみろよ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_pripyat_16">
 		<text>プリピャチ川はすぐ近くだ。あの水特有の匂いが風に乗って漂ってくるな。</text>
@@ -12341,7 +12341,7 @@
 		<text>原子力発電所はもうすぐそこだ。Monolithの連中が死守しようとするのも当然だな。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_pripyat_19">
-		<text>自然がこの街を取り戻しつつある･･････ いや、取り戻してるのはゾーンの方か。</text>
+		<text>自然がこの街を取り戻しつつある⋯ いや、取り戻してるのはゾーンの方か。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_pripyat_20">
 		<text>ここまで来られるのは、それなりの腕がある奴だけさ。</text>
@@ -12366,7 +12366,7 @@
 	</string>
 	<string id="st_dyn_news_companion_level_jupiter_7">
 		<text>仲間がジュピター工場の話を聞かせてくれたんだ。
-\nなんでもBanditやMercenaryの分隊が跡形もなく消えてしまったとか･･････</text>
+\nなんでもBanditやMercenaryの分隊が跡形もなく消えてしまったとか⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_jupiter_8">
 		<text>「オアシス」の噂って信じるか？</text>
@@ -12404,7 +12404,7 @@
 	</string>
 	<string id="st_dyn_news_companion_level_jupiter_18">
 		<text>誰もが「オアシス」の話をするが、実際に見た奴はいないらしい。
-\n仲間の一人は「癒やしの泉みたいな場所だ」って言ってた。入れば傷が癒え、活力まで戻るんだと･･････</text>
+\n仲間の一人は「癒やしの泉みたいな場所だ」って言ってた。入れば傷が癒え、活力まで戻るんだと⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_jupiter_19">
 		<text>Banditは人目につかないコンテナ倉庫に身を潜めてる。</text>
@@ -12417,14 +12417,14 @@
 	</string>
 	<string id="st_dyn_news_companion_level_jupiter_22">
 		<text>昔はDutyとFreedomの両方がこの辺に拠点を置いていた。
-\nあのヤノフ駅を共同で使っていたらしい。見てみたかったもんだな･･････</text>
+\nあのヤノフ駅を共同で使っていたらしい。見てみたかったもんだな⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_zaton_1">
 		<text>泥臭い湿地帯は好きじゃないが、ここはまだマシな方だ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_zaton_2">
 		<text>ここにはありとあらゆるアーティファクトが眠ってるんだ。
-\nアノマリーも･･････ そしてミュータントもな･･････ とにかく先に進もう。</text>
+\nアノマリーも⋯ そしてミュータントもな⋯ とにかく先に進もう。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_zaton_3">
 		<text>ケツに虫でも湧いたみたいだ。この湿地にいると余計ひどくなる。</text>
@@ -12433,7 +12433,7 @@
 		<text>スカドフスクのストーカーたちは、あそこにいたBanditを追い出したのさ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_zaton_5">
-		<text>ザトンは“辺境”とも呼ばれてる･･････ なるほど、納得だな。</text>
+		<text>ザトンは“辺境”とも呼ばれてる⋯ なるほど、納得だな。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_zaton_6">
 		<text>突然エミッションが来ても、あの錆びた船が命を救ってくれるさ。</text>
@@ -12449,7 +12449,7 @@
 	</string>
 	<string id="st_dyn_news_companion_level_zaton_10">
 		<text>西にあるクルーグ複合アンテナ施設でストーカーたちが次々と姿を消しているらしい。
-\nあそこには近づかないほうがいいぞ･･････</text>
+\nあそこには近づかないほうがいいぞ⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_level_zaton_11">
 		<text>この辺りにはノアという男が住んでるって俺の仲間が言ってた。
@@ -12475,7 +12475,7 @@
 \nポルターガイストが油断したストーカーを待ち構えてるかもしれんぞ。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_zaton_17">
-		<text>ここから原子力発電所が見える･･････ クソ、ずいぶん近くまで来たな。</text>
+		<text>ここから原子力発電所が見える⋯ クソ、ずいぶん近くまで来たな。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_zaton_18">
 		<text>この辺には極上のアーティファクトスポットがあるって聞いたぜ。
@@ -12495,7 +12495,7 @@
 		<text>あんたの名前は$nameで合ってるか？ここには来たばかりなのか？</text>
 	</string>
 	<string id="st_dyn_news_companion_rank_1_2">
-		<text>$name･･････？覚えがないな。ここじゃ新顔か？</text>
+		<text>$name⋯？覚えがないな。ここじゃ新顔か？</text>
 	</string>
 	<string id="st_dyn_news_companion_rank_1_3">
 		<text>$name、ゾーンに来てまだ日が浅いんだろ？見ればわかるぜ。</text>
@@ -12516,7 +12516,7 @@
 		<text>ゾーンに新しく来た奴のほとんどは1週間で死ぬらしいぜ。</text>
 	</string>
 	<string id="st_dyn_news_companion_rank_1_9">
-		<text>$name、自分が何をやってるかわかってるのか？俺が先導した方がいいんじゃないか･･････</text>
+		<text>$name、自分が何をやってるかわかってるのか？俺が先導した方がいいんじゃないか⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_rank_1_10">
 		<text>ゾーンに来たばかりだろ？まあ、徐々に適応していけばいいさ。</text>
@@ -12581,25 +12581,25 @@
 	</string>
 	<string id="st_dyn_news_companion_rank_3_9">
 		<text>あんたはゾーンで成功した数少ない一人なんだろ？大したもんだ。
-\nまあ、いつまで続くかはわからないけどな･･････</text>
+\nまあ、いつまで続くかはわからないけどな⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_rank_3_10">
 		<text>$name、あんたは運が良いって噂だぞ。どうやら簡単には死なないらしいな。</text>
 	</string>
 	<string id="st_dyn_news_companion_rank_4_1">
-		<text>信じられない･･････ 生ける伝説、$name本人じゃないか！</text>
+		<text>信じられない⋯ 生ける伝説、$name本人じゃないか！</text>
 	</string>
 	<string id="st_dyn_news_companion_rank_4_2">
 		<text>伝説の$name！？これは縁起がいいな！</text>
 	</string>
 	<string id="st_dyn_news_companion_rank_4_3">
-		<text>夢じゃないよな･･････ $nameだ！俺はあんたのことを心から尊敬してるよ。</text>
+		<text>夢じゃないよな⋯ $nameだ！俺はあんたのことを心から尊敬してるよ。</text>
 	</string>
 	<string id="st_dyn_news_companion_rank_4_4">
 		<text>$name、あんたのチームに加われて光栄だ。</text>
 	</string>
 	<string id="st_dyn_news_companion_rank_4_5">
-		<text>あんたが$nameか･･････？もっと背が高いのかと思ってたよ。</text>
+		<text>あんたが$nameか⋯？もっと背が高いのかと思ってたよ。</text>
 	</string>
 	<string id="st_dyn_news_companion_rank_4_6">
 		<text>あんたが一緒なら、きっと成功するはずだ！</text>
@@ -12619,7 +12619,7 @@
 
 	<!-- Companions - Actor - Reputation -->
 	<string id="st_dyn_news_companion_rep_1_1">
-		<text>あんたが$nameか？あまりいい噂は聞かないが･･････</text>
+		<text>あんたが$nameか？あまりいい噂は聞かないが⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_rep_1_2">
 		<text>あんたが$nameか？この辺じゃなかなかの“評判”らしいな。</text>
@@ -12641,20 +12641,20 @@
 	</string>
 	<string id="st_dyn_news_companion_rep_1_7">
 		<text>$name。正直、どうして一緒に行動してるのか自分でもよくわからないんだ。
-\nあんたはあまり信用できる奴じゃないって話だからな･･････</text>
+\nあんたはあまり信用できる奴じゃないって話だからな⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_rep_1_8">
-		<text>ルールに従うのは好きじゃないんだろ？まあ、ここはゾーンだしな･･････</text>
+		<text>ルールに従うのは好きじゃないんだろ？まあ、ここはゾーンだしな⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_rep_1_9">
 		<text>つまり、なんだ？あんたは筋金入りのワルってわけか？</text>
 	</string>
 	<string id="st_dyn_news_companion_rep_1_10">
 		<text>$name。そのうち報いを受けるっていろんな奴から言われてるぜ。
-\nいや、俺が言ってるんじゃない。そういう話を聞いただけだ･･････</text>
+\nいや、俺が言ってるんじゃない。そういう話を聞いただけだ⋯</text>
 	</string>
 	<string id="st_dyn_news_companion_rep_2_1">
-		<text>$nameか･･････ 悪いが、その名は聞いた覚えがないな。</text>
+		<text>$nameか⋯ 悪いが、その名は聞いた覚えがないな。</text>
 	</string>
 	<string id="st_dyn_news_companion_rep_2_2">
 		<text>$name、あんたの評判は悪くなさそうだな。</text>
@@ -12674,10 +12674,10 @@
 	</string>
 	<string id="st_dyn_news_companion_rep_2_7">
 		<text>$nameか。あんたのことは聞いたことがない。
-\nまあ、その方がいいのかもな･･････ 目立つような奴は長生きできないもんだ。</text>
+\nまあ、その方がいいのかもな⋯ 目立つような奴は長生きできないもんだ。</text>
 	</string>
 	<string id="st_dyn_news_companion_rep_2_8">
-		<text>物騒な奴はいっぱいいるが･･････ $name、あんたは信用できるのか？</text>
+		<text>物騒な奴はいっぱいいるが⋯ $name、あんたは信用できるのか？</text>
 	</string>
 	<string id="st_dyn_news_companion_rep_3_1">
 		<text>$name、で合ってるか？
@@ -12707,7 +12707,7 @@
 	<string id="st_dyn_news_companion_rep_3_8">
 		<text>気をつけろよ、$name。
 \nあんたみたいないい奴ほど、このゾーンじゃ生き残れないんだ。
-\n生き残るのはいつだってゴキブリみたいな連中さ･･････</text>
+\n生き残るのはいつだってゴキブリみたいな連中さ⋯</text>
 	</string>
 
 	<!-- Medicine gossip -->
@@ -12722,21 +12722,21 @@
 \n$whatを手に入れたんだが、俺にはあまり必要なくてな。</text>
 	</string>
 	<string id="st_dyn_news_gossip_med_4">
-		<text>くそ･･････ $whatかよ！
+		<text>くそ⋯ $whatかよ！
 \nこの前トレーダーから3倍の値段で買ったばかりだってのに。</text>
 	</string>
 	<string id="st_dyn_news_gossip_med_5">
 		<text>$whatだ！やっと見つけたぞ。これで傷を治せる。</text>
 	</string>
 	<string id="st_dyn_news_gossip_med_6">
-		<text>$whatを見つけた。売るべきか･･････ それとも自分で使うか？</text>
+		<text>$whatを見つけた。売るべきか⋯ それとも自分で使うか？</text>
 	</string>
 	<string id="st_dyn_news_gossip_med_7">
 		<text>おい、さっき死にかけてた奴がいたよな？
 \nこの$whatで何とかなるんじゃないか？</text>
 	</string>
 	<string id="st_dyn_news_gossip_med_8">
-		<text>さて、何が入ってるかな･･････ $whatだ！よし、これは使えるぞ。</text>
+		<text>さて、何が入ってるかな⋯ $whatだ！よし、これは使えるぞ。</text>
 	</string>
 
 	<!-- Food gossip -->
@@ -12748,7 +12748,7 @@
 \n$whatを手に入れたんだが、いらないんだ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_food_3">
-		<text>くそ･･････ $whatかよ！この前トレーダーから3倍の値段で買っちまったよ。</text>
+		<text>くそ⋯ $whatかよ！この前トレーダーから3倍の値段で買っちまったよ。</text>
 	</string>
 	<string id="st_dyn_news_gossip_food_4">
 		<text>$whatだ！やっとありつけるぜ。腹ごしらえの時間だな。</text>
@@ -12757,7 +12757,7 @@
 		<text>おお！$whatを見つけた！やっとだな。</text>
 	</string>
 	<string id="st_dyn_news_gossip_food_6">
-		<text>$whatを見つけた。売るべきか･･････ それとも自分で食うか？</text>
+		<text>$whatを見つけた。売るべきか⋯ それとも自分で食うか？</text>
 	</string>
 	<string id="st_dyn_news_gossip_food_7">
 		<text>よう、$whatを見つけたぜ。腹を空かせてる奴はいるか？</text>
@@ -12766,7 +12766,7 @@
 		<text>$whatか。うーん、最近は駄目だな。</text>
 	</string>
 	<string id="st_dyn_news_gossip_food_9">
-		<text>$whatだ！最高だぜ！ちょうど腹が減ってたんだ･･････</text>
+		<text>$whatだ！最高だぜ！ちょうど腹が減ってたんだ⋯</text>
 	</string>
 
 <!-- Warfare -->
@@ -12824,10 +12824,10 @@
 \n$clr_1場所: $clr_2$where</text>
 	</string>
 	<string id="st_dyn_news_spc_commu_off">
-		<text>接続が切断された･･････</text>
+		<text>接続が切断された⋯</text>
 	</string>
 	<string id="st_dyn_news_spc_commu_on">
-		<text>接続が確立された･･････</text>
+		<text>接続が確立された⋯</text>
 	</string>
 	<string id="st_dyn_news_spc_death_report">
 		<text>死亡報告</text>

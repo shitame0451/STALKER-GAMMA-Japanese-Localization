@@ -37,7 +37,7 @@
     <text>沼地</text>
   </string>
   <string id="st_zat_waste_name_land">
-    <text>「廃物」アノマリー領域</text>
+    <text>「廃液」アノマリー領域</text>
   </string>
   <string id="st_zat_b106_name_land">
     <text>イズムルドノエ</text>
@@ -121,7 +121,7 @@
     <text>検問所</text>
   </string>
   <string id="st_jup_b209_name_land">
-    <text>「歴青」アノマリー領域</text>
+    <text>「瀝青」アノマリー領域</text>
   </string>
   <string id="st_jup_b208_name_land">
     <text>東部トンネル</text>
@@ -214,7 +214,7 @@
     <text>「イバラの風呂」アノマリー領域</text>
   </string>
   <string id="st_trc_2c_03_desolation_anom_spot_name">
-    <text>「木炭の忍耐」アノマリー領域</text>
+    <text>「黒炭の住処」アノマリー領域</text>
   </string>
   <string id="st_esc_2c_01_high_hopes_anomaly_spot_name">
     <text>「高望み」アノマリー領域</text>
@@ -247,7 +247,7 @@
     <text>「閃光の手詰まり」アノマリー領域</text>
   </string>
   <string id="st_ros_2c_02_crispy_train_anomaly_spot_name">
-    <text>「サクサク列車」アノマリー領域</text>
+    <text>「感電列車」アノマリー領域</text>
   </string>
   <string id="st_ros_2c_03_yc_anomaly_spot_name">
     <text>「火葬場」アノマリー領域</text>
@@ -316,7 +316,7 @@
     <text>「魂の階段」アノマリー領域</text>
   </string>
   <string id="st_mar_smart_terrain_11_3_anomaly_spot_name">
-    <text>「欠陥」アノマリー領域</text>
+    <text>「裂け目」アノマリー領域</text>
   </string>
   <string id="st_mar_smart_terrain_12_2_anomaly_spot_name">
     <text>「テラボルト」アノマリー領域</text>
@@ -346,7 +346,7 @@
     <text>「ルーキーイーター」アノマリー領域</text>
   </string>
   <string id="st_gar_smart_terrain_3_7_anomaly_spot_name">
-    <text>「熱い雌鹿」アノマリー領域</text>
+    <text>「灼熱のハインド」アノマリー領域</text>
   </string>
   <string id="st_gar_smart_terrain_3_7_anomaly_spot_2_name">
     <text>「溶融した自動車」アノマリー領域</text>
@@ -361,13 +361,13 @@
     <text>「魔女のジェリー」アノマリー領域</text>
   </string>
   <string id="st_gar_smart_terrain_1_7_anomaly_spot_name">
-    <text>「刑務所」アノマリー領域</text>
+    <text>「蚊の禿」アノマリー領域</text>
   </string>
   <string id="st_agr_smart_terrain_1_3_anomaly_spot_name">
-    <text>「どん底の鉤爪」アノマリー領域</text>
+    <text>「岩盤の鉤爪」アノマリー領域</text>
   </string>
   <string id="st_agr_smart_terrain_4_4_near_3_anomaly_spot_name">
-    <text>「神経衰弱」アノマリー領域</text>
+    <text>「精神破壊」アノマリー領域</text>
   </string>
   <string id="st_agr_smart_terrain_5_7_anomaly_spot_name">
     <text>「奇襲隊」アノマリー領域</text>
@@ -382,7 +382,7 @@
     <text>「白熱する穴」アノマリー領域</text>
   </string>
   <string id="st_val_smart_terrain_6_4_anomaly_spot_name">
-    <text>「狂暴」アノマリー領域</text>
+    <text>「撲殺者」アノマリー領域</text>
   </string>
   <string id="st_val_smart_terrain_8_6_anomaly_spot_name">
     <text>「害虫駆除」アノマリー領域</text>
@@ -406,7 +406,7 @@
     <text>「潰し器」アノマリー領域</text>
   </string>
   <string id="st_mil_smart_terrain_8_3_anomaly_spot_name">
-    <text>「褐炭色の喪服」アノマリー領域</text>
+    <text>「褐炭色の荒れ草」アノマリー領域</text>
   </string>
   <string id="st_yan_smart_terrain_2_5_anomaly_spot_name">
     <text>「テスラ」アノマリー領域</text>
