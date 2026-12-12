@@ -1,0 +1,614 @@
+-- 日本語フォント表示向けのUIレイアウト調整をDXMLで動的適用
+-- XMLの上書き配置を行わず、標準GAMMA UI・Enhanced GUI系・各種HUD改造Modと共存させる
+--
+-- 【追記・配置順ルール】
+--   1. 前半に「Anomaly バニラ由来 UI」、後半に「GAMMA・アドオン由来 UI」を配置する
+--      （XML自体がバニラ由来でも、調整対象がアドオン固有要素のみの場合は後半へ分類）
+--   2. 各グループ内は対象XMLファイル名の昇順で並べ、関数定義順と HANDLERS テーブルを一致させる
+--   3. ユーザー編集済みXMLや他Modの独自配置を壊さないよう、元のデフォルト値と一致する場合のみ変更する
+
+-- ===================================================================
+--  共通XML操作ヘルパー（query空振りによる!DXML Errorを避けるため直接走査）
+-- ===================================================================
+local ABSENT = {}
+
+local function find_child(xml_obj, parent, tag_name)
+	if not parent or not parent.kids then
+		return nil
+	end
+	local found
+	xml_obj:iterateChildren(parent, function(child)
+		if xml_obj:isElement(child) and xml_obj:getElementName(child) == tag_name then
+			found = child
+			return true
+		end
+	end)
+	return found
+end
+
+local function find_path(xml_obj, parent, ...)
+	local cur = parent
+	for i = 1, select("#", ...) do
+		cur = find_child(xml_obj, cur, select(i, ...))
+		if not cur then
+			return nil
+		end
+	end
+	return cur
+end
+
+local function set_attr(xml_obj, el, attrs)
+	if el then
+		xml_obj:setElementAttr(el, attrs)
+	end
+end
+
+local function num_attr(xml_obj, el, key)
+	local attr = el and xml_obj:getElementAttr(el)
+	return attr and tonumber(attr[key]) or nil
+end
+
+local function str_attr(xml_obj, el, key)
+	local attr = el and xml_obj:getElementAttr(el)
+	return attr and attr[key] or nil
+end
+
+-- expected に指定した全属性が元のデフォルト値と一致する場合のみ target を適用する
+local function patch_if_default(xml_obj, el, expected, target)
+	if not el then
+		return false
+	end
+	local attr = xml_obj:getElementAttr(el) or {}
+	for k, exp in pairs(expected) do
+		local cur = attr[k]
+		if exp == ABSENT then
+			if cur ~= nil and cur ~= "" then
+				return false
+			end
+		elseif type(exp) == "number" then
+			if tonumber(cur) ~= exp then
+				return false
+			end
+		else
+			if cur ~= exp then
+				return false
+			end
+		end
+	end
+	xml_obj:setElementAttr(el, target)
+	return true
+end
+
+local function replace_text_if(xml_obj, el, expected_text, new_text)
+	if not el then
+		return false
+	end
+	local raw = (xml_obj:getText(el) or ""):gsub("^%s*(.-)%s*$", "%1")
+	if raw ~= expected_text then
+		return false
+	end
+	xml_obj:setText(el, new_text)
+	return true
+end
+
+-- ###################################################################
+--  Anomaly バニラ由来 UI（XMLファイル名昇順）
+-- ###################################################################
+
+-- ===================================================================
+--  1. HUD左下PDAメッセージ通知（ui\maingame_pda_msg_16.xml）
+--  標準letterica16レイアウトのみ調整し、Hide HUD PDA Messages（x=-1200）や
+--  Enhanced GUI HUD（letterica18独自配置）を崩さない
+-- ===================================================================
+local function patch_maingame_pda_msg(xml_obj)
+	local root = xml_obj:getRoot()
+	local time_el = find_child(xml_obj, root, "time_static")
+	local cap_el = find_child(xml_obj, root, "caption_static")
+	local msg_el = find_child(xml_obj, root, "msg_static")
+	local msg_text = find_child(xml_obj, msg_el, "text")
+
+	local time_x = num_attr(xml_obj, time_el, "x")
+	if not time_x or time_x < 0 then
+		return
+	end
+	if str_attr(xml_obj, msg_text, "font") ~= "letterica16" then
+		return
+	end
+
+	patch_if_default(xml_obj, time_el, { y = 0 }, { y = -2.5 })   -- 時刻を上へ-2.5詰めてアイコン上端と揃える
+	patch_if_default(xml_obj, cap_el, { y = 0 }, { y = -2.5 })    -- 送信者名・見出しを時刻と同じ高さへ揃える
+	patch_if_default(xml_obj, msg_el, { y = 20 }, { y = 14.5 })   -- 本文開始位置を20→14.5へ上げ、見出しとの縦余白を詰める
+end
+
+-- ===================================================================
+--  2. メッセージボックス（ui\message_box.xml / ui\message_box_16.xml）
+--  バニラ16:9は親幅541に対しx=49/width=461（右へ+9ズレ）→ x=40へ補正
+--  バニラ4:3は親幅677に対しx=62/width=577（右へ+12ズレ）→ x=50へ補正
+-- ===================================================================
+local function patch_message_box(xml_obj)
+	local root = xml_obj:getRoot()
+	if not root or not root.kids then
+		return
+	end
+
+	xml_obj:iterateChildren(root, function(box)
+		if not xml_obj:isElement(box) then
+			return
+		end
+
+		local box_w = num_attr(xml_obj, box, "width")
+		if not box_w or box_w <= 0 then
+			return
+		end
+
+		-- 左側アイコン等の <picture> を持つボックスは元の配置を維持
+		if find_child(xml_obj, box, "picture") then
+			return
+		end
+
+		local msg = find_child(xml_obj, box, "message_text")
+		local text_node = find_child(xml_obj, msg, "text")
+		if str_attr(xml_obj, text_node, "align") ~= "c" then
+			return
+		end
+
+		local msg_x = num_attr(xml_obj, msg, "x")
+		local msg_w = num_attr(xml_obj, msg, "width")
+		if not msg_x or not msg_w or msg_w <= 0 or box_w <= msg_w then
+			return
+		end
+
+		-- 既に中央揃え済み（±0.5以内）なら無変更
+		if math.abs((msg_x + msg_w * 0.5) - (box_w * 0.5)) <= 0.5 then
+			return
+		end
+
+		local centered_x = math.floor((box_w - msg_w) * 0.5)
+		if centered_x ~= msg_x then
+			xml_obj:setElementAttr(msg, { x = centered_x })
+		end
+	end)
+end
+
+-- ===================================================================
+--  3. PDA百科事典（ui\pda_encyclopedia_16.xml）
+--  記事本文フォントをletterica16→letterica18へ拡大し日本語の視認性を向上
+-- ===================================================================
+local function patch_pda_encyclopedia(xml_obj)
+	local root = xml_obj:getRoot()
+	patch_if_default(xml_obj, find_path(xml_obj, root, "description", "information", "text"), { font = "letterica16" }, { font = "letterica18" })  -- 記事本文前半のフォントサイズ拡大
+	patch_if_default(xml_obj, find_path(xml_obj, root, "description", "information2", "text"), { font = "letterica16" }, { font = "letterica18" }) -- 記事本文後半のフォントサイズ拡大
+end
+
+-- ===================================================================
+--  4. PDAメッセージ履歴（ui\pda_logs_16.xml）
+--  PDAログ改造（complex_mode追加）やPDA日時表示変更（date_static x=-89）と共存しつつ
+--  縦位置と本文フォント（letterica18）のみ調整
+-- ===================================================================
+local function patch_pda_logs(xml_obj)
+	local item = find_child(xml_obj, xml_obj:getRoot(), "logs_item")
+	if not item then
+		return
+	end
+
+	patch_if_default(xml_obj, find_child(xml_obj, item, "date_static"), { y = 1 }, { y = 0 })                                -- 日付の縦位置を1→0へ微調整（xは他Mod維持）
+	patch_if_default(xml_obj, find_child(xml_obj, item, "caption_static"), { y = 1 }, { y = 0 })                             -- 送信者見出しの縦位置を1→0へ微調整
+	local text_static = find_child(xml_obj, item, "text_static")
+	patch_if_default(xml_obj, text_static, { y = 16 }, { y = 15 })                                                           -- 本文開始位置を16→15へ上詰め
+	patch_if_default(xml_obj, find_child(xml_obj, text_static, "text"), { font = "letterica16" }, { font = "letterica18" })  -- 履歴本文を16→18へ拡大
+end
+
+-- ===================================================================
+--  5. PDA関係タブ（ui\pda_relations_16.xml）
+-- ===================================================================
+local function patch_pda_relations(xml_obj)
+	local text_el = find_path(xml_obj, xml_obj:getRoot(), "btn_to_text", "text")
+	-- 右上「数値表示」切替ボタンの文字位置を50→60へ右移動し矢印アイコンとの重なりを解消
+	patch_if_default(xml_obj, text_el, { x = 50 }, { x = 60 })
+end
+
+-- ===================================================================
+--  6. PDA Warfareタブ（ui\pda_warfare_16.xml）
+-- ===================================================================
+local function patch_pda_warfare(xml_obj)
+	local text_el = find_path(xml_obj, xml_obj:getRoot(), "btn_map", "text")
+	-- 右上マップ切替ボタンの文字位置を60→65へ右移動し矢印アイコンとの重なりを解消（元の文字列IDは維持）
+	patch_if_default(xml_obj, text_el, { x = 60 }, { x = 65 })
+end
+
+-- ===================================================================
+--  7. 会話ウィンドウ（ui\talk_16.xml）
+--  全スキンで会話本文・選択肢幅を415へ統一
+--  リスト全体のx位置調整は標準配置（x=572）のみに限定しEnhanced GUI HUD（x=557）と共存
+-- ===================================================================
+local function patch_talk(xml_obj)
+	local root = xml_obj:getRoot()
+
+	patch_if_default(xml_obj, find_child(xml_obj, root, "answers_list"), { x = 572 }, { x = 569 })                                           -- 標準会話履歴欄を左へ-3寄せ、右スクロールバーとの余白を確保
+	patch_if_default(xml_obj, find_child(xml_obj, root, "questions_list"), { x = 572 }, { x = 567 })                                         -- 標準選択肢欄を左へ-5寄せ、枠内余白を調整
+	patch_if_default(xml_obj, find_path(xml_obj, root, "question_item", "num_text"), { y = 3 }, { y = 2 })                                   -- 選択肢番号の縦位置を3→2へ揃え
+	patch_if_default(xml_obj, find_path(xml_obj, root, "question_item", "content_text"), { width = 410 }, { width = 415 })                   -- 選択肢テキスト幅を410→415へ拡張
+	patch_if_default(xml_obj, find_path(xml_obj, root, "other_answer_item", "content_text"), { x = 17, width = 408 }, { x = 13, width = 415 }) -- NPC台詞を左余白13・幅415へ拡張
+	patch_if_default(xml_obj, find_path(xml_obj, root, "actor_answer_item", "content_text"), { x = 17, width = 408 }, { x = 13, width = 415 }) -- プレイヤー台詞を左余白13・幅415へ拡張
+	patch_if_default(xml_obj, find_path(xml_obj, root, "iconed_answer_item", "msg_icon"), { x = 17 }, { x = 13 })                            -- アイコン付き通知のアイコン位置を17→13へ揃え
+	patch_if_default(xml_obj, find_path(xml_obj, root, "iconed_trade_info", "msg_icon"), { x = 17 }, { x = 13 })                             -- 取引ログアイコンの左位置を17→13へ揃え
+end
+
+-- ===================================================================
+--  8. インベントリ画面（ui\ui_inventory_16.xml）
+--  <player>の座標・幅から「標準GAMMA UI」と「Enhanced GUI系」を自動判別し
+--  それぞれの座標系に合った日本語フォント向け補正を適用
+-- ===================================================================
+local VITAL_SENSORS = { "health_sensor", "power_sensor", "thirst_sensor", "sleep_sensor" }
+local PROTECT_SENSORS = {
+	"radia_sensor", "acid_sensor", "shock_sensor", "fire_sensor",
+	"psi_sensor", "wound_sensor", "strike_sensor", "explosion_sensor",
+}
+
+local EGUI_BR_MITIGATION_XML = [[
+			<br_mitigation_sensor x="188" y="156" width="116" height="18">
+				<state_progress x="19" y="1" width="98" height="18" horz="1" min="0" max="1" pos="0">
+					<progress stretch="1">
+						<texture r="100" g="100" b="100">ui_inGame2_inventory_progress_bar</texture>
+					</progress>
+				</state_progress>
+				<stats x="46" y="-61" width="116" height="18">
+					<text align="l" font="graffiti22"> </text>
+				</stats>
+				<stats_bonus x="43" y="2" width="116" height="18">
+					<text align="l" font="graffiti22"> </text>
+				</stats_bonus>
+				<stats_bonus_regen x="46" y="-5" width="116" height="18">
+					<text align="l" font="graffiti22"> </text>
+				</stats_bonus_regen>
+			</br_mitigation_sensor>
+]]
+
+local function patch_inventory_standard(xml_obj, root, player, npc)
+	-- プレイヤー側: 所持金・総重量・一括移動ボタン・売却欄
+	patch_if_default(xml_obj, find_child(xml_obj, player, "money"), { y = 80 }, { y = 77 })                                                         -- プレイヤー所持金の縦位置を80→77へ微調整
+	patch_if_default(xml_obj, find_child(xml_obj, player, "weight_caption"), { x = 200, y = 742 }, { x = 153, y = 740 })                            -- 「総重量」見出しを左へ寄せ数値との被りを解消
+	patch_if_default(xml_obj, find_child(xml_obj, player, "weight"), { x = 260, y = 742 }, { x = 229, y = 740 })                                    -- 現在重量の横位置を260→229、縦位置を740へ調整
+	patch_if_default(xml_obj, find_child(xml_obj, player, "weight_max"), { x = 302, y = 742 }, { x = 287, y = 740 })                                -- 最大重量の横位置を302→287、縦位置を740へ調整
+	local putall = find_child(xml_obj, player, "putall_button")
+	patch_if_default(xml_obj, putall, { y = 736 }, { y = 735 })                                                                                     -- 「すべて預ける」ボタンを736→735へ微調整
+	patch_if_default(xml_obj, find_child(xml_obj, putall, "text"), { y = ABSENT }, { y = 3 })                                                       -- 「すべて預ける」文字の縦位置を下へ+3中央補正
+	local p_td = find_child(xml_obj, player, "trade_delimiter")
+	patch_if_default(xml_obj, find_child(xml_obj, p_td, "trade_caption"), { y = 85 }, { y = 82 })                                                   -- 売却合計見出しの縦位置を85→82へ微調整
+	patch_if_default(xml_obj, find_child(xml_obj, p_td, "trade_price"), { y = 85 }, { y = 82 })                                                     -- 売却合計金額の縦位置を85→82へ微調整
+	patch_if_default(xml_obj, find_path(xml_obj, p_td, "trade_sell_button", "text"), { x = ABSENT, y = ABSENT }, { x = 1, y = -2 })                 -- 「売却」ボタン文字を右+1・上-2微調整
+
+	-- NPC／スタッシュ側: 所持金・総重量・一括取得ボタン・購入欄
+	patch_if_default(xml_obj, find_child(xml_obj, npc, "money"), { x = 140, y = 80 }, { x = 137, y = 77 })                                          -- NPC所持金をプレイヤー側と同じ137/77へ揃え
+	patch_if_default(xml_obj, find_child(xml_obj, npc, "weight_caption"), { x = 200, y = 742 }, { x = 178, y = 740 })                               -- 相手側「総重量」見出しを左へ寄せ数値との被りを解消
+	patch_if_default(xml_obj, find_child(xml_obj, npc, "weight"), { x = 260, y = 742 }, { x = 248, y = 740 })                                       -- 相手側現在重量を260→248、縦位置を740へ調整
+	patch_if_default(xml_obj, find_child(xml_obj, npc, "weight_max"), { x = 302, y = 742 }, { x = 295, y = 740 })                                   -- 相手側最大重量を302→295、縦位置を740へ調整
+	patch_if_default(xml_obj, find_child(xml_obj, npc, "takeall_button"), { y = 736 }, { y = 735 })                                                 -- 「すべて取る」ボタンを736→735へ微調整
+	local n_td = find_child(xml_obj, npc, "trade_delimiter")
+	patch_if_default(xml_obj, find_child(xml_obj, n_td, "trade_caption"), { y = 85 }, { y = 82 })                                                   -- 購入合計見出しの縦位置を85→82へ微調整
+	patch_if_default(xml_obj, find_child(xml_obj, n_td, "trade_price"), { y = 85 }, { y = 82 })                                                     -- 購入合計金額の縦位置を85→82へ微調整
+	patch_if_default(xml_obj, find_path(xml_obj, n_td, "trade_buy_button", "text"), { x = ABSENT, y = ABSENT }, { x = 1, y = -2 })                  -- 「購入」ボタン文字を右+1・上-2微調整
+
+	-- 装備欄下部のステータス／防護センサー数値位置（equipment > actor_state_info）
+	local asi = find_path(xml_obj, root, "equipment", "actor_state_info")
+	if not asi then
+		return
+	end
+	for _, name in ipairs(VITAL_SENSORS) do
+		-- 体力・スタミナ・喉の渇き・睡眠: 数値表示を左へ-2・上へ-1寄せてアイコン枠内へ揃える
+		patch_if_default(xml_obj, find_path(xml_obj, asi, name, "stats"), { x = 20, y = 2 }, { x = 18, y = 1 })
+	end
+	for _, name in ipairs(PROTECT_SENSORS) do
+		-- 放射線・化学・電気・熱・PSI・裂傷・衝撃・爆発防護: 基本値を左へ-2寄せて間隔を確保
+		patch_if_default(xml_obj, find_path(xml_obj, asi, name, "stats"), { x = 20, y = 2 }, { x = 18, y = 2 })
+	end
+	-- 銃弾防護・BRクラス: 基本値と下段数値を左へ-2寄せ
+	patch_if_default(xml_obj, find_path(xml_obj, asi, "fire_wound_sensor", "stats"), { x = 20 }, { x = 18 })
+	patch_if_default(xml_obj, find_path(xml_obj, asi, "fire_wound_sensor", "stats_bonus_regen"), { x = 20 }, { x = 18 })
+	patch_if_default(xml_obj, find_path(xml_obj, asi, "br_class_sensor", "stats"), { x = 20 }, { x = 18 })
+	patch_if_default(xml_obj, find_path(xml_obj, asi, "br_class_sensor", "stats_bonus_regen"), { x = 20 }, { x = 18 })
+	-- BR軽減率: BRクラス数値と重ならないよう右へ+1（43→44）微調整
+	patch_if_default(xml_obj, find_path(xml_obj, asi, "br_mitigation_sensor", "stats"), { x = 43 }, { x = 44 })
+	patch_if_default(xml_obj, find_path(xml_obj, asi, "br_mitigation_sensor", "stats_bonus_regen"), { x = 43 }, { x = 44 })
+end
+
+local function patch_inventory_egui(xml_obj, root, player, npc)
+	-- Enhanced GUI系（GAMMA Enhanced GUI Inventory / xx-GAMMA Enhanced GUI / Realistic Weapon Loadout等）
+	-- プレイヤー側: 所持金・総重量・売却合計金額の位置を日本語表示向けに調整
+	patch_if_default(xml_obj, find_child(xml_obj, player, "money"), { y = 125 }, { y = 123 })                                                       -- プレイヤー所持金を125→123へ微調整
+	patch_if_default(xml_obj, find_child(xml_obj, player, "weight_caption"), { y = 742 }, { y = 740 })                                              -- 「総重量」見出しの縦位置を742→740へ微調整
+	patch_if_default(xml_obj, find_child(xml_obj, player, "weight"), { y = 742 }, { y = 740 })                                                      -- 現在重量の縦位置を742→740へ微調整
+	patch_if_default(xml_obj, find_child(xml_obj, player, "weight_max"), { y = 742 }, { y = 740 })                                                  -- 最大重量の縦位置を742→740へ微調整
+	local p_td = find_child(xml_obj, player, "trade_delimiter")
+	local p_cap = find_child(xml_obj, p_td, "trade_caption")
+	patch_if_default(xml_obj, p_cap, { x = 114, y = 80 }, { x = 99, y = 79 })                                                                       -- 売却合計見出しを左へ-15・上へ-1調整し金額と同じy=79に揃える
+	patch_if_default(xml_obj, find_child(xml_obj, p_cap, "text"), { font = "letterica16" }, { font = "letterica18" })                               -- 「合計」のフォントを金額と同じletterica18へ統一しサイズと縦位置を揃える
+	patch_if_default(xml_obj, find_child(xml_obj, p_td, "trade_price"), { x = 183, y = 80 }, { x = 193, y = 79 })                                   -- 売却合計金額を右へ+10・上へ-1調整
+
+	-- NPC／スタッシュ側: 総重量・購入合計金額の位置調整
+	patch_if_default(xml_obj, find_child(xml_obj, npc, "weight_caption"), { x = 200, y = 742 }, { x = 165, y = 740 })                               -- 相手側「総重量」見出しを左へ-35寄せ数値との被りを解消
+	patch_if_default(xml_obj, find_child(xml_obj, npc, "weight"), { x = 260, y = 742 }, { x = 235, y = 740 })                                       -- 相手側現在重量を260→235、縦位置を740へ調整
+	patch_if_default(xml_obj, find_child(xml_obj, npc, "weight_max"), { x = 302, y = 742 }, { x = 282, y = 740 })                                   -- 相手側最大重量を302→282、縦位置を740へ調整
+	local n_td = find_child(xml_obj, npc, "trade_delimiter")
+	local n_cap = find_child(xml_obj, n_td, "trade_caption")
+	patch_if_default(xml_obj, n_cap, { x = 116, y = 80 }, { x = 101, y = 79 })                                                                      -- 購入合計見出しを左へ-15・上へ-1調整し金額と同じy=79に揃える
+	patch_if_default(xml_obj, find_child(xml_obj, n_cap, "text"), { font = "letterica16" }, { font = "letterica18" })                               -- 「合計」のフォントを金額と同じletterica18へ統一しサイズと縦位置を揃える
+	patch_if_default(xml_obj, find_child(xml_obj, n_td, "trade_price"), { x = 185, y = 80 }, { x = 195, y = 79 })                                   -- 購入合計金額を右へ+10・上へ-1調整
+
+	-- 装備欄上部のステータス／防護センサー（graffiti22日本語フォントの縦位置-7補正＋BR軽減率補完）
+	local asi = find_path(xml_obj, root, "equipment", "actor_state_info")
+	if not asi then
+		return
+	end
+	for _, name in ipairs(VITAL_SENSORS) do
+		-- 体力・スタミナ・喉の渇き・睡眠: 縦位置を2→-5へ引き上げアイコン中央へ揃える
+		patch_if_default(xml_obj, find_path(xml_obj, asi, name, "stats"), { y = 2 }, { y = -5 })
+	end
+	for _, name in ipairs(PROTECT_SENSORS) do
+		-- 放射線〜爆発の防護8種: 基本値と補正値をy=-5へ揃え、補正値をx=45へ広げて重なりを防止
+		patch_if_default(xml_obj, find_path(xml_obj, asi, name, "stats"), { y = 2 }, { y = -5 })
+		patch_if_default(xml_obj, find_path(xml_obj, asi, name, "stats_bonus"), { x = 43, y = 2 }, { x = 45, y = -5 })
+	end
+	-- 銃弾防護（頭部/胴体2段表示）: 上段をy=-61、下段をy=-5、補正値をx=45へ揃え
+	patch_if_default(xml_obj, find_path(xml_obj, asi, "fire_wound_sensor", "stats"), { y = -54 }, { y = -61 })
+	patch_if_default(xml_obj, find_path(xml_obj, asi, "fire_wound_sensor", "stats_bonus"), { x = 43, y = 2 }, { x = 45, y = -5 })
+	patch_if_default(xml_obj, find_path(xml_obj, asi, "fire_wound_sensor", "stats_bonus2"), { x = 43, y = -54 }, { x = 45, y = -61 })
+	patch_if_default(xml_obj, find_path(xml_obj, asi, "fire_wound_sensor", "stats_bonus_regen"), { y = 2 }, { y = -5 })
+	-- BRクラス（頭部/胴体2段表示）: 上段をy=-61、下段をy=-5へ揃え
+	patch_if_default(xml_obj, find_path(xml_obj, asi, "br_class_sensor", "stats"), { y = -54 }, { y = -61 })
+	patch_if_default(xml_obj, find_path(xml_obj, asi, "br_class_sensor", "stats_bonus_regen"), { y = 2 }, { y = -5 })
+
+	-- GAMMA固有のBR軽減率センサー: 既存なら座標補正、無印Enhanced GUI等で未定義なら自動追加
+	local brm = find_child(xml_obj, asi, "br_mitigation_sensor")
+	if brm then
+		patch_if_default(xml_obj, find_child(xml_obj, brm, "stats"), { x = 43, y = -54 }, { x = 46, y = -61 })
+		patch_if_default(xml_obj, find_child(xml_obj, brm, "stats_bonus_regen"), { x = 43, y = 2 }, { x = 46, y = -5 })
+	else
+		xml_obj:insertFromXMLString(EGUI_BR_MITIGATION_XML, asi)
+	end
+end
+
+local function patch_inventory(xml_obj)
+	local root = xml_obj:getRoot()
+	local player = find_child(xml_obj, root, "player")
+	local npc = find_child(xml_obj, root, "npc")
+	if not player then
+		return
+	end
+
+	local px = num_attr(xml_obj, player, "x")
+	local pw = num_attr(xml_obj, player, "width")
+	if px == 648 and pw == 377 then
+		patch_inventory_standard(xml_obj, root, player, npc)
+	elseif px == 398 and pw == 606 then
+		patch_inventory_egui(xml_obj, root, player, npc)
+	end
+end
+
+-- ===================================================================
+--  9. 修理・料理ダイアログ（ui\ui_items_repair_16.xml）
+--  日本語の耐久値・素材表示が折り返し／はみ出ししないよう横幅と縦位置を補正
+-- ===================================================================
+local function patch_items_repair(xml_obj)
+	local repair = find_child(xml_obj, xml_obj:getRoot(), "repair")
+	if not repair then
+		return
+	end
+
+	patch_if_default(xml_obj, find_child(xml_obj, repair, "con_item_1"), { x = 324, y = 483 }, { x = 329, y = 482 })                             -- 修理対象アイテム現在耐久値（右へ+5、上へ-1）
+	patch_if_default(xml_obj, find_child(xml_obj, repair, "con_item_2"), { x = 188, y = 483, width = 57 }, { x = 146, y = 482, width = 100 })    -- 補助アイテム側耐久値（幅57→100へ拡張し左へ配置）
+	patch_if_default(xml_obj, find_child(xml_obj, repair, "con_item_base"), { y = 483 }, { y = 482 })                                            -- ベース耐久値の縦位置を482へ揃え
+	patch_if_default(xml_obj, find_child(xml_obj, repair, "con_item_1_new"), { x = 447, y = 483 }, { x = 442, y = 482 })                         -- 修理後予測耐久値（左へ-5、上へ-1）
+end
+
+-- ===================================================================
+--  10. ロード／セーブ画面（ui\ui_mm_load_dlg_16.xml / ui\ui_mm_save_dlg_16.xml）
+--  標準ダイアログ（caption x<=15 かつ align="c"）の見出しのみ左揃えへ補正
+--  G.A.M.M.A. UIの背景テクスチャやEnhanced GUI Menu（x=320）は維持
+-- ===================================================================
+local function patch_load_save_dlg(xml_obj)
+	local caption = find_path(xml_obj, xml_obj:getRoot(), "form", "caption")
+	local text_el = find_child(xml_obj, caption, "text")
+	local cap_x = num_attr(xml_obj, caption, "x")
+	if not cap_x or cap_x > 15 or str_attr(xml_obj, text_el, "align") ~= "c" then
+		return
+	end
+
+	set_attr(xml_obj, caption, { x = 20 })     -- ウィンドウ見出しを左枠から20の位置へ配置
+	set_attr(xml_obj, text_el, { align = "l" }) -- 中央揃えによる左端はみ出しを防ぐため左揃えへ変更
+end
+
+-- ===================================================================
+--  11. ミュータント剥ぎ取り画面（ui\ui_mutant_loot.xml / ui\ui_mutant_loot_16.xml）
+--  各ボタンの<text y="2">が文字を下寄りにするためy=0へ戻しボタン中央へ揃える
+-- ===================================================================
+local MUTANT_LOOT_BUTTONS = { "btn_loot", "btn_loot_all", "btn_cancel" }
+
+local function patch_mutant_loot(xml_obj)
+	local loot = find_child(xml_obj, xml_obj:getRoot(), "mutant_loot")
+	if not loot then
+		return
+	end
+
+	for _, btn_name in ipairs(MUTANT_LOOT_BUTTONS) do
+		patch_if_default(xml_obj, find_path(xml_obj, loot, btn_name, "text"), { y = 2 }, { y = 0 }) -- ボタン文字の下ズレ(y=2)を0へ補正し縦中央に配置
+	end
+end
+
+-- ===================================================================
+--  12. アイテムチップ説明文幅（ui\utils.xml / ui\utils_16.xml）
+--  右端の枠線張り付きを防ぎつつ早折り返しを緩和する中間幅へ調整
+--  16:9は枠幅388に対しwidth=353→358、4:3は枠幅485に対しwidth=441→447
+-- ===================================================================
+local function patch_utils(xml_obj)
+	local info = find_child(xml_obj, xml_obj:getRoot(), "item_info")
+	local desc = find_child(xml_obj, info, "description")
+	if not desc then
+		return
+	end
+
+	local frame_w = num_attr(xml_obj, find_child(xml_obj, info, "background_frame"), "width")
+	if frame_w == 388 then
+		patch_if_default(xml_obj, desc, { x = 12, width = 353 }, { width = 358 }) -- 16:9説明欄の右余白を23→18へ調整し早折り返し緩和と右端余白を両立
+	elseif frame_w == 485 then
+		patch_if_default(xml_obj, desc, { x = 15, width = 441 }, { width = 447 }) -- 4:3説明欄の右余白を29→23へ調整し早折り返し緩和と右端余白を両立
+	end
+end
+
+-- ###################################################################
+--  GAMMA・アドオン由来 UI（XMLファイル名昇順）
+-- ###################################################################
+
+-- ===================================================================
+--  13. PDAマップ凡例（ui\pda_tasks.xml / ui\pda_tasks_16.xml）
+--  AlphaLion等の上流XMLで直書きされている英語の凡例8項目を日本語化
+-- ===================================================================
+local PDA_LEGEND_LABELS = {
+	["Regular stash"]        = "通常スタッシュ",
+	["Valuable stash"]       = "貴重スタッシュ",
+	["UNISG stash"]          = "UNISGスタッシュ",
+	["Player stash"]         = "自分のスタッシュ",
+	["Fast travel location"] = "ファストトラベル地点",
+	["Map transition"]       = "エリア移動地点",
+	["Player"]               = "プレイヤー",
+	["Companion"]            = "コンパニオン",
+}
+
+local function patch_pda_tasks(xml_obj)
+	local legend_list = find_path(xml_obj, xml_obj:getRoot(), "map_legend_wnd", "legend_list")
+	if not legend_list or not legend_list.kids then
+		return
+	end
+
+	xml_obj:iterateChildren(legend_list, function(item)
+		if not xml_obj:isElement(item) or xml_obj:getElementName(item) ~= "item" then
+			return
+		end
+		local text_el = find_path(xml_obj, item, "text_static", "text")
+		if not text_el then
+			return
+		end
+		local raw = (xml_obj:getText(text_el) or ""):gsub("^%s*(.-)%s*$", "%1")
+		local translated = PDA_LEGEND_LABELS[raw]
+		if translated then
+			xml_obj:setText(text_el, translated) -- 直書き英語の凡例項目を日本語へ置換
+		end
+	end)
+end
+
+-- ===================================================================
+--  14. Quick Action Wheel（ui\ui_haru_radial_menu.xml）
+--  日本語の長いアイテム名が中央で切れないようタイトル幅を拡張しカテゴリ位置を調整
+-- ===================================================================
+local function patch_haru_radial_menu(xml_obj)
+	local root = xml_obj:getRoot()
+	patch_if_default(xml_obj, find_child(xml_obj, root, "tab_icon"), { y = 410, width = 24, height = 24 }, { y = 400, width = 36, height = 36 })            -- タブ切替アイコンを24x24→36x36へ拡大・位置補正
+	patch_if_default(xml_obj, find_child(xml_obj, root, "title"), { x = 153, y = 183, width = 120 }, { x = 102, y = 200, width = 220 })                     -- 中央タイトル幅を120→220へ拡張し中央寄せ再配置
+	patch_if_default(xml_obj, find_child(xml_obj, root, "tab_category"), { x = 149, y = 149, width = 128, height = 128 }, { x = 402, y = 307, width = 77, height = 77 }) -- カテゴリ表示を右下寄りへ縮小移動しタイトルと分離
+end
+
+-- ===================================================================
+--  15. Hideout Furniture 配置HUD（ui\ui_hf_placement_hud_16.xml）
+--  日本語未対応のmediumフォントをletterica16へ変更し操作ガイド枠を拡幅
+-- ===================================================================
+local function patch_hf_placement_hud(xml_obj)
+	local bg = find_child(xml_obj, xml_obj:getRoot(), "background")
+	if not bg then
+		return
+	end
+	local text_box = find_child(xml_obj, bg, "text")
+	local text_inner = find_child(xml_obj, text_box, "text")
+
+	patch_if_default(xml_obj, bg, { width = 148 }, { width = 200 })                                  -- ガイド背景幅を148→200へ拡張
+	patch_if_default(xml_obj, text_box, { width = 132 }, { width = 180 })                            -- テキスト領域幅を132→180へ拡張
+	patch_if_default(xml_obj, text_inner, { font = "medium" }, { font = "letterica16" })             -- 日本語非対応のmedium→letterica16へ変更
+end
+
+-- ===================================================================
+--  16. Wearable Devices 設定GUI固定ラベル（ui\ui_wd_gui.xml / ui\ui_wd_gui_dev.xml）
+--  XML側で定義された固定見出し・ボタン文字を日本語化（動的ラベルはzzzzz_jp_wd_gui.scriptが担当）
+-- ===================================================================
+local WD_GUI_TEXTS = {
+	{ "title",       "Wearable Devices Settings", "Wearable Devices 設定" }, -- ウィンドウ上部のタイトル初期文言
+	{ "pose_header", "Hand pose",                 "腕のポーズ" },            -- 左ペインのポーズ切替見出し
+	{ "btn_save",    "Save",                      "保存" },                  -- 右下の設定保存ボタン
+	{ "btn_reset",   "Reset",                     "戻す" },                  -- 右下の保存済み値へ戻すボタン
+	{ "btn_default", "Default",                   "初期化" },                -- 右下のデフォルト値へ戻すボタン
+}
+
+local function patch_wd_gui(xml_obj)
+	local root = xml_obj:getRoot()
+	for _, entry in ipairs(WD_GUI_TEXTS) do
+		replace_text_if(xml_obj, find_path(xml_obj, root, entry[1], "text"), entry[2], entry[3])
+	end
+end
+
+-- ===================================================================
+--  17. ミニマップ時計位置（ui\zone_map_16.xml）
+--  SquareDOV / G.A.M.M.A. Minimalist HUD使用時のみ時計位置を微調整
+--  Enhanced GUI HUDやCompass Mod（x=0,y=0）では適用しない
+-- ===================================================================
+local function patch_zone_map(xml_obj)
+	local minimap = find_child(xml_obj, xml_obj:getRoot(), "minimap")
+	local bg_tex = find_path(xml_obj, minimap, "background", "texture")
+	if not bg_tex then
+		return
+	end
+
+	local tex_name = (xml_obj:getText(bg_tex) or ""):lower():gsub("/", "\\"):gsub("^%s*(.-)%s*$", "%1")
+	if tex_name ~= [[ui\squaredov\minimap]] then
+		return
+	end
+
+	local clock = find_child(xml_obj, minimap, "clock_wnd")
+	local cx = num_attr(xml_obj, clock, "x")
+	local cy = num_attr(xml_obj, clock, "y")
+	if cx and cy and math.abs(cx - 0.75) <= 0.03 and math.abs(cy - 0.8) <= 0.02 then
+		set_attr(xml_obj, clock, { x = 0.73, y = 0.805 }) -- SquareDOVミニマップ枠下部の時計を左へ-0.02・下へ+0.005微調整
+	end
+end
+
+-- ===================================================================
+--  対象XMLルーティングテーブル（Anomaly バニラ由来 → GAMMA・アドオン由来）
+-- ===================================================================
+local HANDLERS = {
+	-- Anomaly バニラ由来
+	[ [[ui\maingame_pda_msg_16.xml]] ]    = patch_maingame_pda_msg,
+	[ [[ui\message_box.xml]] ]            = patch_message_box,
+	[ [[ui\message_box_16.xml]] ]         = patch_message_box,
+	[ [[ui\pda_encyclopedia_16.xml]] ]    = patch_pda_encyclopedia,
+	[ [[ui\pda_logs_16.xml]] ]            = patch_pda_logs,
+	[ [[ui\pda_relations_16.xml]] ]       = patch_pda_relations,
+	[ [[ui\pda_warfare_16.xml]] ]         = patch_pda_warfare,
+	[ [[ui\talk_16.xml]] ]                = patch_talk,
+	[ [[ui\ui_inventory_16.xml]] ]        = patch_inventory,
+	[ [[ui\ui_items_repair_16.xml]] ]     = patch_items_repair,
+	[ [[ui\ui_mm_load_dlg_16.xml]] ]      = patch_load_save_dlg,
+	[ [[ui\ui_mm_save_dlg_16.xml]] ]      = patch_load_save_dlg,
+	[ [[ui\ui_mutant_loot.xml]] ]         = patch_mutant_loot,
+	[ [[ui\ui_mutant_loot_16.xml]] ]      = patch_mutant_loot,
+	[ [[ui\utils.xml]] ]                  = patch_utils,
+	[ [[ui\utils_16.xml]] ]               = patch_utils,
+
+	-- GAMMA・アドオン由来
+	[ [[ui\pda_tasks.xml]] ]              = patch_pda_tasks,
+	[ [[ui\pda_tasks_16.xml]] ]           = patch_pda_tasks,
+	[ [[ui\ui_haru_radial_menu.xml]] ]    = patch_haru_radial_menu,
+	[ [[ui\ui_hf_placement_hud_16.xml]] ] = patch_hf_placement_hud,
+	[ [[ui\ui_wd_gui.xml]] ]              = patch_wd_gui,
+	[ [[ui\ui_wd_gui_dev.xml]] ]          = patch_wd_gui,
+	[ [[ui\zone_map_16.xml]] ]            = patch_zone_map,
+}
+
+function on_xml_read()
+	RegisterScriptCallback("on_xml_read", function(xml_file_name, xml_obj)
+		if type(xml_file_name) ~= "string" then
+			return
+		end
+		local normalized = xml_file_name:lower():gsub("/", "\\")
+		local handler = HANDLERS[normalized]
+		if handler then
+			handler(xml_obj)
+		end
+	end)
+end
