@@ -17,7 +17,7 @@
 		<text>ザトン [放棄された製材所]</text>
 	</string>
 	<string id="ui_st_abandoned_school">
-		<text>デッドシティ [文化会館]</text>
+		<text>デッドシティ [学校]</text>
 	</string>
 	<string id="ui_st_abandoned_village">
 		<text>陸軍倉庫 [Dutyの前哨基地]</text>
@@ -41,7 +41,7 @@
 		<text>ダークバレー [東の工場]</text>
 	</string>
 	<string id="ui_st_factory_complex">
-		<text>アグロプロム [工業団地]</text>
+		<text>アグロプロム [アグロプロム工場]</text>
 	</string>
 	<string id="ui_st_hermanns_bunker">
 		<text>ジュピター [ヘルマンの移動研究所]</text>
@@ -77,7 +77,7 @@
 		<text>ヤンター [サハロフの移動研究所]</text>
 	</string>
 	<string id="ui_st_skadovsk_shipwreck">
-		<text>ザトン [スカドフスク難破船]</text>
+		<text>ザトン [スカドフスク]</text>
 	</string>
 	<string id="ui_st_southern_checkpoint">
 		<text>コードン [Militaryの前哨基地]</text>
@@ -104,7 +104,7 @@
 		<text>グレートスワンプ [ポンプ場]</text>
 	</string>
 	<string id="ui_st_red_forest_old_mine">
-		<text>レッドフォレスト [坑道兵舎]</text>
+		<text>レッドフォレスト [坑道の兵舎]</text>
 	</string>
 	<string id="ui_st_village_ruins">
 		<text>グレートスワンプ [村の廃墟]</text>
@@ -115,7 +115,7 @@
 		<text>コードン [車両基地]</text>
 	</string>
 	<string id="ui_st_barricades_at_the_car">
-		<text>アグロプロム [車の障害物]</text>
+		<text>アグロプロム [要塞化された貨車]</text>
 	</string>
 	<string id="ui_st_camp_at_crane">
 		<text>チェルノブイリ原子力発電所 [クレーンの野営地]</text>
@@ -136,7 +136,7 @@
 		<text>アグロプロム [トンネル]</text>
 	</string>
 	<string id="ui_st_destroyed_bridge">
-		<text>ダークバレー [廃墟の橋]</text>
+		<text>ダークスケープ [廃墟の橋]</text>
 	</string>
 	<string id="ui_st_eastern_checkpoint">
 		<text>トラック墓地 [東の検問所]</text>
@@ -148,7 +148,7 @@
 		<text>コードン [農場]</text>
 	</string>
 	<string id="ui_st_filling_station">
-		<text>ダークバレー [ガソリンスタンド]</text>
+		<text>ダークスケープ [ガソリンスタンド]</text>
 	</string>
 	<string id="ui_st_flea_market">
 		<text>ガベージ [フリーマーケット]</text>
@@ -157,7 +157,7 @@
 		<text>ザトン [森林管理場]</text>
 	</string>
 	<string id="ui_st_halt_behind_a_dump">
-		<text>トラック墓地 [停車場]</text>
+		<text>トラック墓地 [廃棄場裏の休息所]</text>
 	</string>
 	<string id="ui_st_hideout">
 		<text>プリピャチ郊外 [隠れ家]</text>
@@ -181,19 +181,19 @@
 		<text>ガベージ [Dutyの前哨基地]</text>
 	</string>
 	<string id="ui_st_parking_at_kamaz">
-		<text>ワイルドテリトリー [駐車場]</text>
+		<text>ワイルドテリトリー [トラック横の野営地]</text>
 	</string>
 	<string id="ui_st_parking_on_a_farm">
-		<text>ダークバレー [農場の駐車場]</text>
+		<text>ダークバレー [放棄された豚舎]</text>
 	</string>
 	<string id="ui_st_parking_under_an_embankment">
 		<text>グレートスワンプ [土手の下]</text>
 	</string>
 	<string id="ui_st_pole_bandit_base">
-		<text>メドウ [Banditの野営地]</text>
+		<text>メドウ [古い駐車場]</text>
 	</string>
 	<string id="ui_st_pole_stalker_village">
-		<text>メドウ [庭のテラス]</text>
+		<text>メドウ [小さな村]</text>
 	</string>
 	<string id="ui_st_post_of_mercenaries">
 		<text>陸軍倉庫 [Mercenaryの検問所]</text>
@@ -202,7 +202,7 @@
 		<text>チェルノブイリ原子力発電所 [外庭]</text>
 	</string>
 	<string id="ui_st_small_village">
-		<text>ダークバレー [小さな村]</text>
+		<text>ダークスケープ [小さな村]</text>
 	</string>
 	<string id="ui_st_prachechnya">
 		<text>プリピャチ郊外 [コインランドリー]</text>

@@ -34,7 +34,7 @@
     <text>「蒸気」アノマリー領域</text>
   </string>
   <string id="st_zat_b101_name_land">
-    <text>沼地</text>
+    <text>製材所近くの野営地</text>
   </string>
   <string id="st_zat_waste_name_land">
     <text>「廃液」アノマリー領域</text>
@@ -52,7 +52,7 @@
     <text>「激流」アノマリー領域</text>
   </string>
   <string id="st_zat_b52_name_land">
-    <text>ドッククレーン</text>
+    <text>波止場のクレーン</text>
   </string>
   <string id="st_zat_b39_name_land">
     <text>「オークパイン」アノマリー領域</text>
@@ -82,7 +82,7 @@
     <text>冷却塔</text>
   </string>
   <string id="st_jup_b202_name_land">
-    <text>変電所</text>
+    <text>鉄道駅</text>
   </string>
   <string id="st_jup_b211_name_land">
     <text>「プラビニ」アノマリー領域</text>
@@ -124,7 +124,7 @@
     <text>「瀝青」アノマリー領域</text>
   </string>
   <string id="st_jup_b208_name_land">
-    <text>東部トンネル</text>
+    <text>東のトンネル</text>
   </string>
   <string id="st_jup_a12_name_land">
     <text>コンテナ倉庫</text>

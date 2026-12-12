@@ -1488,10 +1488,10 @@
 		<text>リマンスクへ向かう道</text>
 	</string>
 	<string id="st_dyn_l09_deadcity_daleko_5">
-		<text>放棄された集合住宅</text>
+		<text>放棄された市役所</text>
 	</string>
 	<string id="st_dyn_l09_deadcity_daleko_6">
-		<text>文化会館</text>
+		<text>学校</text>
 	</string>
 	<string id="st_dyn_l09_deadcity_daleko_7">
 		<text>寂れた離れ家</text>
@@ -1509,7 +1509,7 @@
 		<text>製材所</text>
 	</string>
 	<string id="st_dyn_zaton_daleko_4">
-		<text>アンテナ複合施設</text>
+		<text>クルーグ複合アンテナ施設</text>
 	</string>
 	<string id="st_dyn_zaton_daleko_5">
 		<text>廃棄物処理場</text>
@@ -1572,7 +1572,7 @@
 		<text>冷却塔</text>
 	</string>
 	<string id="st_dyn_jupiter_daleko_3">
-		<text>変電所</text>
+		<text>鉄道駅</text>
 	</string>
 	<string id="st_dyn_jupiter_daleko_4">
 		<text>「プラビニ」アノマリー領域</text>
@@ -1593,7 +1593,7 @@
 		<text>移動研究所</text>
 	</string>
 	<string id="st_dyn_jupiter_daleko_10">
-		<text>ヴォルホフ対空ミサイル基地</text>
+		<text>ヴォルホフ対空ミサイル施設</text>
 	</string>
 	<string id="st_dyn_jupiter_daleko_11">
 		<text>特異な果樹園</text>
@@ -1806,7 +1806,7 @@
 		<text>「超伝導体」アノマリー領域</text>
 	</string>
 	<string id="st_dyn_l10_red_forest_daleko_3">
-		<text>悪魔の野営地</text>
+		<text>共生生物の窪地</text>
 	</string>
 	<string id="st_dyn_l10_red_forest_daleko_4">
 		<text>レーダー施設へ向かう道</text>
@@ -1908,7 +1908,7 @@
 		<text>幼稚園</text>
 	</string>
 	<string id="st_dyn_pripyat_daleko_9">
-		<text>宿舎</text>
+		<text>集合住宅</text>
 	</string>
 	<string id="st_dyn_pripyat_daleko_10">
 		<text>食料品店</text>
@@ -1982,10 +1982,10 @@
 		<text>リマンスクへ続く出口付近</text>
 	</string>
 	<string id="st_dyn_l09_deadcity_blizko_5">
-		<text>放棄された集合住宅</text>
+		<text>放棄された市役所</text>
 	</string>
 	<string id="st_dyn_l09_deadcity_blizko_6">
-		<text>文化会館</text>
+		<text>学校</text>
 	</string>
 	<string id="st_dyn_l09_deadcity_blizko_7">
 		<text>寂れた離れ家の周辺</text>
@@ -2003,7 +2003,7 @@
 		<text>製材所</text>
 	</string>
 	<string id="st_dyn_zaton_blizko_4">
-		<text>アンテナ複合施設</text>
+		<text>クルーグ複合アンテナ施設</text>
 	</string>
 	<string id="st_dyn_zaton_blizko_5">
 		<text>廃棄物処理場</text>
@@ -2066,7 +2066,7 @@
 		<text>冷却塔</text>
 	</string>
 	<string id="st_dyn_jupiter_blizko_3">
-		<text>変電所</text>
+		<text>鉄道駅</text>
 	</string>
 	<string id="st_dyn_jupiter_blizko_4">
 		<text>「プラビニ」アノマリー領域</text>
@@ -2144,7 +2144,7 @@
 		<text>古い小屋</text>
 	</string>
 	<string id="st_dyn_l07_military_blizko_5">
-		<text>古い村</text>
+		<text>Dutyの前哨基地</text>
 	</string>
 	<string id="st_dyn_l07_military_blizko_6">
 		<text>デッドシティへ続く出口付近</text>
@@ -2300,7 +2300,7 @@
 		<text>「超伝導体」アノマリー領域</text>
 	</string>
 	<string id="st_dyn_l10_red_forest_blizko_3">
-		<text>悪魔の野営地</text>
+		<text>共生生物の窪地</text>
 	</string>
 	<string id="st_dyn_l10_red_forest_blizko_4">
 		<text>レーダー施設へ続く出口付近</text>
@@ -2402,7 +2402,7 @@
 		<text>幼稚園</text>
 	</string>
 	<string id="st_dyn_pripyat_blizko_9">
-		<text>宿舎</text>
+		<text>集合住宅</text>
 	</string>
 	<string id="st_dyn_pripyat_blizko_10">
 		<text>食料品店</text>
@@ -2453,7 +2453,7 @@
 		<text>古い小屋</text>
 	</string>
 	<string id="st_dyn_new_military_blizko_5">
-		<text>古い村</text>
+		<text>Dutyの前哨基地</text>
 	</string>
 	<string id="st_dyn_new_military_blizko_6">
 		<text>デッドシティへ続く出口付近</text>
@@ -11708,7 +11708,7 @@
 		<text>レーニン像は想像していたよりずっと大きいな。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l09_deadcity_6">
-		<text>Mercenaryはスポーツセンターを支配し、Banditは文化会館を占領している。</text>
+		<text>Mercenaryはスポーツセンターを支配し、Banditは学校を占領している。</text>
 	</string>
 	<string id="st_dyn_news_companion_level_l09_deadcity_7">
 		<text>この街の価値ある金品はほとんど持ち去られた。今じゃ昔の面影を残す抜け殻さ。</text>

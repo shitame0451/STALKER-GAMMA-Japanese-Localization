@@ -102,7 +102,7 @@
     <text>Mercenary基地</text>
   </string>
   <string id="cit_bandits">
-    <text>文化会館</text>
+    <text>学校</text>
   </string>
   <string id="cit_bandits_2">
     <text>寂れた離れ家</text>
@@ -243,7 +243,7 @@
     <text>門前の野営地</text>
   </string>
   <string id="red_smart_terrain_6_3">
-    <text>悪魔の野営地</text>
+    <text>共生生物の窪地</text>
   </string>
   <string id="red_smart_terrain_bridge">
     <text>リマンスクへの橋</text>

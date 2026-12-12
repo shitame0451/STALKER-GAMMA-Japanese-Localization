@@ -582,7 +582,7 @@
 		<text>デッドシティ [市街地の展望地点]</text>
 	</string>
 	<string id="st_cit_bandits_name">
-		<text>デッドシティ [文化会館]</text>
+		<text>デッドシティ [学校]</text>
 	</string>
 	<string id="st_cit_killers_name">
 		<text>デッドシティ [スポーツセンター]</text>
@@ -705,7 +705,7 @@
 		<text>レーダー施設 [犬の巣]</text>
 	</string>
 	<string id="st_red_smart_terrain_6_3_name">
-		<text>レッドフォレスト [悪魔の野営地]</text>
+		<text>レッドフォレスト [共生生物の窪地]</text>
 	</string>
 	<string id="st_red_smart_terrain_monsters_name">
 		<text>レッドフォレスト [放棄された戦車]</text>
@@ -798,7 +798,7 @@
 		<text>プリピャチ [像の近くの前哨基地]</text>
 	</string>
 	<string id="st_pri_depot_name">
-		<text>プリピャチ [バス停]</text>
+		<text>プリピャチ [バスターミナル]</text>
 	</string>
 	<string id="st_pri_smart_controler_lair2_name">
 		<text>プリピャチ [錆びたバスの近くの野営地]</text>
@@ -903,7 +903,7 @@
 		<text>プリピャチ郊外 [市街地の見張り台]</text>
 	</string>
 	<string id="st_pri_sim_5_name">
-		<text>プリピャチ郊外 [一体構造物の通路]</text>
+		<text>プリピャチ郊外 [集合住宅の通路]</text>
 	</string>
 	<string id="st_pri_a28_shop_name">
 		<text>プリピャチ郊外 [放棄された商店]</text>
@@ -945,7 +945,7 @@
 		<text>プリピャチ郊外 [百貨店]</text>
 	</string>
 	<string id="st_pri_sim_4_name">
-		<text>プリピャチ郊外 [バス停]</text>
+		<text>プリピャチ郊外 [バスターミナル]</text>
 	</string>
 	<string id="st_pri_b35_mercs_name">
 		<text>プリピャチ郊外 [集合住宅]</text>
@@ -1206,7 +1206,7 @@
 		<text>ザトン [「スカー」アノマリーの野営地]</text>
 	</string>
 	<string id="st_zat_sim_24_name">
-		<text>ザトン [河の合流地点]</text>
+		<text>ザトン [渡河点]</text>
 	</string>
 	<string id="st_zat_b5_smart_terrain_name">
 		<text>ザトン [森林管理場]</text>
@@ -1263,7 +1263,7 @@
 		<text>ザトン [岩陰の隠れ家]</text>
 	</string>
 	<string id="st_zat_b101_name">
-		<text>ザトン [危険な野営地]</text>
+		<text>ザトン [製材所近くの野営地]</text>
 	</string>
 	<string id="st_zat_sim_6_name">
 		<text>ザトン [沼地の見張り台]</text>
@@ -1533,7 +1533,7 @@
 		<text>ホテル・ポリーシャ</text>
 	</string>
 	<string id="st_big_bus_station_name">
-		<text>バス停</text>
+		<text>バスターミナル</text>
 	</string>
 	<string id="st_ds_administration_name">
 		<text>市役所</text>
@@ -1542,7 +1542,7 @@
 		<text>スポーツセンター</text>
 	</string>
 	<string id="st_ds_HoC_name">
-		<text>文化会館</text>
+		<text>学校</text>
 	</string>
 	<string id="st_lim_zastava_name">
 		<text>前哨基地</text>
@@ -1581,10 +1581,10 @@
 		<text>アグロプロム研究所</text>
 	</string>
 	<string id="st_red_crap_name">
-		<text>闇の断崖</text>
+		<text>共生生物の窪地</text>
 	</string>
 	<string id="st_red_dark_yar_name">
-		<text>闇の峡谷</text>
+		<text>闇の断崖</text>
 	</string>
 	<string id="st_red_central_mine_name">
 		<text>坑道</text>
@@ -1632,7 +1632,7 @@
 		<text>メドウ [14番食堂]</text>
 	</string>
 	<string id="st_pol_smart_terrain_1_3_name">
-		<text>メドウ [Banditの野営地]</text>
+		<text>メドウ [古い駐車場]</text>
 	</string>
 	<string id="st_pol_smart_terrain_2_1_name">
 		<text>メドウ [工場の管理所]</text>
