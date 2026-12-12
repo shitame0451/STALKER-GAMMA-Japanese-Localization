@@ -1,0 +1,64 @@
+if not wd_fonts or not wd_fonts.get_font
+or not wd_screen or not wd_screen.get_lod_scale then
+    return
+end
+
+local original_get_font = wd_fonts.get_font
+local TEXTURE = "wd\\ui\\fonts\\wd_jpn"
+wd_fonts.CJK_FONT.texture = TEXTURE
+wd_fonts.CJK_FONT.id = TEXTURE
+local SECTION = "mb_symbol_coords"
+local RECT_PATTERN = "^%s*([%d.]+)%s*,%s*([%d.]+)%s*,%s*([%d.]+)"
+local cached_font
+
+wd_fonts.get_font = function(name, ...)
+    if name ~= "wd_jpn" then
+        return original_get_font(name, ...)
+    end
+    if cached_font then
+        return cached_font
+    end
+
+    local ini_name = TEXTURE .. ".ini"
+    local path = getFS():update_path("$game_textures$", ini_name)
+    local ini = ini_file(ini_name, 1, 1, 0, path)
+    local height = ini:r_float(SECTION, "height")
+    local lod = wd_screen.get_lod_scale(TEXTURE)
+    local glyphs = {}
+    local first_code
+    for key, row in pairs(ini:dltx_get_section(SECTION)) do
+        local code = tonumber(key)
+        local x1, y1, x2 = string.match(row.value or "", RECT_PATTERN)
+        if code and code >= 0 and code < 0x10000 and x1 then
+            x1, y1, x2 = tonumber(x1), tonumber(y1), tonumber(x2)
+            local width = 1 + x2 - x1
+            glyphs[code] = { x1 * lod, y1 * lod, (x1 + width) * lod, (y1 + height) * lod, width }
+            if not first_code or code < first_code then
+                first_code = code
+            end
+        end
+    end
+    local fallback = glyphs[0x2588] or glyphs[first_code] or { 0, 0, 0, 0, 0 }
+    local ellipsis = glyphs[0x2026] and "\226\128\166" or "..."
+    glyphs[0x0020] = { 0, 0, 0, 0, 0 }
+    glyphs[0x3000] = { 0, 0, 0, 0, 0 }
+    setmetatable(glyphs, { __index = function() return fallback end })
+
+    local x_step = math.ceil(height / 2)
+    local min_advance = math.huge
+    for code, glyph in pairs(glyphs) do
+        local step = glyph[5] - 2 + ((code == 0x0020 or code == 0x3000) and x_step or 0)
+        if code >= 9 and step > 0 then min_advance = math.min(min_advance, step) end
+    end
+
+    cached_font = {
+        id = TEXTURE,
+        glyph_height = height,
+        glyphs = glyphs,
+        ellipsis = ellipsis,
+        jp_wd_mb = true,
+        x_step = x_step,
+        min_advance = min_advance,
+    }
+    return cached_font
+end

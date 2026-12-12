@@ -1,0 +1,832 @@
+if not wd_text or not wd_text.get_upper or not wd_text.measure
+or not wd_text.get_max_chars or not wd_text.ellipsize or not wd_text.new_line
+or not wd_text.wrap or not wd_text.fit_lines then
+    return
+end
+
+-- 文字の計測と描画
+local MARK_LIMIT = 9
+local RESET_BYTE = 1
+local FIT_EPSILON = 1e-9
+local NEWS_NAME_SCALE = 0.90
+local NEWS_BODY_SCALE = 1.10
+local SENDER_NAME_SCALE = 0.85
+local scratch_pos = vector2()
+local scratch_size = vector2()
+local scratch_rect = Frect()
+
+local function pack(...) return { n = select("#", ...), ... } end
+local BAD_START = {
+    [0x0020] = true, [0x3000] = true, [0xFF01] = true, [0xFF0C] = true,
+    [0xFF0E] = true, [0xFF1A] = true, [0xFF1B] = true, [0xFF1F] = true,
+    [0x2026] = true, [0x22EF] = true, [0x3002] = true, [0x3001] = true,
+    [0x0021] = true, [0x002C] = true, [0x002E] = true, [0x003A] = true,
+    [0x003B] = true, [0x003F] = true, [0x0029] = true, [0xFF09] = true,
+}
+local BAD_END = { [0x0028] = true, [0xFF08] = true, [0x4E00] = true }
+local function decode_characters(text)
+    local chars = {}
+    local position = 1
+    while position <= #text do
+        local first = string.byte(text, position)
+        if first == 0 then break end
+        local length = first < 0x80 and 1 or (first >= 0xC0 and first < 0xE0 and 2
+            or (first >= 0xE0 and first < 0xF0 and 3 or 0))
+        local code = length == 1 and first or first % (length == 2 and 32 or 16)
+        for offset = 1, length - 1 do
+            local next_byte = string.byte(text, position + offset)
+            if not next_byte or next_byte < 0x80 or next_byte >= 0xC0 then
+                length = 0
+                break
+            end
+            code = code * 64 + next_byte % 64
+        end
+        if length == 0 then
+            chars = {}
+            for index = 1, #text do
+                local byte = string.byte(text, index)
+                if byte == 0 then break end
+                chars[#chars + 1] = { code = byte, first = index, last = index }
+            end
+            return chars, true
+        end
+        chars[#chars + 1] = { code = code, first = position, last = position + length - 1 }
+        position = position + length
+    end
+    return chars, false
+end
+
+local function get_char_advance(font, code)
+    local add_space = code == 0x0020 or code == 0x3000
+    return font.glyphs[code][5] - 2 + (add_space and font.x_step or 0)
+end
+
+local function carry_colors(lines)
+    local open
+    for index, line in ipairs(lines) do
+        if open then lines[index] = open .. line end
+        for position = 1, #line do
+            local byte = string.byte(line, position)
+            if byte == 0 then break end
+            if byte < MARK_LIMIT then
+                open = byte ~= RESET_BYTE and string.char(byte) or nil
+            end
+        end
+    end
+end
+
+local original_get_upper = wd_text.get_upper
+wd_text.get_upper = function(text, ...)
+    local upper = original_get_upper(text, ...)
+    -- キリル文字や文字列の終端が関係する場合だけ読み直す
+    if not string.find(upper, "[%z\208\209\224]") then
+        return upper
+    end
+    local chars, byte_fallback = decode_characters(upper)
+    if byte_fallback then return upper end
+    local result = {}
+    for _, char in ipairs(chars) do
+        local code = char.code
+        if (code >= 0x0430 and code <= 0x044F) or code == 0x0451 then
+            code = code == 0x0451 and 0x0401 or code - 0x20
+            result[#result + 1] = string.char(0xC0 + math.floor(code / 64), 0x80 + code % 64)
+        else
+            result[#result + 1] = string.sub(upper, char.first, char.last)
+        end
+    end
+    return table.concat(result)
+end
+
+local function measure_characters(font, chars, height)
+    local width = 0
+    for _, char in ipairs(chars) do
+        if char.code >= MARK_LIMIT then
+            width = width + get_char_advance(font, char.code)
+        end
+    end
+    return width * height / font.glyph_height
+end
+
+local original_measure = wd_text.measure
+wd_text.measure = function(font, text, height, ...)
+    if not font.jp_wd_mb then
+        return original_measure(font, text, height, ...)
+    end
+    return measure_characters(font, decode_characters(text), height)
+end
+
+local original_get_max_chars = wd_text.get_max_chars
+wd_text.get_max_chars = function(font, height, width, ...)
+    if not font.jp_wd_mb then
+        return original_get_max_chars(font, height, width, ...)
+    end
+    return math.floor(width / (font.min_advance * height / font.glyph_height) + FIT_EPSILON)
+end
+
+local original_ellipsize = wd_text.ellipsize
+wd_text.ellipsize = function(font, text, height, max_width, ...)
+    if not font.jp_wd_mb then
+        return original_ellipsize(font, text, height, max_width, ...)
+    end
+    local chars = decode_characters(text)
+    if measure_characters(font, chars, height) <= max_width + FIT_EPSILON then
+        return text
+    end
+    local budget = max_width - wd_text.measure(font, font.ellipsis, height)
+    local scale = height / font.glyph_height
+    local width, stop = 0, 0
+    for _, char in ipairs(chars) do
+        local step = char.code >= MARK_LIMIT and get_char_advance(font, char.code) * scale or 0
+        if width + step > budget then break end
+        width = width + step
+        stop = char.last
+    end
+    return (string.gsub(string.sub(text, 1, stop), "%s+$", "")) .. font.ellipsis
+end
+
+local original_wrap = wd_text.wrap
+wd_text.wrap = function(font, text, height, max_width, max_chars, ...)
+    if not font.jp_wd_mb then
+        return original_wrap(font, text, height, max_width, max_chars, ...)
+    end
+    local lines = {}
+    local target = max_width * font.glyph_height / height
+    for paragraph in string.gmatch(text .. "\n", "(.-)\n") do
+        local chars = decode_characters(paragraph)
+        local last = #chars
+        while last > 0 and chars[last].code < MARK_LIMIT do last = last - 1 end
+        local width, previous, start = 0, nil, 1
+        for index, char in ipairs(chars) do
+            local code = char.code
+            if code >= MARK_LIMIT then
+                local step = get_char_advance(font, code)
+                if width + step > target and not BAD_START[code]
+                and index < last and previous and not BAD_END[previous] then
+                    lines[#lines + 1] = string.sub(paragraph, start, char.first - 1)
+                    start = char.first
+                    width = step
+                else
+                    width = width + step
+                end
+                previous = code
+            end
+        end
+        -- 明示的な空行を保持する空文字列自体は行を作らない
+        if text ~= "" then
+            lines[#lines + 1] = string.sub(paragraph, start)
+        end
+    end
+    carry_colors(lines)
+    return lines
+end
+
+local original_fit_lines = wd_text.fit_lines
+wd_text.fit_lines = function(font, text, suffix, height, max_width, max_chars, limit, ...)
+    if not font.jp_wd_mb then
+        return original_fit_lines(font, text, suffix, height, max_width, max_chars, limit, ...)
+    end
+    local whole = wd_text.wrap(font, text .. suffix, height, max_width, max_chars)
+    if #whole <= limit then return whole end
+    local wrapped = suffix == "" and whole or wd_text.wrap(font, text, height, max_width, max_chars)
+    local room = max_width - wd_text.measure(font, suffix, height)
+    wrapped[limit] = wd_text.ellipsize(font, table.concat(wrapped, "", limit), height, room) .. suffix
+    for index = #wrapped, limit + 1, -1 do wrapped[index] = nil end
+    return wrapped
+end
+
+local original_new_line = wd_text.new_line
+wd_text.new_line = function(cfg, ...)
+    if not cfg.font.jp_wd_mb then
+        return original_new_line(cfg, ...)
+    end
+    local font = cfg.font
+    local scale = cfg.height / font.glyph_height
+    local tints = cfg.tints or {}
+    local default_tint = cfg.tint or GetARGB(255, 255, 255, 255)
+    local statics, applied, glyph_marks = {}, {}, {}
+    local placed_glyphs, placed_lefts, placed_widths, visible_flags = {}, {}, {}, {}
+    local drawn = 0
+    local shown = true
+    local line = { statics = statics }
+
+    local function allocate(index)
+        local static = CUIStatic()
+        static:SetAutoDelete(true)
+        cfg.binder.set(static, font.id)
+        static:SetStretchTexture(true)
+        static:Show(false)
+        cfg.parent:AttachChild(static)
+        statics[index] = static
+        visible_flags[index] = false
+        return static
+    end
+
+    local function show_static(index, visible)
+        if visible_flags[index] ~= visible then
+            visible_flags[index] = visible
+            statics[index]:Show(visible)
+        end
+    end
+
+    local function apply_glyph_color(index)
+        local tint = tints[glyph_marks[index]] or default_tint
+        if applied[index] ~= tint then
+            applied[index] = tint
+            statics[index]:SetTextureColor(tint)
+        end
+    end
+
+    local function place_glyph(index, glyph, cursor, mark_index)
+        local static = statics[index] or allocate(index)
+        local width = glyph[5] * scale
+        if placed_glyphs[index] ~= glyph then
+            placed_glyphs[index] = glyph
+            static:SetTextureRect(scratch_rect:set(glyph[1], glyph[2], glyph[3], glyph[4]))
+        end
+        if placed_lefts[index] ~= cursor then
+            placed_lefts[index] = cursor
+            static:SetWndPos(scratch_pos:set(cursor, cfg.y))
+        end
+        if placed_widths[index] ~= width then
+            placed_widths[index] = width
+            static:SetWndSize(scratch_size:set(width, cfg.height))
+        end
+        glyph_marks[index] = mark_index
+        apply_glyph_color(index)
+        show_static(index, shown)
+    end
+
+    function line.set_text(text)
+        text = text or ""
+        if text == line.text then return end
+        line.text = text
+        local chars = decode_characters(text)
+        local cursor = cfg.x
+        if cfg.align == "center" then
+            cursor = cursor + (cfg.width - measure_characters(font, chars, cfg.height)) / 2
+        elseif cfg.align == "right" then
+            cursor = cursor + cfg.width - measure_characters(font, chars, cfg.height)
+        end
+        local count, mark_index = 0, 0
+        for _, char in ipairs(chars) do
+            local code = char.code
+            if code < MARK_LIMIT then
+                mark_index = code - RESET_BYTE
+            else
+                local glyph = font.glyphs[code]
+                if glyph[5] ~= 0 then
+                    count = count + 1
+                    place_glyph(count, glyph, cursor, mark_index)
+                end
+                cursor = cursor + get_char_advance(font, code) * scale
+            end
+        end
+        for index = count + 1, drawn do show_static(index, false) end
+        drawn = count
+    end
+
+    function line.set_tint(tint, accents)
+        if tint == default_tint and not accents then return end
+        default_tint = tint
+        tints = accents or tints
+        for index = 1, drawn do apply_glyph_color(index) end
+    end
+
+    function line.set_visible(visible)
+        shown = visible
+        for index = 1, drawn do show_static(index, visible) end
+    end
+
+    return line
+end
+
+-- 腕時計のタスク名
+do
+    local function install()
+        if not face_arcs_mono_nav or not face_arcs_mono_nav.new_screen then
+            return
+        end
+        local original_new_screen = face_arcs_mono_nav.new_screen
+        -- 腕時計のタスク名だけに日本語フォントを渡す
+        face_arcs_mono_nav.new_screen = function(ctx, ...)
+            local scoped = setmetatable({}, { __index = ctx })
+            scoped.new_text_block = function(cfg, ...)
+                local jp_cfg = {}
+                for key, value in pairs(cfg) do jp_cfg[key] = value end
+                jp_cfg.font = wd_fonts.get_font("wd_jpn")
+                return ctx.new_text_block(jp_cfg, ...)
+            end
+            return original_new_screen(scoped, ...)
+        end
+    end
+    install()
+end
+
+-- モジュール要求の表示
+do
+    local function install()
+        if not d_promin_ui or not d_promin_ui.UIPromin or not d_promin_ui.UIPromin.ensure_page then
+            return
+        end
+        local original_ensure_page = d_promin_ui.UIPromin.ensure_page
+        d_promin_ui.UIPromin.ensure_page = function(self, page_id, ...)
+            local result = pack(original_ensure_page(self, page_id, ...))
+            local page = result[1]
+            if self.theme == d_promin_config.LARGE_THEME and page_id == d_promin_config.HEALTH_PAGE
+            and page and page.kit and page.vitals.radiation.notice[1].word ~= "モジュールが必要" then
+                local radiation = page.vitals.radiation
+                local first, second = radiation.notice[1], radiation.notice[2]
+                local shown = first.shown
+                for _, line in ipairs(radiation.notice) do line.set_visible(false) end
+                local text = page.kit.jp_wd_get_kit().new_text({
+                    height = d_promin_config.get_px().h(d_promin_bio_large_baked.VITAL.notice.h),
+                })
+                text.word = "モジュールが必要"
+                text.place(first.left, (first.top + second.top) / 2)
+                radiation.notice = { text }
+                if shown then text.show(text.word, "dim") end
+            end
+            return unpack(result, 1, result.n)
+        end
+    end
+    install()
+end
+
+-- 日本語の表示部品
+do
+    local function install()
+        if not wd_panel or not wd_panel.new or not wd_fonts or not wd_fonts.get_font then
+            return
+        end
+
+        local status_labels
+
+        local function install_status_labels(kit)
+            if not d_promin_health_ui or not d_promin_health_ui.get_label_id
+            or not d_promin_health_ui.GEIGER_OFF or not d_promin_health_ui.GEIGER_STATES then
+                return
+            end
+            if not status_labels then
+                local health = d_promin_health_ui
+                local psy_resistance = "精神防護"
+                if modxml_jpn_apply_term_rules
+                and axr_main.config:r_value("mcm", "stalker_jpn/translation_mode", 0, "official") == "official" then
+                    psy_resistance = "プサイ防護"
+                end
+                local labels = {
+                    wd_bio_label_healing = "体力回復",
+                    wd_bio_label_bleed_healing = "止血効果",
+                    wd_bio_label_stamina_regen = "スタミナ回復",
+                    wd_bio_label_rad_healing = "被曝量低下",
+                    wd_bio_label_carry_weight = "最大所持重量",
+                    wd_bio_label_resistance = "ダメージ耐性",
+                    wd_bio_label_rad_protection = "放射線防護",
+                    wd_bio_label_psy_protection = psy_resistance,
+                    wd_bio_label_chem_protection = "化学防護",
+                    wd_bio_label_bleeding = "出血",
+                    wd_bio_label_weight = "所持重量",
+                    wd_bio_label_mobility_ok = "移動 · 正常",
+                    wd_bio_label_can_t_walk_stamina = "歩行不能 · スタミナ不足",
+                    wd_bio_label_can_t_walk_weight = "歩行不能 · 重量超過",
+                    wd_bio_label_can_t_walk_legs = "歩行不能 · 両脚負傷",
+                    wd_bio_label_can_t_run_leg = "走行不能 · 片脚負傷",
+                    wd_bio_label_limp = "移動 · 速度低下",
+                    wd_bio_label_can_t_sprint = "ダッシュ不能",
+                }
+                local translations = {
+                    GEIGER = "ガイガーカウンター", UNAVAILABLE = "防護値取得不可",
+                    CLEAR = "放射線未検出", ELEVATED = "放射線検出", DANGER = "危険",
+                    PROTECTION = "防護値", PROTECTED = "防護有効", EXPOSED = "防護不足",
+                }
+                for _, prefix in ipairs({ "wd_bio_label_", "wd_large_label_" }) do
+                    for _, state in pairs(health.GEIGER_STATES) do
+                        for _, label in pairs(state) do
+                            labels[health.get_label_id(label.text, prefix)] = translations[label.text] or label.text
+                        end
+                    end
+                    for _, label in pairs(health.GEIGER_OFF) do
+                        labels[health.get_label_id(label.text, prefix)] = translations[label.text] or label.text
+                    end
+                end
+                health.GEIGER_OFF.reading.value = "無効"
+                status_labels = labels
+            end
+            local labels = status_labels
+            local original_new_cell = kit.new_cell
+            kit.new_cell = function(opts, ...)
+                local text = labels[opts.label]
+                if not text then return original_new_cell(opts, ...) end
+                -- 画像に焼き込まれた状態名を日本語テキストへ置換する
+                local jp_opts = {}
+                for key, value in pairs(opts) do jp_opts[key] = value end
+                -- 文字セルを作り、グリフは表示時に確保する
+                jp_opts.label, jp_opts.chars = nil, 0
+                local cell = kit.jp_wd_get_kit().new_cell(jp_opts, ...)
+                cell.set_label = function(id, ...)
+                    return cell.set_text(assert(labels[id], "Unknown WD status label texture"), ...)
+                end
+                cell.set_text(text)
+                return cell
+            end
+        end
+
+        local original_new = wd_panel.new
+        wd_panel.new = function(cfg, ...)
+            local extra = pack(...)
+            local result = pack(original_new(cfg, ...))
+            local kit = result[1]
+            local japanese_kit
+            function kit.jp_wd_get_kit()
+                if not japanese_kit then
+                    local jp_cfg = {}
+                    for key, value in pairs(cfg) do jp_cfg[key] = value end
+                    jp_cfg.font = wd_fonts.get_font("wd_jpn")
+                    japanese_kit = original_new(jp_cfg, unpack(extra, 1, extra.n))
+                    local original_repaint = kit.repaint
+                    kit.repaint = function(...)
+                        local repainted = pack(original_repaint(...))
+                        japanese_kit.repaint(...)
+                        return unpack(repainted, 1, repainted.n)
+                    end
+                end
+                return japanese_kit
+            end
+            install_status_labels(kit)
+            return unpack(result, 1, result.n)
+        end
+    end
+    install()
+end
+
+-- ニュース表示
+do
+    local function install()
+        if not d_promin_comms_feed or not d_promin_comms_feed.new or not d_promin_comms_feed.format_more
+        or not wd_fonts or not wd_fonts.get_font then
+            return
+        end
+
+        local original_format_more = d_promin_comms_feed.format_more
+        d_promin_comms_feed.format_more = function(...)
+            return (string.gsub(original_format_more(...), " LINES$", "行"))
+        end
+        local communities = { "stalker", "dolg", "freedom", "csky", "ecolog", "killer",
+            "army", "bandit", "monolith", "greh", "renegade", "isg" }
+        local by_faction
+        local function split_sender(entry)
+            local name, faction = string.match(entry.name or "", "^(.+)（(.-)）$")
+            if not faction or not wd_comms or not wd_comms.clean_text then return end
+
+            if not by_faction then
+                by_faction = {}
+                for _, community in ipairs(communities) do
+                    for index = 1, 10 do
+                        local id = "st_dyn_news_comm_" .. community .. "_" .. index
+                        local label = wd_comms.clean_text(game.translate_string(id))
+                        if label ~= "" and label ~= id then by_faction[label] = community end
+                    end
+                end
+            end
+            local community = by_faction[faction]
+            if community and (not entry.community or entry.community == community)
+            and (not entry.faction or by_faction[entry.faction] == community) then
+                return name, entry.faction or faction, entry.community or community
+            end
+        end
+
+        local prose_marks = { "。", "、", "！", "？", "⋯", "…" }
+        local function is_heading_candidate(value)
+            local label = string.gsub(value, ":%s*$", "")
+            if label == "" then return false end
+            if string.match(label, "^[a-z0-9_]") then return false end
+            for _, mark in ipairs(prose_marks) do
+                if string.find(label, mark, 1, true) then return false end
+            end
+            -- イニシャルを含む名前は残し、文末のピリオドは文章とみなす
+            if string.sub(label, -1) == "." then return false end
+            if string.find(label, ":", 1, true) or string.find(label, ",", 1, true) then
+                return false
+            end
+            return #decode_characters(label) <= 32
+        end
+        local function is_field(value)
+            local first = string.find(value, ":", 1, true)
+            return first and is_heading_candidate(string.sub(value, 1, first - 1))
+        end
+        local function is_structured_line(value)
+            if string.match(value, "^-%s+") or string.match(value, "^%d+%.%s+")
+            or string.find(value, "https?://") or string.find(value, "•", 1, true) == 1
+            or string.find(value, "北緯", 1, true) == 1
+            or string.find(value, "東経", 1, true) == 1 then
+                return true
+            end
+            return string.find(value, "「", 1, true) == 1 and string.sub(value, -3) == "」"
+        end
+        local function reflow_news_body(text)
+            -- 支援物資の通知は周波数の前で改行する
+            if string.find(text, "にある支援物資を忘れるなよ。", 1, true) then
+                return (string.gsub(text,
+                    "(にある支援物資を忘れるなよ。)[ \t]*(周波数を)", "%1\n%2"))
+            end
+            if not string.find(text, "[\r\n]") then return text end
+            local normalized = string.gsub(string.gsub(text, "\r\n", "\n"), "\r", "\n")
+            local lines, seen, headings, fields = {}, {}, {}, 0
+            for line in string.gmatch(normalized .. "\n", "(.-)\n") do
+                local value = string.gsub(string.gsub(line, "^[ \t]+", ""), "[ \t]+$", "")
+                lines[#lines + 1] = value
+                if value ~= "" then
+                    -- 一覧・繰り返し・座標などは本文全体の改行を保持する
+                    if seen[value] or is_structured_line(value) then return text end
+                    seen[value] = true
+                    if is_field(value) then fields = fields + 1 end
+                end
+            end
+            if fields >= 2 then return text end
+            for index = 1, #lines - 1 do
+                if lines[index] ~= "" and lines[index + 1] ~= "" and is_heading_candidate(lines[index]) then
+                    headings[index] = true
+                end
+            end
+            local result = { lines[1] }
+            for index = 2, #lines do
+                local previous, line = lines[index - 1], lines[index]
+                if previous == "" or line == "" or headings[index - 1] or headings[index]
+                or string.find(line, "場所は", 1, true) == 1 then
+                    result[#result + 1] = "\n"
+                elseif string.sub(previous, -3) == "。"
+                and string.find(line, "⋯", 1, true) == 1 then
+                    -- 改行を結合するときだけ句点を除いて「⋯」の後ろに空白を置く
+                    result[#result] = string.sub(result[#result], 1, -4)
+                    line = string.gsub(line, "^⋯[ \t]*", "⋯ ", 1)
+                elseif string.find(previous, "⋯$") then
+                    result[#result + 1] = " "
+                elseif string.match(previous, "[A-Za-z0-9_]$")
+                and string.match(line, "^[A-Za-z0-9_]") then
+                    result[#result + 1] = " "
+                end
+                result[#result + 1] = line
+            end
+            return table.concat(result)
+        end
+
+        local original_new = d_promin_comms_feed.new
+        d_promin_comms_feed.new = function(cfg, ...)
+            local jp_cfg = {}
+            for key, value in pairs(cfg) do jp_cfg[key] = value end
+            jp_cfg.font = wd_fonts.get_font("wd_jpn")
+            local result = pack(original_new(jp_cfg, ...))
+            local feed = result[1]
+            local original_set_messages = feed.set_messages
+            local copies = {}
+            feed.set_messages = function(messages, ...)
+                local display, next_copies = {}, {}
+                for index, entry in ipairs(messages) do
+                    local cached = copies[entry]
+                    if not cached or cached.source ~= entry.text then
+                        cached = { source = entry.text,
+                            text = reflow_news_body(entry.text) }
+                    end
+                    next_copies[entry] = cached
+                    local name, faction, community = split_sender(entry)
+                    if not name and cached.text == entry.text then
+                        display[index] = entry
+                    else
+                        local copy = cached.entry or {}
+                        for key in pairs(copy) do copy[key] = nil end
+                        for key, value in pairs(entry) do copy[key] = value end
+                        copy.text = cached.text
+                        if name then
+                            copy.name, copy.faction, copy.community = name, faction, community
+                        end
+                        cached.entry = copy
+                        display[index] = copy
+                    end
+                end
+                copies = next_copies
+                return original_set_messages(display, ...)
+            end
+            return unpack(result, 1, result.n)
+        end
+    end
+    install()
+end
+
+-- ニュース一覧
+do
+    local function install()
+        if not d_promin_comms_rows_ui or not d_promin_comms_rows_ui.new
+        or not wd_panel or not wd_panel.new then
+            return
+        end
+        do
+            -- 大型テーマの描画・折り返し・スクロールに同じ寸法を使う
+            local layout = d_promin_comms_rows_ui.LAYOUTS[d_promin_config.LARGE_THEME]
+            local old_body_h, old_name_h = layout.text.h, layout.head.h
+            layout.text.h = old_body_h * NEWS_BODY_SCALE
+            layout.row_h = layout.row_h + layout.text.h - old_body_h
+            layout.pools.rows = math.floor(layout.view.h / layout.row_h)
+            layout.head.h = old_name_h * NEWS_NAME_SCALE
+            layout.head.inset = layout.head.inset + (old_name_h - layout.head.h) / 2
+        end
+
+        local original_new = d_promin_comms_rows_ui.new
+        d_promin_comms_rows_ui.new = function(kit, parent, row_chars, layout, ...)
+            local jp = kit.jp_wd_get_kit()
+            local scoped = setmetatable({}, { __index = jp })
+            local created = 0
+            scoped.new_text = function(opts, ...)
+                created = created + 1
+                if created <= layout.pools.rules or opts.align == "right" then
+                    return kit.new_text(opts, ...)
+                end
+                return jp.new_text(opts, ...)
+            end
+            local result = pack(original_new(scoped, parent, row_chars, layout, ...))
+            local rows = result[1]
+            local time_measure_pending = false
+            for _, head in ipairs(rows.heads) do
+                local original_show = head.time.show
+                head.time.show = function(...)
+                    local shown = pack(original_show(...))
+                    time_measure_pending = true
+                    return unpack(shown, 1, shown.n)
+                end
+            end
+
+            local original_render = rows.render
+            rows.render = function(view, ...)
+                local rule_labels = {}
+                for _, block in ipairs(view.blocks) do
+                    if block.kind == "rule" then rule_labels[block.label] = true end
+                end
+                local original_measure = wd_text.measure
+                wd_text.measure = function(font, text, height, ...)
+                    if font == jp.font then
+                        if time_measure_pending then
+                            time_measure_pending = false
+                            return original_measure(kit.font, text, height, ...)
+                        end
+                        -- 区切りラベルの幅も元フォントで計測する
+                        if height == layout.rule.label_h and rule_labels[text] then
+                            return original_measure(kit.font, text, height, ...)
+                        end
+                    end
+                    return original_measure(font, text, height, ...)
+                end
+                local rendered = pack(pcall(original_render, view, ...))
+                wd_text.measure = original_measure
+                time_measure_pending = false
+                if not rendered[1] then error(rendered[2], 0) end
+                return unpack(rendered, 2, rendered.n)
+            end
+            return unpack(result, 1, result.n)
+        end
+    end
+    install()
+end
+
+-- 地図のラベル
+do
+    local function install()
+        if not d_promin_nav_overlay_ui or not d_promin_nav_overlay_ui.new
+        or not wd_panel or not wd_panel.new then
+            return
+        end
+
+        local original_new = d_promin_nav_overlay_ui.new
+        d_promin_nav_overlay_ui.new = function(kit, screen, link_layer, layout, ...)
+            local jp = kit.jp_wd_get_kit()
+            -- 地図ラベルは日本語、縮尺セルは元フォント
+            local scoped = setmetatable({ new_cell = kit.new_cell }, { __index = jp })
+            return original_new(scoped, screen, link_layer, layout, ...)
+        end
+    end
+    install()
+end
+
+-- ナビの情報欄
+do
+    local function install()
+        if not d_promin_nav_sidebar_ui or not d_promin_nav_sidebar_ui.new then
+            return
+        end
+        local original_new = d_promin_nav_sidebar_ui.new
+        d_promin_nav_sidebar_ui.new = function(kit, layout, ...)
+            local jp = kit.jp_wd_get_kit()
+            local scoped = setmetatable({ font = jp.font, measure = jp.measure }, { __index = kit })
+            local fitted
+            scoped.fit = function(text, width, height, ...)
+                local result = jp.fit(text, width, height, ...)
+                fitted = { text = text, width = width, height = height, result = result }
+                return result
+            end
+            scoped.new_cell = function(opts, ...)
+                local text_kit = opts.chars and opts.align ~= "center" and jp or kit
+                local cell = text_kit.new_cell(opts, ...)
+                if opts.chars then
+                    local original_set_text = cell.set_text
+                    cell.set_text = function(text, ...)
+                        -- 距離・周波数は省略前の原文から元フォントで再計測する
+                        local request = fitted
+                        fitted = nil
+                        if text_kit == kit and request and text == request.result
+                        and request.height == cell.text_h
+                        and request.width == cell.rect[3] - 2 * kit.style.pad then
+                            text = kit.fit(request.text, request.width, request.height)
+                        end
+                        return original_set_text(text, ...)
+                    end
+                end
+                return cell
+            end
+            local result = pack(original_new(scoped, layout, ...))
+            local sidebar = result[1]
+            local targets = {
+                [sidebar.artifacts.name] = { ["NEARBY ARTIFACTS"] = "周辺のアーティファクト" },
+            }
+            for _, cell in ipairs(sidebar.titles) do
+                targets[cell] = { ["NO TRACKED TASK"] = "追跡中のタスクなし" }
+            end
+            for _, cell in ipairs(sidebar.artifacts.slots) do
+                targets[cell] = { UNAVAILABLE = "利用不可", ["NOTHING NEARBY"] = "検出なし" }
+            end
+            for _, stop in ipairs(sidebar.route.stops) do
+                targets[stop.name] = { OBJECTIVE = "目的地" }
+            end
+            for cell, translations in pairs(targets) do
+                local original_set_text = cell.set_text
+                cell.set_text = function(text, ...)
+                    -- 英語ラベルの省略前に翻訳し、日本語の幅で収める
+                    local source = fitted and text == fitted.result and fitted.text or text
+                    local translated = translations[source]
+                    if translated then
+                        text = jp.fit(translated, cell.rect[3] - 2 * kit.style.pad, cell.text_h)
+                    end
+                    return original_set_text(text, ...)
+                end
+            end
+            return unpack(result, 1, result.n)
+        end
+    end
+    install()
+end
+
+-- 送信者の情報欄
+do
+    local function install()
+        if not d_promin_comms_sidebar_ui or not d_promin_comms_sidebar_ui.new then
+            return
+        end
+        -- 大型テーマの名前だけを縮小する
+        local name = d_promin_comms_sidebar_ui.LAYOUTS[d_promin_config.LARGE_THEME].name
+        name.h = name.h * SENDER_NAME_SCALE
+        local original_new = d_promin_comms_sidebar_ui.new
+        d_promin_comms_sidebar_ui.new = function(kit, layout, ...)
+            local jp = kit.jp_wd_get_kit()
+            local scoped = setmetatable({}, { __index = jp })
+            scoped.fit = function(text, width, height, ...)
+                local split = string.find(text, " \183 ", 1, true)
+                if split then
+                    local prefix = string.sub(text, 1, split + 2)
+                    return prefix .. jp.fit(string.sub(text, split + 3),
+                        width - kit.measure(prefix, height), height, ...)
+                end
+                return jp.fit(text, width, height, ...)
+            end
+            local created = 0
+            scoped.new_text = function(opts, ...)
+                created = created + 1
+                if created <= 3 then return jp.new_text(opts, ...) end
+                -- チャンネルと中点は元フォント、後続の地名は日本語フォント
+                if created == 4 then
+                    local prefix = kit.new_text(opts, ...)
+                    local location = jp.new_text(opts, ...)
+                    local left, top, prefix_width = 0, 0, 0
+                    local text = { prefix = prefix, location = location, line = location.line }
+                    function text.place(x, y)
+                        left, top = x, y
+                        prefix.place(x, y)
+                        location.place(x + prefix_width, y)
+                    end
+                    function text.show(value, ...)
+                        local split = string.find(value, " \183 ", 1, true)
+                        local label = split and string.sub(value, 1, split + 2) or value
+                        local name = split and string.sub(value, split + 3) or ""
+                        prefix_width = kit.measure(label, opts.height)
+                        prefix.show(label, ...)
+                        location.place(left + prefix_width, top)
+                        location.show(name, ...)
+                    end
+                    function text.set_visible(flag)
+                        prefix.set_visible(flag)
+                        location.set_visible(flag)
+                    end
+                    return text
+                end
+                return kit.new_text(opts, ...)
+            end
+            return original_new(scoped, layout, ...)
+        end
+    end
+    install()
+end

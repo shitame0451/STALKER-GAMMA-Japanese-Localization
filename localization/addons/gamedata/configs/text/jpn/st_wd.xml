@@ -12,7 +12,7 @@
 		<text>Wearable Devices</text>
 	</string>
 	<string id="ui_mcm_wd_hold_key">
-		<text>デバイスを確認（Wearable Devices）</text>
+		<text>デバイスの確認 (Wearable Devices)</text>
 	</string>
 	<string id="ui_mcm_wd_hold_key_desc">
 		<text>タップ: Prominを確認\n長押し: 腕時計を確認</text>
@@ -27,7 +27,7 @@
 		<text>デバイス確認の操作方法（トグル／長押し）を入れ替える</text>
 	</string>
 	<string id="ui_mcm_wd_gui_key">
-		<text>設定画面を開く（Wearable Devices）</text>
+		<text>設定画面の開閉 (Wearable Devices)</text>
 	</string>
 	<string id="ui_mcm_wd_gui_key_desc">
 		<text>Wearable Devicesの設定画面を開く／閉じる。</text>
@@ -188,11 +188,11 @@
 		%c[d_cyan] • %c[pda_white]アノマリーおよびアーティファクトの探知\n
 		</text>
 	</string>
-	<string id="st_attach_vektor">
-		<text>ブレーサーに取り付ける</text>
+	<string id="st_wear_vektor">
+		<text>身に付ける</text>
 	</string>
-	<string id="st_detach_vektor">
-		<text>ブレーサーから取り外す</text>
+	<string id="st_take_off_vektor">
+		<text>取り外す</text>
 	</string>
 
 	<!-- Ulman's Watch -->
@@ -208,11 +208,11 @@
 		%c[d_cyan] • %c[pda_white]ガスマスクフィルターの残り時間\n
 		</text>
 	</string>
-	<string id="st_attach_metro_watch">
-		<text>ブレーサーに取り付ける</text>
+	<string id="st_wear_metro_watch">
+		<text>身に付ける</text>
 	</string>
-	<string id="st_detach_metro_watch">
-		<text>ブレーサーから取り外す</text>
+	<string id="st_take_off_metro_watch">
+		<text>取り外す</text>
 	</string>
 
 	<!-- Glowstick -->
@@ -246,6 +246,9 @@
 	</string>
 	<string id="st_wd_customize_not_registered">
 		<text>デバイスが登録されていない</text>
+	</string>
+	<string id="st_wd_customize_no_promin">
+		<text>先にブレーサーへProminを取り付ける必要がある</text>
 	</string>
 	<string id="st_wd_customize_module_locked">
 		<text>このデバイスには対応していない</text>

@@ -1,0 +1,346 @@
+-- wd_gui.script
+
+if not wd_gui
+or not wd_gui.UIWdGui
+or not wd_gui.register_device
+or not wd_gui.register_tab
+or not wd_gui.register_global_toggle
+or not wd_gui.get_field_text
+then
+	return
+end
+
+-- ===================================================================
+--  翻訳モード判定（公式準拠時は「プサイ」、有志準拠時は「精神」）
+-- ===================================================================
+local function is_official_mode()
+	return modxml_jpn_apply_term_rules
+		and axr_main
+		and axr_main.config
+		and axr_main.config:r_value("mcm", "stalker_jpn/translation_mode", 0, "official") == "official"
+end
+
+-- ===================================================================
+--  Wearable Devices 設定GUIの表示文言辞書
+--  内部ID・保存キーには一切触れず、画面表示用ラベルのみ日本語化
+-- ===================================================================
+local LABELS = {
+	-- デバイス／カテゴリタブ
+	["HUD"]                = "HUD",
+	["L-Hand"]             = "左手",
+	["R-Hand"]             = "右手",
+	["Anim Speed"]         = "動作速度",
+	["Audio"]              = "音声",
+	["Bracer"]             = "ブレーサー",
+	["Promin"]             = "Promin",
+	["Watch"]              = "腕時計",
+	["Vektor"]             = "Vektor",
+	["Glowstick"]          = "グロースティック",
+	["Glow"]               = "発光",
+	["Dev"]                = "開発",
+
+	-- サブタブ／セクション見出し
+	["Hand"]               = "手位置",
+	["Bracer Position"]    = "ブレーサー位置",
+	["Device Position"]    = "本体位置",
+	["Display Position"]   = "画面位置",
+	["Watch Position"]     = "腕時計位置",
+	["Position"]           = "位置",
+	["Display"]            = "画面",
+	["Appearance"]         = "外観",
+	["Emblem"]             = "エンブレム",
+	["Map"]                = "マップ",
+	["Watch Glow"]         = "腕時計発光",
+	["Rad LED"]            = "放射線LED",
+	["Anomaly LED"]        = "アノマリーLED",
+	["Screen Glow"]        = "画面発光",
+	["Screen Offset"]      = "画面位置",
+	["Vektor LEDs"]        = "Vektor LED",
+
+	-- ポーズ切替ボタン
+	["Default"]            = "標準",
+
+	-- HUD・グローバルチェックボックス
+	["Minimap"]                   = "ミニマップ",
+	["Radiation bar"]             = "放射線バー",
+	["Fire mode"]                 = "射撃モード",
+	["Ammo counter"]              = "残弾表示",
+	["Status Icons"]              = "ステータスアイコン",
+	["Companions"]                = "コンパニオン",
+	["Health/BHS"]                = "体力 / BHS",
+	["Health/BHS inventory only"] = "体力 / BHS（インベントリのみ）",
+	["NPC Identification"]        = "NPC識別表示",
+	["Radio Messages"]            = "無線メッセージ",
+	["Air filter condition"]      = "フィルター残量",
+	["Use saved positions"]       = "保存位置を使用",
+
+	-- 武器グループ／カラーピッカー（btn_pick幅52に収まる簡潔表記）
+	["Pistols"]            = "拳銃",
+	["SMGs"]               = "SMG",
+	["Shotguns"]           = "SG",
+	["Rifles"]             = "小銃",
+	["Snipers"]            = "狙撃",
+	["Other"]              = "その他",
+	["FACTION ICON"]       = "派閥色",
+
+	-- 行見出し（cap_r幅84に収まる簡潔表記）
+	["Theme"]                   = "テーマ",
+	["Brightness"]              = "明るさ",
+	["Gauge"]                   = "ゲージ",
+	["Skin"]                    = "スキン",
+	["Nixie color"]             = "ニキシー色",
+	["Clock"]                   = "時計表示",
+	["Date & time"]             = "時刻ソース",
+	["Time format"]             = "時刻形式",
+	["Position along forearm"]  = "前腕の位置",
+	["Keep watch always visible"] = "腕時計を常に表示",
+	["Roll"]                    = "傾き",
+	["Scale"]                   = "サイズ",
+	["Bracer scale"]            = "装着サイズ",
+	["Position x"]              = "位置 X",
+	["Position y"]              = "位置 Y",
+	["Position z"]              = "位置 Z",
+	["Offset x"]                = "位置 X",
+	["Offset y"]                = "位置 Y",
+	["Offset z"]                = "位置 Z",
+	["Pitch (X)"]               = "ピッチ (X)",
+	["Yaw (Y)"]                 = "ヨー (Y)",
+	["Roll (Z)"]                = "ロール (Z)",
+	["Red"]                     = "赤",
+	["Green"]                   = "緑",
+	["Blue"]                    = "青",
+	["Range"]                   = "範囲",
+	["Anomaly"]                 = "アノマリー音",
+	["Artefact"]                = "AF探知音",
+	["Bleeding"]                = "出血警告音",
+	["Weapon <-> Promin"]       = "武器-Promin",
+	["Weapon <-> Watch"]        = "武器-腕時計",
+	["Promin <-> Watch"]        = "Promin-腕時計",
+	["Promin x"]                = "Promin X",
+	["Promin y"]                = "Promin Y",
+	["Promin z"]                = "Promin Z",
+	["Vektor x"]                = "Vektor X",
+	["Vektor y"]                = "Vektor Y",
+	["Vektor z"]                = "Vektor Z",
+	["Anomaly x"]               = "アノマリー X",
+	["Anomaly y"]               = "アノマリー Y",
+	["Anomaly z"]               = "アノマリー Z",
+	["Rad x"]                   = "放射線 X",
+	["Rad y"]                   = "放射線 Y",
+	["Rad z"]                   = "放射線 Z",
+
+	-- サイクル選択肢（テーマ・時刻・ゲージ・スキン・ニキシー色・エンブレム）
+	["None"]               = "なし",
+	["Actor Faction"]      = "自派閥",
+	["Default Large"]      = "標準（大）",
+	["In-game"]            = "ゲーム内",
+	["System"]             = "PC時刻",
+	["24h"]                = "24時間",
+	["12h"]                = "12時間",
+	["Classic"]            = "クラシック",
+	["Arcs Monochromatic"] = "モノクロアーク",
+	["Dynamic"]            = "自動",
+	["Stamina"]            = "スタミナ",
+	["Toxic Air"]          = "毒気",
+	["Health"]             = "体力",
+	["Regular"]            = "通常",
+	["Black"]              = "ブラック",
+	["Time"]               = "時刻",
+	["Filter time"]        = "フィルター残量",
+	["Violet"]             = "バイオレット",
+	["Toxic"]              = "トキシック",
+	["Ember"]              = "エンバー",
+	["Inferno"]            = "インフェルノ",
+	["Blood Moon"]         = "ブラッドムーン",
+	["Radium"]             = "ラジウム",
+	["Glacier"]            = "グレイシャー",
+	["Midnight"]           = "ミッドナイト",
+	["Ultraviolet"]        = "ウルトラバイオレット",
+}
+
+local FACTION_LABELS_OFFICIAL = {
+	["Loners"]      = "ローナー",
+	["Bandits"]     = "バンディット",
+	["Clear Sky"]   = "クリアスカイ",
+	["Duty"]        = "デューティー",
+	["Freedom"]     = "フリーダム",
+	["Mercenaries"] = "傭兵",
+	["Military"]    = "軍",
+	["Ecologists"]  = "エコロジスト",
+	["Monolith"]    = "モノリス",
+	["Sin"]         = "シン",
+	["Renegades"]   = "レネゲード",
+	["ISG"]         = "UNISG",
+}
+
+local FACTION_LABELS_COMMUNITY = {
+	["Loners"]      = "Loner",
+	["Bandits"]     = "Bandit",
+	["Clear Sky"]   = "Clear Sky",
+	["Duty"]        = "Duty",
+	["Freedom"]     = "Freedom",
+	["Mercenaries"] = "Mercenary",
+	["Military"]    = "Military",
+	["Ecologists"]  = "Ecologist",
+	["Monolith"]    = "モノリス",
+	["Sin"]         = "Sin",
+	["Renegades"]   = "Renegade",
+	["ISG"]         = "UNISG",
+}
+
+local function translate_label(text)
+	if type(text) ~= "string" then
+		return text
+	end
+	if text == "Psy bar" then
+		return is_official_mode() and "プサイバー" or "精神バー"
+	end
+	local faction_map = is_official_mode() and FACTION_LABELS_OFFICIAL or FACTION_LABELS_COMMUNITY
+	if faction_map[text] then
+		return faction_map[text]
+	end
+	return LABELS[text] or text
+end
+
+local function translate_rows(rows)
+	if type(rows) ~= "table" then
+		return rows
+	end
+	local out = {}
+	for i, row in ipairs(rows) do
+		if type(row) == "table" and type(row[4]) == "string" then
+			out[i] = { row[1], row[2], row[3], translate_label(row[4]) }
+		else
+			out[i] = row
+		end
+	end
+	return out
+end
+
+local function translate_options(options)
+	if type(options) ~= "table" then
+		return options
+	end
+	local out = {}
+	for i, entry in ipairs(options) do
+		if type(entry) == "table" and type(entry.label) == "string" then
+			local copy = {}
+			for k, v in pairs(entry) do
+				copy[k] = v
+			end
+			copy.label = translate_label(entry.label)
+			out[i] = copy
+		else
+			out[i] = entry
+		end
+	end
+	return out
+end
+
+-- ===================================================================
+--  登録フック（デバイス／タブ／HUDトグルの表示ラベルを日本語化）
+-- ===================================================================
+local original_register_device = wd_gui.register_device
+wd_gui.register_device = function(spec, ...)
+	if type(spec) == "table" and type(spec.label) == "string" then
+		spec.label = translate_label(spec.label)
+	end
+	return original_register_device(spec, ...)
+end
+
+local original_register_tab = wd_gui.register_tab
+wd_gui.register_tab = function(spec, ...)
+	if type(spec) == "table" then
+		if type(spec.label) == "string" then
+			spec.label = translate_label(spec.label)
+		elseif type(spec.label) == "function" then
+			local orig_label_fn = spec.label
+			spec.label = function(...)
+				return translate_label(orig_label_fn(...))
+			end
+		end
+
+		if type(spec.rows) == "table" then
+			spec.rows = translate_rows(spec.rows)
+		elseif type(spec.rows) == "function" then
+			local orig_rows_fn = spec.rows
+			spec.rows = function(...)
+				return translate_rows(orig_rows_fn(...))
+			end
+		end
+
+		if type(spec.picker) == "table" then
+			if type(spec.picker.options) == "table" then
+				spec.picker.options = translate_options(spec.picker.options)
+			elseif type(spec.picker.options) == "function" then
+				local orig_opts_fn = spec.picker.options
+				spec.picker.options = function(...)
+					return translate_options(orig_opts_fn(...))
+				end
+			end
+			if type(spec.picker.rows) == "function" then
+				local orig_picker_rows = spec.picker.rows
+				spec.picker.rows = function(...)
+					return translate_rows(orig_picker_rows(...))
+				end
+			end
+		end
+	end
+	return original_register_tab(spec, ...)
+end
+
+local original_register_global_toggle = wd_gui.register_global_toggle
+wd_gui.register_global_toggle = function(spec, ...)
+	if type(spec) == "table" and type(spec.label) == "string" then
+		spec.label = translate_label(spec.label)
+	end
+	return original_register_global_toggle(spec, ...)
+end
+
+-- ===================================================================
+--  サイクル選択値の日本語化（数値・%・mm表記はそのまま通過）
+-- ===================================================================
+local original_get_field_text = wd_gui.get_field_text
+wd_gui.get_field_text = function(name, comp, ...)
+	local text = original_get_field_text(name, comp, ...)
+	return translate_label(text)
+end
+
+-- ===================================================================
+--  UIWdGui:refresh_title / refresh_pose_buttons （タイトル・ポーズボタン）
+-- ===================================================================
+if wd_gui.UIWdGui.refresh_title then
+	local original_refresh_title = wd_gui.UIWdGui.refresh_title
+	wd_gui.UIWdGui.refresh_title = function(self, ...)
+		local res = original_refresh_title(self, ...)
+		if self and self.title and self.title.TextControl then
+			local dev = wd_gui.is_dev_mode and wd_gui.is_dev_mode()
+			self.title:TextControl():SetText(dev and "Wearable Devices 設定 (Dev)" or "Wearable Devices 設定")
+		end
+		return res
+	end
+end
+
+if wd_gui.UIWdGui.refresh_pose_buttons then
+	local original_refresh_pose_buttons = wd_gui.UIWdGui.refresh_pose_buttons
+	wd_gui.UIWdGui.refresh_pose_buttons = function(self, ...)
+		local res = original_refresh_pose_buttons(self, ...)
+		if self and self.pose_buttons then
+			for _, button in ipairs(self.pose_buttons) do
+				if button and button.TextControl then
+					local ctrl = button:TextControl()
+					local current = ctrl:GetText()
+					if type(current) == "string" and current ~= "" then
+						local inner = current:match("^%[(.-)%]$")
+						if inner then
+							ctrl:SetText("[" .. translate_label(inner) .. "]")
+						else
+							ctrl:SetText(translate_label(current))
+						end
+					end
+				end
+			end
+		end
+		return res
+	end
+end
