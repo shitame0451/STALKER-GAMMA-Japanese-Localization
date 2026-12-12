@@ -23,4 +23,19 @@
     <string id="ui_mcm_craft_from_stashes_artefact_high_priority_desc">
 		<text>アーティファクトを素材として消費する際、効率値が高いものから優先的に使用するようになります。なお、特殊能力が付いたアーティファクトは対象外です。</text>
 	</string>
+	<string id="ui_mcm_craft_from_stashes_ammo_source">
+		<text>使用する弾薬の優先順</text>
+	</string>
+	<string id="ui_mcm_craft_from_stashes_ammo_source_desc">
+		<text>クラフト時にどの弾薬箱から優先して消費するかを設定します。「少ない箱を優先」にすると、満タンの弾薬箱を最も多く残せます。</text>
+	</string>
+	<string id="ui_mcm_lst_craft_from_stashes_ammo_inventory">
+		<text>インベントリを優先</text>
+	</string>
+	<string id="ui_mcm_lst_craft_from_stashes_ammo_smallest">
+		<text>少ない箱を優先</text>
+	</string>
+	<string id="ui_mcm_lst_craft_from_stashes_ammo_stash">
+		<text>スタッシュを優先</text>
+	</string>
 </string_table>

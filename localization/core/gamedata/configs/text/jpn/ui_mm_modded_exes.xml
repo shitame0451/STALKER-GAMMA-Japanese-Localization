@@ -1,0 +1,1599 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+
+<string_table>
+	<string id="ui_mm_title_modded_exes">
+		<text>Modded Exes</text>
+	</string>
+	<string id="ui_mm_menu_modded_exes">
+		<text>Modded Exes</text>
+	</string>
+
+	<string id="ui_mm_video_basic_monitor">
+		<text>モニター</text>
+	</string>
+
+	<string id="ui_mm_video_weather_persistent_weather">
+		<text>天候の保持</text>
+	</string>
+	<string id="ui_mm_video_weather_persistent_weather_desc">
+		<text>現在の天候状態を保存し、ロード時に同じ状態で再現します。</text>
+	</string>
+
+	<string id="ui_mm_lst_ON">
+		<text>オン</text>
+	</string>
+	<string id="ui_mm_lst_OFF">
+		<text>オフ</text>
+	</string>
+
+	<string id="ui_mm_modded_exes_color_a">
+		<text>不透明度</text>
+	</string>
+	<string id="ui_mm_modded_exes_color_r">
+		<text>赤</text>
+	</string>
+	<string id="ui_mm_modded_exes_color_g">
+		<text>緑</text>
+	</string>
+	<string id="ui_mm_modded_exes_color_b">
+		<text>青</text>
+	</string>
+
+	<!-- Visual -->
+	<string id="ui_mm_menu_visual">
+		<text>ビジュアル</text>
+	</string>
+
+	<!-- Graphics -->
+	<string id="ui_mm_menu_graphics">
+		<text>グラフィック</text>
+	</string>
+	<string id="ui_mm_graphics_modded_exes">
+		<text>グラフィック</text>
+	</string>
+	<string id="ui_mm_ssfx_grass_shadows_x">
+		<text>草の影カスケード数</text>
+	</string>
+	<string id="ui_mm_ssfx_grass_shadows_y">
+		<text>草の影のフェード距離</text>
+	</string>
+	<string id="ui_mm_ssfx_grass_shadows_z">
+		<text>草の影の描画距離</text>
+	</string>
+	<string id="ui_mm_ssfx_grass_shadows_w">
+		<text>未使用</text>
+	</string>
+
+	<string id="ui_mm_modded_exes_visual_graphics_g_wallmark_range_static">
+		<text>静的オブジェクトの弾痕・デカール範囲 (g_wallmark_range_static)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_graphics_g_wallmark_range_skeleton">
+		<text>スケルタルモデルの弾痕・デカール範囲 (g_wallmark_range_skeleton)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_graphics_r_wallmarks_ssa_k">
+		<text>弾痕・デカールの画面面積しきい値 (r_wallmarks_ssa_k)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_graphics_r_wallmarks_ssa_k_desc">
+		<text>値を大きくすると描画距離が短くなります。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_graphics_r_wallmarks_static">
+		<text>静的オブジェクトにデカールを表示 (r_wallmarks_static)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_graphics_r_wallmarks_dynamic">
+		<text>動的オブジェクトにデカールを表示 (r_wallmarks_dynamic)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_graphics_r__blood_decals_on_objects">
+		<text>生物に追加の血痕デカールを表示 (r__blood_decals_on_objects)</text>
+	</string>
+
+	<string id="ui_mm_modded_exes_visual_graphics_r__rain_exp">
+		<text>雨粒の蓄積量 (r__rain_exp)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_graphics_r__rain_exp_desc">
+		<text>天候の雨量に応じて雨粒密度が増える速さです。値を大きくすると蓄積が少なくなります。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_graphics_r__rain_k">
+		<text>雨量補正 (r__rain_k)</text>
+	</string>
+
+	<string id="ui_mm_modded_exes_visual_graphics_r__ssa_discard">
+		<text>オブジェクトの画面面積しきい値 (r__ssa_discard)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_graphics_r__ssa_discard_desc">
+		<text>値を大きくするとオブジェクトの描画距離が短くなります。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_graphics_r__ssa_discard_exp">
+		<text>オブジェクト画面面積しきい値の指数 (r__ssa_discard_exp)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_graphics_r__ssa_discard_exp_desc">
+		<text>描画距離のカットオフを微調整します。値を小さくすると近距離オブジェクトの密度が上がり、大きくすると下がります。全体の描画距離には影響しません。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_graphics_r__ssa_discard_fade_k">
+		<text>オブジェクト画面面積しきい値のフェード係数 (r__ssa_discard_fade_k)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_graphics_r__ssa_discard_fade_k_desc">
+		<text>描画距離のカットオフを微調整します。値を大きくするとオブジェクトのフェードアウトが強まり、大きなオブジェクトが早い段階で描画されなくなります。全体の描画距離に影響します。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_graphics_r2_shadow_lod_min">
+		<text>ライト描画のカットオフ (r2_shadow_lod_min)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_graphics_r2_shadow_lod_min_desc">
+		<text>値を大きくするとライトが早い段階で描画されなくなります。</text>
+	</string>
+
+	<string id="ui_mm_modded_exes_visual_graphics_r__actor_shadow_in_demo_record">
+		<text>demo_record中にプレイヤーの影を表示 (r__actor_shadow_in_demo_record)</text>
+	</string>
+
+	<string id="ui_mm_modded_exes_visual_graphics_g_use_non_linear_inertia">
+		<text>移動時の非線形アニメーション慣性 (g_use_non_linear_inertia)</text>
+	</string>
+
+	<string id="ui_mm_modded_exes_visual_graphics_pfx_volumetric_mode">
+		<text>.PEAK ボリューメトリックライト (pfx_volumetric_mode)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_graphics_pfx_volumetric_mode_desc">
+		<text>.peak シェーダーMODが必要です。リンク: https://www.moddb.com/mods/stalker-anomaly/addons/peak-volumetrics-1-1</text>
+	</string>
+
+	<!-- UI/HUD -->
+
+	<string id="ui_mm_menu_ui_hud">
+		<text>UI/HUD</text>
+	</string>
+
+	<string id="ui_mm_ui_hud_modded_exes">
+		<text>UI/HUD</text>
+	</string>
+	
+	<string id="ui_mm_modded_exes_visual_ui_hud_g_draw_pickup_item_names">
+		<text>拾えるアイテム名を表示 (g_draw_pickup_item_names)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_ui_hud_use_english_text_for_missing_translations">
+		<text>未翻訳テキストに英語を使用 (use_english_text_for_missing_translations)</text>
+	</string>
+
+	<!-- Crosshair -->
+	<string id="ui_mm_crosshair_modded_exes">
+		<text>クロスヘア</text>
+	</string>
+	<string id="ui_mm_menu_crosshair">
+		<text>クロスヘア</text>
+	</string>
+
+	<string id="ui_mm_camera_modded_exes">
+		<text>カメラ</text>
+	</string>
+
+	<string id="ui_mm_weapon_modded_exes">
+		<text>武器</text>
+	</string>
+
+	<string id="ui_mm_device_modded_exes">
+		<text>デバイス</text>
+	</string>
+
+	<string id="ui_mm_near_modded_exes">
+		<text>近距離</text>
+	</string>
+
+	<string id="ui_mm_far_modded_exes">
+		<text>遠距離</text>
+	</string>
+	
+	<string id="ui_mm_modded_exes_visual_crosshair_g_crosshair_show_always">
+		<text>クロスヘアを常に表示 (g_crosshair_show_always)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_crosshair_g_crosshair_independent">
+		<text>個別のクロスヘアを描画 (g_crosshair_*_independent)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_crosshair_g_crosshair_show">
+		<text>クロスヘアを表示 (g_crosshair_*)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_crosshair_g_crosshair_recon">
+		<text>照準補助表示を表示 (g_crosshair_*_recon)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_crosshair_g_crosshair_recon_max_opacity">
+		<text>照準補助表示の最大不透明度 (g_crosshair_*_recon_max_opacity)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_crosshair_g_crosshair_line">
+		<text>照準ラインを表示 (g_crosshair_*_line)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_crosshair_g_crosshair_use_shader">
+		<text>シェーダークロスヘアを使用 (g_crosshair_*_use_shader)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_crosshair_g_crosshair_shader">
+		<text>クロスヘアシェーダー (g_crosshair_*_shader)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_crosshair_g_crosshair_texture">
+		<text>クロスヘアテクスチャ (g_crosshair_*_texture)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_crosshair_g_crosshair_size">
+		<text>クロスヘアサイズ (g_crosshair_*_size)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_crosshair_g_crosshair_depth">
+		<text>サイズ調整の距離上限 (g_crosshair_*_depth)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_crosshair_g_crosshair_distance_lerp">
+		<text>クロスヘア位置をアニメーション (g_crosshair_*_distance_lerp)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_crosshair_g_crosshair_distance_lerp_rate">
+		<text>クロスヘア位置アニメーション速度 (g_crosshair_*_distance_lerp_rate)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_crosshair_g_crosshair_occluded_opacity">
+		<text>オブジェクトに隠れた時のクロスヘア不透明度 (g_crosshair_*_occluded_opacity)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_crosshair_g_crosshair_occlusion_fade_rate">
+		<text>クロスヘア不透明度のアニメーション速度 (g_crosshair_*_occlusion_fade_rate)</text>
+	</string>
+
+	<!-- Shader Scopes -->
+	<string id="ui_mm_menu_3d_scopes">
+		<text>シェーダースコープ</text>
+	</string>
+	<string id="ui_mm_3d_scopes_modded_exes">
+		<text>シェーダースコープ</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_3d_scopes_r__3Dfakescope">
+		<text>3Dシェーダースコープを有効化 (r__3Dfakescope)</text>
+	</string>
+	<string id="ui_mm_2d_scopes_modded_exes">
+		<text>2Dシェーダースコープ</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_3d_scopes_sds_enable">
+		<text>2Dシェーダースコープを有効化 (sds_enable)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_3d_scopes_sds_speed_enable">
+		<text>ズーム時にマウス感度を変更 (sds_speed_enable)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_3d_scopes_sds_zoom_enable">
+		<text>ズーム倍率を補正 (sds_zoom_enable)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_3d_scopes_new_zoom_enable">
+		<text>ズーム倍率をなめらかに変更 (new_zoom_enable)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_3d_scopes_new_zoom_delta_algorithm">
+		<text>新しいズーム差分アルゴリズム (new_zoom_delta_algorithm)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_3d_scopes_new_zoom_delta_algorithm_desc">
+		<text>スコープの各ズーム段階で、見た目のズーム変化が均等になるように調整します。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_3d_scopes_zoom_step_count">
+		<text>スムーズズームの段階数 (zoom_step_count)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_3d_scopes_scope_blur_inner">
+		<text>スコープ内側のブラー (scope_blur_inner)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_3d_scopes_scope_blur_outer">
+		<text>スコープ外側のブラー (scope_blur_outer)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_3d_scopes_scope_brightness">
+		<text>スコープ外側の明るさ (scope_brightness)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_3d_scopes_scope_ca">
+		<text>色収差 (scope_ca)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_3d_scopes_scope_fog_radius">
+		<text>フォグ半径 (scope_fog_radius)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_3d_scopes_scope_fog_interp">
+		<text>フォグ移動速度 (scope_fog_interp)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_3d_scopes_scope_fog_sharp">
+		<text>フォグのシャープネス (scope_fog_sharp)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_3d_scopes_scope_fog_swayAim">
+		<text>マウス操作によるフォグ揺れ (scope_fog_swayAim)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_3d_scopes_scope_fog_swayMove">
+		<text>移動によるフォグ揺れ (scope_fog_swayMove)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_3d_scopes_scope_fog_travel">
+		<text>フォグの最大移動距離 (scope_fog_travel)</text>
+	</string>
+
+	<!-- Particles -->
+	<string id="ui_mm_particles_modded_exes">
+		<text>パーティクル</text>
+	</string>
+	<string id="ui_mm_menu_particles">
+		<text>パーティクル</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_particles_particle_update_mod">
+		<text>パーティクル更新レート (1 = 30Hz、0.5 = 60Hz) (particle_update_mod)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_particles_render_short_tracers">
+		<text>短い曳光弾を常に描画 (render_short_tracers)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_particles_allow_silencer_hide_tracer">
+		<text>サプレッサー装着時に曳光弾を非表示 (allow_silencer_hide_tracer)</text>
+	</string>
+	
+	<!-- HDR10 -->
+	<string id="ui_mm_menu_hdr10">
+		<text>HDR 10</text>
+	</string>
+	<string id="ui_mm_hdr10_modded_exes">
+		<text>HDR 10</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_enabled">
+		<text>HDR10を有効化（再起動が必要）(r4_hdr10_on)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_enabled_desc">
+		<text>HDR10はMSAAと併用できません。HDRを有効にするとMSAAは無効になります。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_whitepoint_nits">
+		<text>ホワイトポイント（nit）(r4_hdr10_whitepoint_nits)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_whitepoint_nits_desc">
+		<text>モニターの最大輝度です。DisplayHDR 400 = 400nit、HDR Peak 1000 = 1000nit。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_ui_nits">
+		<text>UIの明るさ（nit）(r4_hdr10_ui_nits)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_ui_nits_desc">
+		<text>UIの最大輝度です。モニターのピーク輝度以下で、見やすい値に設定してください。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_pda_intensity">
+		<text>PDA表示の強度 (r4_hdr10_pda_intensity)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_pda_intensity_desc">
+		<text>PDA画面の表示強度です（1 = 100%、0 = 0%）。PDAが明るすぎる場合に調整してください。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_colorspace">
+		<text>色空間 (r4_hdr10_colorspace)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_colorspace_desc">
+		<text>描画先の色空間です。モニターが広色域（DCI-P3やRec.2020）に十分対応している場合は、sRGBよりそちらを選んでください。</text>
+	</string>
+	<string id="ui_mm_lst_hdr10_colorspace_rec709">
+		<text>Rec.709 (sRGB)</text>
+	</string>
+	<string id="ui_mm_lst_hdr10_colorspace_p3d65">
+		<text>P3-D65 (DCI-P3)</text>
+	</string>
+	<string id="ui_mm_lst_hdr10_colorspace_rec2020">
+		<text>Rec.2020</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_tonemapper">
+		<text>トーンマッパー (r4_hdr10_tonemapper)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_tonemapper_desc">
+		<text>使用するトーンマッピング方式です。映像の見た目やコントラストに影響します。</text>
+	</string>
+	<string id="ui_mm_lst_hdr10_tonemapper_aces_narkowicz">
+		<text>ACES (Narkowicz)</text>
+	</string>
+	<string id="ui_mm_lst_hdr10_tonemapper_aces_hill">
+		<text>ACES (Hill)</text>
+	</string>
+	<string id="ui_mm_lst_hdr10_tonemapper_agx_normal">
+		<text>AgX (標準)</text>
+	</string>
+	<string id="ui_mm_lst_hdr10_tonemapper_agx_punchy">
+		<text>AgX (高コントラスト)</text>
+	</string>
+	<string id="ui_mm_lst_hdr10_tonemapper_uchimura">
+		<text>Uchimura</text>
+	</string>
+	<string id="ui_mm_lst_hdr10_tonemapper_stevem">
+		<text>SteveM</text>
+	</string>
+	<string id="ui_mm_lst_hdr10_tonemapper_uncharted2">
+		<text>Uncharted 2</text>
+	</string>
+	<string id="ui_mm_lst_hdr10_tonemapper_reinhard1">
+		<text>Reinhard (Lw = 2.0)</text>
+	</string>
+	<string id="ui_mm_lst_hdr10_tonemapper_reinhard2">
+		<text>Reinhard (Lw = 3.0)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_tonemap_mode">
+		<text>トーンマッピングモード (r4_hdr10_tonemap_mode)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_tonemap_mode_desc">
+		<text>トーンマッパーを色または輝度のどちらに適用するかを設定します。輝度モードは色相のずれを防ぎますが、カラーモードより平坦に見える場合があります。</text>
+	</string>
+	<string id="ui_mm_lst_hdr10_tonemap_mode_luminance">
+		<text>輝度</text>
+	</string>
+	<string id="ui_mm_lst_hdr10_tonemap_mode_color">
+		<text>色</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_brightness">
+		<text>明るさ (r4_hdr10_brightness)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_brightness_desc">
+		<text>画像のリフトを調整します。主に暗部に影響します。明るすぎる、または暗すぎる場合に調整してください。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_gamma">
+		<text>ガンマ (r4_hdr10_gamma)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_gamma_desc">
+		<text>画像のガンマを調整します。主に中間調に影響します。明るすぎる、または暗すぎる場合に調整してください。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_exposure">
+		<text>露出 (r4_hdr10_exposure)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_exposure_desc">
+		<text>画像のゲインを調整します。主にハイライトに影響します。明るすぎる、または暗すぎる場合に調整してください。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_contrast">
+		<text>コントラスト (r4_hdr10_contrast)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_contrast_desc">
+		<text>画像のコントラストを調整します。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_contrast_middle_gray">
+		<text>コントラスト基準グレー (r4_hdr10_contrast_middle_gray)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_contrast_middle_gray_desc">
+		<text>コントラスト調整の基準点です。値を小さくすると暗部への影響が弱く明部への影響が強くなり、大きくするとその逆になります。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_saturation">
+		<text>彩度 (r4_hdr10_saturation)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_saturation_desc">
+		<text>画像の彩度を調整します。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_ui_saturation">
+		<text>UI彩度 (r4_hdr10_ui_saturation)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_ui_saturation_desc">
+		<text>透明度に応じてUIの彩度を補正します。各UI要素の透明度に比例してかかる補正係数です。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_bloom_on">
+		<text>ブルーム (r4_hdr10_bloom_on)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_bloom_on_desc">
+		<text>HDRブルームのオン／オフを切り替えます。旧ブルームは 'r2_ls_bloom_threshold 1' で無効化してください。パフォーマンスに影響する場合があります。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_bloom_blur_passes">
+		<text>ブルームぼかし回数 (r4_hdr10_bloom_blur_passes)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_bloom_blur_passes_desc">
+		<text>ブルームの広がりを決めます。値を大きくするとブルーム効果が大きくなります。パフォーマンスに影響する場合があります。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_bloom_blur_scale">
+		<text>ブルームぼかしスケール (r4_hdr10_bloom_blur_scale)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_bloom_blur_scale_desc">
+		<text>ブルーム半径を細かく調整します。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_bloom_intensity">
+		<text>ブルーム強度 (r4_hdr10_bloom_intensity)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_bloom_intensity_desc">
+		<text>ブルームの強さを調整します。値を大きくすると、より霞んだ見た目になります。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_flare_on">
+		<text>レンズフレア (r4_hdr10_flare_on)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_flare_on_desc">
+		<text>HDRレンズフレアのオン／オフを切り替えます。パフォーマンスに影響する場合があります。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_flare_threshold">
+		<text>レンズフレアしきい値 (r4_hdr10_flare_threshold)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_flare_threshold_desc">
+		<text>レンズフレアが発生する最低輝度を設定します。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_flare_power">
+		<text>レンズフレア強度 (r4_hdr10_flare_power)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_flare_power_desc">
+		<text>レンズフレア効果全体の強さを調整します。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_flare_ghosts">
+		<text>レンズフレアゴースト数 (r4_hdr10_flare_ghosts)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_flare_ghosts_desc">
+		<text>レンズフレアで生成されるゴーストの数を調整します。パフォーマンスに影響する場合があります。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_flare_ghost_dispersal">
+		<text>レンズフレアゴーストの分散 (r4_hdr10_flare_ghost_dispersal)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_flare_ghost_dispersal_desc">
+		<text>レンズフレアで生成されるゴーストの大きさと間隔を調整します。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_flare_center_falloff">
+		<text>レンズフレア中心減衰 (r4_hdr10_flare_center_falloff)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_flare_center_falloff_desc">
+		<text>画面中心から見た、レンズフレアに寄与する画像の減衰半径を調整します。値を小さくすると、より広い範囲の映像が強いレンズフレアを発生させます。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_flare_halo_scale">
+		<text>レンズフレアハロースケール (r4_hdr10_flare_halo_scale)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_flare_halo_scale_desc">
+		<text>レンズハロー反射の大きさを調整します。値を大きくすると、ハローが画面外に出る場合があります。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_flare_halo_ca">
+		<text>レンズフレアハローの色収差 (r4_hdr10_flare_halo_ca)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_flare_halo_ca_desc">
+		<text>レンズハローの色収差量を調整します。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_flare_ghost_ca">
+		<text>レンズフレアゴーストの色収差 (r4_hdr10_flare_ghost_ca)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_flare_ghost_ca_desc">
+		<text>レンズゴーストの色収差量を調整します。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_flare_blur_passes">
+		<text>レンズフレアぼかし回数 (r4_hdr10_flare_blur_passes)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_flare_blur_passes_desc">
+		<text>レンズフレアに適用するぼかし量を調整します。パフォーマンスに影響する場合があります。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_flare_blur_scale">
+		<text>レンズフレアぼかしスケール (r4_hdr10_flare_blur_scale)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_flare_blur_scale_desc">
+		<text>レンズフレアのぼかし半径を細かく調整します。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_flare_ghost_intensity">
+		<text>レンズフレアゴースト強度 (r4_hdr10_flare_ghost_intensity)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_flare_ghost_intensity_desc">
+		<text>レンズゴーストの強さを調整します。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_flare_halo_intensity">
+		<text>レンズフレアハロー強度 (r4_hdr10_flare_halo_intensity)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_flare_halo_intensity_desc">
+		<text>レンズハローの強さを調整します。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_sun_on">
+		<text>太陽 (r4_hdr10_sun_on)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_sun_on_desc">
+		<text>ブルームとレンズフレアをより活かすHDR太陽描画のオン／オフを切り替えます。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_sun_intensity">
+		<text>太陽の強度 (r4_hdr10_sun_intensity)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_sun_intensity_desc">
+		<text>HDR太陽の明るさを調整します。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_sun_inner_radius">
+		<text>太陽の内側半径 (r4_hdr10_sun_inner_radius)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_sun_inner_radius_desc">
+		<text>HDR太陽描画の内側半径を調整します。内側半径は最大強度で表示される範囲です。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_sun_outer_radius">
+		<text>太陽の外側半径 (r4_hdr10_sun_outer_radius)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_sun_outer_radius_desc">
+		<text>HDR太陽描画の外側半径を調整します。外側半径では最大強度から0までフェードします。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_hdr10_live_editing">
+		<text>設定</text>
+	</string>
+
+	<!-- Sound -->
+	<string id="ui_mm_menu_sound">
+		<text>サウンド</text>
+	</string>
+	<string id="ui_mm_sound_modded_exes">
+		<text>サウンド</text>
+	</string>
+	
+	<string id="ui_mm_menu_doppler">
+		<text>ドップラー効果</text>
+	</string>
+	<string id="ui_mm_doppler_modded_exes">
+		<text>ドップラー効果</text>
+	</string>
+	
+	<string id="ui_mm_modded_exes_sound_doppler_snd_doppler_power">
+		<text>ドップラー効果の強さ (snd_doppler_power)</text>
+	</string>
+	<string id="ui_mm_modded_exes_sound_doppler_snd_doppler_smoothing">
+		<text>ドップラー効果の平滑化 (snd_doppler_smoothing)</text>
+	</string>
+
+	<string id="ui_mm_menu_sound_delay">
+		<text>距離による遅延</text>
+	</string>
+	<string id="ui_mm_sound_delay_modded_exes">
+		<text>距離による遅延</text>
+	</string>
+	<string id="ui_mm_modded_exes_sound_sound_delay_snd_distance_based_delay_power">
+		<text>距離遅延の強さ (snd_distance_based_delay_power)</text>
+	</string>
+	<string id="ui_mm_modded_exes_sound_sound_delay_snd_distance_based_delay_min_distance">
+		<text>距離遅延が発生する最小距離 (snd_distance_based_delay_min_distance)</text>
+	</string>
+	<string id="ui_mm_modded_exes_sound_sound_delay_snd_pitch_variation_power">
+		<text>ピッチ変化の強さ (snd_pitch_variation_power)</text>
+	</string>
+	<string id="ui_mm_modded_exes_sound_sound_delay_snd_efx_environment_change_time">
+		<text>サウンド環境の切り替え時間 (snd_efx_environment_change_time)</text>
+	</string>
+
+	<!-- Control -->
+	<string id="ui_mm_menu_control">
+		<text>操作</text>
+	</string>
+	
+	<!-- Keyboard -->
+	<string id="ui_mm_menu_keyboard">
+		<text>キーボード</text>
+	</string>
+	<string id="ui_mm_keyboard_modded_exes">
+		<text>キーボード</text>
+	</string>
+
+	<string id="ui_mm_modded_exes_control_keyboard_use_separate_ubgl_keybind">
+		<text>アンダーバレルランチャー用の個別キーを使用 (use_separate_ubgl_keybind)</text>
+	</string>
+	
+	<!-- Mouse -->
+	<string id="ui_mm_menu_mouse">
+		<text>マウス</text>
+	</string>
+	<string id="ui_mm_mouse_modded_exes">
+		<text>マウス</text>
+	</string>
+	
+	<string id="ui_mm_modded_exes_control_mouse_mouse_sens_vertical">
+		<text>垂直方向のマウス感度倍率 (mouse_sens_vertical)</text>
+	</string>
+	<string id="ui_mm_modded_exes_control_mouse_mouse_wheel_change_weapon">
+		<text>マウスホイールで武器を切り替え (mouse_wheel_change_weapon)</text>
+	</string>
+	<string id="ui_mm_modded_exes_control_mouse_mouse_wheel_invert_zoom">
+		<text>マウスホイールのズーム操作を反転 (mouse_wheel_invert_zoom)</text>
+	</string>
+	<string id="ui_mm_modded_exes_control_mouse_mouse_wheel_invert_change_weapon">
+		<text>マウスホイールの武器切り替えを反転 (mouse_wheel_invert_change_weapon)</text>
+	</string>
+
+	<!-- Camera -->
+	<string id="ui_mm_menu_camera">
+		<text>カメラ</text>
+	</string>
+	<string id="ui_mm_camera_modded_exes">
+		<text>カメラ</text>
+	</string>
+	
+	<string id="ui_mm_modded_exes_control_camera_freelook_cam_limit">
+		<text>フリールックの角度制限 (freelook_cam_limit)</text>
+	</string>
+	<string id="ui_mm_modded_exes_control_camera_freelook_while_reloading">
+		<text>リロードアニメーション中のフリールックを許可 (freelook_while_reloading)</text>
+	</string>
+
+	<!-- PDA -->
+	<string id="ui_mm_menu_pda">
+		<text>PDA</text>
+	</string>
+	<string id="ui_mm_pda_modded_exes">
+		<text>PDA</text>
+	</string>
+
+	<string id="ui_mm_modded_exes_control_pda_pda_map_zoom_in_to_mouse">
+		<text>マウス位置を基準にマップをズームイン (pda_map_zoom_in_to_mouse)</text>
+	</string>
+	<string id="ui_mm_modded_exes_control_pda_pda_map_zoom_out_to_mouse">
+		<text>マウス位置を基準にマップをズームアウト (pda_map_zoom_out_to_mouse)</text>
+	</string>
+	
+	<!-- Gameplay -->
+	<string id="ui_mm_menu_gameplay">
+		<text>ゲームプレイ</text>
+	</string>
+	<string id="ui_mm_gameplay_modded_exes">
+		<text>ゲームプレイ</text>
+	</string>
+
+	<!-- Gameplay General -->
+	<string id="ui_mm_menu_gameplay_general">
+		<text>一般</text>
+	</string>
+	<string id="ui_mm_gameplay_general_modded_exes">
+		<text>一般</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_gameplay_general_g_progressive_stamina_cost">
+		<text>重量に応じたスタミナ消費 (g_progressive_stamina_cost)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_gameplay_general_g_progressive_stamina_cost_desc">
+		<text>重量のしきい値で急に変化するのではなく、現在重量に応じてスタミナ消費が直線的に増加します。</text>
+	</string>
+
+	<string id="ui_mm_modded_exes_gameplay_gameplay_general_first_person_death">
+		<text>一人称死亡カメラ (first_person_death)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_gameplay_general_first_person_death_position_smoothing">
+		<text>死亡カメラ位置変化の滑らかさ (first_person_death_position_smoothing)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_gameplay_general_first_person_death_direction_smoothing">
+		<text>死亡カメラ方向変化の滑らかさ (first_person_death_direction_smoothing)</text>
+	</string>
+
+	<string id="ui_mm_modded_exes_gameplay_gameplay_general_g_legs">
+		<text>一人称視点の脚表示 (g_legs)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_gameplay_general_g_legs_in_demo_record">
+		<text>demo_record有効時に表示 (g_legs_in_demo_record)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_gameplay_general_g_legs_in_low_crouch">
+		<text>低姿勢しゃがみ中に表示 (g_legs_in_low_crouch)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_gameplay_general_g_legs_render_attachments_shadow">
+		<text>装着アイテムの影を描画 (g_legs_render_attachments_shadow)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_gameplay_general_g_legs_fwd_offset">
+		<text>前後位置の調整 (g_legs_fwd_offset)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_gameplay_general_g_legs_spine_offset_y">
+		<text>背骨の垂直位置調整 (g_legs_spine_offset_y)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_gameplay_general_disable_actor_body_rotation_delay">
+		<text>プレイヤー胴体の回転遅延を無効化 (disable_actor_body_rotation_delay)</text>
+	</string>
+
+	<!-- Aim -->
+	<string id="ui_mm_menu_aim">
+		<text>エイム</text>
+	</string>
+	<string id="ui_mm_aim_modded_exes">
+		<text>エイム</text>
+	</string>
+	
+	<string id="ui_mm_modded_exes_gameplay_aim_aimmode_remember">
+		<text>エイムモードを記憶 (aimmode_remember)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_aim_allow_outfit_control_inertion_factor">
+		<text>スーツによるマウス感度への影響を有効化 (allow_outfit_control_inertion_factor)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_aim_allow_weapon_control_inertion_factor">
+		<text>武器によるマウス感度への影響を有効化 (allow_weapon_control_inertion_factor)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_aim_fix_avelocity_spread">
+		<text>カメラ移動が命中精度に影響しない問題を修正 (fix_avelocity_spread)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_aim_apply_pdm_to_ads">
+		<text>ADS中にPDM（操作性）値を適用 (apply_pdm_to_ads)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_aim_smooth_ads_transition">
+		<text>ADS時の精度ボーナスを滑らかに適用 (smooth_ads_transition)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_aim_binoculars_dynamic_zoom_check">
+		<text>双眼鏡のズームを設定で無効化可能にする (binoculars_dynamic_zoom_check)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_aim_binoculars_dynamic_zoom_check_desc">
+		<text>双眼鏡の "scope_dynamic_zoom" LTXパラメータを確認します。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_aim_g_interrupt_fire_on_aim_toggle">
+		<text>エイム開始時に射撃を中断 (g_interrupt_fire_on_aim_toggle)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_aim_binoculars_dynamic_zoom_check_desc">
+		<text>エイムに入ると武器の射撃が中断され、再開するにはもう一度射撃入力が必要になります。エイム開始/終了の遷移アニメーションを持つ武器には影響せず、それらは常に中断されます。</text>
+	</string>
+
+	<!-- 3D Ballistics -->
+	<string id="ui_mm_menu_3d_ballistics">
+		<text>3D弾道</text>
+	</string>
+	<string id="ui_mm_3d_ballistics_modded_exes">
+		<text>3D弾道</text>
+	</string>
+	
+	<string id="ui_mm_modded_exes_gameplay_3d_ballistics_g_firepos">
+		<text>腰だめ時に銃口から弾を発射 (g_firepos)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_3d_ballistics_g_firepos_zoom">
+		<text>エイム時に銃口から弾を発射 (g_firepos_zoom)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_3d_ballistics_g_aimpos">
+		<text>腰だめ時に銃身方向へ弾を飛ばす (g_aimpos)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_3d_ballistics_g_aimpos_zoom">
+		<text>エイム時に銃身方向へ弾を飛ばす (g_aimpos_zoom)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_3d_ballistics_g_firedir_third_person">
+		<text>三人称視点でも一人称の射撃方向を使用 (g_firedir_third_person)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_3d_ballistics_g_nearwall">
+		<text>壁際での武器オフセット挙動 (g_nearwall)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_3d_ballistics_g_nearwall_trace">
+		<text>壁際判定のトレース開始位置 (g_nearwall_trace)</text>
+	</string>
+
+	<string id="ui_mm_lst_nearwall_hud_fov">
+		<text>HUD FOV</text>
+	</string>
+	<string id="ui_mm_lst_nearwall_position">
+		<text>位置</text>
+	</string>
+	<string id="ui_mm_lst_nearwall_camera">
+		<text>カメラ</text>
+	</string>
+	<string id="ui_mm_lst_nearwall_item">
+		<text>アイテム</text>
+	</string>
+
+	<!-- Weapons -->
+	<string id="ui_mm_menu_weapons">
+		<text>武器</text>
+	</string>
+	<string id="ui_mm_weapons_modded_exes">
+		<text>武器</text>
+	</string>
+
+	<string id="ui_mm_modded_exes_gameplay_weapons_g_auto_reload">
+		<text>弾切れ時に自動リロード (g_auto_reload)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_weapons_g_decouple_horz_recoil">
+		<text>水平反動を垂直反動から独立させる (g_decouple_horz_recoil)</text>
+	</string>
+	
+	<string id="ui_mm_modded_exes_gameplay_weapons_g_fire_reloads_ubgl">
+		<text>射撃入力でアンダーバレルランチャーをリロード (g_fire_reloads_ubgl)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_weapons_g_launcher_dynamic_range">
+		<text>腰だめ時にランチャー補助を適用 (g_launcher_dynamic_range)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_weapons_g_launcher_dynamic_range_zoom">
+		<text>エイム時にランチャー補助を適用 (g_launcher_dynamic_range_zoom)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_weapons_g_launcher_dynamic_range_mode">
+		<text>ランチャー補助で動的オブジェクトを対象にする (g_launcher_dynamic_range_mode)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_weapons_g_launcher_dynamic_range_max">
+		<text>ランチャー補助の最大距離 (g_launcher_dynamic_range_max)</text>
+	</string>
+
+	<!-- Stalkers -->
+	<string id="ui_mm_menu_stalkers">
+		<text>ストーカー</text>
+	</string>
+	<string id="ui_mm_stalkers_modded_exes">
+		<text>ストーカー</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_g_npcs_look_at_actor">
+		<text>近距離でストーカーがプレイヤーを見る (g_npcs_look_at_actor)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_g_npcs_look_at_actor_min_distance">
+		<text>視線を向け始める最小距離 (g_npcs_look_at_actor_min_distance)</text>
+	</string>
+
+	<!-- Monsters -->
+	<string id="ui_mm_menu_monsters">
+		<text>ミュータント</text>
+	</string>
+	<string id="ui_mm_monsters_modded_exes">
+		<text>ミュータント</text>
+	</string>
+	
+	<string id="ui_mm_modded_exes_gameplay_monsters_heat_vision_zombie_cold">
+		<text>サーマルビジョンでゾンビを冷たく表示 (heat_vision_zombie_cold)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_monsters_pseudogiant_can_damage_objects_on_stomp">
+		<text>スードウジャイアントの踏みつけでオブジェクトにダメージ (pseudogiant_can_damage_objects_on_stomp)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_monsters_telekinetic_objects_include_corpses">
+		<text>ポルターガイストとバーラーが死体を投げる (telekinetic_objects_include_corpses)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_monsters_monster_stuck_fix">
+		<text>ミュータントのスタック修正（FPS低下に注意）(monster_stuck_fix)</text>
+	</string>
+
+	<!-- Saves -->
+	<string id="ui_mm_saves_modded_exes">
+		<text>セーブ</text>
+	</string>
+	<string id="ui_mm_menu_saves">
+		<text
+			>セーブ</text>
+	</string>
+
+	<!-- Crash Saves -->
+	<string id="ui_mm_crash_saves_modded_exes">
+		<text>クラッシュ時セーブ</text>
+	</string>
+	<string id="ui_mm_menu_crash_saves">
+		<text>クラッシュ時セーブ</text>
+	</string>
+	
+	<string id="ui_mm_modded_exes_saves_crash_saves_crash_save">
+		<text>クラッシュ時セーブを有効化 (crash_save)</text>
+	</string>
+	<string id="ui_mm_modded_exes_saves_crash_saves_crash_save_count">
+		<text>クラッシュ時セーブ数 (crash_save_count)</text>
+	</string>
+
+	<!-- Debugging -->
+	<string id="ui_mm_menu_debug">
+		<text>デバッグ</text>
+	</string>
+	<string id="ui_mm_debug_modded_exes">
+		<text>デバッグ</text>
+	</string>
+
+	<!-- Logging -->
+	<string id="ui_mm_menu_logging">
+		<text>ログ</text>
+	</string>
+	<string id="ui_mm_logging_modded_exes">
+		<text>ログ</text>
+	</string>
+	
+	<string id="ui_mm_modded_exes_debug_logging_string_table_error_msg">
+		<text>未翻訳文字列をログに記録 (string_table_error_msg)</text>
+	</string>
+	<string id="ui_mm_modded_exes_debug_logging_log_timestamps">
+		<text>ログにタイムスタンプを付ける (log_timestamps)</text>
+	</string>
+	<string id="ui_mm_modded_exes_debug_logging_print_bone_warnings">
+		<text>無効なボーン警告を出力 (print_bone_warnings)</text>
+	</string>
+	<string id="ui_mm_modded_exes_debug_logging_print_dltx_warnings">
+		<text>DLTX上書き失敗の警告を出力 (print_dltx_warnings)</text>
+	</string>
+
+	<!-- Errors -->
+	<string id="ui_mm_menu_errors">
+		<text>エラー</text>
+	</string>
+	<string id="ui_mm_errors_modded_exes">
+		<text>エラー</text>
+	</string>
+	
+	<string id="ui_mm_modded_exes_debug_errors_hanging_lamp_ignore_match_configuration">
+		<text>"no renderer type set for hanging-lamp" でクラッシュしない (hanging_lamp_ignore_match_configuration)</text>
+	</string>
+	<string id="ui_mm_modded_exes_debug_errors_lua_busy_hands_debug">
+		<text>Lua "Busy Hands" デバッグ (lua_busy_hands_debug)</text>
+	</string>
+	<string id="ui_mm_modded_exes_debug_errors_duplicate_story_id_crash">
+		<text>"Specified story object is already in the Story registry!" エラーでクラッシュさせる (duplicate_story_id_crash)</text>
+	</string>
+
+	<!-- Optimizations -->
+	<string id="ui_mm_menu_optimizations">
+		<text>最適化</text>
+	</string>
+	<string id="ui_mm_optimizations_modded_exes">
+		<text>最適化</text>
+	</string>
+
+	<string id="ui_mm_modded_exes_optimizations_g_enemy_manager_useful_cache_time">
+		<text>CEnemyManager::useful のキャッシュ時間 (g_enemy_manager_useful_cache_time)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_g_enemy_manager_useful_cache_time_desc">
+		<text>CEnemyManager::useful の結果を短時間（ミリ秒）キャッシュし、毎フレームの重いLua呼び出しを防いで銃撃戦中のFPSを大きく改善します。-1で無効化します。</text>
+	</string>
+	
+	<string id="ui_mm_modded_exes_optimizations_r2_mt">
+		<text>可視判定と草描画をマルチスレッド化 (r2_mt)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_mt_bullets">
+		<text>弾道計算をマルチスレッド化 (mt_bullets)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_mt_particles">
+		<text>パーティクルをマルチスレッド化 (mt_particles)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_mt_scheduler">
+		<text>スケジューラーをマルチスレッド化 (mt_scheduler)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_scheduler_batch_size">
+		<text>スケジューラーのバッチサイズ (scheduler_batch_size)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_mt_calc_bones">
+		<text>ボーン計算をマルチスレッド化 (mt_calc_bones)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_mt_task_manager">
+		<text>タスクマネージャーをマルチスレッド化 (mt_task_manager)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_mt_ui">
+		<text>UI更新をマルチスレッド化 (mt_ui)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_mt_update_weapon_sounds">
+		<text>武器サウンド更新をマルチスレッド化 (mt_update_weapon_sounds)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_r__optimize_torch">
+		<text>ヘッドランプ更新を最適化 (r__optimize_torch)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_r__optimize_torch_desc">
+		<text>遠くのストーカーは更新頻度が下がります。</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_r2_shadow_omnipart_vischeck">
+		<text>全方向ライトの可視判定 (r2_shadow_omnipart_vischeck)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_r2_shadow_omnipart_vischeck_desc">
+		<text>ポイントライトから作成されたライトの可視性を確認し、見えないものをスキップしてパフォーマンスを向上させます。</text>
+	</string>
+
+	<string id="ui_mm_modded_exes_optimizations_spawn_antifreeze">
+		<text>スポーン時フリーズ軽減 (spawn_antifreeze)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_spawn_antifreeze_desc">
+		<text>エンティティのスポーン処理を別スレッドに移します。フリーズを完全にはなくせませんが、できるだけ軽減します。</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_spawn_antifreeze_batch">
+		<text>スポーン時フリーズ軽減のバッチサイズ (spawn_antifreeze_batch)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_spawn_antifreeze_batch_desc">
+		<text>1フレームごとに処理するスポーンイベント数。</text>
+	</string>
+
+	<string id="ui_mm_modded_exes_optimizations_r__optimize_calculate_bones">
+		<text>ボーン計算を最適化 (r__optimize_calculate_bones)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_r__optimize_calculate_bones_desc">
+		<text>プレイヤーの視界外、または遠距離にあるスケルトンモデルのアニメーション更新を省略し、CPU負荷を減らします。</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_ik_calc_ssa">
+		<text>最大画面占有面積 (ik_calc_ssa)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_ik_calc_ssa_desc">
+		<text>この値より画面占有面積が小さいオブジェクトが最適化対象になります。値を大きくすると最適化が強くなりますが、表示の不具合が起きる場合があります。</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_ik_always_calc_dist">
+		<text>常にボーン計算を行う距離 (ik_always_calc_dist)</text>
+	</string>
+
+	<string id="ui_mm_modded_exes_optimizations_mt_level_call">
+		<text>LuaのCreateTimeEventとAddUniqueCallを並列実行 (mt_level_call)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_lua_use_functor_cache">
+		<text>Lua関数オブジェクトをエンジン側でキャッシュ (lua_use_functor_cache)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_lua_gcstep">
+		<text>Luaガベージコレクションのステップ (lua_gcstep)</text>
+	</string>
+
+	<string id="ui_mm_modded_exes_optimizations_lua_parallel_gc">
+		<text>Lua並列GC (lua_parallel_gc)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_lua_parallel_gc_desc">
+		<text>エンジンがフレームを描画している間、別スレッドで下記パラメータに従ってLua GCを繰り返し実行し、不要メモリを回収します。</text>
+	</string>
+
+	<string id="ui_mm_modded_exes_optimizations_lua_parallel_gcstep">
+		<text>Lua並列GCステップ (lua_parallel_gcstep)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_lua_parallel_gcstep_desc">
+		<text>1回の呼び出しで回収するデータ量です。推奨: フレームタイムが安定し、並列GCがCPUに過負荷をかけない最適点を探すには、コンソールで "lua_parallel_gc_debug 1" と入力してメモリ使用量を確認してください。通常は約45-50MB付近で一定に保たれるのが目安です。並列GCの効率を上げる場合は、まずGCステップを増やし、次に呼び出し回数を増やしてください。GCを弱めたい場合は、まず呼び出し回数を減らし、次にGCステップを減らしてください。Luaアクセスのオーバーヘッドを抑えるため、呼び出し回数よりGCステップを優先してください。既定値はバニラでは非常に良好（さらに低い値でも動作する場合あり）で、GAMMAにも適しています。</text>
+	</string>
+
+	<string id="ui_mm_modded_exes_optimizations_lua_parallel_gc_call_amount">
+		<text>Lua並列GC呼び出し回数 (lua_parallel_gc_call_amount)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_lua_parallel_gc_call_amount_desc">
+		<text>不要メモリ回収のために実行する呼び出し回数です。フレーム描画が速すぎる場合、この回数は保証されません。推奨: フレームタイムが安定し、並列GCがCPUに過負荷をかけない最適点を探すには、コンソールで "lua_parallel_gc_debug 1" と入力してメモリ使用量を確認してください。通常は約45-50MB付近で一定に保たれるのが目安です。並列GCの効率を上げる場合は、まずGCステップを増やし、次に呼び出し回数を増やしてください。GCを弱めたい場合は、まず呼び出し回数を減らし、次にGCステップを減らしてください。Luaアクセスのオーバーヘッドを抑えるため、呼び出し回数よりGCステップを優先してください。既定値はバニラでは非常に良好（さらに低い値でも動作する場合あり）で、GAMMAにも適しています。</text>
+	</string>
+
+	<string id="ui_mm_modded_exes_optimizations_lua_parallel_gc_debug">
+		<text>Lua並列GCデバッグ (lua_parallel_gc_debug)</text>
+	</string>
+
+	<string id="ui_mm_modded_exes_optimizations_r__clear_resources_on_unload">
+		<text>レベルアンロード時にリソースを解放 (r__clear_resources_on_unload)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_r__clear_resources_on_unload_desc">
+		<text>RAMとVRAMの使用量を減らしますが、ロード時間が長くなります。</text>
+	</string>
+
+	<string id="ui_mm_modded_exes_optimizations_dltx_use_cache">
+		<text>DLTXキャッシュ (dltx_use_cache)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_dltx_use_cache_desc">
+		<text>ファイルとセクションをキャッシュし、次回読み込み時にディスク読み込みやDLTX解析なしで評価済みデータを素早く読み込みます。Anomalyでは約50MB、GAMMAでは約150MB消費します。</text>
+	</string>
+
+	<string id="ui_mm_modded_exes_optimizations_mouse_buffer_size">
+		<text>マウス入力バッファサイズ (mouse_buffer_size)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_keyboard_buffer_size">
+		<text>キーボード入力バッファサイズ (keyboard_buffer_size)</text>
+	</string>
+
+	<!-- 0.9.5.1 additions -->
+	<string id="ui_mm_debug_visual_modded_exes">
+		<text>デバッグ可視化</text>
+	</string>
+	<string id="ui_mm_lst_modded_exes_msaa_2x">
+		<text>2x</text>
+	</string>
+	<string id="ui_mm_lst_modded_exes_msaa_4x">
+		<text>4x</text>
+	</string>
+	<string id="ui_mm_menu_debug_visual">
+		<text>可視化</text>
+	</string>
+	<string id="ui_mm_menu_sound_distance">
+		<text>音の距離</text>
+	</string>
+	<string id="ui_mm_sound_distance_modded_exes">
+		<text>音の距離</text>
+	</string>
+	<string id="ui_mm_modded_exes_control_camera_cam_attached_fov">
+		<text>アタッチカメラのFOV倍率 (cam_attached_fov)</text>
+	</string>
+	<string id="ui_mm_modded_exes_debug_debug_visual_dbg_attachment_cforms">
+		<text>アタッチメントの衝突形状を表示 (dbg_attachment_cforms)</text>
+	</string>
+	<string id="ui_mm_modded_exes_debug_debug_visual_dbg_ph_bones">
+		<text>物理ボーンを表示 (dbg_ph_bones)</text>
+	</string>
+	<string id="ui_mm_modded_exes_debug_debug_visual_dbg_ph_shapes">
+		<text>物理シェイプを表示 (dbg_ph_shapes)</text>
+	</string>
+	<string id="ui_mm_modded_exes_debug_debug_visual_dbg_vis_boxes">
+		<text>バウンディングボックスを表示 (dbg_vis_boxes)</text>
+	</string>
+	<string id="ui_mm_modded_exes_debug_debug_visual_r__portal_traverse_stats">
+		<text>ポータル走査統計を表示 (r__portal_traverse_stats)</text>
+	</string>
+	<string id="ui_mm_modded_exes_debug_debug_visual_rs_render_portals">
+		<text>セクターポータルを可視化 (rs_render_portals)</text>
+	</string>
+	<string id="ui_mm_modded_exes_debug_logging_dump_cvar_enable">
+		<text>エンジン起動・終了時にコンソール変数を出力 (dump_cvar_enable)</text>
+	</string>
+	<string id="ui_mm_modded_exes_debug_logging_print_ik_warnings">
+		<text>IK検証警告をログ出力 (print_ik_warnings)</text>
+	</string>
+	<string id="ui_mm_modded_exes_debug_logging_print_ik_warnings_desc">
+		<text>アニメーション状態が無効なためIKがスキップされた際、対象オブジェクト・ボーン・アニメーションをログ出力します。既定ではオフ。出力は1オブジェクトあたり5秒に1回に制限されます。</text>
+	</string>
+	<string id="ui_mm_modded_exes_debug_logging_r__occq_debug">
+		<text>オクルージョンクエリ診断をログ出力 (r__occq_debug)</text>
+	</string>
+	<string id="ui_mm_modded_exes_debug_logging_scheduler_log">
+		<text>スケジューラ統計をログ出力 (scheduler_log)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_3d_ballistics_g_launcher_dynamic_range_zoom">
+		<text>ズーム時にUBGLの弾道をクロスヘアへ合わせる (g_launcher_dynamic_range_zoom)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_gameplay_general_allow_accel_during_lookout">
+		<text>リーン中の加速移動を許可 (allow_accel_during_lookout)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_monsters_pseudogiant_dodge_stomp_while_falling">
+		<text>落下中もスードウジャイアントの踏みつけを回避可能 (pseudogiant_dodge_stomp_while_falling)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_aim_fire_angle">
+		<text>ストーカーの反応射撃角度（ラジアン） (ai_aim_fire_angle)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_aim_fire_angle_desc">
+		<text>NPCが射撃を開始する前に標的へ向き直る必要がある最大角度（ラジアン）を設定します。\n \n参考値:\n - 0.17（10度）\n - 0.35（20度）\n - 0.39（22.5度 - 既定値）\n - 0.52（30度）\n - 0.70（40度）\n - 1.04（60度）\n - 1.57（90度）\n \n値を大きくするとNPCの反応が速くなり、完全に照準が合うのを待たずに旋回しながら撃ち始めます。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_aim_inertia_time">
+		<text>ストーカーの照準速度（ms） (ai_aim_inertia_time)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_aim_inertia_time_desc">
+		<text>NPCが射撃前に武器を構えて照準を合わせるまでの慣性時間です。\n \n既定値: 500。\n \n値を小さくすると、NPCが武器を構えて撃つまでが大幅に速くなります。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_aim_queue_inertia_time">
+		<text>ストーカーのバースト射撃間隔（ms） (ai_aim_queue_inertia_time)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_aim_queue_inertia_time_desc">
+		<text>NPCが射撃する際のバースト間隔です。\n \n既定値: 300。\n \n値を小さくすると、NPCのバースト射撃が大幅に速くなります。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_close_move_distance">
+		<text>ストーカーの近距離遮蔽移動距離（m） (ai_close_move_distance)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_close_move_distance_desc">
+		<text>遮蔽物へ移動する際、走行からその場での微調整移動へ切り替える目的地からの距離です。\n \n既定値: 1.5。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_cover_danger_radius">
+		<text>ストーカーの被弾遮蔽危険半径（m） (ai_cover_danger_radius)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_cover_danger_radius_desc">
+		<text>遮蔽物の利用中に被弾した際、危険区域としてマークされる半径です。\n \n既定値: 3.0。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_cover_danger_time">
+		<text>ストーカーの被弾遮蔽危険時間（ms） (ai_cover_danger_time)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_cover_danger_time_desc">
+		<text>被弾した遮蔽物が危険区域としてマークされ続ける時間です。\n \n既定値: 120000。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_cover_default_max_dist">
+		<text>ストーカーの通常遮蔽最大距離（m） (ai_cover_default_max_dist)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_cover_default_max_dist_desc">
+		<text>その他の武器種を使うNPCが優先して選ぶ遮蔽物の最大距離です。\n \n既定値: 20.0。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_cover_detour_radius">
+		<text>ストーカーの迂回遮蔽危険半径（m） (ai_cover_detour_radius)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_cover_detour_radius_desc">
+		<text>NPCが側面迂回を選んだ際に危険区域としてマークされる半径です。\n \n既定値: 5.0。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_cover_detour_time">
+		<text>ストーカーの迂回遮蔽危険時間（ms） (ai_cover_detour_time)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_cover_detour_time_desc">
+		<text>側面迂回後に遮蔽エリアが危険区域としてマークされ続ける時間です。\n \n既定値: 120000。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_cover_pistol_max_dist">
+		<text>ストーカーの拳銃遮蔽最大距離（m） (ai_cover_pistol_max_dist)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_cover_pistol_max_dist_desc">
+		<text>拳銃を使うNPCが優先して選ぶ遮蔽物の最大距離です。\n \n既定値: 10.0。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_cover_search_far_radius">
+		<text>ストーカーの遠距離遮蔽検索半径（m） (ai_cover_search_far_radius)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_cover_search_far_radius_desc">
+		<text>近くの遮蔽物が不適切な場合のフォールバック検索で使用される半径です。\n \n既定値: 30.0。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_cover_search_near_radius">
+		<text>ストーカーの近距離遮蔽検索半径（m） (ai_cover_search_near_radius)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_cover_search_near_radius_desc">
+		<text>最初の遮蔽物検索パスで使用される半径です。\n \n既定値: 10.0。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_cover_shotgun_max_dist">
+		<text>ストーカーのショットガン遮蔽最大距離（m） (ai_cover_shotgun_max_dist)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_cover_shotgun_max_dist_desc">
+		<text>ショットガンを使うNPCが優先して選ぶ遮蔽物の最大距離です。\n \n既定値: 5.0。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_cover_sniper_min_dist">
+		<text>ストーカーの狙撃銃遮蔽最小距離（m） (ai_cover_sniper_min_dist)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_cover_sniper_min_dist_desc">
+		<text>スナイパーライフルを使うNPCが優先して選ぶ遮蔽物の最小距離です。\n \n既定値: 20.0。0に設定すると最小距離の制限を無効化します。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_cover_unknown_radius">
+		<text>ストーカーの不明脅威危険半径（m） (ai_cover_unknown_radius)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_cover_unknown_radius_desc">
+		<text>正体不明の脅威に対して設定される遮蔽危険区域の半径です。\n \n既定値: 5.0。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_cover_unknown_time">
+		<text>ストーカーの不明脅威危険時間（ms） (ai_cover_unknown_time)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_cover_unknown_time_desc">
+		<text>正体不明の脅威による遮蔽危険区域が有効な時間です。\n \n既定値: 120000。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_crouch_look_out_delta">
+		<text>ストーカーの覗き込み姿勢切替間隔（ms） (ai_crouch_look_out_delta)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_crouch_look_out_delta_desc">
+		<text>しゃがみと立ちの覗き込み姿勢をランダムに切り替える間隔です。\n \n既定値: 5000。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_danger_attack_sound_mult">
+		<text>ストーカーの銃声危険度倍率 (ai_danger_attack_sound_mult)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_danger_attack_sound_mult_desc">
+		<text>銃声に対する緊急度倍率です。\n \n既定値: 1.0。0に設定するとこの危険種別を無効化します。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_danger_attacked_mult">
+		<text>ストーカーの被攻撃危険度倍率 (ai_danger_attacked_mult)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_danger_attacked_mult_desc">
+		<text>NPC自身が攻撃を受けた際の緊急度倍率です。\n \n既定値: 1.0。0に設定するとこの危険種別を無効化します。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_danger_corpse_mult">
+		<text>ストーカーの死体発見危険度倍率 (ai_danger_corpse_mult)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_danger_corpse_mult_desc">
+		<text>新しい死体を発見した際の緊急度倍率です。\n \n既定値: 1.0。0に設定するとこの危険種別を無効化します。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_danger_enemy_sound_mult">
+		<text>ストーカーの敵物音危険度倍率 (ai_danger_enemy_sound_mult)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_danger_enemy_sound_mult_desc">
+		<text>敵が発した音に対する緊急度倍率です。\n \n既定値: 1.0。0に設定するとこの危険種別を無効化します。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_danger_entity_attacked_mult">
+		<text>ストーカーの味方被弾危険度倍率 (ai_danger_entity_attacked_mult)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_danger_entity_attacked_mult_desc">
+		<text>他の存在が攻撃された際の緊急度倍率です。\n \n既定値: 1.0。0に設定するとこの危険種別を無効化します。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_danger_entity_death_mult">
+		<text>ストーカーの死亡検知危険度倍率 (ai_danger_entity_death_mult)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_danger_entity_death_mult_desc">
+		<text>他者の死亡を目撃・検知した際の緊急度倍率です。\n \n既定値: 1.0。0に設定するとこの危険種別を無効化します。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_danger_grenade_mult">
+		<text>ストーカーの手榴弾危険度倍率 (ai_danger_grenade_mult)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_danger_grenade_mult_desc">
+		<text>手榴弾の脅威を検知した際の緊急度倍率です。\n \n既定値: 1.0。0に設定するとこの危険種別を無効化します。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_danger_ricochet_mult">
+		<text>ストーカーの跳弾危険度倍率 (ai_danger_ricochet_mult)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_danger_ricochet_mult_desc">
+		<text>近くの跳弾に対する緊急度倍率です。\n \n既定値: 1.0。0に設定するとこの危険種別を無効化します。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_enemy_inertia_time_from_actor">
+		<text>ストーカーの標的維持: プレイヤーから他へ（ms） (ai_enemy_inertia_time_from_actor)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_enemy_inertia_time_from_actor_desc">
+		<text>NPCがプレイヤーへ狙いを向けた後、別の脅威（ミュータントや他NPCなど）へ標的を切り替えるまでの保持時間を設定します。\n \n値を大きくするとプレイヤーに執着し、プレイヤーが倒れるか長時間隠れるまで他の敵を無視するようになります。値を小さくすると他の戦闘に気を取られやすくなります。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_enemy_inertia_time_to_actor">
+		<text>ストーカーの標的維持: 他からプレイヤーへ（ms） (ai_enemy_inertia_time_to_actor)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_enemy_inertia_time_to_actor_desc">
+		<text>NPCが別の標的からプレイヤーへ狙いを切り替えるまでの遅延時間を設定します。\n \n0（既定値）ではプレイヤーを発見した瞬間に他の戦闘を中断して撃ってきます。値を大きくすると、NPCが他と交戦中の場合に猶予時間が生まれます。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_enemy_inertia_time_to_somebody">
+		<text>ストーカーの標的維持: NPC同士（ms） (ai_enemy_inertia_time_to_somebody)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_enemy_inertia_time_to_somebody_desc">
+		<text>NPCが現在狙っているNPCから別のNPCへ標的を切り替えるまでの保持時間を設定します。\n \n値を大きくすると大規模な分隊戦で標的を頻繁に切り替えなくなります。値を小さくすると他NPCからの新たな脅威に即座に反応します。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_enhanced_vision">
+		<text>ストーカーの視界強化 (ai_enhanced_vision)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_enhanced_vision_desc">
+		<text>有効にすると、NPCが敵を視認済みと判定する制限が緩和され、壁越しに視認する場合があります。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_fire_make_sense_interval">
+		<text>ストーカーの制圧射撃記憶時間（ms） (ai_fire_make_sense_interval)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_fire_make_sense_interval_desc">
+		<text>敵を見失った後、最後に確認した位置へ射撃を続ける時間です。\n \n既定値: 10000。0に設定すると敵を視認している間のみ射撃します。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_fire_max_height_diff">
+		<text>ストーカーの射撃最大高低差（m） (ai_fire_max_height_diff)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_fire_max_height_diff_desc">
+		<text>NPCと敵の間で射撃が有効とみなされる最大の高低差です。\n \n既定値: 2.0。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_fire_min_dist">
+		<text>ストーカーの射撃最小距離（m） (ai_fire_min_dist)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_fire_min_dist_desc">
+		<text>NPCが射撃を有効とみなすために必要な最小の武器選択距離です。\n \n既定値: 2.5。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_fire_range_extension">
+		<text>ストーカーの制圧射撃延長距離（m） (ai_fire_range_extension)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_fire_range_extension_desc">
+		<text>武器の選択距離を超えて制圧射撃を有効とみなす追加距離です。\n \n既定値: 2.5。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_grenade_throw_delay_base">
+		<text>ストーカーの手榴弾投擲基本遅延（ms） (ai_grenade_throw_delay_base)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_grenade_throw_delay_base_desc">
+		<text>標的が近距離（15m未満）にいるとき、NPCが手榴弾を投げるまでの基本慣性時間（ミリ秒）です。\n \n既定値: 1000。\n \n値を小さくすると投擲が大幅に速くなり、NPCが身を晒す時間が短くなります。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_grenade_throw_delay_step">
+		<text>ストーカーの手榴弾投擲距離加算遅延（ms） (ai_grenade_throw_delay_step)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_grenade_throw_delay_step_desc">
+		<text>15mごとの距離区分（15〜30m、30〜45m、45m以上）につき加算される追加遅延です。\n \n既定値: 500。\n \n遠投時の照準・振りかぶりに要する時間を再現します。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_hold_position_inertia_base">
+		<text>ストーカーの位置維持基本慣性（ms） (ai_hold_position_inertia_base)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_hold_position_inertia_base_desc">
+		<text>戦闘中にNPCが移動・迂回・後退を判断する前にその場を維持する最小基本時間です。\n \n既定値: 1000。\n \n値を小さくすると戦術位置の見直しが速くなり、膠着しにくい動的な銃撃戦になります。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_hold_position_inertia_random">
+		<text>ストーカーの位置維持ランダム慣性（ms） (ai_hold_position_inertia_random)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_hold_position_inertia_random_desc">
+		<text>NPCの位置維持時間を予測しにくくするため基本慣性へ加算されるランダム時間です。\n \n既定値: 2000。\n \n値を小さくすると一貫して攻撃的になり、大きくすると素早く詰めるNPCと長く待つNPCのばらつきが増えます。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_move_to_cover_run">
+		<text>ストーカーが走って遮蔽へ移動 (ai_move_to_cover_run)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_move_to_cover_run_desc">
+		<text>有効にすると、戦闘中に遮蔽物へ移動する際、歩きではなく走って移動します。銃撃戦がより動的になり、被弾中にゆっくり歩く挙動を防ぎます。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_reload_threshold">
+		<text>ストーカーの迂回・リロード残弾しきい値 (ai_reload_threshold)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_reload_threshold_desc">
+		<text>NPCがリロードのために後退・遮蔽・射撃中断を判断するマガジン残弾率です。\n \n値を下げる（例: 0.2 = 20%）と攻撃的になり、マガジンを撃ち切るまで退きにくくなります。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_search_inertia_time">
+		<text>ストーカーの索敵維持時間（ms） (ai_search_inertia_time)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_search_inertia_time_desc">
+		<text>標的を見失った後、NPCが「索敵／待ち伏せ」状態を維持する時間です。\n \n値を大きくする（既定15秒）と角や遮蔽で長く警戒し続けます。小さくすると早めに諦めて待機・巡回へ戻ります。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_vision_speed_boost">
+		<text>ストーカーの視認速度倍率 (ai_vision_speed_boost)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_vision_speed_boost_desc">
+		<text>視界に入った標的をNPCが認識する速度の倍率です。\n \n値を大きくする（例: 2.0倍）と敵の発見が大幅に速くなります。小さくすると完全に発見される前に遮蔽へ戻る猶予が増えます。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_wait_in_smart_cover_time">
+		<text>ストーカーのスマートカバー待機時間（ms） (ai_wait_in_smart_cover_time)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_ai_wait_in_smart_cover_time_desc">
+		<text>NPCがスマートカバーを諦めるまでに待機する時間です。\n \n既定値: 30000。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_g_ai_unlimited_ammo">
+		<text>ストーカーの弾薬無限 (g_ai_unlimited_ammo)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_g_ai_unlimited_ammo_desc">
+		<text>有効にすると、原作同様にNPCの弾薬が無限になります。無効にするとNPCも通常通り弾薬を消費します。\n \n既定値: オン。</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_stalkers_npc_dont_drop_weapons_on_death">
+		<text>死亡時にNPCが武器を落とさない (npc_dont_drop_weapons_on_death)</text>
+	</string>
+	<string id="ui_mm_modded_exes_gameplay_weapons_scale_hud_motion_marks_by_speed">
+		<text>HUDモーションマークをアニメ速度に連動 (scale_hud_motion_marks_by_speed)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_hud_frequent_updates">
+		<text>HUDを毎フレーム更新 (hud_frequent_updates)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_hud_frequent_updates_desc">
+		<text>ゲームHUDを毎フレーム更新します。変更は再接続時に反映されるため、変更後は再起動してください。</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_mt_schedulerRT">
+		<text>リアルタイムオブジェクト用マルチスレッドスケジューラ (mt_schedulerRT)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_r4_full_detail_distance_scale">
+		<text>DX11 フルディテール描画距離倍率 (r4_full_detail_distance_scale)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_r4_full_detail_distance_scale_desc">
+		<text>現在の描画距離に対するフルディテール描画の割合です（最小距離100m）。1に設定するとこの追加距離制限を解除します。</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_r__fast_details_update">
+		<text>草・ディテールの高頻度更新 (r__fast_details_update)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_r__fast_details_update_desc">
+		<text>草とディテールの可視性をより高頻度で更新します。CPU負荷が増える場合があります。</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_r__hom_dynamic">
+		<text>動的オブジェクトのHOM可視判定 (r__hom_dynamic)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_r__hom_dynamic_desc">
+		<text>動的オブジェクトに対してHOMによる可視判定を行うことで、パフォーマンスが向上する場合があります。</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_r__tex_evict_enabled">
+		<text>未使用テクスチャを定期的に解放 (r__tex_evict_enabled)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_r__tex_evict_age_frames">
+		<text>解放までの待機フレーム数 (r__tex_evict_age_frames)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_r__tex_evict_batch_size">
+		<text>1回の解放バッチサイズ (r__tex_evict_batch_size)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_r__tex_evict_interval">
+		<text>テクスチャ解放の検査間隔（フレーム） (r__tex_evict_interval)</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_r__tex_evict_interval_desc">
+		<text>未使用テクスチャ解放が有効なとき、古い未使用テクスチャを確認する間隔（フレーム数）です。既定値: 600。</text>
+	</string>
+	<string id="ui_mm_modded_exes_optimizations_unstable_text">
+		<text>以下の項目は不安定であり、不具合やクラッシュを引き起こすため有効化は非推奨です</text>
+	</string>
+	<string id="ui_mm_modded_exes_sound_sound_distance_step_sound_distance">
+		<text>足音の可聴距離 (step_sound_distance)</text>
+	</string>
+	<string id="ui_mm_modded_exes_sound_sound_distance_step_sound_distance_desc">
+		<text>足音を再生する最大距離の上限です。足音が聞こえる境界線からルーカーやキメラに噛み付かれるのを避けたい場合は値を上げてください。既定値: 50m。</text>
+	</string>
+	<string id="ui_mm_modded_exes_sound_sound_distance_snd_max_distance_multiplier">
+		<text>効果音の可聴距離倍率 (snd_max_distance_multiplier)</text>
+	</string>
+	<string id="ui_mm_modded_exes_sound_sound_distance_snd_max_distance_multiplier_desc">
+		<text>S.T.A.L.K.E.R.の効果音は各.oggファイル内に最大距離を保持しています。step_sound_distanceは足音再生の打ち切り距離を伸ばしますが、.ogg内部の距離値は変更しません。この設定で.ogg側の距離値をstep_sound_distanceに合わせてスケーリングできます。既定値: 1.0（1.0でstep_sound_distanceの50mに対応）。</text>
+	</string>
+	<string id="ui_mm_modded_exes_sound_sound_distance_snd_max_ai_distance_multiplier">
+		<text>AIの音検知距離倍率 (snd_max_ai_distance_multiplier)</text>
+	</string>
+	<string id="ui_mm_modded_exes_sound_sound_distance_snd_max_ai_distance_multiplier_desc">
+		<text>NPCが音に反応する距離の倍率です。snd_max_distance_multiplierと同様に.ogg内部の距離値に掛かります。既定値: 1.0（1.0でstep_sound_distanceの50mに対応）。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_3d_scopes_interpolation_based_scope_zoom">
+		<text>ズーム遷移にHUD補間を使用 (interpolation_based_scope_zoom)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_3d_scopes_interpolation_based_scope_zoom_desc">
+		<text>補間されたHUD位置からズーム遷移の完了を判定します。既定ではオフ。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_3d_scopes_reflex_param_x">
+		<text>リフレックスサイトシェーダー変数 X (reflex_param_x)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_3d_scopes_reflex_param_x_desc">
+		<text>意味は導入済みのリフレックスサイトシェーダーに依存します。範囲: 0〜1000。既定値: 0。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_3d_scopes_reflex_param_y">
+		<text>リフレックスサイトシェーダー変数 Y (reflex_param_y)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_3d_scopes_reflex_param_y_desc">
+		<text>意味は導入済みのリフレックスサイトシェーダーに依存します。範囲: 0〜1000。既定値: 0。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_3d_scopes_reflex_param_z">
+		<text>リフレックスサイトシェーダー変数 Z (reflex_param_z)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_3d_scopes_reflex_param_z_desc">
+		<text>意味は導入済みのリフレックスサイトシェーダーに依存します。範囲: 0〜1000。既定値: 0。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_3d_scopes_reflex_param_w">
+		<text>リフレックスサイトシェーダー変数 W (reflex_param_w)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_3d_scopes_reflex_param_w_desc">
+		<text>意味は導入済みのリフレックスサイトシェーダーに依存します。範囲: 0〜1000。既定値: 0。</text>
+	</string>
+	<string id="ui_mm_reflex_param_x">
+		<text>リフレックスサイトシェーダー変数 X</text>
+	</string>
+	<string id="ui_mm_reflex_param_x_desc">
+		<text>意味は導入済みのリフレックスサイトシェーダーに依存します。範囲: 0〜1000。既定値: 0。</text>
+	</string>
+	<string id="ui_mm_reflex_param_y">
+		<text>リフレックスサイトシェーダー変数 Y</text>
+	</string>
+	<string id="ui_mm_reflex_param_y_desc">
+		<text>意味は導入済みのリフレックスサイトシェーダーに依存します。範囲: 0〜1000。既定値: 0。</text>
+	</string>
+	<string id="ui_mm_reflex_param_z">
+		<text>リフレックスサイトシェーダー変数 Z</text>
+	</string>
+	<string id="ui_mm_reflex_param_z_desc">
+		<text>意味は導入済みのリフレックスサイトシェーダーに依存します。範囲: 0〜1000。既定値: 0。</text>
+	</string>
+	<string id="ui_mm_reflex_param_w">
+		<text>リフレックスサイトシェーダー変数 W</text>
+	</string>
+	<string id="ui_mm_reflex_param_w_desc">
+		<text>意味は導入済みのリフレックスサイトシェーダーに依存します。範囲: 0〜1000。既定値: 0。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_graphics_r2_lights_details">
+		<text>草とディテールへのローカル照明 (r2_lights_details)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_particles_r_particles_real_dt">
+		<text>パーティクルの実時間更新 (r_particles_real_dt)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_particles_step_particle_distance">
+		<text>足音パーティクルの描画距離 (step_particle_distance)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_particles_step_particle_distance_desc">
+		<text>カメラからどの距離まで足音のパーティクル効果を描画するかを設定します。既定値: 50m。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_ui_hud_g_loading_screen_early">
+		<text>移動先アートワークを即座に表示 (g_loading_screen_early)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_ui_hud_g_loading_screen_early_desc">
+		<text>エリア移動時の最初のロードフレームから移動先エリアのアートワークを表示します。オフでは従来のロード画面を維持します。既定値: オフ。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_ui_hud_hud_ik_compensation">
+		<text>腕IKのカメラ補正 (hud_ik_compensation)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_ui_hud_hud_ik_compensation_desc">
+		<text>有効な腕IKの肩位置をカメラと待機HUDオフセットに固定します。装備中のHUDモデルが腕IKに対応している必要があります。既定ではオフ。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_ui_hud_pda_show_map_labels">
+		<text>全体マップにエリア名を表示 (pda_show_map_labels)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_ui_hud_r4_atlas">
+		<text>DX11 3Dインベントリアイコンアトラス (r4_atlas)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_ui_hud_r4_atlas_desc">
+		<text>3Dインベントリアイコンを共有アトラスに描画します。既定ではオフ。アトラスリソースの確保・解放には再起動が必要です。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_ui_hud_r4_atlas_width">
+		<text>3Dアイコンアトラス幅 (r4_atlas_width)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_ui_hud_r4_atlas_width_desc">
+		<text>アトラステクスチャのサイズ（ピクセル）。既定値: 2048。再起動が必要です。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_ui_hud_r4_atlas_height">
+		<text>3Dアイコンアトラス高さ (r4_atlas_height)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_ui_hud_r4_atlas_height_desc">
+		<text>アトラステクスチャのサイズ（ピクセル）。既定値: 2048。再起動が必要です。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_ui_hud_r4_atlas_msaa">
+		<text>3Dアイコンアトラスのアンチエイリアス (r4_atlas_msaa)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_ui_hud_r4_atlas_msaa_desc">
+		<text>3DインベントリアイコンアトラスのMSAA設定です。既定値: 4x。再起動が必要です。</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_ui_hud_r4_atlas_resolution">
+		<text>3Dアイコン解像度スケール (r4_atlas_resolution)</text>
+	</string>
+	<string id="ui_mm_modded_exes_visual_ui_hud_r4_atlas_resolution_desc">
+		<text>画面サイズに対するアイコン描画サイズの比率です。既定値: 0.6666667。即時反映されます。</text>
+	</string>
+</string_table>

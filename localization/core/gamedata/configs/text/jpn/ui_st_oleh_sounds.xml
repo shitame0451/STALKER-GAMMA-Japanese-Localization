@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <string_table>
 	<string id="ui_mcm_menu_oleh_sounds">
-		<text>Sounds</text>
+		<text>Oleh's Sounds</text>
 	</string>
 	<string id="ui_mcm_menu_movement">
 		<text>移動</text>
@@ -23,7 +23,7 @@
 	</string>
 
 	<string id="ui_mcm_oleh_sounds_movement_player_disc">
-		<text>以下の設定はプレイヤーのサウンドのみに適用されます。</text>
+		<text>以下の設定はプレイヤーのサウンドのみに適用されます。足音の設定は水上には適用されません。</text>
 	</string>
 	<string id="ui_mcm_oleh_sounds_movement_enabled_footstep_sounds">
 		<text>足音を有効化</text>
@@ -33,9 +33,6 @@
 	</string>
 	<string id="ui_mcm_oleh_sounds_movement_enabled_gear_rustle_sounds">
 		<text>装備の擦れ音を有効化</text>
-	</string>
-	<string id="ui_mcm_oleh_sounds_movement_enabled_gear_rustle_sounds_desc">
-		<text>装備が擦れる音の大きさは、現在の所持重量に応じて変化します。</text>
 	</string>
 	<string id="ui_mcm_oleh_sounds_movement_volume_gear_rustle_sounds">
 		<text>装備の擦れ音の音量</text>
@@ -181,5 +178,119 @@
 	</string>
 	<string id="ui_mcm_oleh_sounds_weapons_volume_reload_hint">
 		<text>残弾数低下時の音の音量</text>
+	</string>
+	<string id="ui_mcm_menu_general">
+		<text>一般</text>
+	</string>
+	<string id="ui_mcm_title_oleh_sounds_general">
+		<text>一般設定</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_general_debug_logging">
+		<text>デバッグログ</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_general_debug_logging_desc">
+		<text>デバッグ情報をコンソールとログに出力します。</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_general_grass_patch">
+		<text>C-Consciousness Grass Overgrown パッチ</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_general_grass_patch_desc">
+		<text>土の上での移動音を草の音に置き換えます。C-Consciousness Grassを導入していなくても使用できます。</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_general_ice_patch">
+		<text>Screen Space Shaders 氷バージョン用パッチ</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_general_ice_patch_desc">
+		<text>氷上でのジャンプ音と薬莢落下音を修正します。</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_general_ice_patch_hint">
+		<text>氷上の足音が正しく鳴らない場合は、ゲームファイル内の「material_pairs_actor_collide.ltx」を非表示または削除してください。</text>
+	</string>
+	<string id="ui_mcm_menu_environment">
+		<text>環境音</text>
+	</string>
+	<string id="ui_mcm_title_oleh_sounds_environment">
+		<text>環境音</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_environment_enabled_rain_strong">
+		<text>豪雨の雨音を使用（セーブ再読込が必要）</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_environment_enabled_rain_strong_desc">
+		<text>無効にすると、豪雨時にも通常の雨音が再生されます。</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_environment_enabled_wind_ear">
+		<text>強風の風切り音を有効化（セーブ再読込が必要）</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_environment_enabled_wind_ear_desc">
+		<text>強風時に追加の低音ノイズを再生します。</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_environment_volume_emission">
+		<text>エミッションの音量</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_environment_volume_emission_disc">
+		<text>エミッションの音量設定は雷鳴には適用されません。</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_environment_volume_rain_master">
+		<text>雨音のマスター音量</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_environment_volume_rain_outdoor">
+		<text>屋外の雨音の音量</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_environment_volume_rain_indoor">
+		<text>屋内の雨音の音量</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_environment_volume_thunder">
+		<text>雷鳴の音量</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_environment_volume_wind_master">
+		<text>風音のマスター音量</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_environment_volume_wind_outdoor">
+		<text>屋外の風音の音量</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_environment_volume_wind_indoor">
+		<text>屋内の風音の音量</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_inventory_enabled_inventory_unload">
+		<text>武器の弾抜き音を有効化</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_inventory_enabled_inventory_unload_desc">
+		<text>インベントリの右クリックメニューから武器の弾を抜く際に専用の効果音を再生します。</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_inventory_volume_inventory_unload">
+		<text>武器の弾抜き音の音量</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_movement_enabled_backpack_rustle_sounds">
+		<text>バックパックの揺れ音を有効化</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_movement_volume_backpack_rustle_sounds">
+		<text>バックパックの揺れ音の音量</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_movement_enabled_mask_breathing">
+		<text>ガスマスクの呼吸音を有効化</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_movement_volume_mask_breathing">
+		<text>ガスマスクの呼吸音の音量</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_movement_enabled_sprint_breathing">
+		<text>呼吸音を有効化</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_movement_volume_sprint_breathing">
+		<text>呼吸音の音量</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_movement_legacy_servo_sounds">
+		<text>旧エグゾスーツのサーボ音</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_movement_legacy_servo_sounds_desc">
+		<text>元のアドオンのエグゾスーツ用サーボ音を使用します。</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_weapons_enabled_reload_hint_desc">
+		<text>マガジン内の残弾が少なくなった際に、追加の射撃効果音を再生します。</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_weapons_enabled_scope_zoom">
+		<text>スコープ倍率変更音を有効化</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_weapons_volume_scope_zoom">
+		<text>スコープ倍率変更音の音量</text>
 	</string>
 </string_table>

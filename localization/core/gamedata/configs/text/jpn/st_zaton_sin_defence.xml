@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<string_table>
+	<string id="zat_a2_stalker_barmen_task_zaton_sin_defence_name">
+		<text>Sinの脅威</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_task_zaton_sin_defence_text">
+		<text>Sinがザトンに本格的な拠点を築くため、廃製材所で陣地構築を進めている。ベアードから製材所への反撃を依頼された。まずは敵を叩き、続いて押し寄せる第2波からもその場所を防衛する必要がある。</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_task_zaton_sin_defence_about">
+		<text>レッドフォレストにいるうちの偵察が聞きつけた。Sinがザトンに拠点を構えるらしい。
+\n最初の標的は製材所だ。奴らにここで本格的な足場を固められるわけにはいかない。
+\nだが、こんな仕事を引き受ける度胸のある奴はただでさえ足りない。
+
+\n\nだからお前一人を送り出す。自殺行為に聞こえるだろうし、実際そうかもしれない。
+\nそれでも頼れるのはお前だけなんだ。スカドフスクの安全がかかっている。</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_task_zaton_sin_defence_finish">
+		<text>よくやってくれた、相棒！ほら、報酬を受け取ってくれ。
+		\n数日したらまた顔を出してくれよ。もう一度手を借りることになるかもしれないからな。</text>
+	</string>
+	<string id="zaton_sin_defence_on_position_message">
+		<text>敵が北から接近してくるぞ！戦闘に備えろ！</text>
+	</string>
+	<string id="zaton_sin_defence_defended_position_message">
+		<text>それで全員片付いたな！報酬を取りに戻ってこい、お前が稼ぎ出した分だ！</text>
+	</string>
+	<string id="zaton_sin_defence_run_fail_message">
+		<text>情けないな！お前もスカドフスクでくすぶってる腰抜け連中と変わらないってわけか！</text>
+	</string>
+	<string id="zaton_sin_defence_details">
+		<text>Sinから製材所を防衛する</text>
+	</string>
+	<string id="zaton_sin_defence_beard_name">
+		<text>ベアード</text>
+	</string>
+	<string id="zaton_sin_defence_move_to_zone2_message">
+		<text>いい腕だ！30秒以内に次の波が来る。位置を守って備えろ！</text>
+	</string>
+	<string id="zaton_sin_defence_zone2_on_position_message">
+		<text>第2波が来たぞ！そこを死守しろ！</text>
+	</string>
+</string_table>

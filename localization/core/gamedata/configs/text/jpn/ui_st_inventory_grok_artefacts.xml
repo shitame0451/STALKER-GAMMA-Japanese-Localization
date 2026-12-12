@@ -67,4 +67,19 @@
 		<text>アーティファクトのアイコンインジケーターを表示</text>
 	</string>
 
+	<string id="ui_mcm_grok_artefacts_bip_mode">
+		<text>探知モード</text>
+	</string>
+	<string id="grok_artefacts_bip_mode_lst_passive">
+		<text>インベントリ内の探知機</text>
+	</string>
+	<string id="grok_artefacts_bip_mode_lst_slot">
+		<text>スロットに装備中の探知機</text>
+	</string>
+	<string id="ui_mcm_grok_artefacts_bip_extended_range">
+		<text>最大探知範囲</text>
+	</string>
+	<string id="ui_mcm_grok_artefacts_bip_audio_cue">
+		<text>探知音</text>
+	</string>
 </string_table>

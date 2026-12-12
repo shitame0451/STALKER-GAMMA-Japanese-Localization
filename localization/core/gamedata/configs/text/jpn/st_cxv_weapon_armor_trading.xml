@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<string_table>
+	<string id="ui_mcm_menu_wpn_armor_selling">
+		<text>Weapon and Armor Selling</text>
+	</string>
+	<string id="ui_mcm_wpn_armor_selling_title">
+		<text>GAMMA 武器・防具売却設定</text>
+	</string>
+
+	<string id="ui_mcm_wpn_armor_selling_vanilla_gamma">
+		<text>GAMMAトレーダーの在庫チェックを有効化</text>
+	</string>
+	<string id="ui_mcm_wpn_armor_selling_vanilla_gamma_desc">
+		<text>有効にすると、トレーダーの販売品目にある武器や防具を非表示にします。\n
+		\nトレーダーからの武器・防具売買を有効化するModを使用していない場合のみオンにしてください。</text>
+	</string>
+
+	<string id="ui_mcm_wpn_armor_selling_sell_armors">
+		<text>防具・ヘルメットを売却可能にする</text>
+	</string>
+	<string id="ui_mcm_wpn_armor_selling_sell_armors_desc">
+		<text>有効にすると、下の「防具の売却可能耐久値」以上であれば、防具やヘルメットを売却できるようになります。</text>
+	</string>
+
+	<string id="ui_mcm_wpn_armor_selling_sell_weapons">
+		<text>武器を売却可能にする</text>
+	</string>
+	<string id="ui_mcm_wpn_armor_selling_sell_weapons_desc">
+		<text>有効にすると、武器が下の「武器の売却可能耐久値」以上であり、かつ各パーツがWeapon Parts OverhaulのMCM設定にある「販売に必要な部品の最低条件」以上であれば、武器を売却できるようになります。</text>
+	</string>
+
+	<string id="ui_mcm_wpn_armor_selling_armor_condition_threshold">
+		<text>防具の売却可能耐久値</text>
+	</string>
+	<string id="ui_mcm_wpn_armor_selling_armor_condition_threshold_desc">
+		<text>防具やヘルメットを売却するために必要な最小耐久値を設定します。</text>
+	</string>
+
+	<string id="ui_mcm_wpn_armor_selling_wpn_condition_threshold">
+		<text>武器の売却可能耐久値</text>
+	</string>
+	<string id="ui_mcm_wpn_armor_selling_wpn_condition_threshold_desc">
+		<text>武器を売却するために必要な最小耐久値を設定します。\n
+		\n注意: GAMMAでは武器の耐久値基準が83%に設定されているため、83%より高く設定すると武器を売却できなくなります。</text>
+	</string>
+
+	<string id="ui_mcm_wpn_armor_selling_armor_price_modifier">
+		<text>防具の売却価格倍率</text>
+	</string>
+	<string id="ui_mcm_wpn_armor_selling_armor_price_modifier_desc">
+		<text>防具・ヘルメット売却時の価格倍率を設定します（0.5 = 基本価格の50%）。</text>
+	</string>
+
+	<string id="ui_mcm_wpn_armor_selling_wpn_price_modifier">
+		<text>武器の売却価格倍率</text>
+	</string>
+	<string id="ui_mcm_wpn_armor_selling_wpn_price_modifier_desc">
+		<text>武器売却時の価格倍率を設定します（0.5 = 基本価格の50%）。</text>
+	</string>
+
+	<string id="ui_mcm_wpn_armor_selling_print_debug_flag">
+		<text>デバッグログを出力</text>
+	</string>
+	<string id="ui_mcm_wpn_armor_selling_print_debug_flag_desc">
+		<text>有効にすると、このModのデバッグメッセージをコンソールとログに出力します。無効にすると、一切のデバッグ出力を停止します。</text>
+	</string>
+
+</string_table>

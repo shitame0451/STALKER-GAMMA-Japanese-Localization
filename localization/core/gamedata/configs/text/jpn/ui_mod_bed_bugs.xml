@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<string_table>
+	<string id="st_bed_bugs_prompt">
+		<text>眠る ($$ACTION_USE$$)</text>
+	</string>
+</string_table>

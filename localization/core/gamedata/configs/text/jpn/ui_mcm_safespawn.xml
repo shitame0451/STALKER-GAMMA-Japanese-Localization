@@ -5,10 +5,10 @@
     </string>
 
     <string id="ui_mcm_safespawn_show_messages">
-        <text>PDA通知を有効化</text>
+        <text>コンソール通知を有効化</text>
     </string>
     <string id="ui_mcm_safespawn_show_messages_desc">
-        <text>敵対勢力の隔離（一時的な消去）や再配置が行われた際、PDAにアラートを表示して状況を通知します。</text>
+        <text>敵対勢力の隔離（一時的な消去）や再配置が行われた際、アラートを出力して状況を通知します。</text>
     </string>
 
     <string id="ui_mcm_safespawn_radius">
@@ -37,11 +37,5 @@
         <text>ランダム待機時間: 最大値</text>
     </string>
 
-    <string id="ui_mcm_safespawn_debug">
-        <text>デバッグモードを有効化</text>
-    </string>
 
-	<string id="ui_mcm_safespawn_debug_desc">
-        <text>エリア移動のたびに動作ログを表示します。敵の有無に関わらずメッセージが出力されるため、アドオンで追加された移動ポイントのテスト等に活用してください。</text>
-    </string>
 </string_table>

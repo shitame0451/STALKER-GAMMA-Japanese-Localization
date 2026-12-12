@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<string_table>
+    <string id="st_itm_placeable_trashcan_name">
+        <text>リサイクル容器</text>
+    </string>
+    <string id="ui_mcm_menu_zrb">
+        <text>Zone Recycle Bin</text>
+    </string>
+    <string id="st_place_trashcan">
+        <text>リサイクル容器を設置</text>
+    </string>
+    <string id="st_trashcan_mollyguard">
+        <text>警告: この容器に入れたアイテムは完全に消去されます。消去まで</text>
+    </string>
+    <string id="st_trashcan_shutupwesley">
+        <text>リサイクル容器を設置しました</text>
+    </string>
+    <string id="st_trashcan_seconds">
+        <text>秒</text>
+    </string>
+    <string id="st_trashcan_searchtip">
+        <text>リサイクル容器にアイテムを入れる ($$ACTION_USE$$)</text>
+    </string>
+    <string id="st_placeable_trashcan_descr">
+        <text>不要なアイテムを処分するための大きめの金属製コンテナ。スタッシュのように設置でき、使い方もほぼ同じだが、中に入れたアイテムは一定時間が経つと完全に消去される。\n \n
+        %c[ui_white]特性:\n
+        %c[d_orange] • %c[pda_white]設置可能\n
+        %c[d_orange] • %c[pda_white]中に入れたアイテムを消去する\n</text>
+    </string>
+    <string id="ui_mcm_zrb_mod_enabled">
+        <text>アイテム消去を有効化</text>
+    </string>
+    <string id="ui_mcm_zrb_mod_enabled_desc">
+        <text>何らかの理由で一時停止したい場合に、アイテムの自動消去を行うかどうかを切り替えます。</text>
+    </string>
+    <string id="ui_mcm_zrb_deletion_timeout">
+        <text>アイテム消去までの待機時間</text>
+    </string>
+    <string id="ui_mcm_zrb_deletion_timeout_desc">
+        <text>リサイクル容器の中身が空になるまでの待機時間（秒）を設定します。\n \n消去が実行されると、コンテナ内のアイテムは永久に失われます。</text>
+    </string>
+    <string id="ui_mcm_zrb_use_mapspots">
+        <text>設置したリサイクル容器をマップに表示</text>
+    </string>
+    <string id="ui_mcm_zrb_use_mapspots_desc">
+        <text>有効にすると、リサイクル容器を設置した場所に専用アイコンがマップへ追加されます。</text>
+    </string>
+    <string id="ui_mcm_zrb_spawn_bin">
+        <text>無料のリサイクル容器を入手</text>
+    </string>
+    <string id="ui_mcm_zrb_spawn_bin_desc">
+        <text>有効にすると、設置可能なリサイクル容器がインベントリに無料で1つ追加され、この設定は自動でオフに戻ります。もう1つ必要になったときは再度オンにしてください。</text>
+    </string>
+    <string id="ui_mcm_zrb_warn_enabled">
+        <text>復元不能な消去の警告を表示</text>
+    </string>
+    <string id="ui_mcm_zrb_warn_enabled_desc">
+        <text>リサイクル容器を設置するたびに、アイテムの消去が取り消せないことを強調する警告メッセージを表示します。通常の設置完了メッセージだけにしたい場合はチェックを外してください。</text>
+    </string>
+    <string id="ui_mcm_zrb_uninstall">
+        <text>Zone Recycle Binをアンインストール</text>
+    </string>
+    <string id="ui_mcm_zrb_uninstall_desc">
+        <text>チェックを入れると、プレイヤーのインベントリ内にあるリサイクル容器をすべて削除します。</text>
+    </string>
+
+    <string id="st_open_trashcan">
+        <text>リサイクル容器を開く</text>
+    </string>
+
+    <string id="ui_mcm_zrb_debuglogs">
+        <text>デバッグログを有効化</text>
+    </string>
+    <string id="ui_mcm_zrb_debuglogs_desc">
+        <text>有効にすると、動作状況の詳細なログをコンソールへ大量に出力します。通常はオフのままにしてください。不具合を報告する際は、この設定を有効にして再現ログを採取する必要があります。</text>
+    </string>
+
+</string_table>

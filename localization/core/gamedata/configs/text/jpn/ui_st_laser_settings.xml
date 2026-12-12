@@ -35,7 +35,7 @@
 	</string>
 
 	<string id="ui_mcm_laser_settings_config_key">
-		<text>設定パネルを開く（Laser Settings）</text>
+		<text>レーザー設定パネルの開閉 (Laser Settings)</text>
 	</string>
 	<string id="ui_mcm_laser_settings_config_key_desc">
 		<text>武器ごとのレーザー設定パネルを開くためのキーを指定します。レーザーサイトが装着された武器を手に持った状態で、このキーを押してください。</text>
@@ -123,5 +123,11 @@
 	</string>
 	<string id="ui_laser_panel_exported">
 		<text>レーザー設定を [%s] に出力しました</text>
+	</string>
+	<string id="ui_mcm_laser_settings_config_modifier">
+		<text>設定パネル用修飾キー</text>
+	</string>
+	<string id="ui_mcm_laser_settings_config_modifier_desc">
+		<text>設定パネルを開くキーと同時に押し続ける修飾キーを指定します（例: Alt+P）。「なし」にすると単一キーで開きます。</text>
 	</string>
 </string_table>

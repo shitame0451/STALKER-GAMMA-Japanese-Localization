@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<string_table>
+	<string id="st_gamma_attachment_point_install">
+		<text>スロット%sに装着</text>
+	</string>
+	<string id="st_gamma_attachment_point_blocked_gl">
+		<text>グレネードランチャーと装着スロットが干渉するため、アタッチメントをインベントリに戻した</text>
+	</string>
+	<string id="st_gamma_attachment_point_blocked_silencer">
+		<text>サプレッサーと装着スロットが干渉するため、アタッチメントをインベントリに戻した</text>
+	</string>
+	<string id="st_gamma_attachment_point_requires_gl">
+		<text>装着スロットにはグレネードランチャーが必要なため、アタッチメントをインベントリに戻した</text>
+	</string>
+	<string id="st_gamma_attachment_point_requires_silencer">
+		<text>装着スロットにはサプレッサーが必要なため、アタッチメントをインベントリに戻した</text>
+	</string>
+	<string id="st_gamma_attachment_point_bipod_here">
+		<text>その装着スロットにはバイポッドが装着されているため、アタッチメントをインベントリに戻した</text>
+	</string>
+	<string id="st_gamma_attachment_point_not_bipod">
+		<text>その装着スロットはバイポッドに対応しなくなったため、バイポッドをインベントリに戻した</text>
+	</string>
+	<string id="st_gamma_attachment_point_point_gone">
+		<text>スコープの変更により装着スロットがなくなったため、アタッチメントをインベントリに戻した</text>
+	</string>
+</string_table>

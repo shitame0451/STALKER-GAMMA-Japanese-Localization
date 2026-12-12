@@ -42,12 +42,6 @@
 	<string id="ui_mcm_3d_scopes_scope_settings_nvg_force_alt_desc">
 		<text>大型でNVGと併用できない一部のスコープは、この設定を有効にするとオフセット照準に切り替わります。対応するスコープは説明文に記載されます。</text>
 	</string>
-	<string id="ui_mcm_3d_scopes_scope_settings_canted_sight_editors">
-		<text>オフセットサイト調整UIを有効化</text>
-	</string>
-	<string id="ui_mcm_3d_scopes_scope_settings_canted_sight_editors_desc">
-		<text>オフセット照準の位置と見た目を調整する画面を開けるようにします。</text>
-	</string>
 	<string id="ui_mcm_3d_scopes_scope_settings_shader_switcher">
 		<text>サイトの透過効果</text>
 	</string>
@@ -112,7 +106,7 @@
 		<text>コンソール設定 mouse_wheel_change_weapon の有効・無効を切り替えます。</text>
 	</string>
 	<string id="ui_mcm_3d_scopes_magnifier_switch_switch_bind">
-		<text>マグニファイア切り替えキー</text>
+		<text>マグニファイアの切り替え (3D Scopes)</text>
 	</string>
 	<string id="ui_mcm_3d_scopes_magnifier_switch_switch_bind_desc">
 		<text>サイト照準モード切り替えキーに割り当てた場合、マグニファイアを切り替えられない状態、または設定した修飾キーや入力方法を満たしていない状態では、通常のキー動作が維持されます。</text>
@@ -142,7 +136,7 @@
 		<text>サイトモード切り替え</text>
 	</string>
 	<string id="ui_mcm_3d_scopes_mark_switch_keybind">
-		<text>サイトモード切り替えキー</text>
+		<text>サイトモードの切り替え (3D Scopes)</text>
 	</string>
 	<string id="ui_mcm_3d_scopes_mark_switch_modifier">
 		<text>サイトモード切り替えの修飾キー</text>
@@ -151,7 +145,7 @@
 		<text>サイトモード切り替えの入力方法</text>
 	</string>
 	<string id="ui_mcm_3d_scopes_mark_switch_keybind_reverse">
-		<text>サイトモード切り替えキー（逆順）</text>
+		<text>サイトモードの切り替え（逆順） (3D Scopes)</text>
 	</string>
 	<string id="ui_mcm_3d_scopes_mark_switch_modifier_reverse">
 		<text>逆順切り替えの修飾キー</text>
@@ -163,7 +157,7 @@
 		<text>迷彩システム</text>
 	</string>
 	<string id="ui_mcm_3d_scopes_camo_system_camo_keybind">
-		<text>迷彩選択ホイールのキー</text>
+		<text>迷彩選択ホイールの表示 (3D Scopes)</text>
 	</string>
 	<string id="ui_mcm_3d_scopes_camo_system_camo_modifier">
 		<text>迷彩選択ホイールの修飾キー</text>
@@ -230,5 +224,83 @@
 	</string>
 	<string id="ui_mcm_3d_scopes_idle_animations_idle_animations_disabled_desc">
 		<text>武器のランダムな待機アニメーションを停止します。手動で再生する点検アニメーションには影響しません。</text>
+	</string>
+	<string id="ui_mcm_3d_scopes_scope_settings_hide_lenses">
+		<text>レンズのガラスを常に非表示</text>
+	</string>
+	<string id="ui_mcm_3d_scopes_scope_settings_hide_lenses_desc">
+		<text>エイム中にレンズ非表示機能がガラスを隠すスコープについて、非エイム時も含めて常にレンズガラスを非表示にします。エイム中にサイト全体を隠すタイプのサイトには影響しません。</text>
+	</string>
+	<string id="ui_mcm_3d_scopes_scope_settings_thermal_battery_enabled">
+		<text>サーマルサイトのバッテリー機能を有効化</text>
+	</string>
+	<string id="ui_mcm_3d_scopes_scope_settings_thermal_battery_enabled_desc">
+		<text>無効にすると、サーマルサイトがバッテリーなし・消費なしで動作します。バッテリー残量表示やインベントリのバッテリー操作は非表示になりますが、保存済みの残量は保持されます。</text>
+	</string>
+	<string id="ui_mcm_3d_scopes_attachment_view">
+		<text>アタッチメントビュー</text>
+	</string>
+	<string id="ui_mcm_3d_scopes_attachment_view_attachment_view_keybind">
+		<text>アタッチメントビューの開閉 (3D Scopes)</text>
+	</string>
+	<string id="ui_mcm_3d_scopes_attachment_view_attachment_view_keybind_desc">
+		<text>アタッチメントビューを開閉するキーを設定します。下の修飾キーと組み合わせて使用します。</text>
+	</string>
+	<string id="ui_mcm_3d_scopes_attachment_view_attachment_view_modifier">
+		<text>修飾キー</text>
+	</string>
+	<string id="ui_mcm_3d_scopes_attachment_view_attachment_view_corner_text">
+		<text>右下に残量・状態を表示</text>
+	</string>
+	<string id="ui_mcm_3d_scopes_attachment_view_attachment_view_corner_text_desc">
+		<text>アタッチメント枠の右下に、バッテリー残量・サプレッサー耐久値・マガジン装弾数を表示します。</text>
+	</string>
+	<string id="ui_mcm_3d_scopes_attachment_view_attachment_view_open_style">
+		<text>インベントリから開くときの動作</text>
+	</string>
+	<string id="ui_mcm_3d_scopes_attachment_view_attachment_view_open_style_desc">
+		<text>インベントリの「Open Attachment menu」を選んだ際、ビューを開く前に銃を構える動作方法を設定します。</text>
+	</string>
+	<string id="ui_mcm_3d_scopes_attachment_view_attachment_view_pin_grid">
+		<text>枠を固定表示</text>
+	</string>
+	<string id="ui_mcm_3d_scopes_attachment_view_attachment_view_pin_grid_desc">
+		<text>アタッチメント枠と選択肢グリッドが銃の待機揺れに追従しないようにします（銃本体は揺れ続け、引き出し線の先端も銃に追従します）。ビュー・カメラ・アイテム自体の移動には追従します。</text>
+	</string>
+	<string id="ui_mcm_3d_scopes_attachment_view_attachment_view_wheel_second">
+		<text>ホイール: 第2操作の修飾キー</text>
+	</string>
+	<string id="ui_mcm_3d_scopes_attachment_view_attachment_view_wheel_second_desc">
+		<text>選択中の枠上でマウスホイールを回すと基本操作を実行し、この修飾キーを押しながら回すと第2操作を実行します。レール枠ではホイールでカーソル位置のアイテムをスライド移動（空き位置ならカーソル移動）、修飾キー併用でカーソルのみ移動します。高さ調整可能なアダプターではホイールで昇降、修飾キー併用でスライド移動します。その他の枠（メインサイト、アイアンサイト、高さ調整のないアダプター）はスライド移動のみです。「オフ」にすると第2操作は無効になります。</text>
+	</string>
+	<string id="ui_mcm_3d_scopes_bipod">
+		<text>バイポッド</text>
+	</string>
+	<string id="ui_mcm_3d_scopes_bipod_bipod_redeploy_delay">
+		<text>再展開までの待機時間（秒）</text>
+	</string>
+	<string id="ui_mcm_3d_scopes_bipod_bipod_redeploy_delay_desc">
+		<text>銃を依託できる場所があるとバイポッドが自動で展開し、離れると少し経ってから折りたたまれます。折りたたんだ後、再び展開できるようになるまでの待機時間を設定します。</text>
+	</string>
+	<string id="ui_mcm_lst_3dss_view_open_early_arm">
+		<text>滑らか＋早めの左手離し: 銃を構えつつ即座に左手を離す</text>
+	</string>
+	<string id="ui_mcm_lst_3dss_view_open_settle">
+		<text>滑らか＋安定後: 銃を構え終えて落ち着いてから開く</text>
+	</string>
+	<string id="ui_mcm_lst_3dss_view_open_snap">
+		<text>即座に表示: 銃が瞬時に手元に現れ、直ちにビューを開く</text>
+	</string>
+	<string id="ui_mcm_lst_3dss_wheel_alt">
+		<text>Alt</text>
+	</string>
+	<string id="ui_mcm_lst_3dss_wheel_ctrl">
+		<text>Ctrl</text>
+	</string>
+	<string id="ui_mcm_lst_3dss_wheel_off">
+		<text>オフ</text>
+	</string>
+	<string id="ui_mcm_lst_3dss_wheel_shift">
+		<text>Shift</text>
 	</string>
 </string_table>

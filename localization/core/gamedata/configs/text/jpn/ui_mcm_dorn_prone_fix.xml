@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<string_table>
+	<string id="ui_mcm_menu_dorn_prone_fix">
+		<text>Dorn's Prone Fix</text>
+	</string>
+	<string id="ui_mcm_dorn_prone_fix_hide_prone_bones">
+		<text>伏せ時に手足を非表示にする（影の崩れを修正）</text>
+	</string>
+	<string id="ui_mcm_dorn_prone_fix_prone_damage_mult">
+		<text>伏せ時のダメージ倍率</text>
+	</string>
+	<string id="ui_mcm_dorn_prone_fix_cam_height_stand">
+		<text>立ち姿勢</text>
+	</string>
+	<string id="ui_mcm_dorn_prone_fix_cam_height_crouch">
+		<text>しゃがみ姿勢</text>
+	</string>
+	<string id="ui_mcm_dorn_prone_fix_cam_height_prone">
+		<text>伏せ姿勢</text>
+	</string>
+	<string id="ui_mcm_dorn_prone_fix_debug_overlay">
+		<text>デバッグオーバーレイを有効化</text>
+	</string>
+	<string id="ui_mcm_dorn_prone_fix_debug_log">
+		<text>デバッグログを有効化</text>
+	</string>
+</string_table>

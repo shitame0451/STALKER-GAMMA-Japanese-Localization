@@ -76,4 +76,10 @@
 	</string>
 
 
+	<string id="ui_mcm_body_health_system_fps_ui_update_lock">
+		<text>30FPSロック</text>
+	</string>
+	<string id="ui_mcm_body_health_system_fps_ui_update_lock_desc">
+		<text>BHSのUI更新間隔を33msに制限し、ゲームプレイに影響を与えずにパフォーマンスを向上させます。</text>
+	</string>
 </string_table>

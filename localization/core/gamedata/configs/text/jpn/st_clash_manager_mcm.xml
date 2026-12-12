@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<string_table>
+
+	<string id="ui_mcm_menu_clash_manager">
+		<text>C.R.A.P. Manager</text>
+	</string>
+	<string id="ui_mcm_clash_manager_title">
+		<text>C.R.A.P. - Clash Routing and Alife Pathing Manager</text>
+	</string>
+	<string id="ui_mcm_clash_manager_CLASH_COOLDOWN_MINUTES">
+		<text>交戦終了後のクールダウン（ゲーム内分）</text>
+	</string>
+	<string id="ui_mcm_clash_manager_CLASH_COOLDOWN_MINUTES_desc">
+		<text>前回の交戦が終了してから、次の交戦対象を検索し始めるまでに経過すべきゲーム内時間（分）を設定します。</text>
+	</string>
+	<string id="ui_mcm_clash_manager_RETRY_COOLDOWN_MINUTES">
+		<text>交戦再検索のクールダウン（ゲーム内分）</text>
+	</string>
+	<string id="ui_mcm_clash_manager_RETRY_COOLDOWN_MINUTES_desc">
+		<text>適切な交戦対象が見つからなかった場合に、再検索を行うまでに経過すべきゲーム内時間（分）を設定します。</text>
+	</string>
+	<string id="ui_mcm_clash_manager_MIN_SQUAD_MEMBERS">
+		<text>選出対象となる分隊の最小人数</text>
+	</string>
+	<string id="ui_mcm_clash_manager_MIN_SQUAD_MEMBERS_desc">
+		<text>交戦対象として選ばれるために必要な分隊の最小人数を設定します。警告: 1に設定すると混乱が生じ、重要なNPCまで交戦に参加してしまう可能性があります。</text>
+	</string>
+	<string id="ui_mcm_clash_manager_MUTANT_AMBUSH_DISTANCE">
+		<text>ミュータント襲撃の最大距離</text>
+	</string>
+	<string id="ui_mcm_clash_manager_MUTANT_AMBUSH_DISTANCE_desc">
+		<text>ミュータントが分隊を襲撃対象として狙う最大距離を設定します。この距離より遠くにいる分隊はミュータントの標的になりません。</text>
+	</string>
+	<string id="ui_mcm_clash_manager_MAX_CLASH_COUNT">
+		<text>同時交戦の上限数</text>
+	</string>
+	<string id="ui_mcm_clash_manager_MAX_CLASH_COUNT_desc">
+		<text>現在のマップ内で同時に発生を許可する交戦の最大数を設定します。</text>
+	</string>
+	<string id="ui_mcm_clash_manager_ENABLE_VICTOR_REST">
+		<text>勝利分隊の休息を有効化</text>
+	</string>
+	<string id="ui_mcm_clash_manager_ENABLE_VICTOR_REST_desc">
+		<text>交戦終了後、勝利した分隊が「交戦終了後のクールダウン」と同じ時間だけ休息を取るようにします。</text>
+	</string>
+	<string id="ui_mcm_clash_manager_ENABLE_DIAGNOSTICS">
+		<text>診断／ログ出力を有効化</text>
+	</string>
+	<string id="ui_mcm_clash_manager_ENABLE_DIAGNOSTICS_desc">
+		<text>テスト用の診断情報やログ出力の有効／無効を切り替えます。</text>
+	</string>
+
+</string_table>

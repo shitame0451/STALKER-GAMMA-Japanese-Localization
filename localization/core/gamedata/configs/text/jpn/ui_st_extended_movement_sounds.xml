@@ -39,4 +39,10 @@
 	<string id="ui_mcm_extended_movement_sounds_volume_crawl_sounds">
 		<text>匍匐時の移動音の音量</text>
 	</string>
+	<string id="ui_mcm_extended_movement_sounds_grass_patch">
+		<text>C-Consciousness Grass Overgrown パッチ</text>
+	</string>
+	<string id="ui_mcm_extended_movement_sounds_grass_patch_desc">
+		<text>土の上での移動音を草の音に置き換えます。C-Consciousness Grassを導入していなくても使用できます。</text>
+	</string>
 </string_table>

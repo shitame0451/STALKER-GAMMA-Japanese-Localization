@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<string_table>
+
+	<string id="ui_upgrade_recoil">
+		<text>反動制御</text>
+	</string>
+	<string id="ui_upgrade_hip_recoil">
+		<text>腰撃ち反動制御</text>
+	</string>
+
+	<string id="ui_upgrade_bullet_speed">
+		<text>弾速</text>
+	</string>
+
+	<string id="ui_upgrade_durability">
+		<text>耐久値低下</text>
+	</string>
+
+	<string id="ui_upgrade_mag_size">
+		<text>装弾数</text>
+	</string>
+
+	<string id="ui_upgrade_final">
+		<text>最終値</text>
+	</string>
+
+</string_table>

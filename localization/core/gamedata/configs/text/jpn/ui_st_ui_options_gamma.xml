@@ -8,7 +8,7 @@
 			\n基本的には「0.5」以下に設定することを推奨します。</text>
 	</string>
 	<string id="ui_mm_hint_gunfire_volume">
-		<text>銃声の音量設定は「Mod Configuration Menu」の「Sounds」→「武器」から個別に設定可能です。</text>
+		<text>追加のサウンド設定は「Mod Configuration Menu」の「Oleh's Sounds」で設定できます。</text>
 	</string>
 	<string id="ui_mm_desc_zcp_settings_hint">
 		<text>ストーカーやミュータントの出現数に関する設定は、Mod設定メニューの「ZCP」で調整してください。</text>
@@ -31,5 +31,11 @@
 	</string>
 	<string id="ui_mm_desc_gbo_shoot_effects_hint">
 		<text>GrokのBallistics Overhaulには標準で反動効果が含まれています。\nそのため、以下の設定を有効にすると効果が過剰になり、深刻なエラーを引き起こす可能性があります。</text>
+	</string>
+	<string id="ui_mm_desc_dynamic_relations_settings_hint">
+		<text>「動的な派閥関係」設定はGAMMAではサポートされていないため、有効にすると不具合が発生する可能性があります。</text>
+	</string>
+	<string id="ui_mm_desc_screen_mode_settings_hint">
+		<text>「ボーダーレス」モードでウィンドウを切り替える（Alt+Tab）と、音声が鳴らなくなる場合があります。</text>
 	</string>
 </string_table>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<string_table>
+	<string id="ui_mcm_3d_scopes_alt_aim_logic">
+		<text>オルトエイム切替</text>
+	</string>
+	<string id="ui_mcm_3d_scopes_alt_aim_logic_alt_aim_logic_enabled">
+		<text>長押しでオルトエイム元を切り替え</text>
+	</string>
+	<string id="ui_mcm_3d_scopes_alt_aim_logic_alt_aim_logic_enabled_desc">
+		<text>「照準スタイルの切り替え」キーを長押しすると、武器本体のオルトエイムと装着中のサイトが提供するオルトエイムを切り替えます。</text>
+	</string>
+	<string id="ui_mcm_3d_scopes_alt_aim_logic_alt_aim_logic_hold_delay">
+		<text>長押し判定時間（ms）</text>
+	</string>
+	<string id="ui_mcm_3d_scopes_laser_controls">
+		<text>レーザー操作</text>
+	</string>
+	<string id="ui_mcm_3d_scopes_laser_controls_laser_key">
+		<text>レーザーのオン／オフ (3D Scopes)</text>
+	</string>
+	<string id="ui_mcm_3d_scopes_laser_controls_laser_key_desc">
+		<text>このキーを長押しすると、選択中のレーザーのオン／オフを切り替えます。ゲームのライトキーと同じキーを割り当てている場合、短押しでは従来通りライトを切り替えます。</text>
+	</string>
+	<string id="ui_mcm_3d_scopes_laser_controls_laser_hold_delay">
+		<text>レーザー長押し判定時間（ms）</text>
+	</string>
+	<string id="ui_mcm_3d_scopes_laser_controls_laser_source_modifier">
+		<text>レーザー切替用修飾キー</text>
+	</string>
+	<string id="ui_mcm_3d_scopes_laser_controls_laser_source_modifier_desc">
+		<text>この修飾キーを押しながらレーザーキーを押すと、武器側のレーザーとスコープ側のレーザーを切り替えます。</text>
+	</string>
+</string_table>

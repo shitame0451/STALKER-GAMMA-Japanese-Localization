@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<string_table>
+	<string id="ui_mcm_menu_grok_dd">
+		<text>Dynamic Despawner</text>
+	</string>
+	<string id="ui_mcm_grok_dd_title">
+		<text>Grok Dynamic Despawner</text>
+	</string>
+	<string id="ui_mcm_grok_dd_npc_threshold">
+		<text>生存を維持するオンラインNPCの最大数</text>
+	</string>
+	<string id="ui_mcm_grok_dd_enabled">
+		<text>Grok Dynamic Despawnerを有効化</text>
+	</string>
+	<string id="ui_mcm_grok_dd_check_tasks">
+		<text>タスク関連NPCの削除を回避</text>
+	</string>
+</string_table>

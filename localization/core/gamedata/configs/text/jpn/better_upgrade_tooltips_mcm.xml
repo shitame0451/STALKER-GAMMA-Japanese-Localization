@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<string_table>
+
+	<string id="ui_mcm_menu_better_upgrade_tooltips">
+		<text>Better Upgrade Tooltips</text>
+	</string>
+	<string id="ui_mcm_menu_better_upgrade_tooltips_title">
+		<text>Better Upgrade Tooltips</text>
+	</string>
+
+	<string id="ui_mcm_better_upgrade_tooltips_show_hip_recoil_control">
+		<text>腰撃ち反動制御を表示</text>
+	</string>
+	<string id="ui_mcm_better_upgrade_tooltips_show_hip_recoil_control_desc">
+		<text>一部の武器では反動軽減アップグレードがADS反動制御ではなく腰撃ち反動制御のみを向上させます。有効にすると、何も表示しない代わりに腰撃ち反動制御の上昇量を表示します。</text>
+	</string>
+
+	<string id="ui_mcm_better_upgrade_tooltips_change_text_colour">
+		<text>アップグレード文字色を変更</text>
+	</string>
+	<string id="ui_mcm_better_upgrade_tooltips_change_text_colour_desc">
+		<text>アップグレードにカーソルを合わせた際の文字色を変更します。</text>
+	</string>
+
+	<string id="ui_mcm_better_upgrade_tooltips_alpha">
+		<text>不透明度</text>
+	</string>
+	<string id="ui_mcm_better_upgrade_tooltips_red">
+		<text>赤</text>
+	</string>
+	<string id="ui_mcm_better_upgrade_tooltips_green">
+		<text>緑</text>
+	</string>
+	<string id="ui_mcm_better_upgrade_tooltips_blue">
+		<text>青</text>
+	</string>
+
+	<string id="ui_mcm_better_upgrade_tooltips_change_text_colour_neg">
+		<text>マイナス効果の文字色を変更</text>
+	</string>
+	<string id="ui_mcm_better_upgrade_tooltips_change_text_colour_neg_desc">
+		<text>アップグレードにカーソルを合わせた際の文字色を変更します。特性がマイナス効果の場合にこの色が使用されます。</text>
+	</string>
+
+	<string id="ui_mcm_better_upgrade_tooltips_alpha_neg">
+		<text>不透明度</text>
+	</string>
+	<string id="ui_mcm_better_upgrade_tooltips_red_neg">
+		<text>赤</text>
+	</string>
+	<string id="ui_mcm_better_upgrade_tooltips_green_neg">
+		<text>緑</text>
+	</string>
+	<string id="ui_mcm_better_upgrade_tooltips_blue_neg">
+		<text>青</text>
+	</string>
+
+</string_table>

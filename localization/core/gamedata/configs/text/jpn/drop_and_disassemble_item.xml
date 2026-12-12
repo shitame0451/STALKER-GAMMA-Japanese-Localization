@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<string_table>
+	<string id="ui_mcm_menu_drop_and_disassemble_item">
+		<text>Drop and Disassemble</text>
+	</string>
+
+	<string id="ui_mcm_drop_and_disassemble_item_key_drop">
+		<text>アイテムの廃棄 (Drop and Disassemble)</text>
+	</string>
+	<string id="ui_mcm_drop_and_disassemble_item_key_drop_desc">
+		<text>インベントリ内でカーソルを合わせたアイテムを、キーを押して地面に捨てます。</text>
+	</string>
+
+	<string id="ui_mcm_drop_and_disassemble_item_inventory_safe_drop">
+		<text>装備中アイテムの誤廃棄を防止</text>
+	</string>
+	<string id="ui_mcm_drop_and_disassemble_item_inventory_safe_drop_desc">
+		<text>装備中の武器や防具を誤って捨ててしまうのを防ぎます。</text>
+	</string>
+
+	<string id="ui_mcm_drop_and_disassemble_item_key_disa">
+		<text>アイテムの分解 (Drop and Disassemble)</text>
+	</string>
+	<string id="ui_mcm_drop_and_disassemble_item_key_disa_desc">
+		<text>インベントリ内でカーソルを合わせたアイテムを、キーを押して分解します。</text>
+	</string>
+
+	<string id="ui_mcm_drop_and_disassemble_item_inventory_safe_disa">
+		<text>装備中アイテムの誤分解を防止</text>
+	</string>
+	<string id="ui_mcm_drop_and_disassemble_item_inventory_safe_disa_desc">
+		<text>装備中の武器や防具を誤って分解してしまうのを防ぎます。</text>
+	</string>
+
+	<string id="ui_mcm_drop_and_disassemble_item_inventory_move">
+		<text>強制分解／廃棄</text>
+	</string>
+
+	<string id="ui_mcm_drop_and_disassemble_item_inventory_move_desc">
+		<text>Shiftキー押下時に、アイテム移動ではなく強制的に廃棄／分解を実行します。ホットキーにShiftを割り当てている場合のみ有効となり、通常の移動操作を上書きします。</text>
+	</string>
+</string_table>

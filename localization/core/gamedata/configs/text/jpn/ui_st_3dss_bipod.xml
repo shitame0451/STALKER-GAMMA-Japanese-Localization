@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<string_table>
+	<string id="st_bipod_none">
+		<text>この武器にバイポッドは装着されていない</text>
+	</string>
+	<string id="st_bipod_unavailable">
+		<text>今はバイポッドを使用できない</text>
+	</string>
+	<string id="st_bipod_moving">
+		<text>バイポッドを展開するには移動速度を落とす必要がある</text>
+	</string>
+	<string id="st_bipod_rested">
+		<text>バイポッドを依託した</text>
+	</string>
+	<string id="st_bipod_deployed">
+		<text>バイポッドを展開した</text>
+	</string>
+	<string id="st_bipod_folded">
+		<text>バイポッドを折りたたんだ</text>
+	</string>
+	<string id="st_bipod_slot_gone">
+		<text>バイポッド用の装着スロットがなくなったため、インベントリに戻した</text>
+	</string>
+	<string id="st_bipod_not_accepted">
+		<text>この銃はそのバイポッドに対応しなくなったため、インベントリに戻した</text>
+	</string>
+	<string id="st_bipod_folded_moving">
+		<text>移動速度が速すぎるため、バイポッドを折りたたんだ</text>
+	</string>
+</string_table>
