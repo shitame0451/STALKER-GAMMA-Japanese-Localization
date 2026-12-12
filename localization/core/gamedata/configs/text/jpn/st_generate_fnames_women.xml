@@ -499,13 +499,13 @@
 		<text>二等兵</text>
 	</string>
 	<string id="name_private_woman_1">
-		<text>一等兵</text>
+		<text>二等兵</text>
 	</string>
 	<string id="name_private_woman_2">
 		<text>上等兵</text>
 	</string>
 	<string id="name_sergeant_woman_0">
-		<text>下級軍曹</text>
+		<text>伍長</text>
 	</string>
 	<string id="name_sergeant_woman_1">
 		<text>軍曹</text>

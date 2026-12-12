@@ -13,25 +13,25 @@
 	<string id="st_upgr_o_physical_desc">
 		<text>スーツの防御性能を向上させるための各種アーマープレート、部品、取り付け具が含まれている。\n \n
             %c[yellow]スーツのアップグレードに使用:\n
-            %c[d_cyan] • %c[pda_white]銃弾耐性\n
-            %c[d_cyan] • %c[pda_white]衝撃耐性\n
-            %c[d_cyan] • %c[pda_white]破裂耐性\n
+            %c[d_cyan] • %c[pda_white]銃弾防護\n
+            %c[d_cyan] • %c[pda_white]衝撃防護\n
+            %c[d_cyan] • %c[pda_white]裂傷防護\n
             %c[d_cyan] • %c[pda_white]耐久性\n
             %c[d_cyan] • %c[pda_white]軽量化\n
-            %c[d_cyan] • %c[pda_white]爆発耐性\n \n
+            %c[d_cyan] • %c[pda_white]爆発防護\n \n
         </text>
     </string>
 	<string id="st_upgr_o_magical">
 		<text>スーツ環境防護アップグレードキット</text>
 	</string>
 	<string id="st_upgr_o_magical_desc">
-		<text>スーツの環境耐性を高めるための特殊な耐性素材が含まれている。\n \n
+		<text>スーツの環境防護を高めるための特殊な耐性素材が含まれている。\n \n
             %c[yellow]スーツのアップグレードに使用:\n
-            %c[d_cyan] • %c[pda_white]放射線耐性\n
-            %c[d_cyan] • %c[pda_white]化学耐性\n
-            %c[d_cyan] • %c[pda_white]熱耐性\n
-            %c[d_cyan] • %c[pda_white]電気耐性\n
-            %c[d_cyan] • %c[pda_white]PSI耐性\n \n
+            %c[d_cyan] • %c[pda_white]放射線防護\n
+            %c[d_cyan] • %c[pda_white]化学防護\n
+            %c[d_cyan] • %c[pda_white]熱防護\n
+            %c[d_cyan] • %c[pda_white]電気防護\n
+            %c[d_cyan] • %c[pda_white]PSI防護\n \n
         </text>
     </string>
 	<string id="st_upgr_o_utility">

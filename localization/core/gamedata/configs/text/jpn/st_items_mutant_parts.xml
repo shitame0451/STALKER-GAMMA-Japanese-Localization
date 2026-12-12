@@ -554,7 +554,7 @@
 		<text>栄養価は高いが、強い放射線を帯びた馬の肉。\n \n
 		%c[pda_white]特性:\n
 		%c[d_cyan] • %c[pda_white]低ランクのミュータント肉\n
-		%c[ui_red] • %c[ui_gray_1]調理できない\n
+		%c[ui_red] • %c[ui_gray_1]調理不可\n
 		</text>
 	</string>
 	<string id="mutant_tark_tail">

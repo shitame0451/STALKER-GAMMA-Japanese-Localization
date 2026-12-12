@@ -292,7 +292,7 @@
 		\n \n%c[pda_yellow]アフターグロー作戦:%c[pda_white]
 		\nUNISGでゲームを開始することで進行する（キャラクター作成時に「isg」と入力すると、この派閥がアンロックされる）。
 		\n \n%c[pda_yellow]アーティファクトハンター:%c[pda_white]
-		\n開始するには「アーティファクトハンター」のNPCに話しかける必要がある。例えば、沼地の教会にいるコバレフや、コードンの村にいる「黄昏のサリク」といったNPCだ。
+		\n開始するには「アーティファクトハンター」のNPCに話しかける必要がある。例えば、グレートスワンプの教会にいるコバレフや、コードンの村にいる「黄昏のサリク」といったNPCだ。
 		\n以下のEcologist友好派閥で開始可能:
 		\n%c[pda_white] • %c[pda_white]Loner
 		\n%c[pda_white] • %c[pda_white]Clear Sky
@@ -302,7 +302,7 @@
 		\n%c[pda_white] • %c[pda_white]Mercenary
 		\n%c[pda_white] • %c[pda_white]Ecologist
 		\n \n%c[pda_yellow]最後の夜明け:%c[pda_white]
-		\n開始するには沼地のClear Sky基地にいるスポアに話しかける。
+		\n開始するにはグレートスワンプのClear Sky基地にいるスポアに話しかける。
 		\n以下のClear Sky友好派閥で開始可能:
 		\n%c[pda_white] • %c[pda_white]Loner
 		\n%c[pda_white] • %c[pda_white]Clear Sky

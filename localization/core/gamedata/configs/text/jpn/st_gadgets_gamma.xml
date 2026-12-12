@@ -6,7 +6,7 @@
     <string id="st_alarm_system_descr">
 		<text>ゾーンのジャンク品から組み立てられた現地製の防衛モジュール。見た目は不格好で作動音も耳障りだが、警戒線が突破された際に貴重な数秒を稼いでくれる。\n \n
 			%c[ui_white]特性:\n
-			%c[d_orange] • %c[pda_white]設置できる\n</text>
+			%c[d_orange] • %c[pda_white]設置可能\n</text>
 	</string>
 	<string id="st_artifact_harvester">
 		<text>アーティファクトハーベスター</text>
@@ -14,7 +14,7 @@
 	<string id="st_artifact_harvester_descr">
 		<text>各種アーティファクトから資源を抽出する装置。資源を生成する際、アーティファクトの効率値が減少する。\n \n
 			%c[ui_white]特性:\n
-			%c[d_orange] • %c[pda_white]設置できる\n
+			%c[d_orange] • %c[pda_white]設置可能\n
 			%c[d_orange] • %c[ui_white]対応アーティファクト: 奇妙なパン、バブル、クリスタル、デスランプ、ファイアボール、フレイム、グラビ、ミートチャンク、ピン、スノーフレーク、スポンジ\n
 			</text>
 	</string>
@@ -24,7 +24,7 @@
 	<string id="st_pegboard_descr">
 		<text>武器を最大3つまで飾ることができる有孔ボード。\n \n
 			%c[ui_white]特性:\n
-			%c[d_orange] • %c[pda_white]設置できる\n</text>
+			%c[d_orange] • %c[pda_white]設置可能\n</text>
 	</string>
 	<string id="st_pegboard_pistol">
 		<text>ハンドガン展示用有孔ボード</text>
@@ -32,7 +32,7 @@
 	<string id="st_pegboard_pistol_descr">
 		<text>ハンドガンを最大9つまで飾ることができる有孔ボード。\n \n
 			%c[ui_white]特性:\n
-			%c[d_orange] • %c[pda_white]設置できる\n</text>
+			%c[d_orange] • %c[pda_white]設置可能\n</text>
 	</string>
 	<string id="st_headgear_display">
 		<text>ヘッドギア展示台</text>
@@ -40,7 +40,7 @@
 	<string id="st_headgear_display_descr">
 		<text>ヘッドギアを展示するための台座。\n \n
 			%c[ui_white]特性:\n
-			%c[d_orange] • %c[pda_white]設置できる\n</text>
+			%c[d_orange] • %c[pda_white]設置可能\n</text>
 	</string>
     <string id="st_trading_computer">
 		<text>トレード用端末</text>
@@ -48,7 +48,7 @@
 	<string id="st_trading_computer_descr">
 		<text>周辺のトレーダーと通信するための端末。\n \n
 			%c[ui_white]特性:\n
-			%c[d_orange] • %c[pda_white]設置できる\n</text>
+			%c[d_orange] • %c[pda_white]設置可能\n</text>
 	</string>
 	<string id="st_trading_computer_title">
         <text>トレード用端末</text>

@@ -4,7 +4,7 @@
     <text>アンドレイ</text>
   </string>
   <string id="name_private_0">
-    <text>一等兵</text>
+    <text>二等兵</text>
   </string>
   <string id="name_private_1">
     <text>上等兵</text>
@@ -544,13 +544,13 @@
     <text>ゾルカ</text>
   </string>
   <string id="name_senior_sergeant_0">
-    <text>曹長</text>
-  </string>
-  <string id="name_senior_sergeant_1">
     <text>上級軍曹</text>
   </string>
+  <string id="name_senior_sergeant_1">
+    <text>曹長</text>
+  </string>
   <string id="name_sergeant_0">
-    <text>二等軍曹</text>
+    <text>伍長</text>
   </string>
   <string id="name_sergeant_1">
     <text>軍曹</text>

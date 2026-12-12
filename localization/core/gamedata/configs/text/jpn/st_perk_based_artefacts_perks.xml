@@ -132,7 +132,7 @@
   <string id="st_pba_af_zhelch_perk">
     <text>
     %c[pda_white] 特殊能力: %c[d_orange]狂気\n
-    %c[d_orange] • %c[pda_white]高いPSI耐性を得る\n
+    %c[d_orange] • %c[pda_white]高いPSI防護を得る\n
     %c[d_orange] • %c[pda_white]PSI体力を消費して体力を回復する\n
     %c[d_orange] • %c[pda_white]体力が満タンの時は、PSI体力を回復する\n
     %c[d_orange] • %c[pda_white]一定確率で狂気に取り憑かれ、制御不能な行動を起こす\n
@@ -270,7 +270,7 @@
     %c[ui_gray_1] %c[d_cyan] - %c[pda_white]ブラッドサッカーの肉: 敵を攻撃するまで透明化、中程度の止血効果\n
     %c[ui_gray_1] %c[d_cyan] - %c[pda_white]サイサッカーの肉: 敵を攻撃するまで透明化、PSI回復（5%/秒）\n
     %c[ui_gray_1] %c[d_cyan] - %c[pda_white]スノークの手: 放射線ダメージ軽減（50%）、スタミナ回復（5%/秒）、\n放射線治療（5mSv/秒）、空腹度が大幅に増加\n
-    %c[ui_gray_1] %c[d_cyan] - %c[pda_white]キメラの肉: 体力回復（2%/秒）、スタミナ回復（10%/秒）、放射線耐性（33%）\n
+    %c[ui_gray_1] %c[d_cyan] - %c[pda_white]キメラの肉: 体力回復（2%/秒）、スタミナ回復（10%/秒）、放射線防護（33%）\n
     %c[ui_gray_1] %c[d_cyan] - %c[pda_white]ルーカーの肉: 化学/熱性/電気アノマリーのダメージ軽減（33%）\n
     %c[ui_gray_1] %c[d_cyan] - %c[pda_white]トゥシュカノの肉: 移動速度上昇（20%）、与える近接ダメージの減少（20%）\n
     %c[d_orange] • %c[pda_white]複数装備時の効果: %c[ui_red]重複しない\n

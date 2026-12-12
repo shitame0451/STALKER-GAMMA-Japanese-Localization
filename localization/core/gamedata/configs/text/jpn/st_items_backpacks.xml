@@ -7,7 +7,7 @@
     <text>厳しい気象条件にも耐えられる耐久性のある素材で作られたバックパック。\n \n
     %c[pda_white]特性:\n
 		%c[d_cyan] • %c[pda_white]アイテム保管用\n
-		%c[d_orange] • %c[pda_white]スタッシュとして使用できる\n \n
+		%c[d_orange] • %c[pda_white]スタッシュとして使用可能\n \n
 		</text>
   </string>
   <string id="st_equ_smallpack_name">
@@ -17,7 +17,7 @@
     <text>このバックパックは広い保管スペースがあり、内側は防水加工が施されている。ストーカーや初心者の間では一定の人気がある。\n \n
     %c[pda_white]特性:\n
 		%c[d_cyan] • %c[pda_white]アイテム保管用\n
-		%c[d_orange] • %c[pda_white]スタッシュとして使用できる\n \n
+		%c[d_orange] • %c[pda_white]スタッシュとして使用可能\n \n
 		</text>
   </string>
   <string id="st_equ_smilpack_name">
@@ -27,7 +27,7 @@
     <text>長旅用の大きなバックパック。重量配分システムのおかげで、着用者はより多くの物資や装備を運べる。\n \n
     %c[pda_white]特性:\n
 		%c[d_cyan] • %c[pda_white]アイテム保管用\n
-		%c[d_orange] • %c[pda_white]スタッシュとして使用できる\n \n
+		%c[d_orange] • %c[pda_white]スタッシュとして使用可能\n \n
 		</text>
   </string>
   <string id="st_equ_milpack_name">
@@ -37,7 +37,7 @@
     <text>この戦闘用のバックパックは主に軍で使用されている。弾薬や医薬品を保管するスペースが十分ある。\n \n
     %c[pda_white]特性:\n
 		%c[d_cyan] • %c[pda_white]アイテム保管用\n
-		%c[d_orange] • %c[pda_white]スタッシュとして使用できる\n \n
+		%c[d_orange] • %c[pda_white]スタッシュとして使用可能\n \n
 		</text>
   </string>
   <string id="st_equ_touristpack_name">
@@ -47,7 +47,7 @@
     <text>たくさんの収納スペースがある旅行者用バックパック。扱いにくい大きさのため、あまり使われていない。\n \n
     %c[pda_white]特性:\n
 		%c[d_cyan] • %c[pda_white]アイテム保管用\n
-		%c[d_orange] • %c[pda_white]スタッシュとして使用できる\n \n
+		%c[d_orange] • %c[pda_white]スタッシュとして使用可能\n \n
 		</text>
   </string>
   <string id="st_kit_hunt">
@@ -57,7 +57,7 @@
     <text>ミュータントの解体に特化したフックやナイフなどが詰まったツールバッグ。用途に応じた多様な道具が揃っており、皮を剥ぐ際に追加のミュータントの部位を回収できる。\n \n
     %c[pda_white]特性:\n
 		%c[d_cyan] • %c[pda_white]アイテム保管用\n
-		%c[d_orange] • %c[pda_white]スタッシュとして使用できる\n
+		%c[d_orange] • %c[pda_white]スタッシュとして使用可能\n
     %c[d_orange] • %c[pda_white]ミュータントから得られる身体部位の数が増える\n \n
 		</text>
   </string>

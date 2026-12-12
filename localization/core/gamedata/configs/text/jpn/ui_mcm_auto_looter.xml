@@ -89,7 +89,7 @@
 		<text>グレネード</text>
 	</string>
 	<string id="ui_mcm_auto_looter_loot_magazines">
-		<text>雑誌</text>
+		<text>マガジン</text>
 	</string>
 	<string id="ui_mcm_auto_looter_loot_armor_parts">
 		<text>スーツの部品</text>
@@ -195,7 +195,7 @@
 		<text>鉄工ハンマー</text>
 	</string>
 	<string id="ui_mcm_auto_looter_disassemble_misc_boots">
-		<text>レザーブーツ</text>
+		<text>古い革靴</text>
 	</string>
 	<string id="ui_mcm_auto_looter_disassemble_misc_broken_detector">
 		<text>壊れた探知機</text>
@@ -222,10 +222,10 @@
 		<text>テレスコピックミラー</text>
 	</string>
 	<string id="ui_mcm_auto_looter_disassemble_misc_radio">
-		<text>小型ラジオ</text>
+		<text>壊れたラジオ</text>
 	</string>
 	<string id="ui_mcm_auto_looter_disassemble_misc_radio2">
-		<text>壊れたラジオ</text>
+		<text>小型ラジオ</text>
 	</string>
 	<string id="ui_mcm_auto_looter_disassemble_misc_walkie">
 		<text>壊れたトランシーバー</text>
@@ -263,7 +263,7 @@
 		<text>合成繊維ロープ</text>
 	</string>
 	<string id="ui_mcm_auto_looter_loot_misc_tarpaulin">
-		<text>迷彩防水シート</text>
+		<text>防水シート</text>
 	</string>
 	<string id="ui_mcm_auto_looter_loot_misc_underwear">
 		<text>古い下着</text>
@@ -278,7 +278,7 @@
 		<text>鉄工ハンマー</text>
 	</string>
 	<string id="ui_mcm_auto_looter_loot_misc_boots">
-		<text>レザーブーツ</text>
+		<text>古い革靴</text>
 	</string>
 	<string id="ui_mcm_auto_looter_loot_misc_broken_detector">
 		<text>壊れた探知機</text>
@@ -305,10 +305,10 @@
 		<text>テレスコピックミラー</text>
 	</string>
 	<string id="ui_mcm_auto_looter_loot_misc_radio">
-		<text>小型ラジオ</text>
+		<text>壊れたラジオ</text>
 	</string>
 	<string id="ui_mcm_auto_looter_loot_misc_radio2">
-		<text>壊れたラジオ</text>
+		<text>小型ラジオ</text>
 	</string>
 	<string id="ui_mcm_auto_looter_loot_misc_walkie">
 		<text>壊れたトランシーバー</text>

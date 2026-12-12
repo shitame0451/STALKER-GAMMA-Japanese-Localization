@@ -83,7 +83,7 @@
 		<text>トレーダーはこのアイテムに興味がない</text>
 	</string>
 	<string id="st_no_trade_tip_2">
-		<text>売却するには耐久値が低すぎる</text>
+		<text>損傷が激しく売却できない</text>
 	</string>
 
 <!--
@@ -401,8 +401,8 @@
 	</string>
 
 	<string id="ui_inv_radiation_protection">
-		<text>%c[pda_white]放射線耐性
-    \n \n放射線汚染地帯やアーティファクトから受ける放射線の蓄積速度を抑制する。耐性が高いほど、除染治療が必要になるまでの時間を延ばし、高線量地帯での長時間生存が可能になる。
+		<text>%c[pda_white]放射線防護
+    \n \n放射線汚染地帯やアーティファクトから受ける放射線の蓄積速度を抑制する。防護値が高いほど、除染治療が必要になるまでの時間を延ばし、高線量地帯での長時間生存が可能になる。
     \n \n有効なアイテム:
     \n%c[d_cyan] • %c[pda_white]抗放射線薬
     \n%c[d_cyan] • %c[pda_white]シスタミン
@@ -414,15 +414,15 @@
 	</string>
 
 	<string id="ui_inv_burn_protection">
-		<text>%c[pda_white]熱耐性
-    \n \n熱性アノマリーに対する耐性を表す。
+		<text>%c[pda_white]熱防護
+    \n \n熱性アノマリーに対する防護性能を表す。
     \n \n有効なアイテム:
     \n%c[d_cyan] • %c[pda_white]防護スーツ
     \n%c[d_cyan] • %c[pda_white]マスク / 呼吸器
     </text>
 	</string>
 	<string id="ui_inv_chemical_burn_protection">
-		<text>%c[pda_white]化学耐性
+		<text>%c[pda_white]化学防護
     \n \n化学アノマリーや有害環境などの毒性物質から受けるダメージを軽減する。
     \n \n有効なアイテム:
     \n%c[d_cyan] • %c[pda_white]クロルテトラサイクリン
@@ -434,8 +434,8 @@
 	</string>
 
 	<string id="ui_inv_shock_protection">
-		<text>%c[pda_white]電気耐性
-    \n \n電気アノマリーや電気ダメージに対する耐性を表す。耐性が高いほど、ゾーン内の電気的危険から受けるダメージが減少する。
+		<text>%c[pda_white]電気防護
+    \n \n電気アノマリーや電気ダメージに対する防護性能を表す。防護値が高いほど、ゾーン内の電気的危険から受けるダメージが減少する。
     \n \n有効なアイテム:
     \n%c[d_cyan] • %c[pda_white]防護スーツ
     \n%c[d_cyan] • %c[pda_white]マスク / 呼吸器
@@ -443,7 +443,7 @@
 	</string>
 
 	<string id="ui_inv_telepatic_protection">
-		<text>%c[pda_white]PSI耐性
+		<text>%c[pda_white]PSI防護
     \n \nPSI波を放つミュータントやアノマリーによる精神攻撃から身を守り、ダメージを受けた際に生じる混乱効果を軽減する。
     \n \n有効なアイテム:
     \n%c[d_cyan] • %c[pda_white]ジョイント（大麻）
@@ -455,10 +455,10 @@
 	</string>
 
 	<string id="ui_inv_fire_wound_protection">
-		<text>%c[pda_white]銃弾耐性
-    \n \n銃弾に対する耐性を表す。
-    \n他の耐性と同様に被ダメージを軽減するが、頭部とそれ以外の部位で個別に計算される。
-    \nアーティファクトやミュータントの皮による耐性は頭部と胴体の両方に適用されるが、ヘルメットやスーツはそれぞれの対応部位（頭部、またはそれ以外の部位）のみを保護する。
+		<text>%c[pda_white]銃弾防護
+    \n \n銃弾に対する防護性能を表す。
+    \n他の防護と同様に被ダメージを軽減するが、頭部とそれ以外の部位で個別に計算される。
+    \nアーティファクトやミュータントの皮による防護は頭部と胴体の両方に適用されるが、ヘルメットやスーツはそれぞれの対応部位（頭部、またはそれ以外の部位）のみを保護する。
     \n \n有効なアイテム:
     \n%c[d_cyan] • %c[pda_white]ジクロフェナクナトリウム
     \n%c[d_cyan] • %c[pda_white]メタミゾールアンプル
@@ -472,8 +472,8 @@
 	</string>
 
 	<string id="ui_inv_wound_protection">
-		<text>%c[pda_white]裂傷耐性
-    \n \nミュータントの爪や牙によるダメージを軽減し、肉弾戦での生存性を高める。防護スーツや特定のアーティファクトによって耐性を強化できる。
+		<text>%c[pda_white]裂傷防護
+    \n \nミュータントの爪や牙によるダメージを軽減し、肉弾戦での生存性を高める。防護スーツや特定のアーティファクトによって防護を強化できる。
     \n対象となる攻撃には刺突、切り裂き、噛みつき、念力で飛ばされた破片などが含まれる。
     \n \n有効なアイテム:
     \n%c[d_cyan] • %c[pda_white]防護スーツ
@@ -481,8 +481,8 @@
 	</string>
 
 	<string id="ui_inv_strike_protection">
-		<text>%c[pda_white]衝撃耐性
-    \n \nミュータントによる近接攻撃や、重力・衝撃波を伴う物理的衝撃によるダメージへの耐性を表す。重装スーツや特殊スーツによって耐性を強化できる。
+		<text>%c[pda_white]衝撃防護
+    \n \nミュータントによる近接攻撃や、重力・衝撃波を伴う物理的衝撃によるダメージへの防護性能を表す。重装スーツや特殊スーツによって防護を強化できる。
     \n \n有効なアイテム:
     \n%c[d_cyan] • %c[pda_white]アーティファクト
     \n%c[d_cyan] • %c[pda_white]ミュータントの皮
@@ -491,7 +491,7 @@
 	</string>
 
 	<string id="ui_inv_explosion_protection">
-		<text>%c[pda_white]爆発耐性
+		<text>%c[pda_white]爆発防護
     \n \n手榴弾や地雷などの爆発物によるダメージを軽減する。タクティカルスーツやエグゾスーツは爆風に対して高い防御力を発揮する。
     \n \n有効なアイテム:
     \n%c[d_cyan] • %c[pda_white]アーティファクト
@@ -518,14 +518,14 @@
     \n被ダメージはBRクラス軽減率（基本値40% + ベルトアイテムの補正）によって減少する。
     \n \n • 貫通した場合（BRクラス &lt; AP）
     \nBRクラス軽減率によるダメージ減少は適用されない（軽減率 = 0%）。
-    \n \n • スーツ・アーティファクト・医薬品による「銃弾耐性」は、弾丸の貫通の有無に関わらず、最終的な被ダメージを一定割合カットする。
-    \n \n計算式: ダメージ × (1 - 銃弾耐性%) × (1 - BRクラス軽減率%)
-    \n \n銃弾耐性とBRクラス軽減率は乗算で計算される。
+    \n \n • スーツ・アーティファクト・医薬品による「銃弾防護」は、弾丸の貫通の有無に関わらず、最終的な被ダメージを一定割合カットする。
+    \n \n計算式: ダメージ × (1 - 銃弾防護%) × (1 - BRクラス軽減率%)
+    \n \n銃弾防護とBRクラス軽減率は乗算で計算される。
     \nそのため、両方をバランスよく上げようとすると効率が低下する:
-    \n • 1 - ((1 - 銃弾耐性40%) × (1 - BRクラス軽減率60%)) = ダメージ減少率76%
-    \n • 1 - ((1 - 銃弾耐性15%) × (1 - BRクラス軽減率85%)) = ダメージ減少率87%
-    \n \n効率的なビルドを組むなら「銃弾耐性」を極めるか、「BRクラスとBRクラス軽減率」のセットを重点的に強化するのが得策だ。
-    \n \n銃弾耐性とは異なり、BRクラス軽減率には上限が存在しない。
+    \n • 1 - ((1 - 銃弾防護40%) × (1 - BRクラス軽減率60%)) = ダメージ減少率76%
+    \n • 1 - ((1 - 銃弾防護15%) × (1 - BRクラス軽減率85%)) = ダメージ減少率87%
+    \n \n効率的なビルドを組むなら「銃弾防護」を極めるか、「BRクラスとBRクラス軽減率」のセットを重点的に強化するのが得策だ。
+    \n \n銃弾防護とは異なり、BRクラス軽減率には上限が存在しない。
     \nしかし、弾丸がBRクラスを貫通しなかった場合にのみ適用される点に注意が必要だ。
     \n \n有効な装備:
     \n%c[d_cyan] • %c[pda_white]防弾プレート
@@ -626,31 +626,31 @@
 		<text>%c[pda_white]ベルトスロット:</text>
 	</string>
 	<string id="ui_inv_outfit_burn_protection">
-		<text>%c[pda_white]熱耐性:</text>
+		<text>%c[pda_white]熱防護:</text>
 	</string>
 	<string id="ui_inv_outfit_chemical_burn_protection">
-		<text>%c[pda_white]化学耐性:</text>
+		<text>%c[pda_white]化学防護:</text>
 	</string>
 	<string id="ui_inv_outfit_fire_wound_protection">
-		<text>%c[pda_white]銃弾耐性:</text>
+		<text>%c[pda_white]銃弾防護:</text>
 	</string>
 	<string id="ui_inv_outfit_radiation_protection">
-		<text>%c[pda_white]放射線耐性:</text>
+		<text>%c[pda_white]放射線防護:</text>
 	</string>
 	<string id="ui_inv_outfit_shock_protection">
-		<text>%c[pda_white]電気耐性:</text>
+		<text>%c[pda_white]電気防護:</text>
 	</string>
 	<string id="ui_inv_outfit_telepatic_protection">
-		<text>%c[pda_white]PSI耐性:</text>
+		<text>%c[pda_white]PSI防護:</text>
 	</string>
 	<string id="ui_inv_outfit_wound_protection">
-		<text>%c[pda_white]裂傷耐性:</text>
+		<text>%c[pda_white]裂傷防護:</text>
 	</string>
 	<string id="ui_inv_outfit_explosion_protection">
-		<text>%c[pda_white]爆発耐性:</text>
+		<text>%c[pda_white]爆発防護:</text>
 	</string>
 	<string id="ui_inv_outfit_strike_protection">
-		<text>%c[pda_white]衝撃耐性:</text>
+		<text>%c[pda_white]衝撃防護:</text>
 	</string>
 	<string id="ui_inv_outfit_hit_fraction_actor">
 		<text>打撃</text>
@@ -791,7 +791,7 @@
 	</string>
 	
 	<string id="st_itm_desc_workshop_tool">
-		<text>%c[pda_white]作業台で使用できる（部品の交換／アップグレード）</text>
+		<text>%c[pda_white]作業台で使用可能（部品の交換／アップグレード）</text>
 	</string>
 	<string id="st_itm_desc_repair_min_con">
 		<text>%c[pda_white]修理に最低限必要な耐久値</text>
@@ -804,7 +804,7 @@
 	</string>
 	
 	<string id="st_itm_desc_part_usable">
-		<text>%c[pda_white]作業台で使用できる（部品の交換）</text>
+		<text>%c[pda_white]作業台で使用可能（部品の交換）</text>
 	</string>
 	<string id="st_itm_desc_part_i">
 		<text>%c[pda_white]基本素材</text>
@@ -823,7 +823,7 @@
 		<text>%c[pda_white]スーツのアップグレードキット</text>
 	</string>
 	<string id="st_itm_desc_upgr_usable">
-		<text>%c[pda_white]作業台で使用できる（アップグレード）</text>
+		<text>%c[pda_white]作業台で使用可能（アップグレード）</text>
 	</string>
 
 <!--
@@ -1353,8 +1353,8 @@
 		<text>作成するアイテムを選択する。</text>
 	</string>
 	<string id="st_ui_workshop_info_craft_3">
-		<text>このアイテムを作成するには、特定の部品のセットが必要である。
-\n一部の部品が最低量を下回っている場合、赤で表示される。その場合、作成はできない。</text>
+		<text>このアイテムを作成するには、特定の部品が必要になる。
+\n一部の部品が最低量を下回っている場合、赤で表示される。その場合、作成できない。</text>
 	</string>
 	<string id="st_ui_workshop_info_craft_4">
 		<text>このアイテムの作成に必要な素材が揃っている。\n続行する場合は「クラフト」ボタンを選択する。</text>

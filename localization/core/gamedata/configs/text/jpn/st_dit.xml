@@ -2,6 +2,6 @@
 
 <string_table>
 	<string id="dit_no_consume_ctrl">
-		<text>%s誤操作によるツールの消費を防ぐため、\n左Ctrlキーが押されているときにのみ分解することができる%s</text>
+		<text>%s誤操作によるツールの消費を防ぐため、\n左Ctrlキーを押しながらでのみ分解できる%s</text>
 	</string>
 </string_table>

@@ -13,7 +13,7 @@
 		<text>何かと重なって設置できない</text>
 	</string>
     <string id="st_reject_pickup_world_obj">
-		<text>拾うことができない</text>
+		<text>拾えない</text>
 	</string>
 	<string id="st_enable_collision">
 		<text>衝突判定を有効化</text>

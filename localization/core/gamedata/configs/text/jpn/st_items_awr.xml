@@ -85,7 +85,7 @@
     <text>ブリーチブロックはあなたがいない間に武器から盗まれた。耐久値が悪化した。</text>
   </string>
   <string id="st_not_in_list">
-    <text>あなたはこの武器を修理するための知識を持っていない</text>
+    <text>この武器の修理知識がない</text>
   </string>
   <string id="st_awr_timer_msg_on">
     <text>%s残り5分%s</text>
@@ -208,7 +208,7 @@
     <text>作業台を使わせてもらえないか？修理したい物があるんだ。</text>
   </string>
   <string id="st_awr_dialog_2">
-    <text>よし･･････ 1,000ルーブルならいいぞ。</text>
+    <text>よし⋯ 1,000ルーブルならいいぞ。</text>
   </string>
   <string id="st_awr_dialog_3">
     <text>ほらよ、金だ。</text>
@@ -238,7 +238,7 @@
     <text>さて、使える部品の場合、うちじゃあ新品には300ルーブル、使い古しは150で買い取ってる。他のジャンク品なら新しい部品は250、使い古しで125、あー、錆付きみたいなクズは60でいいだろ？こういうのはアンタが思ってるほど使えるわけじゃなくてね。</text>
   </string>
   <string id="st_awr_sell_dialog_5">
-    <text>ふむ･･････ そうだな、アンタの言い分もわからなくはない。俺には必要ないものだしな。これがそのブツだ。代金をくれ。</text>
+    <text>ふむ⋯ そうだな、アンタの言い分もわからなくはない。俺には必要ないものだしな。これがそのブツだ。代金をくれ。</text>
   </string>
   <string id="st_awr_sell_dialog_6">
     <text>ちょっと足元を見すぎじゃないか？考えさせてくれ。</text>

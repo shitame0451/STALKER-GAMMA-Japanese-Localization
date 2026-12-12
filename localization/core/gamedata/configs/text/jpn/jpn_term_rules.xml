@@ -211,11 +211,6 @@
             <official>コルドン</official>
             <community>コードン</community>
         </entry>
-        <!-- Great Swamp -->
-        <entry source="グレートスワンプ">
-            <official>沼地</official>
-            <community>グレートスワンプ</community>
-        </entry>
         <!-- Garbage -->
         <entry source="ガベージ">
             <official>ガーベジ</official>
@@ -275,11 +270,6 @@
         <entry source="ヤノフ">
             <official>ヤニフ</official>
             <community>ヤノフ</community>
-        </entry>
-        <!-- Agroprom/Ahroprom -->
-        <entry source="アグロプロム">
-            <official>アフロプロム</official>
-            <community>アグロプロム</community>
         </entry>
         <!-- Izumrudnoye/Izumrudne -->
         <entry source="イズムルドノエ">

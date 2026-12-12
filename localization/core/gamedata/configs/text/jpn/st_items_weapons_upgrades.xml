@@ -33,7 +33,7 @@
 		<text>%c[0,255,255,255]サプレッサー互換性</text>
 	</string>
 	<string id="st_prop_underbarrel_slot">
-		<text>%c[0,255,255,255]グレネードランチャーマウント</text>
+		<text>%c[0,255,255,255]アンダーバレルマウント</text>
 	</string>
 	<string id="st_prop_weight">
 		<text>%c[0,255,255,255]重量:</text>
@@ -48,13 +48,13 @@
 		<text>マウントを追加し、光学スコープの取り付けを可能にする。</text>
 	</string>
 	<string id="st_up_add_a2_name">
-		<text>スコープ用マウント</text>
+		<text>光学スコープ用マウント</text>
 	</string>
 	<string id="st_up_add_a3_descr">
 		<text>アンダーバレルマウントを追加し、グレネードランチャーの取り付けを可能にする。</text>
 	</string>
 	<string id="st_up_add_a3_name">
-		<text>グレネードランチャー用マウント</text>
+		<text>アンダーバレルマウント</text>
 	</string>
 	<string id="st_up_add_a4_descr">
 		<text>マガジンを大容量のものに変更する。</text>
@@ -228,7 +228,7 @@
 		<text>銃を汚れから守る特殊な機構を導入する。</text>
 	</string>
 	<string id="st_up_auto_b1_name">
-		<text>2点式ガスレギュレーター</text>
+		<text>自動2段階ガスレギュレーター</text>
 	</string>
 	<string id="st_up_auto_b2_descr">
 		<text>射撃時の銃身内の圧力を高めるため、気密を保持する機構を導入する。</text>
@@ -264,7 +264,7 @@
 		<text>射撃時の給弾速度を上昇させる機構を導入する。</text>
 	</string>
 	<string id="st_up_auto_c3_name">
-		<text>改良型弾薬装填機構</text>
+		<text>給弾の高速化</text>
 	</string>
 	<string id="st_up_auto_c4_descr">
 		<text>銃の自動機構を構成する数点の部品を置き換え、改良することで命中精度を向上させる。</text>
@@ -342,7 +342,7 @@
 		<text>大型のガスチェンバーを撤廃し、フォアグリップにバレルを乗せないようにすることで命中率を向上させる。</text>
 	</string>
 	<string id="st_up_bar_a2_name">
-		<text>浮遊式バレル</text>
+		<text>フリーフローティングバレル</text>
 	</string>
 	<string id="st_up_bar_a3_descr">
 		<text>連射速度の過剰な改造による事故を軽減させる。</text>
@@ -438,7 +438,7 @@
 		<text>散弾の発射は不可能になるが、命中精度が大幅に向上する。</text>
 	</string>
 	<string id="st_up_bard_c2_name">
-		<text>ライフリング処理</text>
+		<text>旋条バレル</text>
 	</string>
 	<string id="st_up_bard_c3_descr">
 		<text>ポリマー加工を施すことで銃身内により高い圧力をかけることができ、弾速が向上する。</text>
@@ -576,13 +576,13 @@
 		<text>人体等が発する熱を捕捉するサーマルセンサーを組み込むことにより、居場所を探知できるようになる。</text>
 	</string>
 	<string id="st_up_opt_c1_name">
-		<text>サーマルセンサー</text>
+		<text>光学照準器の自動目標捕捉</text>
 	</string>
 	<string id="st_up_opt_c2_descr">
 		<text>夜間戦闘用のナイトビジョンを組み込むことにより、暗所における良好な視界を確保する。重量が0.27kg増加する。</text>
 	</string>
 	<string id="st_up_opt_c2_name">
-		<text>ナイトビジョン</text>
+		<text>暗視装置</text>
 	</string>
 	<string id="st_up_opt_c3_descr">
 		<text>射撃の有効性を高めるため、光学スコープの倍率を調整できる。</text>
@@ -984,10 +984,10 @@
 		<text>バレル密閉材の取り付け</text>
 	</string>
 	<string id="st_up_stvs_c1_descr">
-		<text>一体型サプレッサーとフラッシュハイダーは、隠密作戦には欠かせない。</text>
+		<text>内蔵サプレッサーとフラッシュハイダーは、隠密作戦には欠かせない。</text>
 	</string>
 	<string id="st_up_stvs_c1_name">
-		<text>一体型サプレッサー</text>
+		<text>内蔵サプレッサー</text>
 	</string>
 	<string id="st_up_stvs_c2_descr">
 		<text>バレルチャンバーにシヌソイダルライフリングを施す。この改造はアサルトライフルの連射速度を向上させるために行われることが多い。</text>
@@ -1089,7 +1089,7 @@
 		<text>人間工学に基づいた新しい技術開発により、簡単な調整で射撃モードを切り替えられる。</text>
 	</string>
 	<string id="st_up_usmp_c2_name">
-		<text>「ダブル」射撃モード</text>
+		<text>デュアル射撃モード</text>
 	</string>
 	<string id="st_up_usmp_c3_descr">
 		<text>初弾発射後、次弾を発射するまでに必要なトリガーの動きを半分にする。</text>
@@ -1113,7 +1113,7 @@
 		<text>名称とは異なり、実際に交換されるのは遊底である。これは連射速度の向上に伴う悪影響に耐えるためだ。</text>
 	</string>
 	<string id="st_up_zat_a3_name">
-		<text>高速オートマチックリリース</text>
+		<text>高速オートシア</text>
 	</string>
 	<string id="st_up_zat_b1_descr">
 		<text>この排気口には等速運動するブロックが備わっており、反動の一部を吸収して軽減する。</text>
@@ -1314,10 +1314,10 @@
 		<text>改造を依頼しますか？</text>
 	</string>
 	<string id="st_prop_autolock">
-		<text>%c[0,255,255,255]ターゲット捕捉システム</text>
+		<text>%c[0,255,255,255]自動目標捕捉システム</text>
 	</string>
 	<string id="st_prop_autolockscope">
-		<text>%c[0,255,255,255]ターゲット捕捉システム</text>
+		<text>%c[0,255,255,255]自動目標捕捉システム</text>
 	</string>
 	<string id="st_prop_scope_5x">
 		<text>%c[0,255,255,255]5倍スコープ</text>
@@ -1332,7 +1332,7 @@
 		<text>%c[0,255,255,255]15倍スコープ</text>
 	</string>
 	<string id="st_prop_scanner">
-		<text>%c[0,255,255,255]サーマルセンサー</text>
+		<text>%c[0,255,255,255]赤外線スキャナー</text>
 	</string>
 	<string id="st_prop_weightoutfit">
 		<text>%c[0,255,255,255]重量:</text>
@@ -1347,10 +1347,10 @@
 		<text>%c[0,255,255,255]アップグレードされたPN21KLナイトビジョン装置</text>
 	</string>
 	<string id="st_prop_scope_attach">
-		<text>%c[0,255,255,255]スコープマウント</text>
+		<text>%c[0,255,255,255]光学スコープ用マウント</text>
 	</string>
 	<string id="st_int_silencer">
-		<text>%c[0,255,255,255]サプレッサー</text>
+		<text>%c[0,255,255,255]内蔵サプレッサー</text>
 	</string>
 	<string id="st_prop_grenade_launcher">
 		<text>%c[0,255,255,255]アンダーバレルグレネードランチャー</text>
@@ -1386,7 +1386,7 @@
 		<text>この銃の動作方式は特殊だ。構造に関する追加情報がなければ修理はできない。</text>
 	</string>
 	<string id="st_upgr_cant_do">
-		<text>この技術者には改造することができない</text>
+		<text>この技術者では改造できない</text>
 	</string>
 	<string id="st_upgr_group">
 		<text>この部分は既に改造されている</text>
@@ -1443,7 +1443,7 @@
 		<text>強化チタン&amp;ベリリウム使用基板</text>
 	</string>
 	<string id="st_up_arm_c7_name">
-		<text>カーボンファイバーコーティング</text>
+		<text>炭素繊維強化プラスチックコーティング「エクストラ」</text>
 	</string>
 	<string id="st_up_kom_a5_name">
 		<text>ゴム製アンダーウェア</text>
@@ -1540,7 +1540,7 @@
 		<text>スーツに薄い装甲を重ねることで、耐摩耗性を高める。</text>
 	</string>
 	<string id="st_up_arm_b5_name">
-		<text>多層化装甲</text>
+		<text>分割式装甲</text>
 	</string>
 	<string id="st_up_arm_b6_descr">
 		<text>防弾プレートを追加するだけで防護性能が向上する訳ではないが、安全性は確実に高まる。</text>
@@ -1582,7 +1582,7 @@
 		<text>本来、チタン製プレートは歩兵用装備に使用するには重すぎるが、強化外骨格の運動補助機能により装着が可能になった。</text>
 	</string>
 	<string id="st_up_arm_c12_name">
-		<text>チタン製胸当て</text>
+		<text>チタン装甲「キュイラシェ」</text>
 	</string>
 	<string id="st_up_arm_c13_descr">
 		<text>SBK-RKhZ.m.IIは「特殊対放射性物質防護戦闘用ボディスーツ2型」の略称。</text>
@@ -1600,13 +1600,13 @@
 		<text>鱗状のセラミックプレートで構成されており、着用者への被弾箇所の集中を防げる。</text>
 	</string>
 	<string id="st_up_arm_c2_name">
-		<text>偏向セラミックスケイル</text>
+		<text>セラミック装甲「スケイル」</text>
 	</string>
 	<string id="st_up_arm_c3_descr">
 		<text>ソブリン特殊溶剤で処理されたスーツは、布地の損傷や物理的な衝撃によるダメージからほぼ完全に守られる。</text>
 	</string>
 	<string id="st_up_arm_c3_name">
-		<text>ソブリン溶液加工</text>
+		<text>固定剤「ソブリン」</text>
 	</string>
 	<string id="st_up_arm_c4_descr">
 		<text>着弾時に破片として剥がれることで力が分散し、衝撃を和らげる。</text>
@@ -1630,7 +1630,7 @@
 		<text>ポリマーとセラミックによる複合多層コーティングを施す。</text>
 	</string>
 	<string id="st_up_arm_c8_name">
-		<text>スクリーニング付きプレートコーティング</text>
+		<text>複合プレートコーティング「エクラン」</text>
 	</string>
 	<string id="st_up_arm_c9_descr">
 		<text>国内の最新テクノロジーを駆使した最新鋭の防御手段は人工サファイアによる加工である。</text>
@@ -1639,7 +1639,7 @@
 		<text>運動装置を追加することで、最大所持重量を増加させられる。</text>
 	</string>
 	<string id="st_up_exo_a1_name">
-		<text>サーボモーターを追加</text>
+		<text>サーボモーター</text>
 	</string>
 	<string id="st_up_exo_b1_descr">
 		<text>Freedomの技術者が開発した技術で、強化外骨格の金属部品をカーボンファイバー素材のものに置き換えて重量を減らせる。</text>
@@ -1657,7 +1657,7 @@
 		<text>この簡易駆動システムは強化されたスプリングとジョイントを使用しており、装着者が強化外骨格の自重を利用して運動中の肉体的な負担を軽減することを可能にする。</text>
 	</string>
 	<string id="st_up_exo_c1_name">
-		<text>シャゴホッド簡易駆動システム</text>
+		<text>歩行補助システム「シャゴホッド」</text>
 	</string>
 	<string id="st_up_exo_c2_descr">
 		<text>第四世代の強化外骨格に搭載されているモジュールを取り付ける。強化外骨格を着たまま走行できる。</text>
@@ -1702,7 +1702,7 @@
 		<text>Freedom製の気密性に優れたスーツは、アノマリー領域でのアーティファクト探索で重宝される。</text>
 	</string>
 	<string id="st_up_kom_a7_name">
-		<text>閉鎖式対アノマリー防護スーツ</text>
+		<text>対アノマリー防護スーツ「エクスパンス」</text>
 	</string>
 	<string id="st_up_kom_a8_descr">
 		<text>外部層が損傷した場合に備えて合成物質の気密層を導入する。</text>
@@ -1798,7 +1798,7 @@
 		<text>スーツの耐久性を高めるために使用される。</text>
 	</string>
 	<string id="st_up_kom_c3_name">
-		<text>遮蔽式高耐久性防護フレーム</text>
+		<text>超高強度樹脂製防護パッド「シールド」</text>
 	</string>
 	<string id="st_up_kom_c4_descr">
 		<text>ニッケルは十分な耐火性があり、ボディスーツの内挿として使用されている。</text>
@@ -1816,7 +1816,7 @@
 		<text>防錆層とケブラー装甲を備えた気密性の高いボディスーツ。</text>
 	</string>
 	<string id="st_up_kom_c6_name">
-		<text>「セカンドスキン」統合型装甲ボディスーツ</text>
+		<text>複合装甲スーツ「セカンドスキン」</text>
 	</string>
 	<string id="st_up_kom_c7_descr">
 		<text>キエフの研究所がEcologist用スーツを開発する際に使用していた、詳細不明の新型ポリマー素材で作られたボディスーツ。ビスマスを詰めた空孔がある。</text>
@@ -1828,13 +1828,13 @@
 		<text>鉛のメッシュにより、機動性を損なうことなく放射線や化学物質から身を守れる。</text>
 	</string>
 	<string id="st_up_kom_c8_name">
-		<text>「ライフセーバー」プレキシグラス製ボディスーツ</text>
+		<text>プレキシグラス製ボディスーツ「ライフセーバー」</text>
 	</string>
 	<string id="st_up_kom_c9_descr">
 		<text>チェルノブイリ事故の後に開発されたウクライナ製の装備。主に強化外骨格に使用され、電子的な動作不良を防ぐ役割を持つ。</text>
 	</string>
 	<string id="st_up_kom_c9_name">
-		<text>「エバキュエーター」ボディスーツ</text>
+		<text>鉛製パッド入りスーツ「エバキュエーター」</text>
 	</string>
 	<string id="st_up_res_a1_name">
 		<text>アクティブフィルター</text>
@@ -1903,13 +1903,13 @@
 		<text>サハロフという科学者が発明したとされる、革新的な精神波防護装置。</text>
 	</string>
 	<string id="st_up_res_c4_name">
-		<text>精神波ドームバンド</text>
+		<text>防護リング「精神波ドーム」</text>
 	</string>
 	<string id="st_up_res_c5_descr">
 		<text>熱や電気的なダメージを防ぐ合金製防御フレーム。</text>
 	</string>
 	<string id="st_up_res_c5_name">
-		<text>「サンダーバード」コンスタンタン製フェイスアーマー</text>
+		<text>コンスタンタン製フェイスアーマー「ブレヴェストニク」</text>
 	</string>
 	<string id="st_up_res_c6_descr">
 		<text>ヘルメットの耐久性を向上させるための装甲を追加する。</text>
@@ -1936,7 +1936,7 @@
 		<text>放射線および化学脅威防護システム</text>
 	</string>
 	<string id="st_up_resp_a3_name">
-		<text>蒸気浄化&amp;呼吸用マスク</text>
+		<text>呼吸マスク「パル」</text>
 	</string>
 	<string id="st_up_resp_b1_descr">
 		<text>ノヴォシビルスク機器製造工場で製造された、最新のIIT世代のPN21KLナイトビジョン装置。ヘッドマウント型で、暗い場所での視認性が大幅に向上。画像を濃淡で表示する高度な画像処理ソフトを搭載。ベースマウントグリッドの設置が必要。重量は約270gと、他のヘルメットに比べて大幅に軽量化されている。アップグレードキットにより、レンズや画像処理ソフトの性能を向上させられる。\n \n%c[d_cyan] • %c[default]高い電力消費量</text>
@@ -1948,13 +1948,13 @@
 		<text>サーマルバイザーにより、特定の熱源の検知と識別が可能になる。</text>
 	</string>
 	<string id="st_up_resp_b2_name">
-		<text>ターゲット捕捉システム</text>
+		<text>自動目標捕捉システム</text>
 	</string>
 	<string id="st_up_resp_b3_descr">
 		<text>精神波の放射が発生するアノマリー領域での作業用に、電磁波を利用して開発された科学装置。</text>
 	</string>
 	<string id="st_up_resp_b3_name">
-		<text>「オラクル」神経刺激装置</text>
+		<text>精神波刺激装置「オラクル」</text>
 	</string>
 	<string id="st_up_resp_c1_descr">
 		<text>レンズの交換と画像処理ソフトの更新により、映像ノイズが除去され、画像処理ユニットが強化されることで、IIT第3世代ナイトビジョン装置として機能する。ヘルメットの重さやUPDの消費量に変化はない。</text>
@@ -1966,25 +1966,25 @@
 		<text>イオン化された空気分子がシステムの基板内を移動することにより、電子間の移動を逆流させイオン風を発生させる。</text>
 	</string>
 	<string id="st_up_resp_c2_name">
-		<text>イオン風冷却装置</text>
+		<text>イオン風冷却システム</text>
 	</string>
 	<string id="st_up_resp_c3_descr">
 		<text>赤外線を探知することにより、近くにいる人間の正確な場所がわかるようになる。</text>
 	</string>
 	<string id="st_up_resp_c3_name">
-		<text>サーマルセンサー</text>
+		<text>赤外線スキャナー</text>
 	</string>
 	<string id="st_up_resp_c4_descr">
 		<text>SPB - VPZ.m.IVは「精神波防護システム4型」を意味する。</text>
 	</string>
 	<string id="st_up_resp_c4_name">
-		<text>SPB - VPZ.m.IV 戦闘システム</text>
+		<text>戦闘用システム「SPB - VPZ.m.IV」</text>
 	</string>
 	<string id="st_up_tch_a1_descr">
 		<text>このジェネレーションA注入機はキエフ研究所が開発した技術で、定期的に血流に少量のアドレナリンを注入する装置。リスクはあるものの、命に関わる場面では非常に高い効果を発揮する。</text>
 	</string>
 	<string id="st_up_tch_a1_name">
-		<text>「フューリー」アドレナリン注入機</text>
+		<text>アドレナリン注入器「フューリー」</text>
 	</string>
 	<string id="st_up_tch_a2_descr">
 		<text>フィルター部に付着した有毒物質の結露を取り除くためのシステムを導入する。</text>
@@ -1996,7 +1996,7 @@
 		<text>この小型周波発生装置は背中に装着する機器で、着用している間血液凝固速度を効果的に高める。</text>
 	</string>
 	<string id="st_up_tch_a3_name">
-		<text>「レイ」止血装置</text>
+		<text>止血刺激装置「レイ」</text>
 	</string>
 	<string id="st_up_tch_a4_descr">
 		<text>スーツの表面に電流を流すことにより、有毒物質や放射性物質などの粉塵の付着を防げる。</text>
@@ -2008,7 +2008,7 @@
 		<text>このジェネレーションB注入機は、血圧が急激に低下した際に自動的に血流へ凝固剤を注入する。</text>
 	</string>
 	<string id="st_up_tch_b1_name">
-		<text>「ヒドラ」ヘモグロビン注入機</text>
+		<text>ヘモグロビン注入器「ヒドラ」</text>
 	</string>
 	<string id="st_up_tch_b2_descr">
 		<text>身体の活動に適した温度を保つことにより、過度の身体疲労を防ぐ。</text>
@@ -2020,19 +2020,19 @@
 		<text>胸部に装着されるこの周波発生装置は、随時装着することで身体の治癒能力、免疫系、痛覚の許容範囲を大きく向上させる。</text>
 	</string>
 	<string id="st_up_tch_b3_name">
-		<text>「サン」生体強化装置</text>
+		<text>生体刺激装置「サン」</text>
 	</string>
 	<string id="st_up_tch_b4_descr">
 		<text>精神波の放射が発生するアノマリー領域での作業のために開発された科学装置。</text>
 	</string>
 	<string id="st_up_tch_b4_name">
-		<text>「オラクル」神経刺激装置</text>
+		<text>精神波刺激装置「オラクル」</text>
 	</string>
 	<string id="st_up_tch_c1_descr">
 		<text>このジェネレーションC注入機は戦闘用に開発された混合剤を血流に注入し、組織再生を促進し、痛みを除去する。</text>
 	</string>
 	<string id="st_up_tch_c1_name">
-		<text>「フェニックス」回復システム</text>
+		<text>回復システム「フェニックス」</text>
 	</string>
 	<string id="st_up_tch_c2_descr">
 		<text>着用者の健康状態をモニターし、必要に応じてビタミンやアドレナリン、凝固剤などを自動的に投与する内蔵式システム。</text>
@@ -2044,19 +2044,19 @@
 		<text>この喉部に装着する周波発生装置は、その仕組みや作動方法は不明だが、装着者に強い鎮静効果をもたらす。</text>
 	</string>
 	<string id="st_up_tch_c3_name">
-		<text>「リフレクション」精神安定装置</text>
+		<text>神経刺激装置「リフレクション」</text>
 	</string>
 	<string id="st_up_uti_a1_descr">
 		<text>動作補助機器を追加することで、最大所持重量を増加させる。</text>
 	</string>
 	<string id="st_up_uti_a1_name">
-		<text>サーボモーターの追加</text>
+		<text>サーボモーター</text>
 	</string>
 	<string id="st_up_uti_a2_descr">
 		<text>このシステムは、破傷風予防薬、抗炎症剤、抗生物質を自動で供給するよう設計されている。</text>
 	</string>
 	<string id="st_up_uti_a2_name">
-		<text>「フィールドドクター」内蔵システム</text>
+		<text>内蔵式システム「フィールドドクター」</text>
 	</string>
 	<string id="st_up_uti_a3_descr">
 		<text>汚染区域での活動のため、スーツ内に空調フィルターを配備する。</text>
@@ -2098,13 +2098,13 @@
 		<text>消毒剤、破傷風予防薬、刺激物質を供給するシステム。自家製ながら、人体には害がないようだ。</text>
 	</string>
 	<string id="st_up_uti_b4_name">
-		<text>「ケア」内蔵システム</text>
+		<text>内蔵式システム「ケア」</text>
 	</string>
 	<string id="st_up_uti_b5_descr">
 		<text>特別な格子にアノマリーと同じ電圧の電気を流すことにより、着用者が受けるダメージを緩和させる。</text>
 	</string>
 	<string id="st_up_uti_b5_name">
-		<text>「スティングレイ」耐電流装置</text>
+		<text>静電防護システム「スティングレイ」</text>
 	</string>
 	<string id="st_up_uti_b6_descr">
 		<text>有害物質から着用者を守るためのインナーレイヤーを取り付ける。</text>
@@ -2116,13 +2116,13 @@
 		<text>長距離走行システムの試作機。その値段と得体の知れなさのせいか、ゾーン内でしか使用が確認されていない。</text>
 	</string>
 	<string id="st_up_uti_b7_name">
-		<text>「アスリート」内蔵システム</text>
+		<text>内蔵式システム「アスリート」</text>
 	</string>
 	<string id="st_up_uti_b8_descr">
 		<text>このシステムは有毒物質とともに、呼吸器に付着した異物も取り除ける。</text>
 	</string>
 	<string id="st_up_uti_b8_name">
-		<text>「アンチドート」有毒物質除去システム</text>
+		<text>有毒物質排出システム「アンチドート」</text>
 	</string>
 	<string id="st_up_uti_c1_descr">
 		<text>スーツのベルトスロットを追加する。</text>
@@ -2134,19 +2134,19 @@
 		<text>スーツ全体に組み込まれた戦闘支援システム。使われるのは稀だが、主にスペツナズによって使用される。アドレナリンと血液凝固システムがあらかじめ搭載されている。</text>
 	</string>
 	<string id="st_up_uti_c2_name">
-		<text>「ヴァリャーグ」サポートシステム</text>
+		<text>野戦支援システム「ヴァリャーグ」</text>
 	</string>
 	<string id="st_up_uti_c3_descr">
 		<text>この戦闘支援システムの試作型は、人体に危険を伴うアドレナリン注入を避け、治癒物質を含む血液凝固システムを採用している。</text>
 	</string>
 	<string id="st_up_uti_c3_name">
-		<text>「スキフ」サポートシステム</text>
+		<text>野戦支援システム「スキフ」</text>
 	</string>
 	<string id="st_prop_binoc_zoom">
 		<text>%c[0,255,255,255]倍率:</text>
 	</string>
 	<string id="st_prop_binoc_nightvision">
-		<text>ナイトビジョン装置</text>
+		<text>暗視装置</text>
 	</string>
 	<string id="st_prop_binoc_autolock">
 		<text>%c[0,255,255,255]人物を検出する</text>
@@ -2179,7 +2179,7 @@
 		<text>遠距離用の新しいレンズにする。倍率が20倍になる。</text>
 	</string>
 	<string id="st_up_binoc_b1_name">
-		<text>視力コントラストの改善</text>
+		<text>光学コントラストの改善</text>
 	</string>
 	<string id="st_up_binoc_b1_descr">
 		<text>通常のレンズに代わってEDガラスを装着することで、色収差や二次スペクトルの影響を最小限に抑え、より良い映像を実現できる。</text>

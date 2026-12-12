@@ -130,19 +130,19 @@
 		<text>眠る</text>
 	</string>
 	<string id="sleep_warning_all_pleasures">
-		<text>出血し、放射線に被爆しているため、眠ることができない。医薬品を使用するか、医者に診てもらう必要がある</text>
+		<text>出血と放射線被曝のため眠れない。医薬品を使うか、衛生兵に治療してもらう必要がある</text>
 	</string>
 	<string id="sleep_warning_bleeding">
-		<text>出血しているため、眠ることができない。医薬品を使用するか、医者に診てもらう必要がある</text>
+		<text>出血しているため眠れない。医薬品を使うか、衛生兵に治療してもらう必要がある</text>
 	</string>
 	<string id="sleep_warning_radiation">
-		<text>放射線に被爆しているため、眠ることができない。医薬品を使用するか、医者に診てもらう必要がある</text>
+		<text>放射線被曝のため眠れない。医薬品を使うか、衛生兵に治療してもらう必要がある</text>
 	</string>
 	<string id="sleep_zone_tip">
-		<text>寝る ($$ACTION_USE$$)</text>
+		<text>眠る ($$ACTION_USE$$)</text>
 	</string>
 	<string id="st_autosave">
-		<text>オートセーブ中･･････</text>
+		<text>オートセーブ中⋯</text>
 	</string>
 	<string id="st_can_use_weapon_now">
 		<text>武器を取り出せる</text>
@@ -407,12 +407,12 @@
 	<string id="bar_arena_fight_bloodsucker">
 		<text>注目！新たな戦いがアリーナで始まるぞ！
 \n左コーナーには、ゾーンで最も恐れられる悪夢、常に飢えたブラッドサッカー！
-\nそして右コーナーには･･････ 1人の男？そうだ、人間だ！ストーカーに拍手を！</text>
+\nそして右コーナーには⋯ 1人の男？そうだ、人間だ！ストーカーに拍手を！</text>
 	</string>
 	<string id="bar_arena_fight_burer">
 		<text>注目！新たな戦いがアリーナで始まるぞ！
 \n左コーナーには、スプーン曲げが得意なカンフーの達人、バーラー！
-\nそして右コーナーには･･････ ストーカーだ！拍手を！</text>
+\nそして右コーナーには⋯ ストーカーだ！拍手を！</text>
 	</string>
 	<string id="bar_arena_fight_dead">
 		<text>なんと、挑戦者が殺されてしまった！これは驚きの展開だ！</text>
@@ -422,13 +422,13 @@
 	</string>
 	<string id="bar_arena_fight_pseudodog">
 		<text>注目！新たな戦いがアリーナで始まるぞ！
-\n左コーナーには、白くてふわふわ、そしてめちゃくちゃ怒っている･･････ スードウドッグ！
-\nそして右コーナーには･･････ どこからともなく現れ、また消えていく男だ！</text>
+\n左コーナーには、白くてふわふわ、そしてめちゃくちゃ怒っている⋯ スードウドッグ！
+\nそして右コーナーには⋯ どこからともなく現れ、また消えていく男だ！</text>
 	</string>
 	<string id="bar_arena_fight_savage">
 		<text>注目！新たな戦いがアリーナで始まるぞ！
 \n左コーナーには、お前らがよく知り、愛している、なのにあいつは睨んでくる！そう、ビーストだ！
-\nそして右コーナーには、まだ戦いを止めない男がいる･･････ 今のところはな。我らがストーカーだ！</text>
+\nそして右コーナーには、まだ戦いを止めない男がいる⋯ 今のところはな。我らがストーカーだ！</text>
 	</string>
 	<string id="bar_arena_fight_snork">
 		<text>注目！新たな戦いがアリーナで始まるぞ！
@@ -549,7 +549,7 @@
 		<text>今すぐ出て行け。</text>
 	</string>
 	<string id="st_drx_questlines_and_this_one">
-		<text>\nこれは･･････</text>
+		<text>\nこれは⋯</text>
 	</string>
 	<string id="st_drx_questlines_joined">
 		<text>あなたは加入した</text>
@@ -642,7 +642,7 @@
 		<text>%s時間よく眠れた</text>
 	</string>
 	<string id="st_sleep_awake_wired">
-		<text>カフェインの摂り過ぎで眠ることができない</text>
+		<text>カフェインの摂り過ぎで眠れない</text>
 	</string>
 	<string id="st_sleep_bleeding">
 		<text>出血している 医療手当が必要だ</text>
@@ -654,7 +654,7 @@
 		<text>意識を失っている間に殺された</text>
 	</string>
 	<string id="st_sleep_event">
-		<text>現在は眠ることができない</text>
+		<text>今は眠れない</text>
 	</string>
 	<string id="st_sleep_exhausted">
 		<text>疲れている</text>
@@ -681,7 +681,7 @@
 		<text>ナイフが必要</text>
 	</string>
 	<string id="st_body_knife_bad">
-		<text>ナイフの耐久値が低すぎる</text>
+		<text>ナイフの耐久値が足りない</text>
 	</string>
 	<string id="st_body_knife_weak">
 		<text>頑丈なナイフが必要</text>
@@ -768,10 +768,10 @@
 		<text>重傷を負っている間は%sできない</text>
 	</string>
 	<string id="st_ui_no_save_injury_3">
-		<text>重傷を負っている間は%sできない</text>
+		<text>深刻な負傷を負っている間は%sできない</text>
 	</string>
 	<string id="st_ui_no_save_injury_4">
-		<text>重傷を負っている間は%sできない</text>
+		<text>致命傷を負っている間は%sできない</text>
 	</string>
 	<string id="st_pri_special_trader_mlr_message2">
 		<text>ミーカー: 注文の品が届いたぞ、ストーカー。受け取りに来い。</text>
@@ -799,8 +799,8 @@
 		<text>おいおい、お前なのか？早くこっちに来いよ！</text>
 	</string>
 	<string id="st_lttz_intercepted_transmission_message">
-		<text>･･････とりあえず、廃墟となった変電所の作業場で野営する。
-\n敵のスナイパー部隊の位置を確認し、準備を進めている･･････</text>
+		<text>⋯とりあえず、廃墟となった変電所の作業場で野営する。
+\n敵のスナイパー部隊の位置を確認し、準備を進めている⋯</text>
 	</string>
 	<string id="st_lttz_yanov_invitation_message">
 		<text>お前がこのエリアにいるのはわかってる。ヤノフ駅に来て話をしないか？</text>
@@ -812,7 +812,7 @@
 		<text>放棄された病院の近くでMonolith部隊と交戦中だ。援護してくれるとありがたい。</text>
 	</string>
 	<string id="st_lttz_pripyat_rogue_message">
-		<text>た、助けて･･････ 誰か･･････ 助けてくれ･･････</text>
+		<text>た、助けて⋯ 誰か⋯ 助けてくれ⋯</text>
 	</string>
 	<string id="st_lttz_pripyat_stitch_message">
 		<text>クソッ、クソッ、クソッ！誰か助けてくれ！誰もいないのか！？</text>

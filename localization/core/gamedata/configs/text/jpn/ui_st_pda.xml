@@ -85,7 +85,7 @@
     <text>会話を表示</text>
   </string>
   <string id="pda_legend_caption">
-    <text>シンボル</text>
+    <text>凡例</text>
   </string>
   <string id="pda_stat_1">
     <text>経過時間: </text>
@@ -163,7 +163,7 @@
     <text>友好</text>
   </string>
   <string id="st_ui_pda_legend_leader">
-    <text>派閥のリーダー</text>
+    <text>派閥リーダー</text>
   </string>
   <string id="st_ui_pda_legend_main_task">
     <text>メインタスク</text>
@@ -178,7 +178,7 @@
     <text>スタッシュ</text>
   </string>
   <string id="st_ui_pda_legend_squad">
-    <text>分隊の指揮官</text>
+    <text>部隊長</text>
   </string>
   <string id="st_ui_pda_legend_trader">
     <text>トレーダー</text>
@@ -214,10 +214,10 @@
     <text>ズームリセット</text>
   </string>
   <string id="ui_map_btn_zoom_in">
-    <text>ズームイン</text>
+    <text>拡大</text>
   </string>
   <string id="ui_map_btn_zoom_out">
-    <text>ズームアウト</text>
+    <text>縮小</text>
   </string>
   <string id="ui_ranking_center_caption">
     <text>実績</text>

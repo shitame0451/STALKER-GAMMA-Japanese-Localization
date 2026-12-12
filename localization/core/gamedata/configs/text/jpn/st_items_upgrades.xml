@@ -22,7 +22,7 @@
     <text>補正積層装甲</text>
   </string>
   <string id="st_upgr_o_damage_desc">
-    <text>このパッケージには複数の素材から特別に技巧を凝らして製造された装甲板が含まれる。銃弾耐性がわずかに増加する。\n</text>
+    <text>このパッケージには複数の素材から特別に技巧を凝らして製造された装甲板が含まれる。銃弾防護がわずかに増加する。\n</text>
   </string>
   <string id="st_upgr_o_durability">
     <text>装甲板と耐久織物</text>

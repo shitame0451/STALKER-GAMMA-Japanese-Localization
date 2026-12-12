@@ -14,7 +14,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 鋼鉄製
-\n%c[d_blue] ・ 軽装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 軽装アーマーの強化に使用</text>
   </string>
   <string id="upgr_2_01_name">
     <text>高密度フレーム</text>
@@ -24,7 +24,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 金属製、プラスチック製
-\n%c[d_blue] ・ 軽装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 軽装アーマーの強化に使用</text>
   </string>
   <string id="upgr_3_01_name">
     <text>チェーンシャツ</text>
@@ -34,7 +34,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 鉄製
-\n%c[d_blue] ・ 軽装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 軽装アーマーの強化に使用</text>
   </string>
   <string id="upgr_1_02_name">
     <text>ゴム引き挿入材</text>
@@ -44,7 +44,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ ゴム製
-\n%c[d_blue] ・ 軽装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 軽装アーマーの強化に使用</text>
   </string>
   <string id="upgr_2_02_name">
     <text>防水生地</text>
@@ -54,7 +54,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 布製
-\n%c[d_blue] ・ 軽装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 軽装アーマーの強化に使用</text>
   </string>
   <string id="upgr_2_03_name">
     <text>耐火繊維</text>
@@ -64,7 +64,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 布製
-\n%c[d_blue] ・ 軽装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 軽装アーマーの強化に使用</text>
   </string>
   <string id="upgr_1_03_name">
     <text>分散型ベスト</text>
@@ -74,7 +74,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 布製
-\n%c[d_blue] ・ 軽装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 軽装アーマーの強化に使用</text>
   </string>
   <string id="upgr_1_04_name">
     <text>ポリカーボネート製の装甲板</text>
@@ -84,7 +84,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ ポリカーボネート製
-\n%c[d_blue] ・ 中装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装アーマーの強化に使用</text>
   </string>
   <string id="upgr_2_04_name">
     <text>ポリカーボネート積層装甲</text>
@@ -94,7 +94,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ ポリカーボネート製
-\n%c[d_blue] ・ 中装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装アーマーの強化に使用</text>
   </string>
   <string id="upgr_3_02_name">
     <text>セラミック製の装甲板</text>
@@ -104,7 +104,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ セラミック製
-\n%c[d_blue] ・ 中装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装アーマーの強化に使用</text>
   </string>
   <string id="upgr_1_05_name">
     <text>軽量ポリマー素材</text>
@@ -114,7 +114,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ ポリマー製
-\n%c[d_blue] ・ 中装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装アーマーの強化に使用</text>
   </string>
   <string id="upgr_2_05_name">
     <text>マグネシウム挿入材</text>
@@ -124,7 +124,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ マグネシウムを含む
-\n%c[d_blue] ・ 中装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装アーマーの強化に使用</text>
   </string>
   <string id="upgr_2_06_name">
     <text>プラスチック挿入材</text>
@@ -134,7 +134,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ プラスチック製
-\n%c[d_blue] ・ 中装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装アーマーの強化に使用</text>
   </string>
   <string id="upgr_3_03_name">
     <text>布地処理の材料</text>
@@ -144,7 +144,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 化合物製
-\n%c[d_blue] ・ 中装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装アーマーの強化に使用</text>
   </string>
   <string id="upgr_3_04_name">
     <text>ゴム引き布</text>
@@ -154,7 +154,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 布製
-\n%c[d_blue] ・ 中装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装アーマーの強化に使用</text>
   </string>
   <string id="upgr_1_06_name">
     <text>ガスボンベ</text>
@@ -164,7 +164,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 特別製
-\n%c[d_blue] ・ 中装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装アーマーの強化に使用</text>
   </string>
   <string id="upgr_2_07_name">
     <text>統合人体治療システム</text>
@@ -174,7 +174,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 複合医療製品
-\n%c[d_blue] ・ 中装アーマーの特性を向上させるために使用される
+\n%c[d_blue] ・ 中装アーマーの強化に使用
 \n%c[d_blue] ・ 貴重品</text>
   </string>
   <string id="upgr_2_08_name">
@@ -185,7 +185,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 技術品
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_3_05_name">
     <text>アタッチメントの固定具（強化型）</text>
@@ -195,7 +195,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 技術品
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_1_07_name">
     <text>強化サーボドライブ（プロトタイプ、v1）</text>
@@ -205,7 +205,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 技術品
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用
 \n%c[d_blue] ・ 貴重品</text>
   </string>
   <string id="upgr_3_06_name">
@@ -216,7 +216,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 化合物製
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用
 \n%c[d_blue] ・ 貴重品</text>
   </string>
   <string id="upgr_2_09_name">
@@ -227,17 +227,17 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 技術品
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_1_08_name">
-    <text>ケブラー製の装甲板</text>
+    <text>ケブラープレート</text>
   </string>
   <string id="upgr_1_08_description">
     <text>長さ、幅、厚さ、形状が異なるケブラー製の装甲板のセット。
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ ケブラー製
-\n%c[d_blue] ・ 軽装アーマーと中装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 軽装・中装アーマーの強化に使用</text>
   </string>
   <string id="upgr_2_10_name">
     <text>第2積層装甲</text>
@@ -247,7 +247,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 装甲板
-\n%c[d_blue] ・ 軽装アーマーと中装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 軽装・中装アーマーの強化に使用</text>
   </string>
   <string id="upgr_1_09_name">
     <text>衝撃緩衝材</text>
@@ -257,7 +257,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ ゴム製
-\n%c[d_blue] ・ 軽装アーマーと中装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 軽装・中装アーマーの強化に使用</text>
   </string>
   <string id="upgr_2_11_name">
     <text>ラバースーツ</text>
@@ -267,7 +267,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ ゴム製
-\n%c[d_blue] ・ 軽装アーマーと中装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 軽装・中装アーマーの強化に使用</text>
   </string>
   <string id="upgr_3_07_name">
     <text>防護フレーム</text>
@@ -277,7 +277,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ ポリマー製
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用
 \n%c[d_blue] ・ 貴重品</text>
   </string>
   <string id="upgr_3_08_name">
@@ -288,18 +288,18 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ ポリマー製
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用
 \n%c[d_blue] ・ 貴重品</text>
   </string>
   <string id="upgr_3_09_name">
     <text>ビスマス含有ポリマー製挿入材</text>
   </string>
   <string id="upgr_3_09_description">
-    <text>ビスマスを用いたポリマー製防護材であり、化学耐性と熱耐性が向上する。
+    <text>ビスマスを用いたポリマー製防護材であり、化学防護と熱防護が向上する。
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ ポリマー製
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_3_10_name">
     <text>鉛製メッシュ</text>
@@ -309,17 +309,17 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 鉛製
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_1_10_name">
     <text>補正積層装甲</text>
   </string>
   <string id="upgr_1_10_description">
-    <text>特殊加工された装甲板であり、銃弾耐性が若干向上する。
+    <text>特殊加工された装甲板であり、銃弾防護が若干向上する。
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 金属製
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_2_12_name">
     <text>アルミフレーム</text>
@@ -329,7 +329,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ アルミニウム製
-\n%c[d_blue] ・ 中装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装アーマーの強化に使用</text>
   </string>
   <string id="upgr_3_11_name">
     <text>チタンとベリルの複合材</text>
@@ -339,7 +339,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 強化装甲板
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_1_11_name">
     <text>ポリマー挿入材</text>
@@ -349,7 +349,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ ポリマー製
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_2_13_name">
     <text>コンスタンタン断熱材</text>
@@ -359,7 +359,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ コンスタンタン製
-\n%c[d_blue] ・ 中装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装アーマーの強化に使用</text>
   </string>
   <string id="upgr_3_12_name">
     <text>SBK 防護スーツ</text>
@@ -369,17 +369,17 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ ゴム製
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_1_12_name">
-    <text>「医師」創傷治療システム</text>
+    <text>創傷治療システム「医師」</text>
   </string>
   <string id="upgr_1_12_description">
     <text>現場で継続的に薬を投与するための医療機器。
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 医療機器
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用
 \n%c[d_blue] ・ 貴重品</text>
   </string>
   <string id="upgr_3_13_name">
@@ -390,7 +390,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ ポリマー製
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_2_14_name">
     <text>プレキシガラス</text>
@@ -400,7 +400,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ ポリマー製
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_2_15_name">
     <text>フレキシブル プラスチック製の挿入材</text>
@@ -410,7 +410,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ ポリマー製
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_3_14_name">
     <text>耐火ニッケル製の挿入材</text>
@@ -420,17 +420,17 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ ニッケル製
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_1_13_name">
-    <text>「マラソン選手」複合体</text>
+    <text>複合システム「マラソン選手」</text>
   </string>
   <string id="upgr_1_13_description">
     <text>現場で継続的に薬を投与するための医療機器。
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 医療機器
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用
 \n%c[d_blue] ・ 貴重品</text>
   </string>
   <string id="upgr_2_16_name">
@@ -441,7 +441,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 科学機器
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_1_14_name">
     <text>血流促進装置</text>
@@ -451,7 +451,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 医療機器
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用
 \n%c[d_blue] ・ 貴重品</text>
   </string>
   <string id="upgr_2_17_name">
@@ -462,7 +462,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 医療機器
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用
 \n%c[d_blue] ・ 貴重品</text>
   </string>
   <string id="upgr_3_15_name">
@@ -473,7 +473,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 科学機器
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用
 \n%c[d_blue] ・ 貴重品</text>
   </string>
   <string id="upgr_1_15_name">
@@ -484,7 +484,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 金属合金
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_1_16_name">
     <text>アーティファクト座標探知機</text>
@@ -494,7 +494,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 科学機器
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用
 \n%c[d_blue] ・ 貴重品</text>
   </string>
   <string id="upgr_3_16_name">
@@ -505,7 +505,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ マグネシウム製
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_1_17_name">
     <text>ポリマー製の挿入材</text>
@@ -515,17 +515,17 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ ポリマー製
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_2_18_name">
-    <text>関節防護材</text>
+    <text>分割式装甲</text>
   </string>
   <string id="upgr_2_18_description">
     <text>互いに連結してより大きな装甲板を形成することができる、防護用の装甲板のセット。
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ ポリマー製
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_2_19_name">
     <text>チタンおよびアルミ製の装甲板</text>
@@ -535,7 +535,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 金属製
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_3_17_name">
     <text>サファイアガラス</text>
@@ -545,27 +545,27 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ マグネシウム製
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_2_20_name">
     <text>コンスタンタン製の絶縁体</text>
   </string>
   <string id="upgr_2_20_description">
-    <text>電気耐性を強化したコンスタンタン製の装甲板のセット。
+    <text>電気防護を強化したコンスタンタン製の装甲板のセット。
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ ポリマー製
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_2_21_name">
     <text>ガラス繊維製の断熱材</text>
   </string>
   <string id="upgr_2_21_description">
-    <text>ガラス繊維製のプレートであり、熱耐性を増加させる。
+    <text>ガラス繊維製のプレートであり、熱防護を増加させる。
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ ポリマー製
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_2_22_name">
     <text>毒物ろ過システム</text>
@@ -575,7 +575,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 医療機器
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用
 \n%c[d_blue] ・ 貴重品</text>
   </string>
   <string id="upgr_1_18_name">
@@ -586,7 +586,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 医療機器
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用
 \n%c[d_blue] ・ 貴重品</text>
   </string>
   <string id="upgr_2_23_name">
@@ -597,18 +597,18 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 医療機器
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用
 \n%c[d_blue] ・ 貴重品</text>
   </string>
   <string id="upgr_3_18_name">
-    <text>「不死鳥」回復システム</text>
+    <text>回復システム「フェニックス」</text>
   </string>
   <string id="upgr_3_18_description">
     <text>現場での静脈注射を可能にする携帯型医療機器。
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 医療機器
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用
 \n%c[d_blue] ・ 貴重品</text>
   </string>
   <string id="upgr_2_24_name">
@@ -619,17 +619,17 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 鉛製
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_2_25_name">
-    <text>「第2の皮膚」ベスト</text>
+    <text>ベスト「セカンドスキン」</text>
   </string>
   <string id="upgr_2_25_description">
     <text>ベストの裏地には装甲が施されており、銃弾からの防護を強化する。
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 裏地
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_2_26_name">
     <text>予備の装甲板の多層化</text>
@@ -639,7 +639,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 装甲板
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_3_19_name">
     <text>強化セラミック製の装甲板</text>
@@ -649,7 +649,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ セラミック製
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_3_20_name">
     <text>プラスチック製や合成物質製の部品</text>
@@ -659,7 +659,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ ポリマー製
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_1_19_name">
     <text>合成層化（布）</text>
@@ -669,17 +669,17 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ ポリマー製
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_2_27_name">
-    <text>「骨組み」重量分散装置</text>
+    <text>重量分散装置「骨組み」</text>
   </string>
   <string id="upgr_2_27_description">
     <text>装甲化スーツに挿入して可搬能力を高める装置。
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 技術品
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_1_20_name">
     <text>防塵システム</text>
@@ -689,17 +689,17 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 技術品
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_2_28_name">
-    <text>オラクル神経刺激装置</text>
+    <text>精神波刺激装置「オラクル」</text>
   </string>
   <string id="upgr_2_28_description">
     <text>精神波効果の影響をわずかに軽減する科学的アイテム。
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 技術品
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_3_21_name">
     <text>軽量型生命維持装置</text>
@@ -709,7 +709,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 医療機器
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用
 \n%c[d_blue] ・ 貴重品</text>
   </string>
   <string id="upgr_1_21_name">
@@ -720,7 +720,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 技術品
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用
 \n%c[d_blue] ・ 貴重品</text>
   </string>
   <string id="upgr_2_29_name">
@@ -731,7 +731,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 特殊アイテム
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用
 \n%c[d_blue] ・ 貴重品</text>
   </string>
   <string id="upgr_2_30_name">
@@ -742,7 +742,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 軍用品
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用
 \n%c[d_blue] ・ 貴重品</text>
   </string>
   <string id="upgr_3_22_name">
@@ -753,18 +753,18 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 特殊アイテム
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用
 \n%c[d_blue] ・ 貴重品</text>
   </string>
   <string id="upgr_3_23_name">
-    <text>イオン空冷システム</text>
+    <text>イオン風冷却システム</text>
   </string>
   <string id="upgr_3_23_description">
     <text>中型・大型の装甲スーツに搭載され、耐久性を向上させる冷却システム。
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 科学機器
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用
 \n%c[d_blue] ・ 貴重品</text>
   </string>
   <string id="upgr_2_31_name">
@@ -775,7 +775,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 軍用品
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用
 \n%c[d_blue] ・ 貴重品</text>
   </string>
   <string id="upgr_2_32_name">
@@ -786,7 +786,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 軍用品
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用
 \n%c[d_blue] ・ 貴重品</text>
   </string>
   <string id="upgr_1_22_name">
@@ -797,7 +797,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 技術品
-\n%c[d_blue] ・ ヘッドギアの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ ヘッドギアの強化に使用</text>
   </string>
   <string id="upgr_2_33_name">
     <text>活性炭フィルター</text>
@@ -807,7 +807,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 技術品
-\n%c[d_blue] ・ ヘッドギアの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ ヘッドギアの強化に使用</text>
   </string>
   <string id="upgr_3_24_name">
     <text>防護アンテナ</text>
@@ -817,7 +817,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 科学機器
-\n%c[d_blue] ・ 中装アーマーと重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 中装・重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_1_23_name">
     <text>マスク用ダブルフィルター</text>
@@ -827,7 +827,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 技術品
-\n%c[d_blue] ・ ヘッドギアの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ ヘッドギアの強化に使用</text>
   </string>
   <string id="upgr_1_24_name">
     <text>有害粒子フィルター</text>
@@ -837,7 +837,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 技術品
-\n%c[d_blue] ・ ヘッドギアの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ ヘッドギアの強化に使用</text>
   </string>
   <string id="upgr_2_34_name">
     <text>有毒物質フィルター</text>
@@ -847,7 +847,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 技術品
-\n%c[d_blue] ・ ヘッドギアの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ ヘッドギアの強化に使用</text>
   </string>
   <string id="upgr_2_35_name">
     <text>コンスタンタン製マスク</text>
@@ -857,7 +857,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ コンスタンタン製
-\n%c[d_blue] ・ ヘッドギアの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ ヘッドギアの強化に使用</text>
   </string>
   <string id="upgr_1_25_name">
     <text>有毒物質フィルター</text>
@@ -867,7 +867,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 技術品
-\n%c[d_blue] ・ ヘッドギアの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ ヘッドギアの強化に使用</text>
   </string>
   <string id="upgr_2_36_name">
     <text>SPB-VPZ.m.IV機器</text>
@@ -877,7 +877,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 科学機器
-\n%c[d_blue] ・ ヘッドギアの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ ヘッドギアの強化に使用</text>
   </string>
   <string id="upgr_1_26_name">
     <text>強化チタン部品</text>
@@ -887,7 +887,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 科学機器
-\n%c[d_blue] ・ ヘッドギアの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ ヘッドギアの強化に使用</text>
   </string>
   <string id="upgr_2_37_name">
     <text>機動装甲板</text>
@@ -897,17 +897,17 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 鋼鉄製
-\n%c[d_blue] ・ 重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_2_38_name">
-    <text>関節防護材</text>
+    <text>分割式装甲</text>
   </string>
   <string id="upgr_2_38_description">
     <text>強化外骨格や重装甲化スーツに挿入するための様々な長さ、幅、形状の薄い装甲板のセット。
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 鋼鉄製
-\n%c[d_blue] ・ 重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_3_25_name">
     <text>チタンアーマー</text>
@@ -917,7 +917,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ チタン製
-\n%c[d_blue] ・ 重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_3_26_name">
     <text>多重積層防護材</text>
@@ -927,7 +927,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ セラミック製
-\n%c[d_blue] ・ 重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_1_27_name">
     <text>シリコン製ショックアブソーバー</text>
@@ -937,7 +937,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ ポリマー製
-\n%c[d_blue] ・ 重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_3_27_name">
     <text>ビスマス挿入材付きポリマースーツ</text>
@@ -947,7 +947,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ ポリマー製
-\n%c[d_blue] ・ 重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_3_28_name">
     <text>アルミ挿入材</text>
@@ -957,7 +957,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ アルミ製
-\n%c[d_blue] ・ 重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_1_28_name">
     <text>統合温度制御システム</text>
@@ -967,7 +967,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 医療機器
-\n%c[d_blue] ・ 重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_2_39_name">
     <text>動力部防護システム</text>
@@ -977,7 +977,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 鋼鉄製
-\n%c[d_blue] ・ 重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_3_29_name">
     <text>歩行用動力システム</text>
@@ -987,7 +987,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 鋼鉄製
-\n%c[d_blue] ・ 重装アーマーの特性を向上させるために使用される</text>
+\n%c[d_blue] ・ 重装アーマーの強化に使用</text>
   </string>
   <string id="upgr_3_30_name">
     <text>油圧式駆動装置増幅システム</text>
@@ -997,7 +997,7 @@
 
                 \n\n%c[ui_gray_3]特性: 
 \n%c[d_blue] ・ 技術品
-\n%c[d_blue] ・ 重装アーマーの特性を向上させるために使用される
+\n%c[d_blue] ・ 重装アーマーの強化に使用
 \n%c[d_blue] ・ 貴重品</text>
   </string>
 </string_table>

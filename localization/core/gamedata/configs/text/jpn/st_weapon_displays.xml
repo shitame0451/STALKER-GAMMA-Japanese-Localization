@@ -7,7 +7,7 @@
 		<text>お気に入りのライフルやショットガンを飾れる古びた収納家具。\n \n
 			%c[pda_white]特性:\n
 			%c[d_cyan] • %c[pda_white]アイテム保管用\n
-			%c[d_orange] • %c[pda_white]設置できる\n
+			%c[d_orange] • %c[pda_white]設置可能\n
 			%c[d_orange] • %c[pda_white]用途: %c[ui_gray_1]ライフル、サブマシンガン、ショットガンの展示\n \n
 			</text>
 	</string>
@@ -19,7 +19,7 @@
 		<text>お気に入りのピストルを飾れる古びた収納家具。\n \n
 			%c[pda_white]特性:\n
 			%c[d_cyan] • %c[pda_white]アイテム保管用\n
-			%c[d_orange] • %c[pda_white]設置できる\n
+			%c[d_orange] • %c[pda_white]設置可能\n
 			%c[d_orange] • %c[pda_white]用途: %c[ui_gray_1]ピストルの展示\n \n
 			</text>
 	</string>

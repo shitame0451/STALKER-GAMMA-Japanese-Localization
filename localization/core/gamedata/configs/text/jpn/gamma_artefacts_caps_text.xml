@@ -2,27 +2,33 @@
 
 <string_table>
 	<string id="gamma_burn_cap">
-		<text>%c[pda_white]熱耐性上限:</text>
+		<text>%c[pda_white]熱防護上限:</text>
 	</string>
 	<string id="gamma_shock_cap">
-		<text>%c[pda_white]電気耐性上限:</text>
+		<text>%c[pda_white]電気防護上限:</text>
 	</string>
 	<string id="gamma_telepatic_cap">
-		<text>%c[pda_white]PSI耐性上限:</text>
+		<text>%c[pda_white]PSI防護上限:</text>
 	</string>
 	<string id="gamma_chemical_burn_cap">
-		<text>%c[pda_white]化学耐性上限:</text>
+		<text>%c[pda_white]化学防護上限:</text>
 	</string>
 	<string id="gamma_wound_cap">
-		<text>%c[pda_white]裂傷耐性上限:</text>
+		<text>%c[pda_white]裂傷防護上限:</text>
 	</string>
 	<string id="gamma_fire_wound_cap">
-		<text>%c[pda_white]銃弾耐性上限:</text>
+		<text>%c[pda_white]銃弾防護上限:</text>
 	</string>
 	<string id="gamma_explosion_cap">
-		<text>%c[pda_white]爆発耐性上限:</text>
+		<text>%c[pda_white]爆発防護上限:</text>
 	</string>
 	<string id="gamma_strike_cap">
-		<text>%c[pda_white]衝撃耐性上限:</text>
+		<text>%c[pda_white]衝撃防護上限:</text>
+	</string>
+	<string id="gamma_psy_health_regen">
+		<text>%c[pda_white]PSI回復:</text>
+	</string>
+	<string id="gamma_st_perc_min">
+		<text>%/分</text>
 	</string>
 </string_table>

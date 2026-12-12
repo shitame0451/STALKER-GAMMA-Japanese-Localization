@@ -12,8 +12,8 @@
 		<text>使える物は入っていないが、収納用として使うには容量もサイズも十分なケース。\n \n
 			%c[pda_white]特性:\n
 			%c[d_cyan] • %c[pda_white]アイテム保管用\n
-			%c[d_orange] • %c[pda_white]スタッシュとして使用できる\n
-			%c[d_orange] • %c[pda_white]設置できる\n
+			%c[d_orange] • %c[pda_white]スタッシュとして使用可能\n
+			%c[d_orange] • %c[pda_white]設置可能\n
 			</text>
 	</string>
 
@@ -24,8 +24,8 @@
 		<text>何も入っていないガンケース。普通のバックパックより収納スペースは広いが、その分重量がある。\n \n
 			%c[pda_white]特性:\n
 			%c[d_cyan] • %c[pda_white]アイテム保管用\n
-			%c[d_orange] • %c[pda_white]スタッシュとして使用できる\n
-			%c[d_orange] • %c[pda_white]設置できる\n
+			%c[d_orange] • %c[pda_white]スタッシュとして使用可能\n
+			%c[d_orange] • %c[pda_white]設置可能\n
 			</text>
 	</string>
 
@@ -36,8 +36,8 @@
 		<text>物をしまうための頑丈な金属製の大型ボックス。他の収納よりも多くの物を入れられるが、かなり重いため持ち運びには向いていない。\n \n
 			%c[pda_white]特性:\n
 			%c[d_cyan] • %c[pda_white]アイテム保管用\n
-			%c[d_orange] • %c[pda_white]スタッシュとして使用できる\n
-			%c[d_orange] • %c[pda_white]設置できる\n
+			%c[d_orange] • %c[pda_white]スタッシュとして使用可能\n
+			%c[d_orange] • %c[pda_white]設置可能\n
 			</text>
 	</string>
 
@@ -48,8 +48,8 @@
 		<text>小さな布を縫い合わせて作った簡単な袋。緊急時に物を入れる隠し場所として使える。\n \n
 			%c[pda_white]特性:\n
 			%c[d_cyan] • %c[pda_white]アイテム保管用\n
-			%c[d_orange] • %c[pda_white]スタッシュとして使用できる\n
-			%c[d_orange] • %c[pda_white]設置できる\n
+			%c[d_orange] • %c[pda_white]スタッシュとして使用可能\n
+			%c[d_orange] • %c[pda_white]設置可能\n
 			</text>
 	</string>
 

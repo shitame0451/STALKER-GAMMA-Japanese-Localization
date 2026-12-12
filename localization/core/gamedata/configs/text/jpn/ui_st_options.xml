@@ -365,7 +365,7 @@
 		<text>レンダリング品質</text>
 	</string>
 	<string id="ui_mm_video_advanced_texture_lod">
-		<text>テクスチャの品質</text>
+		<text>テクスチャ品質</text>
 	</string>
 	<string id="ui_mm_video_advanced_mipbias">
 		<text>テクスチャMIPバイアス</text>
@@ -377,7 +377,7 @@
 		<text>オブジェクトの詳細度</text>
 	</string>
 	<string id="ui_mm_video_advanced_detail_textures">
-		<text>テクスチャの詳細</text>
+		<text>詳細テクスチャ</text>
 	</string>
 	<string id="ui_mm_video_advanced_tf_aniso">
 		<text>異方性フィルタリング</text>
@@ -392,7 +392,7 @@
 		<text>SMAA</text>
 	</string>
 	<string id="ui_mm_video_advanced_detail_bump">
-		<text>バンプマッピング</text>
+		<text>詳細バンプマッピング</text>
 	</string>
 	<string id="ui_mm_video_advanced_steep_parallax">
 		<text>視差マッピング</text>
@@ -437,13 +437,13 @@
 		<text>太陽光の影</text>
 	</string>
 	<string id="ui_mm_video_advanced_sun_quality">
-		<text>太陽光の影の品質</text>
+		<text>太陽光の品質</text>
 	</string>
 	<string id="ui_mm_video_advanced_sunshafts_mode">
 		<text>太陽光の描画方式</text>
 	</string>
 	<string id="ui_mm_video_advanced_sunshafts_quality">
-		<text>太陽光（ボリュメトリック）の品質</text>
+		<text>太陽光の品質</text>
 	</string>
 	<string id="ui_mm_video_advanced_sunshafts_value">
 		<text>太陽光の主な強さ</text>
@@ -455,13 +455,13 @@
 		<text>SSAOモード</text>
 	</string>
 	<string id="ui_mm_video_advanced_ssao">
-		<text>SSAOの品質</text>
+		<text>SSAO品質</text>
 	</string>
 	<string id="ui_mm_video_advanced_volumetric_lights">
-		<text>ボリュメトリックライト</text>
+		<text>ボリュームライト</text>
 	</string>
 	<string id="ui_mm_video_advanced_msaa_alphatest">
-		<text>スムースAテストオブジェクト</text>
+		<text>透過オブジェクトのAA</text>
 	</string>
 	<string id="ui_mm_video_advanced_msaa_opt">
 		<text>スムージングの最適化</text>
@@ -485,10 +485,10 @@
 		<text>モーションブラーの強さ</text>
 	</string>
 	<string id="ui_mm_video_advanced_dynamic_wet_surfaces">
-		<text>濡れた表面の表現</text>
+		<text>表面の濡れ表現</text>
 	</string>
 	<string id="ui_mm_video_advanced_volumetric_smoke">
-		<text>ボリュメトリックスモーク</text>
+		<text>ボリュームスモーク</text>
 	</string>
 	
 
@@ -501,10 +501,10 @@
 		<text>クロスヘアの表示</text>
 	</string>
 	<string id="ui_mm_video_hud_crosshair_dist">
-		<text>ターゲットまでの距離を表示</text>
+		<text>照準先までの距離</text>
 	</string>
 	<string id="ui_mm_video_hud_dynamic_crosshair">
-		<text>動的なクロスヘア</text>
+		<text>動的クロスヘア</text>
 	</string>
 	<string id="ui_mm_video_hud_crosshair_clr_a">
 		<text>クロスヘアの透過度</text>
@@ -519,7 +519,7 @@
 		<text>クロスヘアの色（青）</text>
 	</string>
 	<string id="ui_mm_video_hud_show_wpn">
-		<text>武器の表示</text>
+		<text>武器を表示</text>
 	</string>
 	<string id="ui_mm_video_hud_tips_desc">
 		<text>NPCにカーソルを合わせると名前が表示されます。名前の色はプレイヤーとの関係（友好度）を示し、敵味方の判別に役立ちます。</text>
@@ -728,7 +728,7 @@
 		<text>音楽の音量</text>
 	</string>
 	<string id="ui_mm_sound_general_sound_device">
-		<text>サウンドデバイス</text>
+		<text>オーディオデバイス</text>
 	</string>
 	<string id="ui_mm_sound_general_eax">
 		<text>EAX</text>
@@ -737,7 +737,7 @@
 		<text>サウンド出力対象</text>
 	</string>
 	<string id="ui_mm_sound_general_dynamic_music">
-		<text>ダイナミックミュージック</text>
+		<text>ダイナミックBGM</text>
 	</string>
 	<string id="ui_mm_sound_general_caption">
 		<text>字幕</text>
@@ -852,7 +852,7 @@
 		<text>マウス感度（照準時）</text>
 	</string>
 	<string id="ui_mm_control_general_mouse_invert">
-		<text>マウス操作の上下反転</text>
+		<text>マウスの上下反転</text>
 	</string>
 	<string id="ui_mm_control_general_crouch_toggle">
 		<text>しゃがみ状態の切り替え</text>
@@ -1024,7 +1024,7 @@
 		<text>日中放射線のシミュレーション</text>
 	</string>
 	<string id="ui_mm_gameplay_gameplay_diff_radiation_day_desc">
-		<text>有効にすると、日中に屋外にいると常に放射線ダメージを受けます。地下エリアではさらに高い放射線に晒されます。放射線耐性の高いスーツやヘルメットは、この効果から身を守るのに役立ちます。</text>
+		<text>有効にすると、日中に屋外にいると常に放射線ダメージを受けます。地下エリアではさらに高い放射線に晒されます。放射線防護の高いスーツやヘルメットは、この効果から身を守るのに役立ちます。</text>
 	</string>
 	<string id="ui_mm_gameplay_gameplay_diff_notify_geiger">
 		<text>ガイガーカウンター音の制限</text>

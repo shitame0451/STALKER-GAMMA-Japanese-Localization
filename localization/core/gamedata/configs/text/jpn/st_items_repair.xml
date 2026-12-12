@@ -298,7 +298,7 @@
 	<string id="st_cleaning_kit_s_descr">
 		<text>銃身やその他の部分の汚れ、砂、水分、潤滑油の残留物、その他使用中に蓄積された異物を洗浄するために使用できる専用ブラシのセット。このようなキットは、銃器を常に良好な状態に保つために、ゾーンではごく一般的に使用されている。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[ui_gray_1]耐久値が低い銃の部品を洗浄できる\n
+		%c[d_orange] • %c[ui_gray_1]耐久値が低い銃部品を洗浄可能\n
 		%c[d_orange] • %c[ui_gray_1]銃を右クリック &gt; メンテナンス &gt; 洗浄: [部品]\n
 		%c[d_orange] • %c[pda_white]使用対象: %c[ui_gray_1]12ゲージ\n
 		</text>
@@ -309,7 +309,7 @@
 	<string id="st_cleaning_kit_r7_descr">
 		<text>銃身やその他の部分の汚れ、砂、水分、潤滑油の残留物、その他使用中に蓄積された異物を洗浄するために使用できる専用ブラシのセット。このようなキットは、銃器を常に良好な状態に保つために、ゾーンではごく一般的に使用されている。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[ui_gray_1]耐久値が低い銃の部品を洗浄できる\n
+		%c[d_orange] • %c[ui_gray_1]耐久値が低い銃部品を洗浄可能\n
 		%c[d_orange] • %c[ui_gray_1]銃を右クリック &gt; メンテナンス &gt; 洗浄: [部品]\n
 		%c[d_orange] • %c[pda_white]使用対象: %c[ui_gray_1]7.62/7.92/9x39/.338\n
 		</text>
@@ -320,7 +320,7 @@
 	<string id="st_cleaning_kit_p_descr">
 		<text>銃身内などに蓄積された汚れ、砂、湿気、固着した油や異物を除去および清掃するためのブラシセット。銃器を最良の状態で運用するためにゾーンで一般的に使われている。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[ui_gray_1]耐久値が低い銃の部品を洗浄できる\n
+		%c[d_orange] • %c[ui_gray_1]耐久値が低い銃部品を洗浄可能\n
 		%c[d_orange] • %c[ui_gray_1]銃を右クリック &gt; メンテナンス &gt; 洗浄: [部品]\n
 		%c[d_orange] • %c[pda_white]使用対象: %c[ui_gray_1]9mm/.45/.357\n
 		</text>
@@ -331,7 +331,7 @@
 	<string id="st_cleaning_kit_r5_descr">
 		<text>銃身やその他の部分の汚れ、砂、水分、潤滑油の残留物、その他使用中に蓄積された異物を洗浄するために使用できる専用ブラシのセット。このようなキットは、銃器を常に良好な状態に保つために、ゾーンではごく一般的に使用されている。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[ui_gray_1]耐久値が低い銃の部品を洗浄できる\n
+		%c[d_orange] • %c[ui_gray_1]耐久値が低い銃部品を洗浄可能\n
 		%c[d_orange] • %c[ui_gray_1]銃を右クリック &gt; メンテナンス &gt; 洗浄: [部品]\n
 		%c[d_orange] • %c[pda_white]使用対象: %c[ui_gray_1]5.45/5.56\n
 		</text>
@@ -342,7 +342,7 @@
 	<string id="st_repair_kit_p_descr">
 		<text>このキットには、オイル、溶剤、基本的な洗浄器具、武器機構の分解とメンテナンスに使用する特殊工具が含まれている。携帯するには重いキットだが、ゾーンの奥深くに立ち入った際、損傷した銃器を再び蘇らせることは、生死を分ける上で欠かせない。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[ui_gray_1]耐久値が低い銃の部品を洗浄できる\n
+		%c[d_orange] • %c[ui_gray_1]耐久値が低い銃部品を洗浄可能\n
 		%c[d_orange] • %c[ui_gray_1]銃を右クリック &gt; メンテナンス &gt; 交換: [部品]\n
 		%c[d_orange] • %c[pda_white]使用対象: %c[ui_gray_1]9mm/.45/.357\n
 		</text>
@@ -353,7 +353,7 @@
 	<string id="st_repair_kit_s_descr">
 		<text>このキットには、オイル、溶剤、基本的な洗浄器具、武器機構の分解とメンテナンスに使用する特殊工具が含まれている。携帯するには重いキットだが、ゾーンの奥深くに立ち入った際、損傷した銃器を再び蘇らせることは、生死を分ける上で欠かせない。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[ui_gray_1]耐久値が低い銃の部品を洗浄できる\n
+		%c[d_orange] • %c[ui_gray_1]耐久値が低い銃部品を洗浄可能\n
 		%c[d_orange] • %c[ui_gray_1]銃を右クリック &gt; メンテナンス &gt; 交換: [部品]\n
 		%c[d_orange] • %c[pda_white]使用対象: %c[ui_gray_1]12ゲージ\n
 		</text>
@@ -364,13 +364,13 @@
 	<string id="st_repair_kit_r5_descr">
 		<text>このキットには、オイル、溶剤、基本的な洗浄器具、武器機構の分解とメンテナンスに使用する特殊工具が含まれている。携帯するには重いキットだが、ゾーンの奥深くに立ち入った際、損傷した銃器を再び蘇らせることは、生死を分ける上で欠かせない。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[ui_gray_1]耐久値が低い銃の部品を洗浄できる\n
+		%c[d_orange] • %c[ui_gray_1]耐久値が低い銃部品を洗浄可能\n
 		%c[d_orange] • %c[ui_gray_1]銃を右クリック &gt; メンテナンス &gt; 交換: [部品]\n
 		%c[d_orange] • %c[pda_white]使用対象: %c[ui_gray_1]5.45/5.56\n
 		</text>
 	</string>
 	<string id="st_repair_kit">
-		<text>重量スーツ修理キット</text>
+		<text>重装スーツ修理キット</text>
 	</string>
 	<string id="st_repair_kit_descr">
 		<text>この複雑で重いセットには、高耐久の糸や針からポリマー製の補修パッチまで、あらゆるアーマーの修理に必要なものがすべて含まれている。厚手の生地や軍規格のケブラー繊維など、素材に関係なく使用できる。\n \n

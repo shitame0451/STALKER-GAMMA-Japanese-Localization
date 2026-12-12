@@ -14,7 +14,7 @@
 		<text>ケブラープレート</text>
 	</string>
 	<string id="st_up_armor_1_descr">
-		<text>使用寿命は延びるが、耐久性はやや低い強化プレート。</text>
+		<text>長持ちするが、耐久性はやや低い強化プレート。</text>
 	</string>
 	<string id="st_up_armor_2_name">
 		<text>ポリカーボネートプレート</text>
@@ -37,7 +37,7 @@
 
 
 	<string id="st_up_damage_1_name">
-		<text>分割装甲</text>
+		<text>分割式装甲</text>
 	</string>
 	<string id="st_up_damage_1_descr">
 		<text>薄い装甲板を重ね、耐摩耗性を高める。</text>
@@ -72,7 +72,7 @@
 		<text>強化ケブラー製プレート&amp;インサート</text>
 	</string>
 	<string id="st_up_durability_3_descr">
-		<text>使用寿命を延ばす強化プレートでスーツの耐久性を向上させる。</text>
+		<text>より長持ちする強化プレートでスーツの耐久性を向上させる。</text>
 	</string>
 
 
@@ -98,7 +98,7 @@
 		<text>合成ポリマー素材</text>
 	</string>
 	<string id="st_up_weight_4_descr">
-		<text>生地や留め具、増粘剤を軽量な合成素材に変更し、重量を削減する。</text>
+		<text>生地や留め具、補強材を軽量な合成素材に変更し、重量を削減する。</text>
 	</string>
 
 
@@ -115,7 +115,7 @@
 		<text>重量が肩に集中しないよう、全身に荷重を分散させるバックフレーム。</text>
 	</string>
 	<string id="st_up_carry_3_name">
-		<text>追加サーボモーター</text>
+		<text>サーボモーター</text>
 	</string>
 	<string id="st_up_carry_3_descr">
 		<text>追加の駆動装置により、最大所持重量を増加させる。</text>
@@ -167,7 +167,7 @@
 		<text>ニッケルは耐火性に優れ、スーツのインサートに適している。</text>
 	</string>
 	<string id="st_up_helm_burn_1_name">
-		<text>「サンダーバード」コンスタンタン製フェイスアーマー</text>
+		<text>コンスタンタン製フェイスアーマー「ブレヴェストニク」</text>
 	</string>
 	<string id="st_up_helm_burn_1_descr">
 		<text>熱および電撃を防ぐ合金製フレーム。</text>
@@ -190,7 +190,7 @@
 		<text>鉛層の追加</text>
 	</string>
 	<string id="st_up_rad_3_descr">
-		<text>鉛が三種類の主要な放射線を完全に遮蔽する。</text>
+		<text>鉛が三種類の放射線をすべて吸収する。</text>
 	</string>
 	<string id="st_up_helm_rad_1_name">
 		<text>アクティブフィルター</text>
@@ -231,7 +231,7 @@
 		<text>含浸処理された布地は化学物質による中毒を防ぐ。</text>
 	</string>
 	<string id="st_up_chem_4_name">
-		<text>「ライフセーバー」鉛メッシュ内蔵プレキシガラススーツ</text>
+		<text>鉛メッシュ内蔵プレキシガラススーツ「ライフセーバー」</text>
 	</string>
 	<string id="st_up_chem_4_descr">
 		<text>柔らかい鉛のメッシュにより、可動性を損なうことなく化学物質から身を守ることができる。</text>
@@ -257,7 +257,7 @@
 		<text>密閉型バンドで、精神波の放射に対して一定の防護効果があると証明されている。</text>
 	</string>
 	<string id="st_up_helm_tele_1_name">
-		<text>精神波ドームバンド</text>
+		<text>防護リング「精神波ドーム」</text>
 	</string>
 	<string id="st_up_helm_tele_1_descr">
 		<text>サハロフ教授が開発したとされる高性能な精神波防護装置。</text>
@@ -291,7 +291,7 @@
 		<text>スーツに特殊マウントを取り付け、荷物の重さを軽く感じられるようにする。</text>
 	</string>
 	<string id="st_up_stamina_2_name">
-		<text>内蔵型アスリートシステム</text>
+		<text>内蔵式システム「アスリート」</text>
 	</string>
 	<string id="st_up_stamina_2_descr">
 		<text>走行を支援する試作型システムを取り付ける。</text>
@@ -305,13 +305,13 @@
 
 
 	<string id="st_up_bleed_1_name">
-		<text>「レイ」止血促進装置</text>
+		<text>止血刺激装置「レイ」</text>
 	</string>
 	<string id="st_up_bleed_1_descr">
-		<text>背中に小型の音波発生装置を取り付け、血液凝固速度を効果的に高める。</text>
+		<text>背中に小型の波動エミッターを取り付け、血液凝固速度を効果的に高める。</text>
 	</string>
 	<string id="st_up_bleed_2_name">
-		<text>「ヒドラ」ヘモグロビン注入器</text>
+		<text>ヘモグロビン注入器「ヒドラ」</text>
 	</string>
 	<string id="st_up_bleed_2_descr">
 		<text>第B世代の注入器で、血圧が大きく下がると凝固剤を定期的に投与する。</text>
@@ -319,13 +319,13 @@
 
 
 	<string id="st_up_health_1_name">
-		<text>「フューリー」アドレナリン注入器</text>
+		<text>アドレナリン注入器「フューリー」</text>
 	</string>
 	<string id="st_up_health_1_descr">
 		<text>キエフの研究所で開発された第A世代注入器。微量のアドレナリンを定期的に注入する。</text>
 	</string>
 	<string id="st_up_health_2_name">
-		<text>「フェニックス」回復システム</text>
+		<text>回復システム「フェニックス」</text>
 	</string>
 	<string id="st_up_health_2_descr">
 		<text>健康状態を監視し、必要に応じてビタミンやアドレナリン、筋肉増強剤を自動投与する統合システム。</text>
@@ -334,7 +334,7 @@
 		<text>生命維持装置</text>
 	</string>
 	<string id="st_up_health_3_descr">
-		<text>首に音波発生装置を取り付け、精神を落ち着かせる効果を高める。</text>
+		<text>首に波動エミッターを取り付け、強い鎮静効果をもたらす。</text>
 	</string>
 
 

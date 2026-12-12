@@ -13,7 +13,7 @@
 		<text>アコースティックギター。ストーカーたちが焚き火のそばで暇を潰したり、気分を高めるためによく弾いている。\n \n
 		%c[pda_white]特性:\n
 		%c[d_cyan] • %c[pda_white]娯楽用\n
-		%c[d_orange] • %c[pda_white]演奏できる\n
+		%c[d_orange] • %c[pda_white]演奏可能\n
 		</text>
 	</string>
 
@@ -24,7 +24,7 @@
 		<text>扱いやすく、哀愁を帯びた音色でストーカーたちに好まれる携帯用楽器。\n \n
 		%c[pda_white]特性:\n
 		%c[d_cyan] • %c[pda_white]娯楽用\n
-		%c[d_orange] • %c[pda_white]演奏できる\n
+		%c[d_orange] • %c[pda_white]演奏可能\n
 		</text>
 	</string>
 

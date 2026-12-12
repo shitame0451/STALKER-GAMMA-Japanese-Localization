@@ -727,7 +727,7 @@
 		<text>PS5-M ハンタースーツ</text>
 	</string>
 	<string id="dolg_red_outfit_description">
-		<text>PS5-M ユニバーサル防護スーツを少し重くしたモデルで、特にミュータント狩りを目的としたDutyの兵士のために設計されている。ミュータントの攻撃に対する優れた防護能力を持つが、防弾耐性はわずかに低くなっている。現行のDutyスーツと比較しても遜色ない性能だ。\n \n</text>
+		<text>PS5-M ユニバーサル防護スーツを少し重くしたモデルで、特にミュータント狩りを目的としたDutyの兵士のために設計されている。ミュータントの攻撃に対する優れた防護能力を持つが、銃弾防護はわずかに低くなっている。現行のDutyスーツと比較しても遜色ない性能だ。\n \n</text>
 	</string>
 	<string id="svoboda_heavy_outfit_2_name">
 		<text>センチネル・オブ・フリーダム</text>
@@ -850,7 +850,7 @@
 		<text>PS5-9Md ユニバーサル科学スーツ</text>
 	</string>
 	<string id="dolg_scientific_outfit_description">
-		<text>標準的なSEVAスーツのDuty派閥モデル。他のモデルと同様に、アノマリー耐性に優れたCBRNジャンプスーツと、特殊加工を施したクラスII防弾ベストで構成されている。アノマリー領域での長時間任務に適した頑丈なスーツだ。\n \n</text>
+		<text>標準的なSEVAスーツのDuty派閥モデル。他のモデルと同様に、アノマリー防護に優れたCBRNジャンプスーツと、特殊加工を施したクラスII防弾ベストで構成されている。アノマリー領域での長時間任務に適した頑丈なスーツだ。\n \n</text>
 	</string>
 	<string id="dolg_scientific_red_outfit_name">
 		<text>PS5-9Md 軽量科学スーツ</text>

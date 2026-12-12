@@ -67,7 +67,7 @@
     <text>進行中のタスクはない</text>
   </string>
   <string id="st_not_enough_money">
-    <text>お金が足りない</text>
+    <text>所持金が足りない</text>
   </string>
   <string id="st_not_enough_money_npc">
     <text>NPCに十分なお金がない</text>
@@ -91,7 +91,7 @@
     <text>Validating CD Key</text>
   </string>
   <string id="st_video">
-    <text>ビデオ</text>
+    <text>グラフィック</text>
   </string>
   <string id="ui_inv_repair">
     <text>修理</text>
@@ -172,7 +172,7 @@
     <text>バックパック</text>
   </string>
   <string id="ui_st_params">
-    <text>パラメーター</text>
+    <text>性能</text>
   </string>
   <string id="ui_st_patch_download_error">
     <text>パッチをダウンロードできない。</text>
@@ -202,7 +202,7 @@
     <text>本当にゲームから離脱するか？</text>
   </string>
   <string id="st_key_notbinded">
-    <text>･･････</text>
+    <text>⋯</text>
   </string>
   <string id="st_save_uni_travel_generic">
     <text>エリア内を移動する</text>
@@ -415,7 +415,7 @@
     <text>修理 改造</text>
   </string>
   <string id="ui_st_trade">
-    <text>トレード</text>
+    <text>取引</text>
   </string>
   <string id="ui_st_exit_hint">
     <text>ウィンドウを閉じる ($$ACTION_USE$$)</text>
@@ -436,7 +436,7 @@
     <text>ステルス</text>
   </string>
   <string id="st_sleep">
-    <text>寝る</text>
+    <text>眠る</text>
   </string>
   <string id="st_ui_save">
     <text>セーブ</text>
@@ -481,10 +481,10 @@
     <text>次のアイテムを修理する %s？\n %c[255,1,255,1]+%s%</text>
   </string>
   <string id="st_repair_mod_message_box_condition_to_low">
-    <text>選択したアイテムはこれ以上このツールで修理できない</text>
+    <text>損傷が激しく、このツールでは修理できない</text>
   </string>
   <string id="st_repair_mod_message_box_condition_to_high">
-    <text>これらのツールではこのアイテムをさらに修理することはできない。</text>
+    <text>このツールではこれ以上修理できない</text>
   </string>
   <string id="st_trx_input_symbols">
     <text>1234567890</text>

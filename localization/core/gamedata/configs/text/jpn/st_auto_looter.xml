@@ -14,7 +14,7 @@
 		<text>ターゲットが遠すぎて回収できない</text>
 	</string>
 	<string id="st_auto_looter_parts_not_stripped">
-		<text>銃の自動分解に失敗しました（他のスクリプトによって生成が遅延中）
+		<text>銃の自動分解に失敗した（他のスクリプトによって生成が遅延中）
 \n再度Auto Looterを実行してください</text>
 	</string>
 

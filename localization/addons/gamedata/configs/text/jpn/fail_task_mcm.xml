@@ -7,6 +7,6 @@
         <text>タスクキャンセルキー設定</text>
     </string>
     <string id="ui_mcm_fail_task_mod_fail_task_mod_hotkey">
-        <text>キャンセルキー（Shiftキーと同時押し）。\n既定はENDキー。タスクをキャンセルするには、PDAで対象のタスクをアクティブにして、割り当てたキーの組み合わせを押してください。</text>
+        <text>タスクのキャンセル（Shift併用） (Job to done - redone)</text>
     </string>
 </string_table>

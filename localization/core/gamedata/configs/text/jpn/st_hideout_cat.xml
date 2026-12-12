@@ -55,7 +55,7 @@
     <string id="st_hideout_cat_descr">
 		<text>飼いならされた猫。どういうわけか、ゾーンに迷い込んだようだ。エミッションの間もぐっすり眠り、アノマリーのように喉を鳴らす姿は、ストーカーたちに故郷の温かさを思い出させてくれるだろう。\n \n
 			%c[ui_white]特性:\n
-			%c[d_orange] • %c[pda_white]設置できる\n</text>
+			%c[d_orange] • %c[pda_white]設置可能\n</text>
 	</string>
 	<string id="st_hideout_cat_bed">
         <text>猫用ベッド</text>
@@ -63,6 +63,6 @@
     <string id="st_hideout_cat_bed_descr">
 		<text>猫用の快適なベッド。\n \n
 			%c[ui_white]特性:\n
-			%c[d_orange] • %c[pda_white]設置できる\n</text>
+			%c[d_orange] • %c[pda_white]設置可能\n</text>
 	</string>
 </string_table>

@@ -20,7 +20,7 @@
 	<string id="st_prop_dish2_descr">
 		<text>シンプルだが耐久性のあるセラミック製の椀。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		</text>
 	</string>
 	<string id="st_prop_dish1">
@@ -29,7 +29,7 @@
 	<string id="st_prop_dish1_descr">
 		<text>セラミック製の皿。戦闘用ではない。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		</text>
 	</string>
 	<string id="st_prop_bong">
@@ -38,7 +38,7 @@
 	<string id="st_prop_bong_descr">
 		<text>水タバコまたはアルガイルとも呼ばれ、シーシャを吸うために使用する器具。煙は底部に溜まった水で冷却される。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		</text>
 	</string>
 	<string id="st_prop_keyboard">
@@ -47,7 +47,7 @@
 	<string id="st_prop_keyboard_descr">
 		<text>古いキーボード。経年変化でうっすらと黄ばんでいる。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		</text>
 	</string>
 	<string id="st_prop_laptop_item">
@@ -56,7 +56,7 @@
 	<string id="st_prop_laptop_item_descr">
 		<text>最新のノートパソコン。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		</text>
 	</string>
 	<string id="st_prop_monitor">
@@ -65,7 +65,7 @@
 	<string id="st_prop_monitor_descr">
 		<text>古いモニターだが、状態は良好のようだ。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		</text>
 	</string>
 	<string id="st_prop_mice">
@@ -74,7 +74,7 @@
 	<string id="st_prop_mice_descr">
 		<text>古くなった普通のマウス。90年代後半の世界へようこそ。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		</text>
 	</string>
 	<string id="st_prop_mice_pad">
@@ -83,7 +83,7 @@
 	<string id="st_prop_mice_pad_descr">
 		<text>古くなった普通のマウスとマウスパッド。90年代後半の世界へようこそ。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		</text>
 	</string>
 	<string id="st_prop_mug">
@@ -92,7 +92,7 @@
 	<string id="st_prop_mug_descr">
 		<text>普通のマグカップ。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		</text>
 	</string>
 	<string id="st_prop_couch_1">
@@ -101,7 +101,7 @@
 	<string id="st_prop_couch_1_descr">
 		<text>古いソファ。驚くべきことに、状態はかなり良い。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		</text>
 	</string>
 	<string id="st_prop_case">
@@ -110,7 +110,7 @@
 	<string id="st_prop_case_descr">
 		<text>昔のPCケース。中身は壊れているが、観賞用としては魅力的だ。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		</text>
 	</string>
 	<string id="st_prop_poster_vertical_item">
@@ -119,7 +119,7 @@
 	<string id="st_prop_poster_vertical_item_descr">
 		<text>シンプルな縦長のポスター。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		</text>
 	</string>
 	<string id="st_prop_fan">
@@ -128,7 +128,7 @@
 	<string id="st_prop_fan_descr">
 		<text>機能する小型扇風機。晴れの日が少ないゾーンでは重宝する。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		</text>
 	</string>
 	<string id="st_prop_bed_3">
@@ -137,7 +137,7 @@
 	<string id="st_prop_bed_3_descr">
 		<text>頑丈な木製ベッド。マットレスは柔らかく快適だ。寒い夜でも暖かく過ごせるよう、毛布が2枚付いている。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		%c[d_orange] • %c[pda_white]用途: %c[ui_gray_1]睡眠\n
 		</text>
 	</string>
@@ -147,7 +147,7 @@
 	<string id="st_prop_chair_descr">
 		<text>シンプルで頑丈な木製の椅子。座り心地は十分。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		</text>
 	</string>
 	<string id="st_prop_counter_1">
@@ -156,7 +156,7 @@
 	<string id="st_prop_counter_1_descr">
 		<text>シンプルな木製のカウンター。状態は良い。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		</text>
 	</string>
 	<string id="st_prop_table_1">
@@ -165,7 +165,7 @@
 	<string id="st_prop_table_1_descr">
 		<text>頑丈な木製の机で、まだ使えそうな状態だ。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		</text>
 	</string>
 	<string id="st_prop_shelf_1">
@@ -174,7 +174,7 @@
 	<string id="st_prop_shelf_1_descr">
 		<text>木製のシンプルな棚。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		</text>
 	</string>
 	<string id="st_prop_shelf_2">
@@ -183,7 +183,7 @@
 	<string id="st_prop_shelf_2_descr">
 		<text>頑丈な木製の棚。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		</text>
 	</string>
 	<string id="st_prop_table_2">
@@ -192,7 +192,7 @@
 	<string id="st_prop_table_2_descr">
 		<text>頑丈な木製のテーブル。状態は良い。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		</text>
 	</string>
 	<string id="st_prop_board_map">
@@ -201,7 +201,7 @@
 	<string id="st_prop_board_map_descr">
 		<text>ゾーンの地形が描かれた図。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		</text>
 	</string>
 
@@ -216,8 +216,8 @@
 		<text>軍で弾薬の保管に使われる広々とした木製の箱。\n \n
 		%c[pda_white]特性:\n
 		%c[d_cyan] • %c[pda_white]アイテム保管用\n
-		%c[d_orange] • %c[pda_white]スタッシュとして使用できる\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]スタッシュとして使用可能\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		%c[d_orange] • %c[pda_white]保管対象: %c[ui_gray_1]弾薬\n
 		</text>
 	</string>
@@ -228,8 +228,8 @@
 		<text>トレーダーが商品を陳列するためによく使う木箱。缶詰を入れるのに適している。\n \n
 		%c[pda_white]特性:\n
 		%c[d_cyan] • %c[pda_white]アイテム保管用\n
-		%c[d_orange] • %c[pda_white]スタッシュとして使用できる\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]スタッシュとして使用可能\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		%c[d_orange] • %c[pda_white]保管対象: %c[ui_gray_1]缶詰\n
 		</text>
 	</string>
@@ -239,7 +239,7 @@
 	<string id="st_prop_lamp1_descr">
 		<text>生活空間用の小さな照明。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		%c[d_cyan] • %c[pda_white]電源: %c[pda_white]バッテリー\n
 		</text>
 	</string>
@@ -249,7 +249,7 @@
 	<string id="st_prop_lamp2_descr">
 		<text>生活空間用の大きな照明。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		%c[d_cyan] • %c[pda_white]電源: %c[pda_white]バッテリー\n
 		</text>
 	</string>
@@ -259,8 +259,8 @@
 	<string id="st_prop_prop_clock_1_descr">
 		<text>真新しいデジタル時計。ゾーンでは珍しい。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[pda_white]設置できる\n
-		%c[d_orange] • %c[pda_white]時間を表示できる\n
+		%c[d_orange] • %c[pda_white]設置可能\n
+		%c[d_orange] • %c[pda_white]時刻表示可能\n
 		</text>
 	</string>
 	<string id="st_prop_med_case_1">
@@ -270,8 +270,8 @@
 		<text>医薬品の収納に適した丈夫なプラスチックケース。\n \n
 		%c[pda_white]特性:\n
 		%c[d_cyan] • %c[pda_white]アイテム保管用\n
-		%c[d_orange] • %c[pda_white]スタッシュとして使用できる\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]スタッシュとして使用可能\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		%c[d_orange] • %c[pda_white]保管対象: %c[ui_gray_1]医薬品\n
 		</text>
 	</string>
@@ -281,7 +281,7 @@
 	<string id="st_prop_bed_2_descr">
 		<text>古い錆びた金属製のベッドに、マットレスと毛布が付いている。地面に寝るよりはましだ。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		%c[d_orange] • %c[pda_white]用途: %c[ui_gray_1]睡眠\n
 		</text>
 	</string>
@@ -292,8 +292,8 @@
 		<text>頑丈な大型冷蔵庫。ミュータント肉やその他の腐りやすい食品の保存に役立つ。\n \n
 		%c[pda_white]特性:\n
 		%c[d_cyan] • %c[pda_white]アイテム保管用\n
-		%c[d_orange] • %c[pda_white]スタッシュとして使用できる\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]スタッシュとして使用可能\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		%c[pda_white] • %c[ui_red]冷蔵庫に入れたミュータントの肉は腐らない\n
 		</text>
 	</string>
@@ -303,7 +303,7 @@
 	<string id="st_prop_bed_1_descr">
 		<text>シンプルなマットレスと毛布で、軽くて持ち運びができる。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		%c[d_orange] • %c[pda_white]用途: %c[ui_gray_1]睡眠\n
 		</text>
 	</string>
@@ -313,7 +313,7 @@
 	<string id="st_prop_stove2_descr">
 		<text>あらゆる燃料に対応できるように改造された、機能的な大型ストーブ。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		%c[d_orange] • %c[pda_white]用途: %c[ui_gray_1]調理\n
 		</text>
 	</string>
@@ -323,7 +323,7 @@
 	<string id="st_prop_stove1_descr">
 		<text>あらゆる燃料に対応できるように改造された、機能的な小型ストーブ。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		%c[d_orange] • %c[pda_white]用途: %c[ui_gray_1]調理\n
 		</text>
 	</string>
@@ -333,7 +333,7 @@
 	<string id="st_prop_tv_descr">
 		<text>ゾーン内で受信可能なチャンネルを映し出せる古いテレビ。\n \n
 		%c[pda_white]特性:\n
-		%c[d_orange] • %c[pda_white]設置できる\n
+		%c[d_orange] • %c[pda_white]設置可能\n
 		</text>
 	</string>
 </string_table>

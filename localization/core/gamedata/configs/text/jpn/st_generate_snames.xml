@@ -691,7 +691,7 @@
     <text>ザハリン</text>
   </string>
   <string id="lname_private_230">
-    <text>ザクハリン</text>
+    <text>ザハリン</text>
   </string>
   <string id="lname_private_231">
     <text>ザモセンチュク</text>
@@ -817,7 +817,7 @@
     <text>アヴィエーター</text>
   </string>
   <string id="lname_stalker_28">
-    <text>アール</text>
+    <text>オール</text>
   </string>
   <string id="lname_stalker_29">
     <text>アックス</text>
@@ -1792,7 +1792,7 @@
     <text>グラインドストーン</text>
   </string>
   <string id="lname_stalker_353">
-    <text>グロース</text>
+    <text>グラウス</text>
   </string>
   <string id="lname_stalker_354">
     <text>グルッジ</text>
@@ -2368,7 +2368,7 @@
     <text>パドル</text>
   </string>
   <string id="lname_stalker_545">
-    <text>パディスハ</text>
+    <text>パディシャー</text>
   </string>
   <string id="lname_stalker_546">
     <text>ペーガン</text>
@@ -3169,7 +3169,7 @@
     <text>ボイジャー</text>
   </string>
   <string id="lname_stalker_812">
-    <text>ブルチャー</text>
+    <text>ヴァルチャー</text>
   </string>
   <string id="lname_stalker_813">
     <text>ウォーデン</text>
@@ -3265,7 +3265,7 @@
     <text>アトーニー</text>
   </string>
   <string id="lname_bandit_8">
-    <text>アール</text>
+    <text>オール</text>
   </string>
   <string id="lname_bandit_9">
     <text>バルディ</text>
@@ -4348,7 +4348,7 @@
     <text>クリヴダ</text>
   </string>
   <string id="lname_senior_sergeant_88">
-    <text>クリヴォクハツキー</text>
+    <text>クリヴォハツキー</text>
   </string>
   <string id="lname_senior_sergeant_89">
     <text>クリガ</text>
@@ -4423,7 +4423,7 @@
     <text>モストボイ</text>
   </string>
   <string id="lname_senior_sergeant_113">
-    <text>ムクハメドフ</text>
+    <text>ムハメドフ</text>
   </string>
   <string id="lname_senior_sergeant_114">
     <text>ムンチャン</text>
@@ -4648,7 +4648,7 @@
     <text>ザゴロドュニュク</text>
   </string>
   <string id="lname_senior_sergeant_188">
-    <text>ザクハリン</text>
+    <text>ザハリン</text>
   </string>
   <string id="lname_senior_sergeant_189">
     <text>ザモセンチュク</text>
@@ -5377,7 +5377,7 @@
     <text>ザハリン</text>
   </string>
   <string id="lname_lieutenant_231">
-    <text>ザクハリン</text>
+    <text>ザハリン</text>
   </string>
   <string id="lname_lieutenant_232">
     <text>ザモセンチュク</text>
@@ -6109,7 +6109,7 @@
     <text>ザハリン</text>
   </string>
   <string id="lname_sergeant_230">
-    <text>ザクハリン</text>
+    <text>ザハリン</text>
   </string>
   <string id="lname_sergeant_231">
     <text>ザモセンチュク</text>
@@ -6952,7 +6952,7 @@
     <text>ザハリン</text>
   </string>
   <string id="lname_captain_231">
-    <text>ザクハリン</text>
+    <text>ザハリン</text>
   </string>
   <string id="lname_captain_232">
     <text>ザモセンチュク</text>
