@@ -391,7 +391,7 @@
   </string>
   <!-- ==================== CAUSES / MASSACRE ==================== -->
   <string id="ui_mcm_ap_causes_massacre_tag">
-    <text>発生原因: 大虐殺\n概要: 特定の地点（スマートテレイン）で死者が続出した際に発生します。\n判定基準: 複数の人間が死亡（拠点以外）</text>
+    <text>発生原因: 大虐殺\n概要: 特定の地点（スマートテレイン）で短時間に人間同士の戦闘による死者が続出した際に発生します。\n判定基準: 複数の人間が死亡、加害者が人間、拠点以外</text>
   </string>
   <string id="ui_mcm_ap_causes_reactions_cause_massacre_enabled">
     <text>有効化</text>
@@ -475,7 +475,7 @@
   </string>
   <!-- ==================== CAUSES / BASEKILL ==================== -->
   <string id="ui_mcm_ap_causes_basekill_tag">
-    <text>発生原因: 拠点壊滅\n概要: 派閥の拠点で死者が続出した際に発生します。\n判定基準: 複数の人間が死亡（拠点内）</text>
+    <text>発生原因: 拠点壊滅\n概要: 派閥の拠点で短時間に自派閥の死者が続出した際に発生します。\n判定基準: 複数の人間が死亡、自派閥の拠点内</text>
   </string>
   <string id="ui_mcm_ap_causes_reactions_cause_basekill_enabled">
     <text>有効化</text>
@@ -1805,7 +1805,7 @@
     <text>ブレイン・スコーチャー停止後の探索距離ボーナス</text>
   </string>
   <string id="ui_mcm_ap_world_offmap_offmap_extra_map_radar_desc">
-    <text>[0～3]\nbar_deactivate_radar_doneが設定された後、つまりレーダーのブレイン・スコーチャーを停止した後に追加される隣接移動段階数です。「0」でこの解放条件を無効にします。</text>
+    <text>[0～3]\nbar_deactivate_radar_doneが設定された後、つまりレーダー施設のブレイン・スコーチャーを停止した後に追加される隣接移動段階数です。「0」でこの解放条件を無効にします。</text>
   </string>
   <string id="ui_mcm_ap_world_offmap_offmap_extra_map_rank">
     <text>マスターランク分隊長の探索距離ボーナス</text>
@@ -2284,13 +2284,13 @@
     <text>派閥市場を有効化</text>
   </string>
   <string id="ui_mcm_ap_economy_market_market_enabled_desc">
-    <text>所属派閥のストーカーが最近売却した品の一部を、ランク条件付きかつ割増価格で本拠地のトレーダーに入荷させます。無効にすると、バニラのトレーダー在庫に戻ります。</text>
+    <text>所属派閥のストーカーが最近売却した品の一部を、ランク条件付きかつ割増価格で本拠地のトレーダーに入荷させ、逆に購入が続く品は品薄にします。無効にすると、ゲーム標準のトレーダー在庫に戻ります。</text>
   </string>
   <string id="ui_mcm_ap_economy_market_market_items_per_trader">
     <text>トレーダーごとの出品数</text>
   </string>
   <string id="ui_mcm_ap_economy_market_market_items_per_trader_desc">
-    <text>1回の在庫補充で、トレーダー1人に追加される市場アイテムの数です。「0」では追加されません。カテゴリごとの上限とランク条件は、編集可能なポリシーファイルで管理されます。</text>
+    <text>1回の在庫補充でトレーダーが入荷する市場アイテムの数、およびその補充で売り切れ得る品目数を設定します。0にすると市場による追加・削除は行われません。</text>
   </string>
   <string id="ui_mcm_ap_economy_market_market_window_hours">
     <text>出品持続時間（ゲーム内時間）</text>
@@ -2328,4 +2328,81 @@
   <string id="st_ap_reset_stateless_done">
     <text>AlifePlus: ステートレス既定値を適用しました。</text>
   </string>
+
+	<!-- AlifePlus 1.8.10 additions -->
+	<string id="ui_mcm_menu_flavor">
+		<text>演出</text>
+	</string>
+	<string id="ui_mcm_menu_dynamic_jobs">
+		<text>動的アクション</text>
+	</string>
+	<string id="ui_mcm_menu_emissions">
+		<text>エミッション</text>
+	</string>
+	<string id="ui_mcm_ap_world_emissions_title">
+		<text>エミッション</text>
+	</string>
+	<string id="ui_mcm_ap_world_emissions_desc">
+		<text>エミッションまたは精神波の嵐の発生中、プレイヤー付近でAlifePlusが制御している分隊をゲーム本体の制御へ戻し、避難所へ向かわせます。</text>
+	</string>
+	<string id="ui_mcm_ap_world_emissions_emission_override">
+		<text>エミッション時の制御返還</text>
+	</string>
+	<string id="ui_mcm_ap_world_emissions_emission_override_desc">
+		<text>エミッションまたは精神波の嵐の発生中、プレイヤー付近でAlifePlusが制御している分隊をゲーム本体の制御へ戻して避難所へ向かわせ、終了するまで新たな指示を出しません。屋外にいる前哨基地の駐留者も避難所へ移動し、終了後に戻ります。</text>
+	</string>
+	<string id="ui_mcm_ap_flavor_dynamic_jobs_title">
+		<text>動的アクション</text>
+	</string>
+	<string id="ui_mcm_ap_flavor_dynamic_jobs_desc">
+		<text>近くにいる平常状態のストーカーが、状況に応じた短い動作をその場で行い、終わると元の行動へ戻ります。喫煙・飲酒・PDA操作・双眼鏡が最も多く、アーティファクト系アノマリー付近では探知機をかざし、ミュータントが近いと警戒します。指揮官は指示を出し、分隊は談笑やじゃれ合い、ミリタリー系派閥は訓練、Banditは酔ってふらつきます。敵や危険を察知すると即座に中断し、走行中・しゃがみ中・負傷中・会話中・警戒中のストーカーは対象になりません。</text>
+	</string>
+	<string id="ui_mcm_ap_flavor_dynamic_jobs_dynamic_jobs_enabled">
+		<text>動的アクションを有効化</text>
+	</string>
+	<string id="ui_mcm_ap_flavor_dynamic_jobs_dynamic_jobs_enabled_desc">
+		<text>近くにいる平常状態のストーカーがその場で短い動作を行い、終了後に元の行動へ戻るようにします。</text>
+	</string>
+	<string id="ui_mcm_ap_flavor_dynamic_jobs_dynamic_jobs_radius_m">
+		<text>発動半径（m）</text>
+	</string>
+	<string id="ui_mcm_ap_flavor_dynamic_jobs_dynamic_jobs_radius_m_desc">
+		<text>プレイヤーからこの距離以内にいるストーカーだけが動作を行います。半径を小さくすると視界内で発生しやすくなります。</text>
+	</string>
+	<string id="ui_mcm_ap_flavor_dynamic_jobs_dynamic_jobs_hold_sec">
+		<text>動作時間（秒）</text>
+	</string>
+	<string id="ui_mcm_ap_flavor_dynamic_jobs_dynamic_jobs_hold_sec_desc">
+		<text>ストーカーが元の行動へ戻るまで動作を続ける時間（秒）です。</text>
+	</string>
+	<string id="ui_mcm_ap_flavor_dynamic_jobs_dynamic_jobs_npc_cooldown_sec">
+		<text>ストーカー別クールダウン（秒）</text>
+	</string>
+	<string id="ui_mcm_ap_flavor_dynamic_jobs_dynamic_jobs_npc_cooldown_sec_desc">
+		<text>同じストーカーが再び動作を行えるようになるまでの現実時間（秒）です。</text>
+	</string>
+	<string id="ui_mcm_ap_flavor_dynamic_jobs_dynamic_jobs_global_cooldown_sec">
+		<text>全体クールダウン（秒）</text>
+	</string>
+	<string id="ui_mcm_ap_flavor_dynamic_jobs_dynamic_jobs_global_cooldown_sec_desc">
+		<text>任意の2つの動作開始の間に空ける最小の現実時間（秒）です。動作時間より短く設定すると、複数の動作が同時に再生されます。</text>
+	</string>
+	<string id="ui_mcm_ap_economy_loot_loot_yield_chance">
+		<text>譲り台詞の発生率（%）</text>
+	</string>
+	<string id="ui_mcm_ap_economy_loot_loot_yield_chance_desc">
+		<text>他の誰かが確保済みの獲物を諦めたストーカーが、プレイヤーに聞こえる範囲で一言つぶやく確率です（最大でも20分に1回）。0にすると発生しません。NPCの獲物に手を出した際の警告には影響しません。</text>
+	</string>
+	<string id="ui_mcm_ap_economy_trade_trade_max_items">
+		<text>1回の取引アイテム数</text>
+	</string>
+	<string id="ui_mcm_ap_economy_trade_trade_max_items_desc">
+		<text>ストーカーが1回の取引訪問で購入するアイテム数です（取引ポリシーの順序に従い弾薬を優先）。弾薬箱は1個として数えられ、0にすると何も購入しません。</text>
+	</string>
+	<string id="ui_mcm_ap_development_btn_update_check">
+		<text>アップデートを確認</text>
+	</string>
+	<string id="ui_mcm_ap_development_btn_update_check_desc">
+		<text>セーブ読込時と同じ確認を今すぐGitHubへ問い合わせ、このModの新しい版があるか調べます。メニューが閉じ、結果が画面に表示されます。</text>
+	</string>
 </string_table>

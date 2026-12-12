@@ -263,7 +263,7 @@
   </string>
   <string id="st_ap_news_tpl_wounded_hunt_002">
     <text>#ago#、#location#の近くで#subject_species#の群れを見たぞ。
-\nあの場所には#other_faction#の血の跡が残っていた･･････ きっと連中を追ってるに違いない。</text>
+\nあの場所には#other_faction#の血の跡が残っていた⋯ きっと連中を追ってるに違いない。</text>
   </string>
   <string id="st_ap_news_tpl_wounded_hunt_003">
     <text>#ago#、#subject_species#の群れが血を流してる#other_faction#に襲いかかるのが見えた。
@@ -351,7 +351,7 @@
   </string>
   <string id="st_ap_news_tpl_stash_loot_003">
     <text>#ago#、#subject_faction#が#location#を通り過ぎていくのが見えた。
-\n周りの隠し場所は空っぽだったが･･････ それにしてもあいつら、身の丈に合わない装備を抱えてたな。</text>
+\n周りの隠し場所は空っぽだったが⋯ それにしてもあいつら、身の丈に合わない装備を抱えてたな。</text>
   </string>
   <string id="st_ap_news_tpl_stash_loot_004">
     <text>#location#に寄り道した#subject_faction#が、隠し場所を漁ったらしい。
@@ -595,7 +595,7 @@
   </string>
   <string id="st_ap_news_tpl_money_hunt_003">
     <text>#ago#、#location#で#subject_faction#に先を越されちまった。
-\nボアの足跡を追ってたが･･････ 俺が着いたときには、もう血と内臓しか残ってなかった。</text>
+\nボアの足跡を追ってたが⋯ 俺が着いたときには、もう血と内臓しか残ってなかった。</text>
   </string>
   <string id="st_ap_news_tpl_money_hunt_004">
     <text>#subject_faction#の連中がボアを追って、日没前に仕留めたみたいだな。
