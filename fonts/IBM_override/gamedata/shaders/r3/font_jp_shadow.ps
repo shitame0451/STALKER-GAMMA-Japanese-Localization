@@ -1,0 +1,76 @@
+#include "common.h"
+#include "hdr10.h"
+
+// Reinforced shadow opacity (crisp contrast while keeping True Stalker aesthetics)
+#define JP_SHADOW_OPACITY 0.92f
+
+struct g2p_FontShadow
+{
+	float4 HPos                    : SV_Position;
+	float2 Tex0                    : TEXCOORD0;
+	float4 Color                   : COLOR0;
+	nointerpolation float4 UvBound : TEXCOORD1;
+	nointerpolation float2 UvStep  : TEXCOORD2;
+	nointerpolation float2 UvSoft  : TEXCOORD3;
+};
+
+float sample_clamped_alpha(float2 uv, float4 bounds)
+{
+	float inside =
+		step(bounds.x, uv.x) * step(uv.x, bounds.z) *
+		step(bounds.y, uv.y) * step(uv.y, bounds.w);
+	return s_base.SampleLevel(smp_base, uv, 0).a * inside;
+}
+
+float4 main(g2p_FontShadow I) : SV_Target
+{
+	float mainA = sample_clamped_alpha(I.Tex0, I.UvBound);
+
+	// 1. Crisp core drop shadow with subtle sub-pixel penumbra (prevents harsh aliasing at 2K/4K/headers)
+	float2 sUv = I.Tex0 - I.UvStep;
+	float sCenter = sample_clamped_alpha(sUv, I.UvBound);
+	float sPenumbra = 0.25f * (
+		sample_clamped_alpha(sUv + float2( I.UvSoft.x,  I.UvSoft.y), I.UvBound) +
+		sample_clamped_alpha(sUv + float2(-I.UvSoft.x,  I.UvSoft.y), I.UvBound) +
+		sample_clamped_alpha(sUv + float2( I.UvSoft.x, -I.UvSoft.y), I.UvBound) +
+		sample_clamped_alpha(sUv + float2(-I.UvSoft.x, -I.UvSoft.y), I.UvBound)
+	);
+	float coreA = max(sCenter, sPenumbra * 0.75f);
+
+	// 2. Half-step bridge tap: keeps shadow seamlessly attached to thin strokes at 4K & large headers
+	float bridgeA = sample_clamped_alpha(I.Tex0 - I.UvStep * 0.5f, I.UvBound) * 0.85f;
+	float shadowA = max(coreA, bridgeA);
+
+	// 3. Luminance-adaptive protection: avoids dark smudge on near-black ink, keeps 100% on colored/white text
+	float lum = dot(I.Color.rgb, float3(0.299f, 0.587f, 0.114f));
+	float lumFactor = smoothstep(0.03f, 0.18f, lum);
+
+	// 4. Quadratic alpha fade for shadow: eliminates muddy double-darkening on fading/translucent text
+	float aF = mainA * I.Color.a;
+	float aS = shadowA * (I.Color.a * I.Color.a) * lumFactor * JP_SHADOW_OPACITY;
+
+	// 5. Porter-Duff "glyph over black shadow" in straight alpha
+	float aOut = aF + aS * (1.0f - aF);
+	float3 rgbOut = (aOut > 1e-5f) ? (I.Color.rgb * (aF / aOut)) : float3(0.0f, 0.0f, 0.0f);
+
+	float4 r = float4(rgbOut, aOut);
+
+	if (!HDR10_IS_ENABLED)
+	{
+		return r;
+	}
+
+	if (HDR10_IS_RENDERING_PDA)
+	{
+		r.rgb =  HDR10_sRGBToLinear(r.rgb);
+		r.rgb *= HDR10_UI_NITS_SCALAR;
+		r.rgb *= HDR10_PDA_INTENSITY;
+		r.rgb =  HDR10_LinearTosRGB(r.rgb);
+	}
+	else
+	{
+		r.rgb = HDR10_ToDisplay_UI(r.rgb, HDR10_UI_NITS_SCALAR, r.a);
+	}
+
+	return r;
+}
