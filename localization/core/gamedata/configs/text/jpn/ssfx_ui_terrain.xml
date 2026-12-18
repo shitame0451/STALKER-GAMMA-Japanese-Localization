@@ -33,7 +33,7 @@
 	</string>
 
 	<string id="ui_mcm_ssfx_module_terrain_pom_quality_mcm_desc">
-		<text>視差効果の品質を設定します。設定値を高くするとサンプル数が増加し、より滑らかな視差表現になります。</text>
+		<text>POM（視差オクルージョンマッピング）の描画品質を調整します。値を高くするとサンプル数が増加し、段差状のジャギーが軽減されます。[ 12 - 24 - 36 ]</text>
 	</string>
 
 	<string id="ui_mcm_ssfx_module_terrain_pom_refine_mcm">

@@ -215,6 +215,7 @@
   <string id="st_pba_af_generator_perk">
     <text>
     %c[pda_white] 特殊能力: %c[d_orange]電光石火\n
+    %c[d_orange] • %c[pda_white]移動速度が11.5%上昇する\n
     %c[d_orange] • %c[pda_white]ダッシュしている間、バッテリーを充電する\n
     %c[d_orange] • %c[pda_white]完全に放電したバッテリーや、バッテリー未装着のデバイスは充電できない\n
     %c[d_orange] • %c[pda_white]複数装備時の効果: %c[ui_green]重複する\n

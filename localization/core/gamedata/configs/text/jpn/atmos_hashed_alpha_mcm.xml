@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<string_table>
+
+	<string id="ui_mcm_menu_atmos_halpha">
+		<text>Atmospherics Hashed Alpha</text>
+	</string>
+	<string id="ui_mcm_atmos_halpha_title">
+		<text>草・木・透過オブジェクト向けハッシュドアルファ\n（ImGui &gt; Mods からも設定可能）</text>
+	</string>
+	<string id="ui_mcm_atmos_halpha_mode">
+		<text>ハッシュドアルファの適用対象</text>
+	</string>
+	<string id="ui_mcm_atmos_halpha_mode_desc">
+		<text>ディザー処理されたアルファ境界を使用する対象を設定します。それ以外は標準のくっきりした境界を維持します。透過オブジェクト（マップ内に配置されたフェンス、網、茂みなど）は木の設定に連動します。</text>
+	</string>
+	<string id="ui_mcm_lst_atmos_halpha_both">
+		<text>草・木・透過オブジェクト</text>
+	</string>
+	<string id="ui_mcm_lst_atmos_halpha_grass">
+		<text>草のみ</text>
+	</string>
+	<string id="ui_mcm_lst_atmos_halpha_trees">
+		<text>木と透過オブジェクトのみ</text>
+	</string>
+	<string id="ui_mcm_lst_atmos_halpha_off">
+		<text>オフ</text>
+	</string>
+	<string id="ui_mcm_atmos_halpha_grass">
+		<text>草の強度</text>
+	</string>
+	<string id="ui_mcm_atmos_halpha_grass_desc">
+		<text>草のディザー境界の幅を設定します。0 = 標準のくっきりした境界、1 = 完全なハッシュドアルファ（初期値: 1）。</text>
+	</string>
+	<string id="ui_mcm_atmos_halpha_trees">
+		<text>木の強度</text>
+	</string>
+	<string id="ui_mcm_atmos_halpha_trees_desc">
+		<text>木の枝や葉のディザー境界の幅を設定します。0 = 標準のくっきりした境界、1 = 完全なハッシュドアルファ（初期値: 1）。</text>
+	</string>
+	<string id="ui_mcm_atmos_halpha_objects">
+		<text>透過オブジェクトの強度</text>
+	</string>
+	<string id="ui_mcm_atmos_halpha_objects_desc">
+		<text>マップ内に配置されたフェンス、網、茂みなどのアルファテスト対象オブジェクトに適用されます。0 = 標準のくっきりした境界、1 = 完全なハッシュドアルファ（初期値: 1）。</text>
+	</string>
+</string_table>

@@ -120,6 +120,14 @@
 		<text>ボリュメトリック効果の品質を設定します。品質を高くするとパフォーマンスが低下します。</text>
 	</string>
 
+	<string id="ui_mcm_ssfx_module_shadows_volumetric_max_mcm">
+		<text>ボリュメトリック上限</text>
+	</string>
+
+	<string id="ui_mcm_ssfx_module_shadows_volumetric_max_mcm_desc">
+		<text>ボリュメトリック効果の最大輝度に上限を設定します。複数のボリュメトリックライトが重なった際の過剰な明るさを抑えます。</text>
+	</string>
+
 
 
 </string_table>

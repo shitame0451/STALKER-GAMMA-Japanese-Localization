@@ -18,6 +18,62 @@
 	<string id="ui_mcm_ssfx_module_shw_cascades_title">
 		<text>Shadow Cascades Settings</text>
 	</string>
+
+	<string id="ui_mcm_ssfx_module_shw_cascades_desc">
+		<text>太陽光や月光の影は3段階（近距離・中距離・遠距離）で描画されます。各カスケードはカメラから離れるほど遠方を担当し、最終的な見た目の品質は「解像度」と「サイズ」で決まります。</text>
+	</string>
+
+	<string id="ui_mcm_ssfx_module_shw_cascades_resolution_1_mcm">
+		<text>近距離カスケードの解像度</text>
+	</string>
+
+	<string id="ui_mcm_ssfx_module_shw_cascades_resolution_1_mcm_desc">
+		<text>解像度を上げると影の品質が向上しますが、パフォーマンスが低下します。</text>
+	</string>
+
+	<string id="ui_mcm_ssfx_module_shw_cascades_resolution_2_mcm">
+		<text>中距離カスケードの解像度</text>
+	</string>
+
+	<string id="ui_mcm_ssfx_module_shw_cascades_resolution_2_mcm_desc">
+		<text>解像度を上げると影の品質が向上しますが、パフォーマンスが低下します。</text>
+	</string>
+
+	<string id="ui_mcm_ssfx_module_shw_cascades_resolution_3_mcm">
+		<text>遠距離カスケードの解像度</text>
+	</string>
+
+	<string id="ui_mcm_ssfx_module_shw_cascades_resolution_3_mcm_desc">
+		<text>解像度を上げると影の品質が向上しますが、パフォーマンスが低下します。</text>
+	</string>
+
+	<string id="ui_mcm_ssfx_module_shw_cascades_delay_desc">
+		<text>各カスケードの描画を個別に遅延させることで、パフォーマンスを向上させられます。例: ゲームが60fpsで動作している場合、1フレーム遅延させると対象カスケードの描画頻度は30fpsになります。</text>
+	</string>
+
+	<string id="ui_mcm_ssfx_module_shw_cascades_delay_1_mcm">
+		<text>近距離カスケードの遅延</text>
+	</string>
+
+	<string id="ui_mcm_ssfx_module_shw_cascades_delay_1_mcm_desc">
+		<text>カスケードをリアルタイム描画するか、1/2 ～ 1/5の頻度で描画するかを設定します。</text>
+	</string>
+
+	<string id="ui_mcm_ssfx_module_shw_cascades_delay_2_mcm">
+		<text>中距離カスケードの遅延</text>
+	</string>
+
+	<string id="ui_mcm_ssfx_module_shw_cascades_delay_2_mcm_desc">
+		<text>カスケードをリアルタイム描画するか、1/2 ～ 1/5の頻度で描画するかを設定します。</text>
+	</string>
+
+	<string id="ui_mcm_ssfx_module_shw_cascades_delay_3_mcm">
+		<text>遠距離カスケードの遅延</text>
+	</string>
+
+	<string id="ui_mcm_ssfx_module_shw_cascades_delay_3_mcm_desc">
+		<text>カスケードをリアルタイム描画するか、1/2 ～ 1/5の頻度で描画するかを設定します。</text>
+	</string>
 	
 	<string id="ui_mcm_ssfx_module_shw_cascades_size_1_mcm">
 		<text>近距離カスケードのサイズ</text>

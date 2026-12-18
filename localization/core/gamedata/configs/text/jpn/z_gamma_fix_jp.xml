@@ -166,15 +166,6 @@
 	</string>
 
 <!--
-	st_quests_escape.xml
-	GAMMAの仕様に応じて変更
--->
-
-	<string id="task_fanat_training_1_10">
-		<text>トレーニング: ファナティックと話す</text>
-	</string>
-
-<!--
 	st_dialogs_deadcity.xml
 	GAMMAの仕様に応じて変更
 -->

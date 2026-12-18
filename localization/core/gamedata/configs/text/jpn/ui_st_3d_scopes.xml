@@ -33,6 +33,18 @@
 	<string id="ui_mcm_3d_scopes_scope_settings_thermal_pixelation">
 		<text>ズーム中のサーマルスコープをピクセル化</text>
 	</string>
+	<string id="ui_mcm_3d_scopes_scope_settings_hidden_heat">
+		<text>サーマルサイトでの隠れた熱源表示</text>
+	</string>
+	<string id="ui_mcm_3d_scopes_scope_settings_hidden_heat_desc">
+		<text>点火された焚き火の周囲がサーマル映像で暖かく表示され、透明化したブラッドサッカーの体温も映るようになります。サーマルサイトで照準中、完全に透明化した個体は熱映像のみに描画されます。Shader Bus対応の実行ファイルが必要です。</text>
+	</string>
+	<string id="ui_mcm_3d_scopes_scope_settings_late_scope_marks">
+		<text>シャープなスコープレティクル</text>
+	</string>
+	<string id="ui_mcm_3d_scopes_scope_settings_late_scope_marks_desc">
+		<text>スコープで照準中、レティクルをTAA・ブルーム・カラーグレーディングの後に描画し、鮮明さと色味を維持します。暗視装置・サーマル・マスク使用中やHDR10出力時は無効になります。Shader Bus対応の実行ファイルが必要です。</text>
+	</string>
 	<string id="ui_mcm_3d_scopes_scope_settings_chromatism">
 		<text>スコープに色収差を適用</text>
 	</string>

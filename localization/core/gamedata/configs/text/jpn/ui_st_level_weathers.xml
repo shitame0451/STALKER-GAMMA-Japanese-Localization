@@ -1,0 +1,522 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="ui_mcm_menu_weather_weights_control">
+		<text>W.P.W.M</text>
+	</string>
+
+	<!-- General -->
+
+	<string id="ui_mcm_weather_weights_control_general">
+		<text>全般</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_general_title">
+		<text>全般設定</text>
+	</string>
+
+	<!-- Starting Weather -->
+	<string id="ui_mcm_weather_weights_control_general_starting_weather">
+		<text>開始時の天候</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_general_starting_weather_desc">
+		<text>ニューゲーム開始時に適用される初期の天候サイクルを設定します。</text>
+	</string>
+	<string id="ui_mcm_lst_weather_starting_random">
+		<text>ランダム</text>
+	</string>
+	<string id="ui_mcm_lst_weather_starting_clear">
+		<text>晴れ</text>
+	</string>
+	<string id="ui_mcm_lst_weather_starting_partly">
+		<text>薄曇り</text>
+	</string>
+	<string id="ui_mcm_lst_weather_starting_cloudy">
+		<text>曇り</text>
+	</string>
+	<string id="ui_mcm_lst_weather_starting_rain">
+		<text>雨</text>
+	</string>
+	<string id="ui_mcm_lst_weather_starting_storm">
+		<text>嵐</text>
+	</string>
+	<string id="ui_mcm_lst_weather_starting_foggy">
+		<text>霧</text>
+	</string>
+
+	<!-- Pre-Emission Lead Time -->
+	<string id="ui_mcm_weather_weights_control_general_pre_emission_lead">
+		<text>エミッション前兆の開始時間（時間）</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_general_pre_emission_lead_desc">
+		<text>エミッションや精神波の嵐の発生何時間前から空が暗い前兆天候に変わるかを設定します。0にすると前兆なしで直接発生します。初期値2はバニラと同じ動作です。</text>
+	</string>
+
+	<!-- Climatology -->
+	<string id="ui_mcm_weather_weights_control_general_climatology_enabled">
+		<text>気候傾向を有効化</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_general_climatology_enabled_desc">
+		<text>設定した日数分の直近の天候履歴を記録し、頻繁に発生した天候ほど抽選ウェイトが徐々に増加します。雨と嵐は同じ湿潤天候として合算されます。</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_general_climatology_strength">
+		<text>気候傾向の強さ（%）</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_general_climatology_strength_desc">
+		<text>直近の天候が今後の出現確率に与える影響の大きさを設定します。低い値では直近の天候の影響が穏やかになり、高い値では同じ天候がまとまって続く傾向が強まります。</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_general_climatology_days">
+		<text>気候傾向の参照日数</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_general_climatology_days_desc">
+		<text>天候の傾向を判定するために参照する過去の日数を設定します。</text>
+	</string>
+
+	<!-- Weight Variance -->
+	<string id="ui_mcm_weather_weights_control_general_weight_variance_enabled">
+		<text>ウェイトのゆらぎを有効化</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_general_weight_variance_enabled_desc">
+		<text>各天候のウェイトにランダムな増減を加え、抽選確率が毎回同じにならないようにします。</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_general_weight_variance_amount">
+		<text>ウェイトのゆらぎ幅（%）</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_general_weight_variance_amount_desc">
+		<text>各ウェイトにランダムに加減される最大の割合（+/-）を設定します。値を上げるほど天候の変化が予測しにくくなります。</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_general_fog_time_of_day">
+		<text>時間帯に応じた霧の発生</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_general_fog_time_of_day_desc">
+		<text>霧が夜明け前に最も発生しやすくなり、午前中半ばから夕方にかけては稀になります。全体的な霧の発生しやすさは引き続き「霧の出現率」ウェイトで決まります。</text>
+	</string>
+
+	<!-- Weights -->
+	<string id="ui_mcm_weather_weights_control_weights">
+		<text>ウェイト</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_weights_title">
+		<text>天候ウェイト</text>
+	</string>
+
+	<!-- Weight Presets -->
+	<string id="ui_mcm_weather_weights_control_weights_weight_preset">
+		<text>ウェイトプリセット</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_weights_weight_preset_desc">
+		<text>あらかじめ用意された天候ウェイトを適用します。選択すると下の6つのスライダーが上書きされますが、後から微調整することもできます。</text>
+	</string>
+	<string id="ui_mcm_lst_weight_preset_atmospherics">
+		<text>Atmospherics</text>
+	</string>
+	<string id="ui_mcm_lst_weight_preset_no_dominant">
+		<text>均等確率</text>
+	</string>
+	<string id="ui_mcm_lst_weight_preset_no_clear">
+		<text>晴れなし</text>
+	</string>
+	<string id="ui_mcm_lst_weight_preset_no_clear_partly">
+		<text>晴れ・薄曇りなし</text>
+	</string>
+	<string id="ui_mcm_lst_weight_preset_only_rain_storm">
+		<text>雨と嵐のみ</text>
+	</string>
+	<string id="ui_mcm_lst_weight_preset_clear_dominant">
+		<text>晴れ中心</text>
+	</string>
+	<string id="ui_mcm_lst_weight_preset_partly_dominant">
+		<text>薄曇り中心</text>
+	</string>
+	<string id="ui_mcm_lst_weight_preset_cloudy_dominant">
+		<text>曇り中心</text>
+	</string>
+	<string id="ui_mcm_lst_weight_preset_rain_dominant">
+		<text>雨中心</text>
+	</string>
+	<string id="ui_mcm_lst_weight_preset_storm_dominant">
+		<text>嵐中心</text>
+	</string>
+	<string id="ui_mcm_lst_weight_preset_foggy_dominant">
+		<text>霧中心</text>
+	</string>
+
+	<!-- Weather Weights -->
+	<string id="ui_mcm_weather_weights_control_weights_clear">
+		<text>晴れの出現率</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_weights_clear_desc">
+		<text>出現率: 値を高くするとこの天候の総合的な発生確率が上がります。0にすると無効になります。</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_weights_partly">
+		<text>薄曇りの出現率</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_weights_partly_desc">
+		<text>出現率: 値を高くするとこの天候の総合的な発生確率が上がります。0にすると無効になります。</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_weights_cloudy">
+		<text>曇りの出現率</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_weights_cloudy_desc">
+		<text>出現率: 値を高くするとこの天候の総合的な発生確率が上がります。0にすると無効になります。</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_weights_rain">
+		<text>雨の出現率</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_weights_rain_desc">
+		<text>出現率: 値を高くするとこの天候の総合的な発生確率が上がります。0にすると無効になります。</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_weights_storm">
+		<text>嵐の出現率</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_weights_storm_desc">
+		<text>出現率: 値を高くするとこの天候の総合的な発生確率が上がります。0にすると無効になります。</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_weights_foggy">
+		<text>霧の出現率</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_weights_foggy_desc">
+		<text>出現率: 値を高くするとこの天候の総合的な発生確率が上がります。0にすると無効になります。</text>
+	</string>
+
+	<!-- Durations -->
+	<string id="ui_mcm_weather_weights_control_durations">
+		<text>持続時間</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_durations_title">
+		<text>天候の持続時間制限</text>
+	</string>
+
+	<!-- Minimum Duration -->
+	<string id="ui_mcm_weather_weights_control_durations_clear_period">
+		<text>晴れの最小持続時間</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_durations_clear_period_desc">
+		<text>最小持続時間（時間）。この時間が経過するまで天候は終了せず、以降は最大時間に達するまで1時間ごとに終了確率が上昇します。</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_durations_partly_period">
+		<text>薄曇りの最小持続時間</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_durations_partly_period_desc">
+		<text>最小持続時間（時間）。この時間が経過するまで天候は終了せず、以降は最大時間に達するまで1時間ごとに終了確率が上昇します。</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_durations_cloudy_period">
+		<text>曇りの最小持続時間</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_durations_cloudy_period_desc">
+		<text>最小持続時間（時間）。この時間が経過するまで天候は終了せず、以降は最大時間に達するまで1時間ごとに終了確率が上昇します。</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_durations_rain_period">
+		<text>雨の最小持続時間</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_durations_rain_period_desc">
+		<text>最小持続時間（時間）。この時間が経過するまで天候は終了せず、以降は最大時間に達するまで1時間ごとに終了確率が上昇します。</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_durations_storm_period">
+		<text>嵐の最小持続時間</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_durations_storm_period_desc">
+		<text>最小持続時間（時間）。この時間が経過するまで天候は終了せず、以降は最大時間に達するまで1時間ごとに終了確率が上昇します。</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_durations_foggy_period">
+		<text>霧の最小持続時間</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_durations_foggy_period_desc">
+		<text>最小持続時間（時間）。この時間が経過するまで天候は終了せず、以降は最大時間に達するまで1時間ごとに終了確率が上昇します。</text>
+	</string>
+
+	<!-- Maximum Duration -->
+	<string id="ui_mcm_weather_weights_control_durations_clear_max">
+		<text>晴れの最大持続時間</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_durations_clear_max_desc">
+		<text>最大持続時間（時間）。最小持続時間を過ぎると、1時間ごとの終了確率はウェイトが高いほど高く、低いほど低くなりますが、この時間を超えて続くことはありません。</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_durations_partly_max">
+		<text>薄曇りの最大持続時間</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_durations_partly_max_desc">
+		<text>最大持続時間（時間）。最小持続時間を過ぎると、1時間ごとの終了確率はウェイトが高いほど高く、低いほど低くなりますが、この時間を超えて続くことはありません。</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_durations_cloudy_max">
+		<text>曇りの最大持続時間</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_durations_cloudy_max_desc">
+		<text>最大持続時間（時間）。最小持続時間を過ぎると、1時間ごとの終了確率はウェイトが高いほど高く、低いほど低くなりますが、この時間を超えて続くことはありません。</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_durations_rain_max">
+		<text>雨の最大持続時間</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_durations_rain_max_desc">
+		<text>最大持続時間（時間）。最小持続時間を過ぎると、1時間ごとの終了確率はウェイトが高いほど高く、低いほど低くなりますが、この時間を超えて続くことはありません。</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_durations_storm_max">
+		<text>嵐の最大持続時間</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_durations_storm_max_desc">
+		<text>最大持続時間（時間）。最小持続時間を過ぎると、1時間ごとの終了確率はウェイトが高いほど高く、低いほど低くなりますが、この時間を超えて続くことはありません。</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_durations_foggy_max">
+		<text>霧の最大持続時間</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_durations_foggy_max_desc">
+		<text>最大持続時間（時間）。最小持続時間を過ぎると、1時間ごとの終了確率はウェイトが高いほど高く、低いほど低くなりますが、この時間を超えて続くことはありません。</text>
+	</string>
+
+	<!-- Progression -->
+	<string id="ui_mcm_weather_weights_control_progression_title">
+		<text>天候の遷移</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_progression_desc1">
+		<text>各天候から別の天候へ移り変わる確率倍率を設定します。0で無効、1が標準、値を上げるほどその遷移が選ばれやすくなります。</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_progression_desc2">
+		<text>この倍率は「ウェイト」ページの値に掛け合わされるため、遷移先の天候自体の出現しやすさも引き続き影響します。同じ天候への遷移（例: 晴れから → 晴れへ）を設定すると最大2回連続まで同じ天候が継続します。どの天候からも遷移できない天候は、ウェイトに関わらず発生しなくなります。</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_progression_desc3">
+		<text>各天候には必ず1つ以上の遷移先が残ります。すべての遷移先を0にした場合は初期値が使用されます。設定の変更は次の天候変化から即座に反映されます。</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_progression_from_clear">
+		<text>晴れから</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_progression_from_partly">
+		<text>薄曇りから</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_progression_from_cloudy">
+		<text>曇りから</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_progression_from_rain">
+		<text>雨から</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_progression_from_storm">
+		<text>嵐から</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_progression_from_foggy">
+		<text>霧から</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_progression_to_clear">
+		<text>晴れへ</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_progression_to_clear_desc">
+		<text>この天候から晴れへ遷移する確率倍率を設定します。0で遷移しない、1が標準です。</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_progression_to_partly">
+		<text>薄曇りへ</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_progression_to_partly_desc">
+		<text>この天候から薄曇りへ遷移する確率倍率を設定します。0で遷移しない、1が標準です。</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_progression_to_cloudy">
+		<text>曇りへ</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_progression_to_cloudy_desc">
+		<text>この天候から曇りへ遷移する確率倍率を設定します。0で遷移しない、1が標準です。</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_progression_to_rain">
+		<text>雨へ</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_progression_to_rain_desc">
+		<text>この天候から雨へ遷移する確率倍率を設定します。0で遷移しない、1が標準です。</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_progression_to_storm">
+		<text>嵐へ</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_progression_to_storm_desc">
+		<text>この天候から嵐へ遷移する確率倍率を設定します。0で遷移しない、1が標準です。</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_progression_to_foggy">
+		<text>霧へ</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_progression_to_foggy_desc">
+		<text>この天候から霧へ遷移する確率倍率を設定します。0で遷移しない、1が標準です。</text>
+	</string>
+
+	<!-- Level Weather -->
+	<string id="ui_mcm_weather_weights_control_levels">
+		<text>エリア別</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_title">
+		<text>エリア別の天候</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_level_weather_enabled">
+		<text>エリア別の天候を有効化</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_level_weather_enabled_desc">
+		<text>以下で設定したエリアごとの天候確率を適用します。各エリアの設定は「ウェイト」ページの値を置き換えるのではなく補正します。無効の場合や「共通設定」のままのエリアでは、従来どおりの天候動作になります。</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_level_snap">
+		<text>到着時に天候を即時切替</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_level_snap_desc">
+		<text>到着したエリアで現在の天候が許可されていない場合や、そのエリアの設定を変更した直後に、次の天候変化を待たず許可された天候へ即座に切り替えます。</text>
+	</string>
+	<string id="ui_mcm_lst_level_global">
+		<text>共通設定</text>
+	</string>
+	<string id="ui_mcm_lst_level_always_clear">
+		<text>常に晴れ</text>
+	</string>
+	<string id="ui_mcm_lst_level_always_partly">
+		<text>常に薄曇り</text>
+	</string>
+	<string id="ui_mcm_lst_level_always_cloudy">
+		<text>常に曇り</text>
+	</string>
+	<string id="ui_mcm_lst_level_always_rain">
+		<text>常に雨</text>
+	</string>
+	<string id="ui_mcm_lst_level_always_storm">
+		<text>常に嵐</text>
+	</string>
+	<string id="ui_mcm_lst_level_always_foggy">
+		<text>常に霧</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_fake_start">
+		<text>デバッグルーム</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_fake_start_desc">
+		<text>エリア: fake_start</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_k00_marsh">
+		<text>グレートスワンプ</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_k00_marsh_desc">
+		<text>エリア: k00_marsh</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l01_escape">
+		<text>コードン</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l01_escape_desc">
+		<text>エリア: l01_escape</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_k01_darkscape">
+		<text>ダークスケープ</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_k01_darkscape_desc">
+		<text>エリア: k01_darkscape</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l02_garbage">
+		<text>ガベージ</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l02_garbage_desc">
+		<text>エリア: l02_garbage</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l03_agroprom">
+		<text>アグロプロム</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l03_agroprom_desc">
+		<text>エリア: l03_agroprom</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l04_darkvalley">
+		<text>ダークバレー</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l04_darkvalley_desc">
+		<text>エリア: l04_darkvalley</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_k02_trucks_cemetery">
+		<text>トラック墓地</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_k02_trucks_cemetery_desc">
+		<text>エリア: k02_trucks_cemetery</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l05_bar">
+		<text>ロストク</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l05_bar_desc">
+		<text>エリア: l05_bar</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l06_rostok">
+		<text>ワイルドテリトリー</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l06_rostok_desc">
+		<text>エリア: l06_rostok</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l07_military">
+		<text>陸軍倉庫</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l07_military_desc">
+		<text>エリア: l07_military</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l08_yantar">
+		<text>ヤンター</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l08_yantar_desc">
+		<text>エリア: l08_yantar</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l09_deadcity">
+		<text>デッドシティ</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l09_deadcity_desc">
+		<text>エリア: l09_deadcity</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l10_limansk">
+		<text>リマンスク</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l10_limansk_desc">
+		<text>エリア: l10_limansk</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l10_radar">
+		<text>レーダー施設</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l10_radar_desc">
+		<text>エリア: l10_radar</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l10_red_forest">
+		<text>レッドフォレスト</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l10_red_forest_desc">
+		<text>エリア: l10_red_forest</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l11_hospital">
+		<text>放棄された病院</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l11_hospital_desc">
+		<text>エリア: l11_hospital</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l11_pripyat">
+		<text>プリピャチ</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l11_pripyat_desc">
+		<text>エリア: l11_pripyat</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l12_stancia">
+		<text>チェルノブイリ原発（南部）</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l12_stancia_desc">
+		<text>エリア: l12_stancia</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l12_stancia_2">
+		<text>チェルノブイリ原発（北部）</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l12_stancia_2_desc">
+		<text>エリア: l12_stancia_2</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l13_generators">
+		<text>ジェネレーター</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_l13_generators_desc">
+		<text>エリア: l13_generators</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_zaton">
+		<text>ザトン</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_zaton_desc">
+		<text>エリア: zaton</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_jupiter">
+		<text>ジュピター</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_jupiter_desc">
+		<text>エリア: jupiter</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_pripyat">
+		<text>プリピャチ郊外</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_pripyat_desc">
+		<text>エリア: pripyat</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_y04_pole">
+		<text>メドウ</text>
+	</string>
+	<string id="ui_mcm_weather_weights_control_levels_y04_pole_desc">
+		<text>エリア: y04_pole</text>
+	</string>
+</string_table>

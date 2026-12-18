@@ -2,22 +2,31 @@
 
 
 <string_table>
-<!--	st_items_artefacts2.xml
+
+	<!--
 	<string id="st_af_sandstone_descr">
-		<text>極度な高温のアノマリーで形成されたアーティファクトで、微量の金を含んでいる。\n \n
+		<text>極端な高温のアノマリーで見つかるアーティファクト。所有者が他の生命体の命を奪った瞬間を察知するかのような振る舞いが観測されており、一種の知性を持っているように思える。その際、所有者の体内にホルモンを急激に分泌させて戦闘時の狂乱状態へと駆り立てる。その効果には超人的なスタミナや反射神経、さらには再生能力までもが含まれることがある。科学者たちは、このアーティファクトが使用者とノウアスフィアの双方と結ぶ奇妙なつながりを解明できずにいる。\n</text>
+	</string>
+	-->
+
+	<string id="st_af_sandstone_descr">
+		<text>極端な高温のアノマリーで形成されるアーティファクト。一定のペースでかすかにカチカチと鳴っており、近くで何かが死ぬとその音が速くなるように聞こえる。放射能はなく、有用な特性も持たない。\n \n
 			%c[pda_white]特性:\n
+			%c[d_cyan] • %c[pda_white]特殊アーティファクト
 		</text>
 	</string>
--->
+
 	<string id="st_pba_af_sandstone_perk">
 		<text>%c[pda_white] 特殊能力: %c[d_orange]リーサルテンポ\n
-			%c[d_orange] • %c[pda_white]ストーカーやミュータントを殺害すると、5秒間凄まじい力を得る\n
-			%c[d_orange] • %c[pda_white]被ダメージが25%上昇する\n
-			%c[pda_white] %c[pda_white] - 1体: %c[ui_gray_1]移動速度が上昇する\n
-			%c[pda_white] %c[pda_white] - 2体: %c[ui_gray_1]体力が自動回復する\n
-			%c[pda_white] %c[pda_white] - 3体: %c[ui_gray_1]ランダムな部位をわずかに回復する\n
-			%c[pda_white] %c[pda_white] - 4体: %c[ui_gray_1]別のランダムな部位をわずかに回復する\n
-			%c[pda_white] %c[pda_white] - 5体: %c[ui_gray_1]「被ダメージ25%上昇」のデバフが解除される\n
+			%c[d_green] • %c[pda_white]BRクラス軽減率: +6%\n
+			%c[d_orange] • %c[pda_white]ストーカーやミュータントを倒すと、凄まじい力を得る\n
+			%c[d_orange] • %c[pda_white]これらの強化効果は5秒間持続する\n
+			%c[d_orange] • %c[ui_red]被ダメージが25%増加する\n
+			%c[d_orange] • %c[pda_white]1個装着時: 移動速度が大きく上昇する\n
+			%c[d_orange] • %c[pda_white]2個装着時: 全体体力がわずかに自動回復する\n
+			%c[d_orange] • %c[pda_white]3個装着時: ランダムな部位をわずかに回復する\n
+			%c[d_orange] • %c[pda_white]4個装着時: 別のランダムな部位をわずかに回復する\n
+			%c[d_orange] • %c[pda_white]5個装着時: 「被ダメージ25%増加」のデバフが解除される\n
 			%c[d_orange] • %c[pda_white]複数装備時の効果: %c[ui_green]重複する\n
 			%c[d_orange] • %c[pda_white]重複時の個々の効果: %c[ui_red]減少する\n
 		</text>
@@ -25,20 +34,22 @@
 
 	<string id="st_pba_af_elektron_perk">
 		<text>%c[pda_white] 特殊能力: %c[d_orange]ハイボルテージ\n
-			%c[d_orange] • %c[pda_white]エレクトロアノマリーに進入すると、バッテリーと起動中のデバイスを充電する\n
-			%c[d_orange] • %c[pda_white]エレクトロアノマリーに進入すると、短時間スタミナ無限でダッシュできるようになる\n
-			%c[d_orange] • %c[pda_white]5個装着時、強化外骨格のバッテリーも充電可能になる\n
-			%c[d_orange] • %c[pda_white]複数装備時の効果: %c[ui_green]重複する %c[ui_red](例外有り)\n
+			%c[d_orange] • %c[pda_white]1個装着時: 60秒に1回、エレクトロアノマリーによるダメージを無効化し、以下の追加効果を発動する:\n
+			%c[pda_white] %c[pda_white] - バッテリーパックと起動中のデバイスを40%充電する\n
+			%c[pda_white] %c[pda_white] - スタミナを全回復する\n
+			%c[d_orange] • %c[pda_white]2個装着時: 起動中の強化外骨格の補助電源を50ずつ充電可能になる（上限400）\n
+			%c[d_orange] • %c[pda_white]軍用バッテリーユニットは充電不可\n
+			%c[d_orange] • %c[pda_white]複数装備時の効果: %c[ui_green]重複する %c[ui_red](例外あり)\n
 		</text>
 	</string>
 
 	<string id="st_pba_af_repei_perk">
 		<text>%c[pda_white] 特殊能力: %c[d_orange]軽度の裂傷\n
-			%c[d_orange] • %c[pda_white]武器の威力が50%低下するが、出血ダメージを与える能力を得る\n
+			%c[d_orange] • %c[pda_white]与えるダメージが50%低下するが、%c[ui_red]出血%c[pda_white]ダメージを与える能力を得る\n
+			%c[d_orange] • %c[pda_white]命中時、低確率で対象を出血させる\n
 			%c[d_orange] • %c[pda_white]出血ダメージは武器の威力に比例する\n
-			%c[d_orange] • %c[pda_white]敵が降伏する確率が上昇する\n
 			%c[d_orange] • %c[pda_white]複数装備時の効果: %c[ui_green]重複する\n
-			%c[d_orange] • %c[pda_white]重複時の個々の効果: %c[ui_green]減少しない\n
+			%c[d_orange] • %c[pda_white]重複時の個々の効果: %c[ui_red]減少する\n
 		</text>
 	</string>
 

@@ -83,12 +83,20 @@
 		<text>水の濁りの程度を調整します。 [ 0.0 = 澄んだ水 ]</text>
 	</string>
 
-	<string id="ui_mcm_ssfx_module_water_softborder_mcm">
-		<text>境界線の柔らかさ</text>
+	<string id="ui_mcm_ssfx_module_water_scale_mcm">
+		<text>波のスケール</text>
 	</string>
 
-	<string id="ui_mcm_ssfx_module_water_softborder_mcm_desc">
-		<text>水の境界線の柔らかさを調整します。</text>
+	<string id="ui_mcm_ssfx_module_water_scale_mcm_desc">
+		<text>水面の波の大きさを設定します。</text>
+	</string>
+
+	<string id="ui_mcm_ssfx_module_water_flowspeed_mcm">
+		<text>流れの速度</text>
+	</string>
+
+	<string id="ui_mcm_ssfx_module_water_flowspeed_mcm_desc">
+		<text>水が流れる速度を設定します。</text>
 	</string>
 
 	<string id="ui_mcm_ssfx_module_water_reflection_int_mcm">
@@ -116,7 +124,7 @@
 	</string>
 
 	<string id="ui_mcm_ssfx_module_water_ripples_int_mcm">
-		<text>波紋の強さ</text>
+		<text>雨による波紋の強さ</text>
 	</string>
 
 	<string id="ui_mcm_ssfx_module_water_ripples_int_mcm_desc">

@@ -70,4 +70,12 @@
 		<text>全方位ライトの影が描画される最大距離を調整します。</text>
 	</string>
 
+	<string id="ui_mcm_ssfx_module_sss_point_fade_mcm">
+		<text>全方位ライトのフェードアウト距離</text>
+	</string>
+
+	<string id="ui_mcm_ssfx_module_sss_point_fade_mcm_desc">
+		<text>全方位ライトによる影がフェードアウトし始める距離を調整します。</text>
+	</string>
+
 </string_table>

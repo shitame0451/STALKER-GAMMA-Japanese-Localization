@@ -12,6 +12,9 @@
 	<string id="ui_mcm_menu_inventory">
 		<text>インベントリ</text>
 	</string>
+	<string id="ui_mcm_menu_furniture">
+		<text>家具</text>
+	</string>
 	<string id="ui_mcm_title_oleh_sounds_movement">
 		<text>移動時のサウンド設定</text>
 	</string>
@@ -20,6 +23,9 @@
 	</string>
 	<string id="ui_mcm_title_oleh_sounds_inventory">
 		<text>インベントリのサウンド設定</text>
+	</string>
+	<string id="ui_mcm_title_oleh_sounds_furniture">
+		<text>家具のサウンド設定</text>
 	</string>
 
 	<string id="ui_mcm_oleh_sounds_movement_player_disc">
@@ -101,6 +107,20 @@
 	</string>
 	<string id="ui_mcm_oleh_sounds_inventory_volume_inventory_hover">
 		<text>カーソルホバー音の音量</text>
+	</string>
+
+	<string id="ui_mcm_oleh_sounds_inventory_enabled_inventory_open_close">
+		<text>インベントリ開閉音を有効化</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_inventory_volume_inventory_open_close">
+		<text>インベントリ開閉音の音量</text>
+	</string>
+
+	<string id="ui_mcm_oleh_sounds_inventory_enabled_furniture_placement">
+		<text>家具の設置音を有効化</text>
+	</string>
+	<string id="ui_mcm_oleh_sounds_inventory_volume_furniture_placement">
+		<text>家具の設置音の音量</text>
 	</string>
 
 

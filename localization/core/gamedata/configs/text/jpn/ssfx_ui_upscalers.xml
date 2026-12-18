@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+- @ Version: SCREEN SPACE SHADERS - UPDATE 24
+- @ Description: Upscalers - MCM strings
+- @ Author: https://www.moddb.com/members/ascii1457
+- @ Mod: https://www.moddb.com/mods/stalker-anomaly/addons/screen-space-shaders
+-->
+
+<string_table>
+
+	<!-- Button -->
+	<string id="ui_mcm_ssfx_module_upscalers">
+		<text>アップスケーラー</text>
+	</string>
+
+	<!-- Upscaling Settings -->
+	<string id="ui_mcm_ssfx_module_upscalers_title">
+		<text>Upscalers Settings</text>
+	</string>
+
+	<string id="ui_mcm_ssfx_module_upscalers_upscaler_mcm">
+		<text>アップスケーラー</text>
+	</string>
+
+	<string id="ui_mcm_ssfx_module_upscalers_upscaler_mcm_desc">
+		<text>使用するアップスケーリング技術を選択します。DLSSの使用にはNVIDIA製GPUが必要です。いずれかのアップスケーラーを有効にするとTAAは無効になり、代わりにアップスケーリング側でアンチエイリアス処理が行われます。</text>
+	</string>
+
+	<string id="ui_mcm_ssfx_module_upscalers_resolution_mcm">
+		<text>解像度</text>
+	</string>
+
+	<string id="ui_mcm_ssfx_module_upscalers_resolution_mcm_desc">
+		<text>ベースとなるレンダリング解像度を設定します（100% ～ 33%）。「パフォーマンス」および「ウルトラパフォーマンス」モードは4K解像度向けです。</text>
+	</string>
+
+	<string id="ui_mcm_ssfx_module_upscalers_sharpness_mcm">
+		<text>シャープネス</text>
+	</string>
+
+	<string id="ui_mcm_ssfx_module_upscalers_sharpness_mcm_desc">
+		<text>アップスケーリング後の映像をくっきりさせるシャープ化エフェクトの強さを設定します。</text>
+	</string>
+
+	<string id="ui_mcm_ssfx_module_upscalers_automipmap_mcm">
+		<text>自動ミップマップバイアス</text>
+	</string>
+
+	<string id="ui_mcm_ssfx_module_upscalers_automipmap_mcm_desc">
+		<text>選択したアップスケーリング解像度に応じて、ミップマップバイアス（テクスチャの鮮明さ）を自動調整します。</text>
+	</string>
+
+	<string id="ui_mcm_ssfx_module_upscalers_dlsspreset_mcm">
+		<text>DLSSプリセット</text>
+	</string>
+
+	<string id="ui_mcm_ssfx_module_upscalers_dlsspreset_mcm_desc">
+		<text>DLSSのプリセットを手動で選択します。「デフォルト」ではドライバー側の判断に任せます。プリセットLおよびMは旧世代GPU（30シリーズ以前）では負荷が高くなる場合があります。</text>
+	</string>
+
+
+	<!-- DLSS Presets -->
+	<string id="ui_mcm_lst_ui_mcm_ssfx_module_upscalers_preset_default">
+		<text>デフォルト [ ドライバー設定 ]</text>
+	</string>
+
+	<string id="ui_mcm_lst_ui_mcm_ssfx_module_upscalers_preset_f">
+		<text>プリセット F [ CNN ]</text>
+	</string>
+
+	<string id="ui_mcm_lst_ui_mcm_ssfx_module_upscalers_preset_j">
+		<text>プリセット J [ Transformerベース ]</text>
+	</string>
+
+	<string id="ui_mcm_lst_ui_mcm_ssfx_module_upscalers_preset_k">
+		<text>プリセット K [ Transformerベース ]</text>
+	</string>
+
+	<string id="ui_mcm_lst_ui_mcm_ssfx_module_upscalers_preset_l">
+		<text>プリセット L [ 第2世代Transformerベース ]</text>
+	</string>
+
+	<string id="ui_mcm_lst_ui_mcm_ssfx_module_upscalers_preset_m">
+		<text>プリセット M [ 第2世代Transformerベース ]</text>
+	</string>
+
+
+	<!-- Resolution Settings -->
+	<string id="ui_mcm_lst_ui_mcm_ssfx_module_upscalers_native">
+		<text>DLAA/NativeAA [ 100% ]</text>
+	</string>
+
+	<string id="ui_mcm_lst_ui_mcm_ssfx_module_upscalers_quality">
+		<text>クオリティ [ 66% ]</text>
+	</string>
+
+	<string id="ui_mcm_lst_ui_mcm_ssfx_module_upscalers_balanced">
+		<text>バランス [ 58% ]</text>
+	</string>
+
+	<string id="ui_mcm_lst_ui_mcm_ssfx_module_upscalers_performance">
+		<text>パフォーマンス [ 50% ]</text>
+	</string>
+
+	<string id="ui_mcm_lst_ui_mcm_ssfx_module_upscalers_ultraperformance">
+		<text>ウルトラパフォーマンス [ 33% ]</text>
+	</string>
+
+
+	<!-- Vendor Settings -->
+	<string id="ui_mcm_lst_ui_mcm_ssfx_module_upscalers_disable">
+		<text>オフ</text>
+	</string>
+
+	<string id="ui_mcm_lst_ui_mcm_ssfx_module_upscalers_dlss">
+		<text>DLSS</text>
+	</string>
+
+	<string id="ui_mcm_lst_ui_mcm_ssfx_module_upscalers_fsr">
+		<text>FSR</text>
+	</string>
+
+</string_table>

@@ -458,7 +458,7 @@
 		<text>SSAO品質</text>
 	</string>
 	<string id="ui_mm_video_advanced_volumetric_lights">
-		<text>ボリュームライト</text>
+		<text>ボリュメトリックライト</text>
 	</string>
 	<string id="ui_mm_video_advanced_msaa_alphatest">
 		<text>透過オブジェクトのAA</text>
@@ -488,7 +488,7 @@
 		<text>表面の濡れ表現</text>
 	</string>
 	<string id="ui_mm_video_advanced_volumetric_smoke">
-		<text>ボリュームスモーク</text>
+		<text>ボリュメトリックスモーク</text>
 	</string>
 	
 
