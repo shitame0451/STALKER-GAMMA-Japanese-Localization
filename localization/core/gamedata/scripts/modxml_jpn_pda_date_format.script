@@ -1,9 +1,12 @@
--- PDA履歴を「時刻 - 名前」、日付欄を「YYYY.MM.DD」で表示する
+-- PDA履歴の日付欄を「YYYY.MM.DD」、各行を「HH:MM - 見出し」で表示する
+-- Lua所有の補助UIで描画前に整形し、ロード時はDetachして再初期化に備える
+
+-- 画面外行のバックグラウンド処理上限（1フレームあたりの件数と処理時間予算）
+-- ※ FindChild等の開始済みエンジン呼び出しは途中で中断できないため目安として扱う
 local BACKGROUND_ITEMS = 64
--- 可視行の処理時間も含め、約1msに達したら画面外処理の次の1件を見送る
--- FindChildなど、開始済みのエンジン呼び出しは途中で中断できない
 local BACKGROUND_US = 1000
 
+-- DXMLおよび補助UIで使う固有ウィンドウ名
 local UPDATER_NAME = "jp_pda_date_updater"
 local LIST_UPDATER_NAME = "jp_pda_date_list_updater"
 local ROW_NAME = "jp_pda_date_row"
@@ -27,12 +30,28 @@ local XML_TARGETS = {
 	{selector = "logs_item > text_static", name = BODY_NAME},
 	{selector = "period", name = PERIOD_NAME},
 }
+
+-- セッション内状態
 local layouts, layouts_by_settings = {}, {}
+local layouts_probed = false
+local resolution_hooked = false
 local month_numbers
+local updater_state
+local updater_wnd
+local attached_menu = false
+
+-- ===================================================================
+--  API判定・日付変換・レイアウト登録
+-- ===================================================================
 
 local function supported_ui()
 	return CUIWindow and CUIWindow.FindChild and CUIWindow.cast_ScrollView
 		and CUIWindow.cast_TextWnd and CUIWindow.SetWindowName
+end
+
+local function supports_safe_attach()
+	return CUIScriptWnd and CUIWindow and CUIWindow.AttachChildKeepOwner
+		and CUIWindow.DetachChild and CUIWindow.SetAutoDelete
 end
 
 local function numeric_date(text)
@@ -49,10 +68,117 @@ local function numeric_date(text)
 	return string.format("%s.%02d.%02d", year, number, tonumber(day))
 end
 
+local function register_layout(caption_width, contiguous, flipped)
+	local key = string.format("%.17g/%s/%s", caption_width, tostring(contiguous), tostring(flipped))
+	local layout = layouts_by_settings[key]
+	if not layout then
+		local name = #layouts == 0 and LIST_NAME or LIST_NAME .. "_" .. (#layouts + 1)
+		layout = {name = name, caption_width = caption_width, contiguous = contiguous, flipped = flipped}
+		layouts[#layouts + 1], layouts_by_settings[key] = layout, layout
+	end
+	return layout
+end
+
+-- セーブロード時はC++側のPdaMenuが存続してon_xml_readが再発火しないため、
+-- 現在の解像度に対応するpda_logs.xmlからレイアウト情報を再取得する（キャッシュ等で未発火時は安全側フォールバック）
+local function ensure_layouts()
+	if #layouts > 0 or layouts_probed then return end
+	layouts_probed = true
+	if CScriptXmlInit then
+		pcall(function()
+			local xml = CScriptXmlInit()
+			if xml and xml.ParseFile then
+				xml:ParseFile("pda_logs.xml")
+			end
+		end)
+	end
+	if #layouts == 0 then
+		layouts[1] = {name = LIST_NAME, caption_width = nil, contiguous = false, flipped = false}
+	end
+end
+
 -- ===================================================================
---  DXML（一覧と各欄に検索用の名前を設定）
+--  状態管理（純Luaテーブル）
 -- ===================================================================
 
+local PdaDateState = {}
+PdaDateState.__index = PdaDateState
+
+local function new_state()
+	return setmetatable({
+		-- generation: 履歴の再生成回数 / cycle: PDA更新回数 / frame: 画面外処理のフレーム番号
+		generation = 0,
+		cycle = 0,
+		rect = Frect(),
+		viewport = Frect(),
+		records = {},
+		attached_list = false,
+	}, PdaDateState)
+end
+
+local function restore_row_names()
+	if not (updater_state and updater_state.records) then return end
+	-- 次セッション(Lua VM再初期化後)でもm_items_cacheの再利用行を再発見できるよう名前を戻す
+	for i = 1, #updater_state.records do
+		local record = updater_state.records[i]
+		if record and record.row then
+			record.row:SetWindowName(ROW_NAME)
+		end
+	end
+end
+
+-- detach_live_windows = true : actor_on_net_destroy時（PdaMenuが生存している場合のみ明示Detachと行名復元を行う）
+-- detach_live_windows = false: 解像度変更でPdaMenuが再生成された時（旧C++ポインタには触れずLua参照のみ破棄）
+local function reset_state(detach_live_windows)
+	if detach_live_windows then
+		if attached_menu and updater_wnd then
+			local menu = db and db.actor and ActorMenu and ActorMenu.get_pda_menu and ActorMenu.get_pda_menu()
+			-- 現在のPdaMenuにupdater_wndが残っている＝PdaMenu/CUILogsWndが未破棄であることを確認してから触る
+			if menu and menu:FindChild(UPDATER_NAME) then
+				if updater_state and updater_state.attached_list and updater_state.list and updater_state.list_wnd then
+					if updater_state.list:FindChild(LIST_UPDATER_NAME) then
+						updater_state.list:DetachChild(updater_state.list_wnd)
+					end
+				end
+				menu:DetachChild(updater_wnd)
+				restore_row_names()
+			end
+		elseif not supports_safe_attach() and db and db.actor then
+			restore_row_names()
+		end
+	end
+
+	attached_menu = false
+	if not detach_live_windows then
+		layouts_probed = false
+	end
+	if updater_wnd then
+		updater_wnd.state = nil
+		updater_wnd = nil
+	end
+	if updater_state then
+		if updater_state.list_wnd then
+			updater_state.list_wnd.state = nil
+			updater_state.list_wnd = nil
+		end
+		updater_state.attached_list = false
+		updater_state.list, updater_state.period, updater_state.layout = nil, nil, nil
+		updater_state.period_text, updater_state.active = nil, false
+		updater_state.records = {}
+		updater_state.ordered, updater_state.indexed, updater_state.detached = nil, nil, nil
+		updater_state.range, updater_state.scroll, updater_state.height = nil, nil, nil
+		updater_state.rows_generation, updater_state.checked_cycle = nil, nil
+		updater_state.index_done, updater_state.no_new_rows = nil, nil
+		updater_state.pending, updater_state.recheck_next_frame = false, false
+		updater_state.frame, updater_state.background_frame, updater_state.timer = nil, nil, nil
+	end
+end
+
+-- ===================================================================
+--  DXML（一覧と各欄に検索用の<window_name>のみを付与）
+-- ===================================================================
+
+-- DXML公開エントリポイント（dxml_core.scriptから呼び出される）
 function on_xml_read()
 	if not supported_ui() then return end
 	RegisterScriptCallback("on_xml_read", function(path, xml_document)
@@ -63,7 +189,8 @@ function on_xml_read()
 			return
 		end
 
-		-- 必要な要素が揃ってからXMLを変更し、幅は一覧ごとの名前に紐づける
+		-- 必要な6要素が揃っている場合のみXMLを変更し、幅・配置設定は一覧名に紐づける
+		-- ※ on_xml_readはCUIPdaWnd構築中（PdaMenu==nullptr）にも呼ばれるため、ここではActorMenuへ触らない
 		local nodes = {}
 		for _, target in ipairs(XML_TARGETS) do
 			local node = xml_document:query(target.selector)[1]
@@ -76,13 +203,7 @@ function on_xml_read()
 		local contiguous = (tonumber(attrs.vert_interval) or 0) == 0
 			and (tonumber(attrs.top_indent) or 0) == 0 and (tonumber(attrs.bottom_indent) or 0) == 0
 		local flipped = tonumber(attrs.flip_vert) == 1
-		local key = string.format("%.17g/%s/%s", caption_width, tostring(contiguous), tostring(flipped))
-		local layout = layouts_by_settings[key]
-		if not layout then
-			local name = #layouts == 0 and LIST_NAME or LIST_NAME .. "_" .. (#layouts + 1)
-			layout = {name = name, caption_width = caption_width, contiguous = contiguous, flipped = flipped}
-			layouts[#layouts + 1], layouts_by_settings[key] = layout, layout
-		end
+		local layout = register_layout(caption_width, contiguous, flipped)
 
 		for _, target in ipairs(XML_TARGETS) do
 			local node = nodes[target.name]
@@ -98,53 +219,64 @@ function on_xml_read()
 end
 
 -- ===================================================================
---  PDA補助UI（履歴の再生成と一覧の配置計算を検出）
+--  PDA補助UI（luabindクラス名は日本語化専用接頭辞で衝突を防止）
+--  ・SetAutoDelete(false) + AttachChildKeepOwner で所有権をLua側に維持
+--  ・万一actor_on_net_destroyを経由せずlua_close()が走っても、
+--    CUIWindow::~CUIWindow()が自動でparent->DetachChild(this)を呼ぶ
 -- ===================================================================
 
--- ネイティブの消息行は子UIを更新しないため、一覧の配置計算後に補正する
-class "JP_PdaDateListUpdater" (CUIScriptWnd)
+if CUIScriptWnd then
+	class "JpnPdaDateFormat_ListUpdater" (CUIScriptWnd)
 
-function JP_PdaDateListUpdater:__init(owner) super()
-	self:SetWindowName(LIST_UPDATER_NAME)
-	self:SetWndSize(vector2():set(0, 0))
-	self:SetAutoDelete(true)
-	self:Show(true)
-	self:Enable(false)
-	self.owner = owner
-end
+	function JpnPdaDateFormat_ListUpdater:__init(state) super()
+		self:SetWindowName(LIST_UPDATER_NAME)
+		self:SetWndSize(vector2():set(0, 0))
+		self:SetAutoDelete(false)
+		self:Show(true)
+		self:Enable(false)
+		self.state = state
+	end
 
-function JP_PdaDateListUpdater:__finalize()
-	self.owner = nil
-end
+	function JpnPdaDateFormat_ListUpdater:__finalize()
+		self.state = nil
+	end
 
-function JP_PdaDateListUpdater:Update()
-	self.owner:UpdateRows()
-end
+	function JpnPdaDateFormat_ListUpdater:Update()
+		local state = self.state
+		if state then
+			state:UpdateRows(false)
+		end
+	end
 
-class "JP_PdaDateUpdater" (CUIScriptWnd)
+	class "JpnPdaDateFormat_Updater" (CUIScriptWnd)
 
-function JP_PdaDateUpdater:__init() super()
-	self:SetWindowName(UPDATER_NAME)
-	self:SetWndSize(vector2():set(0, 0))
-	self:SetAutoDelete(true)
-	self:Show(true)
-	self:Enable(false)
-	-- generationは履歴の再生成、cycleはPDAの更新、frameは画面外処理の予算を数える
-	self.generation, self.cycle = 0, 0
-	self.rect, self.viewport = Frect(), Frect()
-	self.records = {}
-end
+	function JpnPdaDateFormat_Updater:__init(state) super()
+		self:SetWindowName(UPDATER_NAME)
+		self:SetWndSize(vector2():set(0, 0))
+		self:SetAutoDelete(false)
+		self:Show(true)
+		self:Enable(false)
+		self.state = state
+	end
 
-function JP_PdaDateUpdater:__finalize()
-	self.list, self.period, self.records = nil, nil, nil
-	self.ordered, self.indexed, self.detached = nil, nil, nil
+	function JpnPdaDateFormat_Updater:__finalize()
+		self.state = nil
+	end
+
+	function JpnPdaDateFormat_Updater:Update()
+		CUIScriptWnd.Update(self)
+		local state = self.state
+		if state then
+			state:UpdateHeader(true)
+		end
+	end
 end
 
 -- ===================================================================
---  履歴行の登録と時刻表示
+--  履歴行の登録・整形・可視範囲走査
 -- ===================================================================
 
-function JP_PdaDateUpdater:RegisterRow(row)
+function PdaDateState:RegisterRow(row)
 	local name = KNOWN_NAME .. (#self.records + 1)
 	local date, caption, body = row:FindChild(DATE_NAME), row:FindChild(CAPTION_NAME), row:FindChild(BODY_NAME)
 	local record = {row = row, name = name}
@@ -156,7 +288,7 @@ function JP_PdaDateUpdater:RegisterRow(row)
 	return record
 end
 
-function JP_PdaDateUpdater:Convert(record)
+function PdaDateState:Convert(record)
 	if record.generation == self.generation then return end
 	record.generation = self.generation
 	if not (record.date and record.caption and record.body) then return end
@@ -167,16 +299,18 @@ function JP_PdaDateUpdater:Convert(record)
 	record.date:AdjustWidthToText()
 	local caption_x = record.date:GetWndPos().x + record.date:GetWidth() + 5
 	record.caption:SetWndPos(vector2():set(caption_x, record.caption:GetWndPos().y))
-	-- 上流は長い日時に合わせて幅を縮めるため、短縮後は元の上限から再計算する
+	-- 上流は長い日時に合わせてタイトル幅を縮めるため、短縮後は元の上限から再計算する
 	local available = math.max(0, record.body:GetWndPos().x + record.body:GetWidth() - caption_x)
-	record.caption:SetWndSize(vector2():set(math.min(self.layout.caption_width, available), record.caption:GetHeight()))
+	local max_width = self.layout and self.layout.caption_width
+	local target_width = max_width and math.min(max_width, available) or available
+	record.caption:SetWndSize(vector2():set(target_width, record.caption:GetHeight()))
 end
 
-function JP_PdaDateUpdater:AttachedPos(record)
+function PdaDateState:AttachedPos(record)
 	local row = record.row
 	row:GetAbsoluteRect(self.rect)
 	local pos = row:GetWndPos()
-	-- パッドのX座標は一覧と同じ。切り離された行はローカル座標をそのまま返す
+	-- パッドのX座標は一覧と同じ。一覧から切り離された行はローカル座標をそのまま返す
 	if math.abs(self.rect.x1 - pos.x - self.viewport.x1) >= 0.01 then return nil end
 	if math.abs(self.viewport.x1) < 0.01 then
 		-- 原点では座標で区別できないため、行固有の名前で所属を照合する
@@ -185,7 +319,7 @@ function JP_PdaDateUpdater:AttachedPos(record)
 	return pos
 end
 
-function JP_PdaDateUpdater:ResetIndex()
+function PdaDateState:ResetIndex()
 	self.ordered, self.indexed, self.detached = {}, {}, {}
 	self.low, self.high, self.from_high = 1, #self.records, true
 	self.indexed_height, self.convert_cursor = 0, 1
@@ -193,7 +327,7 @@ function JP_PdaDateUpdater:ResetIndex()
 	self.prefer_new = self.index_done == false
 end
 
-function JP_PdaDateUpdater:IndexRow(record, pos)
+function PdaDateState:IndexRow(record, pos)
 	local height = record.row:GetHeight()
 	record.top, record.bottom = pos.y, pos.y + height
 	local count = #self.ordered
@@ -205,7 +339,7 @@ function JP_PdaDateUpdater:IndexRow(record, pos)
 	return record
 end
 
-function JP_PdaDateUpdater:DiscoverRow()
+function PdaDateState:DiscoverRow()
 	if self.no_new_rows then return end
 	local row = self.list:FindChild(ROW_NAME)
 	if not row then
@@ -215,7 +349,7 @@ function JP_PdaDateUpdater:DiscoverRow()
 	return self:IndexRow(self:RegisterRow(row), row:GetWndPos())
 end
 
-function JP_PdaDateUpdater:IndexStep()
+function PdaDateState:IndexStep()
 	-- 読み込み途中で履歴を切り替えると未登録の行も再利用される
 	if self.prefer_new then
 		self.prefer_new = false
@@ -234,7 +368,7 @@ function JP_PdaDateUpdater:IndexStep()
 			self.prefer_new = not self.no_new_rows
 		end
 	elseif self.low <= self.high then
-		-- 上流の再利用順が反転するため、既知行の両端を優先する
+		-- 上流のキャッシュ再利用順が反転するため、既知行の両端から優先して探す
 		if self.from_high then
 			record = self.records[self.high]
 			self.high = self.high - 1
@@ -261,9 +395,9 @@ local function row_above(a, b)
 	return a.top < b.top
 end
 
-function JP_PdaDateUpdater:PaintVisible()
+function PdaDateState:PaintVisible()
 	if not self.layout.contiguous then
-		-- 余白のある一覧では行高の合計で探索完了を判定できない
+		-- 余白のある一覧では行高の合計で探索完了を判定できないため全件を走査する
 		while not self.index_done do self:IndexStep() end
 	else
 		while #self.ordered == 0 and not self.index_done do self:IndexStep() end
@@ -275,7 +409,7 @@ function JP_PdaDateUpdater:PaintVisible()
 		table.sort(ordered, row_above)
 		self.order_dirty = false
 	end
-	-- スクロールバーは整数値を返すため、パッドの実座標を既知行から求める
+	-- スクロールバーは整数値を返すため、パッドの実座標を既知行から逆算する
 	local anchor = ordered[1]
 	anchor.row:GetAbsoluteRect(self.rect)
 	local pad_y = self.rect.y1 - anchor.top
@@ -305,20 +439,19 @@ function JP_PdaDateUpdater:PaintVisible()
 	end
 end
 
-function JP_PdaDateUpdater:UpdateRows()
+function PdaDateState:UpdateRows(recheck)
 	if not self.active or self.frame ~= device().frame or self.checked_cycle == self.cycle then return end
 	self.checked_cycle = self.cycle
 	local range, scroll, height = self.list:GetMaxScrollPos(), self.list:GetCurrentScrollPos(), self.list:GetHeight()
-	local refresh = self.rows_generation ~= self.generation
+	local refresh = self.rows_generation ~= self.generation or recheck
 	local range_changed = range ~= self.range
 	local changed = refresh or range_changed or scroll ~= self.scroll or height ~= self.height
 	if not changed and not self.pending then return end
 
-	-- 上流は行を末尾へ追加する。再生成・縮小・反転配置では既知の位置も作り直す
-	if refresh or range < self.range or (range_changed and self.layout.flipped) then self:ResetIndex() end
+	-- 上流は行を末尾へ追加する。再生成・縮小・反転配置では既知の位置情報を作り直す
+	if refresh or range < (self.range or 0) or (range_changed and self.layout.flipped) then self:ResetIndex() end
 	if refresh or range_changed then
 		self.index_done, self.no_new_rows = range == 0, false
-		-- 再接続の可能性がある退避行だけを調べ直す
 		self.retry_cursor = 1
 	end
 	self.range, self.scroll, self.height, self.rows_generation = range, scroll, height, self.generation
@@ -351,12 +484,19 @@ function JP_PdaDateUpdater:UpdateRows()
 	end
 end
 
-function JP_PdaDateUpdater:Update()
-	CUIScriptWnd.Update(self)
-	local menu = db and db.actor and ActorMenu.get_pda_menu()
-	self.active = menu and menu:IsShown() and menu:GetActiveSection() == "eptLogs"
-	if not self.active then return end
+function PdaDateState:UpdateHeader(attach_list_updater)
+	local menu = db and db.actor and ActorMenu and ActorMenu.get_pda_menu and ActorMenu.get_pda_menu()
+	local active = menu and menu:IsShown() and menu:GetActiveSection() == "eptLogs"
+	if not active then
+		self.active = false
+		return
+	end
+
+	local just_activated = not self.active
+	self.active = true
+
 	if not self.list then
+		ensure_layouts()
 		local dialog = menu:GetActiveDialog()
 		local period = dialog and dialog:FindChild(PERIOD_NAME)
 		for _, layout in ipairs(layouts) do
@@ -371,8 +511,17 @@ function JP_PdaDateUpdater:Update()
 			self.list, self.period, self.active = nil, nil, false
 			return
 		end
-		self.list:AttachChild(JP_PdaDateListUpdater(self))
+		if attach_list_updater and not self.attached_list then
+			if not self.list:FindChild(LIST_UPDATER_NAME) then
+				self.list_wnd = JpnPdaDateFormat_ListUpdater(self)
+				self.list:AttachChildKeepOwner(self.list_wnd)
+				self.attached_list = true
+			end
+		end
 	end
+
+	local recheck = self.recheck_next_frame
+	self.recheck_next_frame = false
 
 	local text = self.period:GetText() or ""
 	if text ~= self.period_text then
@@ -381,22 +530,87 @@ function JP_PdaDateUpdater:Update()
 		local formatted = numeric_date(text)
 		if formatted then self.period:SetText(formatted) end
 		self.period_text = formatted or text
+		if not attach_list_updater then
+			-- フォールバック駆動時はRecalcSize後の座標を次フレームで1回だけ再照合する
+			self.recheck_next_frame = true
+		end
+	elseif just_activated and not attach_list_updater then
+		self.recheck_next_frame = true
 	end
+
 	self.cycle = self.cycle + 1
 	local frame = device().frame
 	if frame ~= self.frame then self.frame, self.timer = frame, nil end
+
+	if not attach_list_updater then
+		self:UpdateRows(recheck)
+	end
 end
 
-local function install_updater()
-	local menu = ActorMenu.get_pda_menu()
-	if not menu or menu:FindChild(UPDATER_NAME) then return end
-	menu:AttachChild(JP_PdaDateUpdater())
+-- ===================================================================
+--  ライフサイクル・コールバック登録
+-- ===================================================================
+
+local function install_attached_updater()
+	if attached_menu then return true end
+	local menu = db and db.actor and ActorMenu and ActorMenu.get_pda_menu and ActorMenu.get_pda_menu()
+	if not menu then return false end
+	if not updater_state then
+		updater_state = new_state()
+	end
+	if not menu:FindChild(UPDATER_NAME) then
+		updater_wnd = JpnPdaDateFormat_Updater(updater_state)
+		menu:AttachChildKeepOwner(updater_wnd)
+	end
+	attached_menu = true
+	return true
 end
 
+local function on_actor_update()
+	if supports_safe_attach() then
+		-- 接続済みならbool判定1回で即リターン。解像度変更後の再接続も自動で行う
+		if not attached_menu then
+			install_attached_updater()
+		end
+		return
+	end
+	-- AttachChildKeepOwner非対応の旧exe向けフォールバック
+	if not updater_state then
+		updater_state = new_state()
+	end
+	updater_state:UpdateHeader(false)
+end
+
+local function on_actor_net_destroy()
+	reset_state(true)
+end
+
+local function hook_resolution_change()
+	if resolution_hooked then return end
+	resolution_hooked = true
+	-- CHUDManager::OnScreenResolutionChangedはPdaMenu再生成完了後に_G.CHUDManager_OnScreenResolutionChanged(bool)を呼ぶ
+	local prev = _G.CHUDManager_OnScreenResolutionChanged
+	_G.CHUDManager_OnScreenResolutionChanged = function(...)
+		reset_state(false)
+		if prev then
+			return prev(...) == true
+		end
+		return true
+	end
+end
+
+local function on_actor_first_update()
+	hook_resolution_change()
+end
+
+-- 公開エントリポイント（axr_main.scriptから呼び出される）
 function on_game_start()
 	if not supported_ui() then
 		printf("%s", "[JP PDA time] event=disabled reason=missing_ui_api required=FindChild,cast_ScrollView,cast_TextWnd,SetWindowName")
 		return
 	end
-	RegisterScriptCallback("actor_on_first_update", install_updater)
+	updater_state = new_state()
+	RegisterScriptCallback("actor_on_first_update", on_actor_first_update)
+	RegisterScriptCallback("actor_on_update", on_actor_update)
+	RegisterScriptCallback("actor_on_net_destroy", on_actor_net_destroy)
 end
